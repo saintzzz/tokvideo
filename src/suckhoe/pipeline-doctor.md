@@ -2,7 +2,7 @@
 
 ## Queue
 
-Ready unpublished episodes: 4
+Ready unpublished episodes: 5
 
 ## Failed workflow runs (last 24h)
 
@@ -18,7 +18,6 @@ None — all runs green.
 - Ledger "loi-nguyen-gieng-cu-tap-02-fb" -> 1153591567318579 no longer exists on channel.
 - Ledger "chuyen-do-dem-tap-02-fb" -> 1118955610723284 no longer exists on channel.
 - Ledger "chuyen-do-dem-tap-03-fb" -> 2659591444472347 no longer exists on channel.
-- Queue below one full arc (4/5 ready) — write the next arc before the channel goes quiet.
 
 ## Actions taken
 
