@@ -1201,5 +1201,12 @@
     "publishedAt": "2026-11-28T22:13:37.588Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "ong-tho-duc-tap-01": {
+    "videoId": "0LOBk8hTB5g",
+    "publishedAt": "2026-11-29T00:01:12.628Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "thumbnailPending": false
   }
 }
