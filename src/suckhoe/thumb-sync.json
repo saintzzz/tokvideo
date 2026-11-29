@@ -38,7 +38,7 @@
   "den-dau-xanh-tap-03": "2293cc392e0456957b246b4e2dee3b39",
   "den-dau-xanh-tap-04": "8e86e578c1027c042c28ec40905339cd",
   "den-dau-xanh-tap-05": "d30b14b9c7e4e8bfa0e6bb050b36cfff",
-  "quan-tai-troi-tap-01": "5dfa83eb2fe0875110d6ee4e499d7ed7",
+  "quan-tai-troi-tap-01": "208dfcdaffb41dbc4833910ab9f3d6c0",
   "quan-tai-troi-tap-02": "3a8f1b11137823bd05ecff05a87e254f",
   "quan-tai-troi-tap-03": "c1122c0340aa2306cd68a6aa69296965",
   "quan-tai-troi-tap-04": "fdde41ea4b6df5c9f14d78c01ad7a6cd",
@@ -63,12 +63,14 @@
   "chuong-chua-tap-02": "b3115ab55ec51d4427644d264fbebe48",
   "chuong-chua-tap-03": "a93909a0d6dbb1ade9a014bd94337339",
   "chuong-chua-tap-04": "fad7423f78ab2fc46a05584679c00953",
-  "chuong-chua-tap-05": "33005bed2f6c8951f62a986667cb9731",
-  "ghe-mua-lu-tap-01": "eaf1d274a11a44fdd50f08047bfb5693",
+  "chuong-chua-tap-05": "351b811af9e3a85ee6368308a4711085",
+  "ghe-mua-lu-tap-01": "46671c7270347fedcc17a83b0e98dc74",
   "ghe-mua-lu-tap-02": "b136112154588a61ec51dfdb20185b06",
   "ghe-mua-lu-tap-03": "91b6803d66ee3f2165294f92301fc1c0",
   "ghe-mua-lu-tap-04": "f89b912674f861396496e33f95e0a7af",
   "ghe-mua-lu-tap-05": "ae9f0a0073fff2910d38701a0de0a2b8",
   "ong-tho-duc-tap-01": "c3e7cc1ec569913f3c528633d6720c2a",
-  "buc-vai-do-tap-05": "461af11673620ac41878dbed9fbead0e"
+  "buc-vai-do-tap-05": "461af11673620ac41878dbed9fbead0e",
+  "buc-vai-do-tap-01": "eab36952117f2c39d231d67dc855326b",
+  "buc-vai-do-tap-02": "79c6fbdae07a773f992b4dbc0d0a4c66"
 }

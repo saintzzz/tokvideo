@@ -1234,26 +1234,30 @@
     "videoId": "D7urqrwjEtA",
     "publishedAt": "2026-11-29T07:49:36.975Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxPycmRiSb0IWqOcip4AaABAg"
   },
   "buc-vai-do-tap-01": {
     "videoId": "HooSNpn5u-8",
     "publishedAt": "2026-11-29T11:31:33.185Z",
     "locale": "vi",
     "privacyStatus": "public",
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgyMoTbehx0IDQK1bPZ4AaABAg"
   },
   "buc-vai-do-tap-02-teaser": {
     "videoId": "KJldWcPXRnc",
     "publishedAt": "2026-11-29T12:16:24.150Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxHCfX42ylYU8GpCSN4AaABAg"
   },
   "buc-vai-do-tap-02": {
     "videoId": "NPVRZbsTons",
     "publishedAt": "2026-11-29T16:42:07.199Z",
     "locale": "vi",
     "privacyStatus": "public",
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugz0IQhVMO-jD0IRTT54AaABAg"
   }
 }
