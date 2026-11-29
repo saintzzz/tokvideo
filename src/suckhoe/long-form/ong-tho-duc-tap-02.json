@@ -129,5 +129,17 @@
       "caption": "Tiếng gà vọng từ bụng tượng",
       "text": "Ông Phúc chưa trả lời thì dưới bụng tượng vang lên một tiếng gà gáy nghẹn, kéo dài như mắc trong đồng đặc. Tôi quay phắt ra cửa, con gà trống vẫn đứng đó, mỏ ngậm kín, hai chân lùi khỏi mép chiếu. Hạnh đang nấc bỗng im bặt, còn cha nó chắp tay trước bộ hài cốt, lẩm bẩm mãi một câu xin đừng gọi tên."
     }
-  ]
+  ],
+  "sceneImages": {
+    "wet-footprint": "images/suckhoe-long/ong-tho-duc-tap-02/wet-footprint.jpg",
+    "turning-statue": "images/suckhoe-long/ong-tho-duc-tap-02/turning-statue.jpg",
+    "rooster-ash": "images/suckhoe-long/ong-tho-duc-tap-02/rooster-ash.jpg",
+    "untouched-meal": "images/suckhoe-long/ong-tho-duc-tap-02/untouched-meal.jpg",
+    "footprint-trail": "images/suckhoe-long/ong-tho-duc-tap-02/footprint-trail.jpg",
+    "binh-doorway": "images/suckhoe-long/ong-tho-duc-tap-02/binh-doorway.jpg",
+    "digging-floor": "images/suckhoe-long/ong-tho-duc-tap-02/digging-floor.jpg",
+    "buried-bones": "images/suckhoe-long/ong-tho-duc-tap-02/buried-bones.jpg",
+    "bracelet-memory": "images/suckhoe-long/ong-tho-duc-tap-02/bracelet-memory.jpg",
+    "covered-remains": "images/suckhoe-long/ong-tho-duc-tap-02/covered-remains.jpg"
+  }
 }

@@ -129,5 +129,17 @@
       "caption": "Người chết đã được gọi đúng tên",
       "text": "Sáng ấy, tôi trở ra mộ thắp thêm nén nhang, thoáng thấy một người đàn bà đeo vòng đồng đứng bên Tín rồi tan trong khói. Hạnh ngủ yên từ đó, không còn gọi cha bằng giọng người đã khuất, còn ông Phúc sống nhờ sửa cuốc rèn dao, đến kỳ vẫn sang giẫy cỏ mộ chị. Trên bia, tên chị Lành nằm ngay ngắn dưới nắng, và lần đầu sau ba mươi năm, người làng đọc lên mà không kèm một lời nhơ nhuốc."
     }
-  ]
+  ],
+  "sceneImages": {
+    "skull_on_altar": "images/suckhoe-long/ong-tho-duc-tap-05/skull_on_altar.jpg",
+    "temple_door": "images/suckhoe-long/ong-tho-duc-tap-05/temple_door.jpg",
+    "village_witnesses": "images/suckhoe-long/ong-tho-duc-tap-05/village_witnesses.jpg",
+    "chest_and_ledger": "images/suckhoe-long/ong-tho-duc-tap-05/chest_and_ledger.jpg",
+    "turning_statue": "images/suckhoe-long/ong-tho-duc-tap-05/turning_statue.jpg",
+    "binh_confession": "images/suckhoe-long/ong-tho-duc-tap-05/binh_confession.jpg",
+    "land_restitution": "images/suckhoe-long/ong-tho-duc-tap-05/land_restitution.jpg",
+    "forge_sale": "images/suckhoe-long/ong-tho-duc-tap-05/forge_sale.jpg",
+    "reburial": "images/suckhoe-long/ong-tho-duc-tap-05/reburial.jpg",
+    "grave_and_dawn": "images/suckhoe-long/ong-tho-duc-tap-05/grave_and_dawn.jpg"
+  }
 }

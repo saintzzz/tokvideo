@@ -125,5 +125,19 @@
       "caption": "Đường kim áo cưới bạc trắng",
       "text": "Tôi cúi nhặt mảnh vải, nhận ra đường kim áo cưới đã bạc trắng mà vẫn đều như bàn tay khâu năm cũ. Bà mẹ Tấn xin được đặt nó cạnh bia mộ, còn ông Phúc cúi đầu trước tên Lụa và An. Từ đó, dân Bến Mít không gọi người đàn bà ấy là kẻ trộm nữa, và cây gạo thôi quấn đỏ mỗi đêm."
     }
-  ]
+  ],
+  "sceneImages": {
+    "red_cloth_child": "images/suckhoe-long/buc-vai-do-tap-05/red_cloth_child.jpg",
+    "sickle_choice": "images/suckhoe-long/buc-vai-do-tap-05/sickle_choice.jpg",
+    "village_assembly": "images/suckhoe-long/buc-vai-do-tap-05/village_assembly.jpg",
+    "men_confession": "images/suckhoe-long/buc-vai-do-tap-05/men_confession.jpg",
+    "mother_confession": "images/suckhoe-long/buc-vai-do-tap-05/mother_confession.jpg",
+    "gold_evidence": "images/suckhoe-long/buc-vai-do-tap-05/gold_evidence.jpg",
+    "phuc_confession": "images/suckhoe-long/buc-vai-do-tap-05/phuc_confession.jpg",
+    "police_evidence": "images/suckhoe-long/buc-vai-do-tap-05/police_evidence.jpg",
+    "crowd_held": "images/suckhoe-long/buc-vai-do-tap-05/crowd_held.jpg",
+    "separate_graves": "images/suckhoe-long/buc-vai-do-tap-05/separate_graves.jpg",
+    "cloth_released": "images/suckhoe-long/buc-vai-do-tap-05/cloth_released.jpg",
+    "wedding_stitch": "images/suckhoe-long/buc-vai-do-tap-05/wedding_stitch.jpg"
+  }
 }
