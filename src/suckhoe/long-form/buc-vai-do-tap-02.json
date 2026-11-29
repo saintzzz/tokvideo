@@ -130,5 +130,18 @@
       "caption": "Bà Mến nhận ra đứa trẻ",
       "text": "Tôi ở lại bên mẹ Tấn, mãi tới khi người ta đưa bà Mến ra gốc gạo, bà ấy vẫn tưởng chúng tôi gọi đi cứu người ngất. Vừa nhìn bộ hài cốt nhỏ, bà đánh rơi túi trầu, lùi thẳng vào thân cây rồi nhìn quanh đám đông như tìm một người. Bà níu tay tôi, nói sát bên tai: đứa bé ấy, chính tay tôi cắt rốn, nhưng tôi đã hứa không bao giờ nhắc tới cha nó."
     }
-  ]
+  ],
+  "sceneImages": {
+    "buoc-vai": "images/suckhoe-long/buc-vai-do-tap-02/buoc-vai.jpg",
+    "co-me": "images/suckhoe-long/buc-vai-do-tap-02/co-me.jpg",
+    "go-nut": "images/suckhoe-long/buc-vai-do-tap-02/go-nut.jpg",
+    "dau-tay": "images/suckhoe-long/buc-vai-do-tap-02/dau-tay.jpg",
+    "me-nho": "images/suckhoe-long/buc-vai-do-tap-02/me-nho.jpg",
+    "ga-mai": "images/suckhoe-long/buc-vai-do-tap-02/ga-mai.jpg",
+    "ga-boi": "images/suckhoe-long/buc-vai-do-tap-02/ga-boi.jpg",
+    "cuoc-dat": "images/suckhoe-long/buc-vai-do-tap-02/cuoc-dat.jpg",
+    "hai-cot": "images/suckhoe-long/buc-vai-do-tap-02/hai-cot.jpg",
+    "vong-bac": "images/suckhoe-long/buc-vai-do-tap-02/vong-bac.jpg",
+    "ba-men": "images/suckhoe-long/buc-vai-do-tap-02/ba-men.jpg"
+  }
 }
