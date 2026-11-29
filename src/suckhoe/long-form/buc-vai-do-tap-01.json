@@ -1,0 +1,133 @@
+{
+  "id": "buc-vai-do-tap-01",
+  "arc": "buc-vai-do",
+  "arcTitle": "BỨC VẢI ĐỎ",
+  "episode": 1,
+  "slug": "buc-vai-do-tap-01",
+  "title": "Tiếng Gà Gáy Dưới Rễ Cây Gạo",
+  "description": "Tấn cắt nút vải đỏ quanh cây gạo đầu làng và nghe tiếng gà gáy vọng lên từ dưới rễ. Đêm ấy, mẹ anh nhận ra mảnh vải từng khâu cho áo cưới của chị gái Lụa, người bị cả làng đuổi đi vì tiếng ăn cắp vàng ba mươi năm trước. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "buc-vai-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "a severed red cloth knot writhing around a sickle blade",
+    "a muddy child-sized handprint on wet red fabric",
+    "a crushed wedding button and blood-stained white stitches"
+  ],
+  "thumbTitle": "VẢI ĐỎ GIÃY",
+  "scenePrompts": {
+    "gao_knot_cut": "Photorealistic cinematic Vietnamese countryside at dusk, an old kapok tree with exposed roots, a terrified young Vietnamese man cutting a red cloth knot with a sickle, dramatic low light, eerie folk horror, no text",
+    "root_rooster": "Photorealistic cinematic close-up beneath a kapok tree, black muddy roots splitting the earth while an unseen rooster call seems to rise from underground, red cloth twitching near a hand, eerie Vietnamese folk horror",
+    "stretcher_path": "Photorealistic cinematic village lane in northern Vietnam, bamboo branches fallen across a path, two villagers carrying an old woman on a bamboo stretcher past a kapok tree wrapped in red cloth, tense dusk atmosphere",
+    "basket_cloth": "Photorealistic cinematic interior of a humble Vietnamese house, woven basket under an upside-down conical hat, a damp red cloth curling inside, oil lamp shadows, folk horror mood",
+    "porridge_reveal": "Photorealistic cinematic close-up of a clay bowl of hot perilla porridge spilled across a woven mat, an elderly Vietnamese mother staring at a basket with terror, warm oil lamp and deep shadows",
+    "cloth_seam": "Photorealistic cinematic macro shot of frayed red cloth, three hand-sewn white stitches, a crushed fabric button and a tiny triangular patch, oil lamp glow, ominous detail",
+    "mother_warning": "Photorealistic cinematic Vietnamese elderly woman gripping her son's wrist beside a wooden bed, forbidding him to burn a red cloth, trembling hands, dim rural house, supernatural tension",
+    "wedding_memory": "Photorealistic cinematic faded memory of a Vietnamese bride in a red wedding áo dài being dragged across a threshold while villagers watch, untouched betel tray in foreground, muted sepia folk horror",
+    "shadow_door": "Photorealistic cinematic night view from inside a Vietnamese bamboo house, a short human-shaped shadow blocking the doorway, muddy half-footprint on a dry brick step, cold blue moonlight",
+    "night_basket": "Photorealistic cinematic midnight interior, covered woven basket lifting slightly beneath a bamboo rice sieve, frightened young man and old woman frozen near an oil lamp, red cloth edge visible, supernatural folk horror"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "gao_knot_cut",
+      "caption": "Nút vải vừa đứt",
+      "text": "Lưỡi liềm của Tấn vừa cắt phựt nút vải đỏ quanh thân gạo. Dưới những rễ nổi ngoằn ngoèo, tiếng gà gáy nghẹn ngay chân tôi. Đầu vải trong tay Tấn quằn quại như người nghẹt thở đang giãy chết. Một chỗ phồng bằng nắm tay chậm chạp trườn ngược về cổ tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "root_rooster",
+      "caption": "Ai đang gáy dưới đất?",
+      "text": "Ai vừa gáy nghẹn dưới đất khi chúng tôi đang đứng trên rễ? Tấn buông ngay, nhưng miếng vải vẫn quấn nghiến những ngón tay trắng bệch. Tôi chộp cán liềm kéo nó khỏi những hốc rễ đang sủi bùn. Từ nút buộc đứt phựt, tiếng đàn bà ho sặc thẳng vào mặt lạnh ngắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "stretcher_path",
+      "caption": "Dải vải vướng ngang cáng",
+      "text": "Ở làng Đông Bến, chẳng người nào dám chạm bức vải đỏ quái quỷ. Chiều ấy, Tấn dọn đường khiêng mẹ đang lả người sang trạm xá. Bụi tre gãy chắn ngõ, chỉ chừa đường vòng gốc gạo sát mương nước. Dải vải chùng xuống, quấn ngang thanh cáng khiến chúng tôi chẳng khiêng lọt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "basket_cloth",
+      "caption": "Mảnh vải lọt vào giỏ",
+      "text": "Tôi lấy cán liềm gạt thêm một lần, mảnh vải mới rời tay Tấn, rơi tọt vào giỏ đựng dây buộc cáng. Bên nhà, mẹ nó lại gọi yếu quá, thành thử tôi chỉ kịp úp cái nón lên giỏ rồi chạy về phụ khiêng bà ra. Khi cáng đi ngang gốc gạo, tôi nghe dưới rễ có tiếng móng cào, kéo dài đúng theo từng bước chân người khiêng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "porridge_reveal",
+      "caption": "Bát cháo chưa kịp nguội",
+      "text": "Tối ấy, đưa mẹ Tấn từ trạm xá về, tôi nán lại nấu nồi cháo tía tô cho bà dễ nuốt. Tấn đặt giỏ dây bên chân chõng, kể chuyện cắt vải mà còn giơ bàn tay có vệt hằn đỏ cho mẹ coi. Bà đang thổi thìa cháo bỗng ngừng hẳn, mắt dán xuống cái nón úp trên giỏ, hỏi sao trong nhà lại có mùi bùn ao."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "basket_cloth",
+      "caption": "Vải ướt từ phía trong",
+      "text": "Tôi nhấc nón lên, thấy mảnh vải nằm cuộn tròn, mặt ngoài khô mà giữa cuộn nhỏ nước tong tong xuống nền. Tấn quả quyết lúc mang về nó đã giũ sạch, rồi đưa tay định vắt thử thì mẹ nó gạt phắt, làm bát cháo đổ lên chiếu. Tôi lấy đôi đũa cả khều mép vải ra, lộ một đường viền khâu tay và cái khuy tết đã bẹp dí."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother_warning",
+      "caption": "Đừng đưa nó vào lửa",
+      "text": "Tấn thấy mẹ run quá, bèn xin đem mảnh vải ra bếp đốt cho khỏi phải nghĩ ngợi. Bà chồm xuống khỏi chõng, túm cổ tay con đến bật cả móng, miệng cứ van đừng làm cháy đường chỉ ở cổ áo. Tôi nghe hai tiếng cổ áo mà lạnh sống lưng, bởi từ lúc mang vào nhà, chưa đứa nào nói đó từng là một cái áo hết."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cloth_seam",
+      "caption": "Ba mũi chỉ giấu dưới nẹp",
+      "text": "Bà nhờ tôi kê đèn dầu sát lại, rồi lật phần nẹp đã sờn bằng hai đầu ngón tay cứ co giật. Dưới đó có ba mũi chỉ trắng khâu chéo, cạnh một miếng vá nhỏ hình tam giác mà bà bảo mình đắp lên chỗ kéo trượt làm rách vải. Bà vuốt cái khuy bẹp, nói ngày khâu xong đã dùng răng cắn chỉ, còn bị kim đâm vào ngón áp út."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cloth_seam",
+      "caption": "Áo cưới của dì Lụa",
+      "text": "Mãi bà mới nói được rằng chính tay bà khâu chiếc áo cưới ấy cho chị ruột tên Lụa, cách bữa đó vừa tròn ba mươi năm. Tấn ngồi thụp xuống nền, hỏi sao từ nhỏ tới lớn chưa hề được nghe mẹ nhắc mình còn có một người dì. Tôi nhìn bàn thờ bên vách, chỗ treo ảnh ông bà vẫn kín nhang khói, mà chẳng có lấy một tấm hình của người chị ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wedding_memory",
+      "caption": "Buổi rước dâu không tiếng pháo",
+      "text": "Nghe tên Lụa, tôi nhớ bữa cưới nhà ông Phúc, mâm cỗ có đĩa gà luộc mà cả buổi chẳng ai được ăn miếng nào. Nhà trai vừa đón dâu về đã mất một hũ vàng, ông Phúc lục buồng rồi chỉ ngay cái tay nải của vợ mới. Tôi đứng ngoài sân hôm đó, tận mắt thấy Lụa mặc áo đỏ, bị người ta kéo qua thềm trong lúc mâm trầu còn nguyên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wedding_memory",
+      "caption": "Ba mươi năm không một lá thư",
+      "text": "Mẹ Tấn nói cả làng đã đuổi chị mình đi vì tiếng ăn cắp vàng, từ đó chẳng có thư từ hay người quen nào báo tin. Tôi còn nhớ mình đã quay mặt lúc Lụa níu cánh cổng, sợ bên nhà trai bắt đứng lại làm chứng rồi mang vạ vào thân. Tấn hỏi dì đi tay không thì lấy đâu ra vàng, mẹ nó cúi xuống nhặt từng hạt gạo dính trên chiếu, dù đó chỉ là cháo đổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cloth_seam",
+      "caption": "Sao áo lại nằm trên cây?",
+      "text": "Tấn đưa phần khuy lên sát đèn, hỏi nếu dì đã bỏ làng thì sao áo cưới của dì lại bị xé ra buộc quanh cây gạo. Mẹ nó chụp lấy mảnh vải, đáp chắc có người nhặt được rồi mang buộc, nhưng không chịu nhìn mặt con. Tôi nhớ lời cấm gỡ vải đã có từ thuở Tấn còn chưa sinh, còn người đầu tiên nói câu ấy thì lúc đó tôi chưa nhớ ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shadow_door",
+      "caption": "Người đứng ngoài cửa thấp quá",
+      "text": "Giữa lúc bà còn ôm mảnh vải, bên ngoài có tiếng guốc dừng ngay bậc cửa, rồi một bóng người che ngang khe phên. Tôi nhìn từ đầu tới chân cái bóng, thấy nó thấp như người đang khuỵu gối, hai cánh tay cứ đong đưa sát bụng. Tấn cầm đèn bước ra thì sân trống trơn, chỉ có vệt bùn mới in thành nửa bàn chân ngay trên bậc gạch khô."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "basket_cloth",
+      "caption": "Mẹ xin đừng ra gốc gạo",
+      "text": "Tấn trở vào, nhất quyết đem vải buộc lại ngay trong đêm, nhưng mẹ nó ôm ngang cửa, bảo chờ sáng mẹ mới cho đi. Tôi đỡ bà lên chõng rồi tự tay gấp vải vào giỏ, đậy bằng cái sàng gạo và đặt dưới chân bàn cho dễ trông. Lúc tôi rút tay ra, mép vải chợt mắc vào ngón áp út, đúng ngón tay bà vừa kể đã bị kim đâm khi khâu áo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_basket",
+      "caption": "Tiếng ho trong giỏ đậy kín",
+      "text": "Đêm đó tôi ở lại, ngồi têm trầu bên ngọn đèn còn Tấn chợp mắt sát cửa để sáng đem vải đi buộc. Mẹ nó vừa thiếp được một lát, trong chiếc giỏ đậy kín bỗng có tiếng ho sặc, rồi giọng đàn bà nghèn nghẹn gọi em nới giúp cổ áo. Bà trên chõng đưa hai tay ôm cổ, còn tôi nhìn rõ cái sàng dưới chân bàn đang nhấc lên từng chút một."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_basket",
+      "caption": "Chị Lụa đang gọi em",
+      "text": "Tôi lay Tấn dậy, nhưng chưa kịp gọi thành lời thì mẹ nó đã ngồi bật lên, nhìn thẳng vào chiếc giỏ mà thưa chị Lụa. Bà bảo tôi giữ đèn cho sáng, xin đừng để chị phải đứng ngoài cửa thêm đêm nào nữa, rồi bất chợt lấy tay bịt chặt miệng. Dưới cái sàng, tiếng đàn bà ngưng ho, hỏi rất khẽ sao em đã nhận ra chị mà còn chưa chịu mở."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "buc-vai-do-tap-02",
+  "arc": "buc-vai-do",
+  "arcTitle": "BỨC VẢI ĐỎ",
+  "episode": 2,
+  "slug": "buc-vai-do-tap-02",
+  "title": "Dấu Tay Bé Trên Cổ Mẹ",
+  "description": "Bức vải đỏ trở về trong đêm, siết cổ mẹ Tấn bằng những dấu tay trẻ nhỏ còn dính bùn. Con gà mái dẫn anh tới một hố đất dưới gốc gạo, nơi hai bộ hài cốt ôm nhau và chiếc vòng bạc của dì Lụa nằm im trong rễ. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "buc-vai-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Muddy red cloth strangling an elderly Vietnamese woman with tiny child handprints",
+    "Tarnished silver lotus bracelet beside intertwined adult and infant skeletons",
+    "Speckled village hen clawing beside a hidden muddy burial hollow"
+  ],
+  "thumbTitle": "DẤU TAY TRẺ NHỎ",
+  "scenePrompts": {
+    "buoc-vai": "Photorealistic cinematic night scene in a rural Vietnamese village, close-up of rough red cloth crawling around the trunk of a kapok tree, a subtle human mouth-shaped bulge beneath the fabric, oil lamp casting greenish light, deep shadows, horror realism",
+    "co-me": "Photorealistic cinematic interior of a humble Vietnamese clay-tile house at dawn, elderly Vietnamese woman lying on a wooden bed with muddy red cloth tightly around her neck, tiny muddy child handprints under her chin, tense horror atmosphere",
+    "go-nut": "Photorealistic cinematic close-up of a frightened middle-aged Vietnamese man cutting a mud-soaked red cloth knot beside an old wooden bed, trembling hands, spilled millet porridge, oil lamp, rural horror",
+    "dau-tay": "Photorealistic cinematic macro shot of five tiny muddy fingerprints pressed inside folded red fabric on a woven bamboo tray, wet mud dripping onto brick floor, stark lantern light, folkloric horror",
+    "me-nho": "Photorealistic cinematic portrait of a frightened Vietnamese mother clutching her blouse and a ginger tea bowl, hiding a dark bruise around her neck, dim ancestral house interior, emotional folk horror",
+    "ga-mai": "Photorealistic cinematic Vietnamese village hen with mud-caked feet standing in a doorway, staring toward a terrified family, morning mist, rustic tiled house, unsettling folk horror",
+    "ga-boi": "Photorealistic cinematic ground-level view of a speckled hen clawing one exact patch of earth beneath a giant kapok tree, wings spread protectively over a hidden hollow, rural Vietnam, ominous daylight",
+    "cuoc-dat": "Photorealistic cinematic scene of a muddy Vietnamese man raising a worn hoe near kapok tree roots while an elderly woman reaches out in panic, villagers behind, dusty village lane, suspenseful realism",
+    "hai-cot": "Photorealistic cinematic forensic discovery under a kapok tree, intertwined adult and infant skeletons emerging from damp earth among roots, villagers held back, respectful eerie Vietnamese folk horror",
+    "vong-bac": "Photorealistic cinematic close-up of a tarnished silver bracelet with a chipped lotus clasp beside an old wrist bone and red thread, damp soil and roots, lantern highlights, haunting realism",
+    "ba-men": "Photorealistic cinematic elderly Vietnamese midwife dropping a betel pouch beside exposed intertwined skeletons, terrified face pressed near kapok trunk, villagers watching, dusk folk horror"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "buoc-vai",
+      "caption": "Cái miệng dưới nút vải",
+      "text": "Nút vải đỏ vừa thắt xong đã trườn khỏi những ngón tay lạnh ngắt. Tôi giương đèn, thấy dưới lớp vải sần sùi nổi lên một cái miệng. Tấn nghiến răng buộc lại, ép hai đầu vải quanh thân gạo sần sùi. Từ những khe rễ đen ngòm, tiếng gà gáy bật lên nghẹn như khóc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co-me",
+      "caption": "Ai đưa vải lên cổ mẹ?",
+      "text": "Sáng ra, bức vải ướt sũng bùn đã quấn chặt quanh cổ mẹ Tấn. Năm ngón tay trẻ nhỏ in thành vệt đen ngay dưới chiếc cằm bà. Ai mang nó về khi then cửa phía trong vẫn còn cài chặt nguyên? Tôi chạm vào, nút thắt bỗng kéo ngược đầu bà, sát mép giường nhà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co-me",
+      "caption": "Bùn rỉ qua kẽ tay",
+      "text": "Tấn cạy nút vải, bùn đen hôi thối rỉ qua kẽ tay run rẩy. Mẹ anh thở rít, mắt trợn trừng nhìn xuống khoảng tối dưới gầm phản. Tôi hất đổ chén cháo kê, luồn vai đỡ lấy gáy lạnh ngắt ấy. Ngoài ngõ làng Đông, tiếng mõ gọi người dồn dập vẫn chưa dứt nhịp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "go-nut",
+      "caption": "Gọi tên người đã mất tích",
+      "text": "Tấn gọi tôi là bà Tư, giọng lạc hẳn, nhờ giữ mẹ để anh lấy kéo. Tôi chưa kịp đáp thì bà ấy bấu tay tôi, ú ớ gọi chị Lụa, người mà đêm trước bà vừa nhận ra qua đường khâu trên vải. Nghe tới chữ Lụa, nút thắt bỗng mềm xuống, đủ cho tôi luồn hai ngón tay kéo khỏi cổ bà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dau-tay",
+      "caption": "Dấu tay nằm trong nếp gấp",
+      "text": "Tôi trải bức vải lên chiếc nia đựng đậu, nước bùn nhỏ tong tong xuống nền gạch. Lạ một nỗi, dấu bàn tay bé xíu nằm tận trong nếp gấp, đủ năm ngón xòe như đang níu lấy mép áo. Đêm qua tôi cầm đèn sát bên Tấn, chính mắt thấy anh buộc mảnh vải còn khô lên cây, vậy thứ bùn hôi này ở đâu ra?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "me-nho",
+      "caption": "Dì Lụa có đứa con nào?",
+      "text": "Mẹ Tấn ngồi tựa cột, chén nước gừng trên tay cứ va vào cái đĩa lách cách. Tấn hỏi dì Lụa có con không, bà lắc đầu ngay, rồi lại kéo vạt áo che vết hằn trên cổ như sợ tôi nhìn thấy. Tôi nhớ buổi người làng đuổi Lụa đi vì chuyện mất vàng, chị ôm một tay nải trước bụng, chẳng cho ai đụng vào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ga-mai",
+      "caption": "Con gà gọi ngoài cửa",
+      "text": "Một con gà mái lông hoa mơ bước qua ngưỡng cửa, hai chân đóng bùn đen giống hệt trên nia. Tấn vốc nắm gạo nguội rắc xuống mà nó chẳng mổ, chỉ đứng nhìn mẹ anh rồi cục lên từng tiếng nhỏ. Tôi vừa cầm đèn bão đi tới thì nó quay ra ngõ, được vài bước lại ngoái cổ, như sợ chúng tôi không theo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ga-boi",
+      "caption": "Chỗ đất con gà không chịu rời",
+      "text": "Con gà dẫn chúng tôi ra gốc gạo, chỗ bức vải đêm qua đã được buộc lại giờ chỉ còn một vệt sẫm quanh thân. Nó vòng qua rễ lớn bên đường, bới đúng một khoảnh đất nằm khuất sau bụi cỏ may. Tấn xua ba lần, nó đều quay lại, vừa quào đất vừa dang cánh che một chỗ trũng, cái dáng y hệt gà mẹ ấp con."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cuoc-dat",
+      "caption": "Mẹ bảo đừng chạm xuống",
+      "text": "Tấn mượn chiếc cuốc của nhà cạnh đình, còn tôi bẻ cành khô gạt đám cỏ cho anh nhìn rõ. Mẹ anh lần ra tới nơi, vừa thấy mũi cuốc giơ lên đã kêu đừng đào, dưới ấy vướng rễ thiêng. Tôi nhìn chân bà: bà đứng cách gốc gạo cả quãng, vậy mà ngón tay lại chỉ trúng ngay khoảnh đất con gà đang che kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cuoc-dat",
+      "caption": "Dưới đất có một đốt xương",
+      "text": "Mới gạt được lớp đất mặt, Tấn đã khựng lại, buông cán cuốc khiến tôi giật bắn người. Giữa những sợi rễ tơ có một đốt xương trắng đục, nhỏ và cong, bên cạnh còn mắc mảnh vải mục gần hóa đất. Tôi bảo anh dừng tay, nhờ người chạy báo trưởng thôn; mẹ anh ngồi thụp bên đường, cắn chặt vạt áo không thành tiếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hai-cot",
+      "caption": "Hai vòng tay trong lòng đất",
+      "text": "Trưởng thôn tới, nhìn xuống rồi gọi điện báo việc tìm thấy hài cốt; mấy người đứng quanh được nhắc lùi khỏi mép đất. Tấn chỉ gỡ nhát đất cuối còn bám trên mũi cuốc, một mảng đất ẩm bỗng sụp xuống khoảng rỗng phía dưới. Tôi cúi nhìn qua khe rễ, thấy bộ xương người lớn nằm nghiêng, hai cánh tay khép trước ngực."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hai-cot",
+      "caption": "Trong tay còn ôm một đứa nhỏ",
+      "text": "Giữa vòng tay ấy còn một bộ hài cốt bé xíu, cái đầu nép sát dưới cằm người lớn. Tôi nắm vạt áo Tấn giữ anh đứng lại, còn anh cứ đưa bàn tay lấm đất lên miệng, gọi dì mà không ra hơi. Con gà mái thôi bới, nằm rạp sát mép hố, từ cổ nó bật ra tiếng cục cục rất khẽ, như đang dỗ đàn con ngủ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vong-bac",
+      "caption": "Chiếc vòng nằm cạnh cổ tay",
+      "text": "Một vòng bạc xỉn đen lộ ra cạnh xương cổ tay người lớn, chỗ khóa cong mắc vào rễ tơ. Tấn nhận ra vật ấy trước, gọi mẹ lại nhìn nhưng không dám nhấc lên, bởi trưởng thôn đang giữ mọi người tránh khỏi hố. Tôi che bớt nắng bằng chiếc nón lá, thấy mặt vòng chạm một bông sen, thiếu mất nửa cánh sát đầu khóa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "me-nho",
+      "caption": "Chính tay mẹ đã đeo vòng",
+      "text": "Mẹ Tấn nhìn bông sen cụt cánh rồi khuỵu xuống, hai tay quờ mãi chẳng bấu được vào đâu. Bà nói chính tay mình đã đeo chiếc vòng ấy cho chị Lụa hôm lấy chồng, còn nhớ đầu khóa bị sứt nên phải quấn chỉ đỏ cho khỏi xước da. Tôi nhìn theo ngón tay bà, thấy trong khe bạc vẫn vướng một sợi chỉ đã ngả sang màu đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dau-tay",
+      "caption": "Hai bàn tay cùng một cỡ",
+      "text": "Tấn hỏi đứa nhỏ trong lòng dì là ai, mẹ anh chỉ lắc đầu, môi mấp máy như đang đếm tuổi. Tôi chợt nhớ dấu tay trên bức vải ở nhà, những ngón ngắn ngủn, vừa bằng bàn tay bé bỏng đang nằm dưới rễ. Khi Tấn cúi xuống hỏi lần nữa, bà níu gấu quần con, thều thào bảo đi gọi bà Mến, người từng đỡ đẻ cho cả xóm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba-men",
+      "caption": "Bà Mến nhận ra đứa trẻ",
+      "text": "Tôi ở lại bên mẹ Tấn, mãi tới khi người ta đưa bà Mến ra gốc gạo, bà ấy vẫn tưởng chúng tôi gọi đi cứu người ngất. Vừa nhìn bộ hài cốt nhỏ, bà đánh rơi túi trầu, lùi thẳng vào thân cây rồi nhìn quanh đám đông như tìm một người. Bà níu tay tôi, nói sát bên tai: đứa bé ấy, chính tay tôi cắt rốn, nhưng tôi đã hứa không bao giờ nhắc tới cha nó."
+    }
+  ]
+}

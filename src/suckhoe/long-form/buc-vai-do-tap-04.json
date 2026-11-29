@@ -1,0 +1,132 @@
+{
+  "id": "buc-vai-do-tap-04",
+  "arc": "buc-vai-do",
+  "arcTitle": "BỨC VẢI ĐỎ",
+  "episode": 4,
+  "slug": "buc-vai-do-tap-04",
+  "title": "Hũ Vàng Dưới Chuồng Gà - Người Mẹ Buộc Nút Vải",
+  "description": "Hũ vàng dưới nền chuồng gà phơi bày tội ác ông Phúc giấu suốt ba mươi năm. Nhưng khi mẹ Tấn nhận chính tay mình buộc bức vải đỏ để che kín hai nấm mồ, đứa cháu nội ông Phúc bỗng chạy về phía cây gạo, đưa tay đòi người chết bế. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "buc-vai-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Wet black woman's hair emerging around the sealed lid of a cracked earthenware jar filled with old gold jewelry",
+    "Small human tooth impressions sinking into wet clay on an ancient sealed treasure jar"
+  ],
+  "thumbTitle": "TÓC TRONG HŨ VÀNG",
+  "scenePrompts": {
+    "sealed-jar-hair": "Photorealistic cinematic Vietnamese folk horror, extreme close-up of wet black woman's hair emerging from muddy cracks around a sealed brown earthenware jar beneath a chicken coop floor, a young Vietnamese man's hoe frozen above the jar, dim kerosene lantern light, gritty rural textures, grounded supernatural realism, no text, no watermark, 16:9.",
+    "tooth-mark-lid": "Photorealistic cinematic macro shot of small human tooth impressions appearing in wet clay coating a sealed earthenware jar lid, black hair curling beside the lid, trembling elderly Vietnamese woman's hand at the edge of frame, warm lantern light against deep shadows, disturbing tactile detail, no gore, no text, 16:9.",
+    "bracelet-confrontation": "Photorealistic cinematic scene inside a traditional Vietnamese chicken coop, elderly Vietnamese village woman Ba Tu in a faded brown blouse holding a muddy silver bracelet, elderly Vietnamese man Phuc gripping her wrist, young Vietnamese man Tan beside her, elderly midwife Men trembling behind him, tense faces under a kerosene lantern, no text, 16:9.",
+    "abandoned-nest": "Photorealistic cinematic rural Vietnamese chicken coop interior, abandoned brick nesting box above freshly disturbed earth, elderly midwife Men pointing at the floor while young Vietnamese man Tan holds a hoe, elderly village woman Ba Tu watching, a brown hen scratching beside the excavation, late afternoon light through bamboo slats, no text, 16:9.",
+    "gold-on-bamboo-tray": "Photorealistic cinematic close-up of an old earthenware jar on a round woven bamboo tray, antique Vietnamese gold necklaces and rings beside a broken gold hairpin engraved with a rice ear motif, muddy silver wedding bracelet nearby, a single red thread caught beneath the jar lid, lantern reflections on aged metal, no readable text, 16:9.",
+    "phuc-confession": "Photorealistic cinematic Vietnamese folk horror drama, elderly Vietnamese man Phuc crouched against a rough chicken coop wall, face drained and lips trembling, young man Tan blocking the doorway, elderly midwife Men collapsed nearby with her face in her hands, bamboo tray of antique gold in the foreground, oppressive lantern light, no text, 16:9.",
+    "mother-at-porridge": "Photorealistic cinematic interior of a modest northern Vietnamese village home, elderly Vietnamese mother in a faded dark blouse seated before a cold bowl of sweet potato rice porridge, black mud seeping between her tightly clenched fingers, young adult son Tan facing her, elderly neighbor Ba Tu beside a tray containing an earthenware jar, ancestral altar in background, no text, 16:9.",
+    "old-land-deed": "Photorealistic cinematic close-up of elderly Vietnamese woman's shaking hands unfolding a yellowed handwritten land transfer paper with an old ink fingerprint, open wooden chest behind it, young man's muddy hand hovering above the paper, humble village home lit by an oil lamp, handwritten marks indistinct and unreadable, no overlay text, 16:9.",
+    "mother-red-knot": "Photorealistic cinematic flashback in rural Vietnam thirty years earlier, a grieving young Vietnamese widow in a plain brown blouse stitching together two ends of red wedding cloth around a large silk cotton tree trunk, double backstitches visible beneath her needle, freshly disturbed earth at the roots, her face rigid with guilt, distant lantern glow, no bodies visible, no text, 16:9.",
+    "grandson-red-binding": "Photorealistic cinematic Vietnamese folk horror at a village silk cotton tree, a small Vietnamese boy standing with both arms raised toward an empty space, a weathered red wedding cloth wrapped tightly across his clothed chest and trailing toward the tree, elderly grandfather Phuc halted several steps away, young man Tan and elderly woman Ba Tu arriving with a lantern, restrained supernatural dread, no injury, no text, 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "sealed-jar-hair",
+      "caption": "Tóc chui lên từ hũ còn đậy nắp",
+      "text": "Một mớ tóc đàn bà ướt nhẹp trồi lên dưới lưỡi cuốc của Tấn. Những sợi tóc đen quấn quanh miệng hũ sành nứt còn nguyên chiếc nắp. Tôi nghe tiếng móng tay cào sột soạt bên trong lớp sành rạn nứt. Ngay dưới nền chuồng gà, người đàn bà ấy đang nghẹn ngào ru con."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tooth-mark-lid",
+      "caption": "Ai đang cào trong hũ vàng?",
+      "text": "Ai đang cào cấu trong chiếc hũ bị chôn kín dưới chân chúng tôi? Tấn kéo tôi lùi khỏi vệt tóc đen nhánh đang bò lên cán cuốc. Trên nắp hũ, dấu răng trẻ nhỏ lún dần vào lớp đất ướt nhão. Từ phía cửa chuồng, ông Phúc bỗng gào thét bảo chúng tôi buông tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bracelet-confrontation",
+      "caption": "Vàng vẫn còn trong nhà chồng",
+      "text": "Tôi giơ chiếc vòng bạc dính bùn đen của Lụa trước mặt ông Phúc. Ông chụp cổ tay tôi, móng bấm ngập vào lớp da tay nhăn nheo. Bà Mến đứng run rẩy sau Tấn, nhắc lời Lụa trước lúc sinh con. Vàng vẫn còn trong nhà chồng, dưới chỗ con gà mái đang ấp trứng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "abandoned-nest",
+      "caption": "Bên dưới ổ gà bỏ không",
+      "text": "Bữa ấy, tôi theo Tấn sang nhà ông Phúc từ lúc làng Đồng Sậy vừa nổi lửa nấu cơm chiều. Bà Mến chỉ cái ổ gà xây gạch đã bỏ không, nói chính mắt bả thấy ông chôn hũ tại đó sau đêm Lụa mất tích. Tấn mới cuốc được hai nhát thì mớ tóc trồi lên, còn con gà mái ngoài sân cứ giậm chân ngay chỗ đất ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gold-on-bamboo-tray",
+      "caption": "Hũ vàng có món đồ của Lụa",
+      "text": "Tấn gỡ tay ông Phúc khỏi tôi rồi kê cuốc xuống, nhấc cả hũ lên trên chiếc nong cám. Mớ tóc biến mất, chỉ còn sợi chỉ đỏ mắc giữa nắp và miệng hũ; bên trong là kiềng, nhẫn cùng một chiếc trâm vàng gãy răng. Tôi nhận ra bông lúa khắc trên đầu trâm, món của hồi môn má Lụa đã mang sang khoe nhà tôi trước ngày cưới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gold-on-bamboo-tray",
+      "caption": "Ba mươi năm chưa từng mất",
+      "text": "Ông Phúc bảo đó là vàng ông dành dụm, nhưng Tấn đặt chiếc vòng bạc sát chiếc trâm cho tôi nhìn. Cả hai đều mang dấu của lò bạc ông Cẩn, cùng hai chữ Phúc, Lụa khắc nhỏ bên trong; ông Phúc đã đem đôi món ấy đi khắc trước lễ cưới. Tôi còn nhớ mình ngồi ăn xôi đậu ở sân nhà Lụa, nghe ông khoe sẽ giữ trọn đời."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc-confession",
+      "caption": "Cưới vợ khác bằng một lời vu",
+      "text": "Bà Mến vịn vách chuồng, kể Lụa từng tìm thấy hũ vàng chồng giấu rồi bị đánh đến sưng cả tai. Sau đó, ông Phúc đi khắp làng khóc mất của, đổ cho vợ lấy vàng bỏ trốn theo trai. Tôi nhớ đám cưới sau của ông, cô dâu là con gái nhà có máy xay thóc ngoài chợ; lúc ấy ai cũng tưởng Lụa đã bỏ làng đi biệt xứ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc-confession",
+      "caption": "Đứa nhỏ chỉ khóc một tiếng",
+      "text": "Tấn hỏi vì sao hai mẹ con lại nằm dưới gốc gạo, ông Phúc gạt phắt chiếc vòng bạc xuống đất. Ông quát rằng đứa nhỏ chỉ khóc có một tiếng, lấy đâu ra tiếng ru mà dọa ông suốt đêm. Tôi chưa từng nghe ai kể chuyện tiếng khóc ấy; bà Mến lúc này chỉ ngồi sụp xuống, úp mặt vào hai bàn tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc-confession",
+      "caption": "Hai mạng người dưới gốc gạo",
+      "text": "Bị Tấn giữ lại bên chiếc nong, ông Phúc nói đứt từng hơi rằng bà Mến đã chỉ chòi giữ ruộng cho ông. Ông sợ Lụa đem chuyện hũ vàng nói với nhà vợ sắp cưới, nên giết hai mẹ con rồi chôn dưới gốc gạo ngay trong đêm. Tôi nhìn miệng ông vẫn còn dính hạt cơm, nghĩ tới hai bộ xương ôm nhau mà nuốt chẳng xuống nước bọt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-at-porridge",
+      "caption": "Chén cháo nguội trước mặt mẹ",
+      "text": "Tôi về cùng Tấn, mang chiếc nong đựng hũ vàng đặt ngay giữa gian nhà mẹ anh. Bà đang ngồi trước chén cháo khoai nguội, thấy chiếc trâm thì hai tay rút vội vào trong vạt áo. Tấn hỏi sao mẹ nhận ra vòng của dì ngay từ đầu mà không nói hết, còn tôi chợt thấy bùn đen rịn xuống từ những kẽ tay bà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-at-porridge",
+      "caption": "Mẹ nhận ruộng để im lặng",
+      "text": "Mẹ Tấn đưa mắt nhìn tôi rồi cúi đầu, nói đêm ấy chính ông Phúc gọi bà ra gốc gạo. Bà thấy chị mình nằm nghiêng trong hố, hai cánh tay vẫn ghì đứa trẻ vào ngực, nhưng đã quay mặt khi ông đưa tờ giấy nhượng ba sào ruộng. Bà bảo chồng vừa mất, con còn đỏ hỏn, nghe nhắc tới ruộng là chỉ nghĩ mùa sau có gạo ăn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old-land-deed",
+      "caption": "Ba sào ruộng nuôi lớn Tấn",
+      "text": "Tấn đứng im bên bàn, bàn tay còn dính đất từ chuồng gà bỗng nắm chặt rồi buông xuống. Mẹ anh lôi dưới đáy rương ra tờ giấy cũ, nơi dấu điểm chỉ nằm cạnh tên ông Phúc và mốc thửa ruộng Bờ Lác. Tôi biết thửa ấy, năm nào bà cũng đem gạo mới sang biếu tôi một đấu; trong họng tôi bỗng còn nguyên mùi cơm của những mùa cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-red-knot",
+      "caption": "Người buộc nút vải là mẹ",
+      "text": "Rồi bà nhận chính tay mình đã lấy phần vải áo cưới còn thừa buộc quanh thân gạo, ngay phía trên chỗ chôn chị. Bà khâu hai đầu vải bằng mũi đột kép, cái lối khâu tôi từng thấy bà dùng vá cổ áo cho Tấn. Ban đầu bà muốn giữ một dấu để còn biết đường thắp nhang, nhưng hễ có người tới gần bới rễ, bà lại sợ mất ruộng và bị lộ chuyện."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-red-knot",
+      "caption": "Lời cấm giữ kín hai nấm mồ",
+      "text": "Bà thú nhận đã bịa lời cấm, bảo ai gỡ bức vải sẽ bị ma bắt cả nhà, rồi nhờ người đi chợ truyền hộ. Những mùa cúng cô hồn, bà lén đặt chén cháo trắng dưới gốc gạo, chẳng một lần dám gọi tên chị mình. Tôi hỏi bà có nghe tiếng trẻ khóc không, bà gật đầu, nói chỉ cần tiếng chày giã gạo ngừng là nó lại khóc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old-land-deed",
+      "caption": "Chưa ai gọi tên đứa nhỏ",
+      "text": "Tấn bọc tờ giấy vào túi, nhờ tôi giữ hũ vàng để sáng giao cả cho công an, rồi hỏi mẹ tên em bé. Bà há miệng mãi mới nói đứa trẻ chưa kịp được ai trong nhà đặt tên; ngay cả lời khấn, bà cũng chỉ dám gọi là vong nhỏ. Ngoài ngõ bỗng có tiếng chân trần chạy qua, và tiếng ông Phúc gọi cháu khản đặc trườn vào tận gian thờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grandson-red-binding",
+      "caption": "Bức vải đã quấn lên ngực cháu",
+      "text": "Tôi cùng Tấn chạy ra đầu làng, thấy đứa cháu nội ông Phúc đứng sát gốc gạo, hai tay đưa lên đòi bế. Bức vải đỏ đã rời thân cây, vòng ngang ngực thằng nhỏ, mỗi lần ông nó bước tới lại rút thêm một nếp. Mẹ Tấn vừa đến thì từ nút vải bật ra giọng Lụa, khàn như ngậm đất: Ra đây, trước mặt cả làng, gọi đúng tên chị mày."
+    }
+  ]
+}

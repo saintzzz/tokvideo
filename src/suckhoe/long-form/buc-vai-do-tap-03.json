@@ -1,0 +1,127 @@
+{
+  "id": "buc-vai-do-tap-03",
+  "arc": "buc-vai-do",
+  "arcTitle": "BỨC VẢI ĐỎ",
+  "episode": 3,
+  "slug": "buc-vai-do-tap-03",
+  "title": "Bà Mến Khóc Khi Nghe Tiếng Trẻ Gọi Mẹ",
+  "description": "Bà Mến thú nhận đã bán chỗ trốn của Lụa và đứa con mới sinh để xóa món nợ thóc. Khi bà sắp chỉ nơi giấu chứng cứ, vải đỏ trồi lên từ nền nhà ông Phúc, còn đứa cháu nội lại gọi mẹ dưới gốc gạo. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "buc-vai-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A wet crimson cloth ribbon clawing through cracked brick flooring",
+    "A muddy child's hand reaching toward an unseen woman beneath banyan roots",
+    "An elderly midwife's terrified face caught in a loop of red cloth"
+  ],
+  "thumbTitle": "VẢI ĐỎ TRỒI LÊN",
+  "scenePrompts": {
+    "red_cloth_floor": "Photorealistic cinematic Vietnamese folk horror, a soaked crimson cloth slowly forcing its way through cracked old brick flooring inside a rural Vietnamese house, dim oil lamp, tense shadows, realistic textures, no text, no gore.",
+    "child_at_banyan": "Photorealistic cinematic Vietnamese folk horror, a small village boy standing beneath a massive banyan tree at night with both arms reaching toward an unseen woman, damp earth and tangled roots, moonlight, no text.",
+    "old_road": "Photorealistic cinematic scene in a rural Vietnamese hamlet at dusk, a narrow muddy lane beside rice fields leading toward an old wooden house, a lone man carrying a wrapped silver bracelet, subdued natural light, no text.",
+    "midwife_room": "Photorealistic cinematic interior of an old Vietnamese village home, an elderly midwife beside a low wooden bed and a chipped teacup, oil lamp glow, worn timber walls, restrained folk-horror mood, no text.",
+    "rice_debt": "Photorealistic cinematic close-up of a weathered hand hovering over an old rice debt ledger and a small bowl of uncooked rice on a wooden table, rural Vietnamese home, warm lamp light, no text.",
+    "field_hut_birth": "Photorealistic cinematic Vietnamese folk-horror flashback, a tiny thatched field hut beside flooded rice paddies at night, a midwife shielding a newborn wrapped in plain cloth, rain outside, respectful non-graphic scene, no text.",
+    "confession": "Photorealistic cinematic close-up of an elderly Vietnamese midwife confessing with lowered eyes and trembling hands, a younger man listening in silence, oil lamp between them, intimate shadows, no text.",
+    "phuc_house": "Photorealistic cinematic view inside a wealthy but aging Vietnamese village house, cracked brick floor, ancestral altar in soft focus, a nervous old man near the doorway, ominous red thread barely visible in a floor seam, no text.",
+    "red_strands": "Photorealistic cinematic Vietnamese folk horror, several wet crimson fabric strips emerging from hairline cracks in a brick floor and curling toward a woman's bare feet, low angle, lamp-lit shadows, no gore, no text.",
+    "chicken_coop": "Photorealistic cinematic rural Vietnamese chicken coop at night, hens pressed into a corner as a patch of earth beneath them shifts slightly, a hidden clue suggested under the dirt, dramatic lantern light, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "red_cloth_floor",
+      "caption": "Vải đỏ đội nền nhà ông Phúc",
+      "text": "Một dải vải đỏ đội nền gạch cũ trong nhà ông Phúc lên. Nó nhô từng chút, như có bàn tay dưới đất đang đẩy lên. Đầu vải ướt sẫm quẫy về phía bà Mến, khiến bà đứng chết lặng. Tôi nghe Tấn kể, gian nhà im phăng phắc, chỉ còn tiếng trẻ con gọi mẹ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "child_at_banyan",
+      "caption": "Thằng bé chìa tay gọi mẹ",
+      "text": "Cháu nội ông Phúc lại đứng dưới cây gạo, chìa hai tay về phía bóng tối. Nó gọi một người đàn bà, dù quanh đó chẳng có ai. Tại sao thằng bé cứ đòi được bế vào đúng giờ gà gáy? Tấn muốn hỏi, nhưng bà Mến đã tái mặt trước tiếng gọi ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old_road",
+      "caption": "Tấn mang chiếc vòng đến nhà bà Mến",
+      "text": "Chiếc vòng bạc nằm trong khăn, lạnh ngắt dù vừa được đào lên khỏi gốc gạo. Tấn đem nó qua nhà bà Mến, ở cuối xóm Bưng sát con mương. Bà từng đỡ đẻ cho nửa làng, tay quen bắt mạch trẻ sơ sinh. Vậy mà nghe tên Lụa, bà đánh rơi chén trà nguội xuống nền đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midwife_room",
+      "caption": "Bà Mến cài then cửa",
+      "text": "Bà Mến cài then cửa, rồi kéo tấm liếp che kín ô cửa sổ nhìn ra ngõ. Tôi nghe Tấn kể, trong nhà chỉ có tiếng muỗi vo ve quanh ngọn đèn dầu. Bà rót trà mà tay run, làm nước sóng sánh ra chiếc đĩa sành. Ngoài sân, con chó nằm im, không dám sủa như mọi bữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Bà nhận đã đỡ đẻ cho Lụa",
+      "text": "Bà Mến nhìn chiếc vòng bạc, rồi nhìn xuống hai bàn tay đã nổi đồi mồi. Bà nói chính bà đỡ cho Lụa trong chòi giữ ruộng, giữa một đêm mưa dầm. Đứa bé lọt lòng yếu ớt, tiếng khóc nhỏ đến nỗi bà phải áp tai sát khăn. Lụa ôm con, xin bà chỉ một nơi có thể sống qua ngày."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "field_hut_birth",
+      "caption": "Hai mẹ con trốn trong chòi ruộng",
+      "text": "Chòi giữ ruộng chỉ lợp rạ, vách trét bùn, gió lùa qua từng kẽ nứa. Bà Mến đem cháo loãng tới, còn Lụa lấy áo cũ quấn con cho kín. Ngoài đồng, nước ngập tới mắt cá, tiếng ếch nhái át cả tiếng trẻ sơ sinh. Bà kể, khi ấy Lụa vẫn tin chồng mình sẽ tìm tới để đón hai mẹ con."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice_debt",
+      "caption": "Món nợ thóc khiến bà phản bội",
+      "text": "Nhưng nhà bà Mến đang nợ ông Phúc mấy giạ thóc từ vụ trước. Ông cho người tới gõ cửa, dọa lấy mất thửa ruộng nếu bà không trả. Bà kể, mỗi lần đong gạo cho con, bà lại nghe tiếng thóc cạn dưới đáy lu. Khi ông Phúc hỏi chỗ Lụa trốn, nỗi sợ đã lấn qua lòng thương."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Bà Mến bán chỗ trốn của Lụa",
+      "text": "Bà Mến cúi đầu nhận đã giao chỗ chòi cho ông Phúc để xóa món nợ thóc. Bà không kể dài dòng, chỉ nói một câu rồi úp mặt vào hai bàn tay. Tấn hỏi bà có biết chuyện gì xảy ra sau đó không. Bà đáp mình đã nghe tiếng chân người giữa ruộng, rồi chẳng còn thấy mẹ con Lụa nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midwife_room",
+      "caption": "Tấn hỏi nơi cất chứng cứ",
+      "text": "Tấn đặt chiếc vòng bạc lên bàn, hỏi bà còn giữ thứ gì chứng minh lời mình nói. Bà Mến nhìn ra ngoài liếp, nơi bóng cây chuối lay trên vách. Bà bảo có một món đồ ông Phúc không dám đem ra chợ bán. Bàn tay bà chầm chậm nhấc lên, như sắp chỉ về phía căn nhà cuối xóm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc_house",
+      "caption": "Nền gạch trong nhà ông Phúc nứt ra",
+      "text": "Tấn dẫn bà Mến tới nhà ông Phúc khi trời vừa sập tối. Ông Phúc đứng bên bàn thờ, mặt cau lại khi nghe nhắc tới Lụa. Bà Mến vừa bước qua ngạch cửa thì một tiếng rắc vang lên dưới chân. Đường nứt chạy ngang nền gạch, dừng ngay trước mũi dép của bà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "red_strands",
+      "caption": "Những dải vải đỏ trồi khỏi nền",
+      "text": "Từ khe gạch, một dải vải đỏ ướt bùn từ từ trồi lên. Rồi thêm một dải nữa, bò vòng quanh chân bàn như rắn lạc ổ. Bà Mến lùi lại, nhưng đầu vải cứ bám theo vạt áo bà. Ông Phúc quát mọi người đừng chạm vào, trong khi môi ông run bần bật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "child_at_banyan",
+      "caption": "Đứa trẻ lại ra gốc gạo",
+      "text": "Tiếng gọi mẹ vọng ngoài sân, nhỏ mà rõ giữa tiếng gió rít qua hàng cau. Cháu nội ông Phúc đứng dưới gốc gạo, chân trần dính bùn, hai tay giơ lên. Nó ngước vào khoảng không, cứ như có người đang cúi xuống trước mặt. Tôi nghe Tấn kể, bà Mến chạy theo thằng bé mà quên cả lời thú nhận."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "child_at_banyan",
+      "caption": "Bà Mến nghe tiếng khóc dưới rễ",
+      "text": "Bà Mến gọi thằng bé về, nhưng nó vẫn nhìn qua vai bà như thấy ai đứng sau. Từ dưới đám rễ gạo, vang lên tiếng trẻ sơ sinh khóc khẽ. Bà khuỵu gối xuống bùn, vừa nghe đã ôm chặt lấy ngực. Cái tiếng ấy, bà bảo, giống hệt tiếng đứa bé Lụa sinh trong chòi ruộng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "red_cloth_floor",
+      "caption": "Vải đỏ quấn quanh cổ tay bà",
+      "text": "Trong nhà, dải vải đỏ bỗng quấn quanh cổ tay bà Mến, lạnh như bùn dưới mương. Bà kéo mãi không tuột, còn Tấn phải nắm lấy mép vải mà gỡ. Trên lớp vải hiện ra vệt chỉ khâu nhỏ, cùng kiểu đường kim mẹ anh từng nhận ra ở áo cưới Lụa. Bà Mến nhìn nó rồi bật khóc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chicken_coop",
+      "caption": "Bà chỉ về phía chuồng gà cũ",
+      "text": "Bà Mến lau nước mắt, rồi chỉ qua sân, về phía chuồng gà cũ sau bếp. Bà bảo món đồ làm chứng vẫn nằm trong nhà ông Phúc, gần chỗ đàn gà thường bới đất. Tấn chưa kịp hỏi sâu thì dưới nền chuồng vang lên ba tiếng cộc. Ông Phúc quay phắt lại, mặt trắng bệch như vừa nghe người chết gọi tên."
+    }
+  ]
+}

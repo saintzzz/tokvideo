@@ -1,0 +1,129 @@
+{
+  "id": "buc-vai-do-tap-05",
+  "arc": "buc-vai-do",
+  "arcTitle": "BỨC VẢI ĐỎ",
+  "episode": 5,
+  "slug": "buc-vai-do-tap-05",
+  "title": "Bức Vải Buông Xuống Khi Ông Phúc Nhận Tội",
+  "description": "Đứa cháu ông Phúc bị bức vải đỏ siết giữa gốc gạo, buộc những kẻ giấu tội phải nói ra sự thật. Khi tên Lụa và con được trả lại, đường kim áo cưới cũng hiện hình. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "buc-vai-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Crimson cloth tightening across a frightened boy's chest, close-up, cinematic detail",
+    "A silver wedding bangle half-buried in wet soil beside an opened gold jar",
+    "Faded red wedding cloth with a pale, silvery hand-sewn seam"
+  ],
+  "thumbTitle": "VẢI ĐỎ BUÔNG XUỐNG",
+  "scenePrompts": {
+    "red_cloth_child": "Photorealistic cinematic Vietnamese folk horror at night beneath an ancient banyan tree, a frightened young boy with a crimson cloth winding snugly around his chest, villagers frozen at a respectful distance, lantern glow, tense expressions, no visible injury, no gore, natural rural detail.",
+    "sickle_choice": "Photorealistic cinematic scene of a Vietnamese man holding an old crescent sickle but hesitating to cut, exposed banyan roots and a taut strip of red cloth in the background, moonlit village night, restrained folk horror, no gore.",
+    "village_assembly": "Photorealistic cinematic wide shot of villagers gathering beneath a banyan tree in a rural Vietnamese hamlet at night, oil lamps and a đình lantern illuminating worried faces, a low mat laid on the earth, authentic countryside details.",
+    "men_confession": "Photorealistic cinematic portrait of an elderly Vietnamese midwife kneeling and confessing before a quiet village crowd, trembling hands, lantern light, banyan roots behind her, solemn folk-horror atmosphere.",
+    "mother_confession": "Photorealistic cinematic scene of a Vietnamese mother removing her brown scarf as she admits a buried secret, her adult son beside her, villagers listening in silence under warm oil-lamp light.",
+    "gold_evidence": "Photorealistic cinematic still life on a woven mat: a small old jar of gold pieces, a worn silver bangle, and a weathered document, with a chicken coop and village lanterns softly blurred behind them.",
+    "phuc_confession": "Photorealistic cinematic scene of an elderly Vietnamese patriarch bowing his head beneath a banyan tree as he confesses before villagers, his face drawn with remorse, lantern light, no violence.",
+    "police_evidence": "Photorealistic cinematic scene of Vietnamese commune police carefully receiving a gold jar, silver bangle, and handwritten statement from villagers at a rural đình, calm procedural tone, authentic uniforms and setting.",
+    "crowd_held": "Photorealistic cinematic moment as an elderly village temple caretaker holds a walking stick across the path to stop an angry crowd, while a young boy is guided to safety, lantern-lit banyan roots behind them.",
+    "separate_graves": "Photorealistic cinematic rural Vietnamese cemetery at dawn, two separate modest fresh graves side by side with a simple stone marker, incense and small offerings of rice, quiet respectful villagers, no readable text.",
+    "cloth_released": "Photorealistic cinematic scene of a strip of crimson cloth falling from a banyan branch onto the earth as a child takes a full breath beside his father, the village watching in stunned silence, soft first light.",
+    "wedding_stitch": "Photorealistic macro cinematic image of faded red wedding fabric in careful hands, revealing a delicate silvery hand-sewn seam, old cloth fibers and gentle morning light, intimate and haunting."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "red_cloth_child",
+      "caption": "Vải đỏ siết ngực đứa bé",
+      "text": "Đứa cháu ông Phúc đứng dưới cây gạo, hai bàn tay ghì chặt ngực. Bức vải đỏ quấn chặt thêm vòng, làm cổ áo rúm lại rồi siết. Tiếng trẻ khóc khàn khàn, rồi tắt ngay khi đàn gà mái đập cánh. Dân làng nhìn đầu vải đang siết, không ai dám đưa tay chạm vào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sickle_choice",
+      "caption": "Nhát liềm nào cứu được thằng bé?",
+      "text": "Tấn nắm lưỡi liềm, nhát cắt nữa có thể khiến thằng bé nghẹt thở. Ai cứu được nó, khi kéo vải, bóng tối dưới rễ cũng giật theo? Bà Mến lưng còng quỳ sụp; ông Phúc nhìn mảnh vải, thấy hồn người. Tôi chỉ kịp tự hỏi: vì đâu buộc oan khiến vải giữ đứa nhỏ?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_assembly",
+      "caption": "Mõ đình gọi dân ra gốc gạo",
+      "text": "Tại Bến Mít, tiếng mõ dồn dập gọi dân ra gốc gạo giữa đêm. Tôi đi sau Tấn, tay giữ chiếc đèn dầu khỏi tắt trong gió lạnh. Trên mâm đình đặt đĩa xôi đậu xanh, nguội lạnh từ buổi cúng khuya. Người làng đứng ken kín bờ đất, đều nín thở đợi người lên tiếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_assembly",
+      "caption": "Tấn buộc họ nói giữa dân làng",
+      "text": "Tấn kéo ông Phúc, bà Mến và mẹ mình ra khoảng đất trước gốc gạo. Anh bắt họ đứng giữa dân làng, dưới ngọn đèn măng-sông vừa được thắp, rồi đặt chiếc hũ vàng và chiếc vòng bạc lên tấm chiếu. Tôi nghe anh nói rõ, đêm nay không ai được giấu tên người đã chết thêm lần nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "men_confession",
+      "caption": "Bà Mến khai chuyện đổi con lấy thóc",
+      "text": "Bà Mến run đến nỗi hai hàm răng va vào nhau, nhưng tiếng mõ đình đã gọi đủ mặt họ hàng hai bên. Bà nhận từng câu: chính bà đỡ Lụa sinh con trong chòi giữ ruộng, rồi chỉ chỗ trốn cho ông Phúc để xóa món nợ thóc. Bà nói mình đã đổi một người mẹ và đứa trẻ lấy mấy bao lúa, món nợ ấy càng để lâu càng nặng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother_confession",
+      "caption": "Mẹ Tấn thú nhận nhận ruộng im lặng",
+      "text": "Mẹ Tấn tháo chiếc khăn nâu, nói chính bà nhận thửa ruộng ông Phúc đưa để im miệng. Bà buộc mảnh áo cưới quanh thân cây làm dấu mộ cho Lụa và đứa nhỏ, rồi cấm cả làng gỡ xuống để không ai đào hỏi. Tôi nghe bà xin dân làng đừng gọi sự im lặng đó là thương người chết, vì nó chỉ giữ cho người sống được yên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gold_evidence",
+      "caption": "Chiếc vòng bạc khiến ông Phúc câm lặng",
+      "text": "Ông Phúc vẫn cãi, bảo vàng là của cải tổ tiên, còn chuyện dưới gốc cây chỉ do bà Mến bịa ra. Đứa bé bỗng co rúm, bàn tay bé xíu cào vào nút thắt mà không ai nhìn thấy. Tấn đặt chiếc vòng bạc bên hũ vàng, chỉ đường khắc méo mó mà mẹ anh nhận ra đã tự tay đặt vào tay Lụa ngày cưới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc_confession",
+      "caption": "Ông Phúc nhận đã vu oan Lụa",
+      "text": "Cuối cùng, ông Phúc cúi đầu trước dân làng, thú nhận đã vu cho Lụa ăn cắp vàng để cưới con gái nhà giàu. Ông giấu hũ vàng dưới nền chuồng gà, rồi thủ tiêu vợ và đứa con mới sinh để bịt miệng. Tôi nghe từng tiếng rơi xuống đất nặng như hòn đá, còn người đàn bà trong bức vải dường như thôi giằng co."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "police_evidence",
+      "caption": "Chứng cứ được giao cho công an",
+      "text": "Đội công an xã đến theo lời gọi của Tấn, mang sổ ghi lời khai và niêm phong hũ vàng cùng chiếc vòng. Bà Mến kể lại chuyện chòi giữ ruộng, mẹ Tấn giao giấy nhận đất, còn ông Phúc tự đọc lời thú nhận trước mọi người. Tôi đứng cạnh tấm chiếu, nhìn những chứng cứ cuối cùng rời khỏi tay kẻ đã chôn chúng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "crowd_held",
+      "caption": "Dân làng giữ tay trước cơn giận",
+      "text": "Vài người nóng ruột định xông vào ông Phúc, nhưng cụ từ đình giơ cây gậy chắn ngang lối. Cụ bảo người chết đã đợi ba mươi năm, dân làng đừng để cơn giận làm sai thêm một chuyện nữa. Tôi thấy Tấn đưa thằng bé ra xa gốc cây, còn công an giữ ba người lại để tiếp tục làm rõ lời khai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gold_evidence",
+      "caption": "Vàng trả lại, ruộng được bán",
+      "text": "Hũ vàng được giao trả, phần ruộng bà mẹ Tấn nhận cũng bán đi, góp cùng tiền của ông Phúc lo hậu sự. Bà Mến mang đến mấy nén bạc dành dụm, đặt trước dân làng như trả món nợ thóc đã kéo dài suốt đời. Tôi nhớ mâm cơm hôm ấy chỉ có cá kho với rau lang, nhưng chẳng ai nuốt nổi miếng nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "separate_graves",
+      "caption": "Lụa và bé An được đặt tên",
+      "text": "Dân làng đào hai ngôi mộ riêng, đặt hài cốt mẹ con Lụa nằm yên dưới mái đất mới. Bà Mến bật khóc khi nhớ Lụa từng gọi đứa bé là An, cái tên bà đã giấu cùng bí mật năm xưa. Trên bia, người ta khắc rõ: Lụa và con trai An, để đời sau không còn gọi họ bằng lời vu oan."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc_confession",
+      "caption": "Ông Phúc cải chính trước bia mộ",
+      "text": "Trước tấm bia còn thơm mùi đá mới, ông Phúc đứng một mình dưới gốc gạo và nói lại sự thật. Ông công khai cải chính rằng Lụa không hề lấy vàng, chính ông đã giết mẹ con nàng rồi đổ tội để che cuộc cưới hỏi khác. Tôi nghe bà con lặp lại tên hai mẹ con, từng tiếng một, cho lời thật khỏi bị chôn lần nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cloth_released",
+      "caption": "Lời thật vừa dứt, vải rơi xuống",
+      "text": "Ngay khi lời cải chính dứt, nút vải đỏ rời khỏi cành và rơi xuống bờ đất. Đứa bé thở bật ra, ôm lấy cha nó, còn tiếng gà dưới rễ cất lên một hồi dài, sáng rõ. Không ai thấy bóng người, chỉ nghe đèn dầu thôi chao và tiếng mõ đình bất ngờ lặng xuống trong đêm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wedding_stitch",
+      "caption": "Đường kim áo cưới bạc trắng",
+      "text": "Tôi cúi nhặt mảnh vải, nhận ra đường kim áo cưới đã bạc trắng mà vẫn đều như bàn tay khâu năm cũ. Bà mẹ Tấn xin được đặt nó cạnh bia mộ, còn ông Phúc cúi đầu trước tên Lụa và An. Từ đó, dân Bến Mít không gọi người đàn bà ấy là kẻ trộm nữa, và cây gạo thôi quấn đỏ mỗi đêm."
+    }
+  ]
+}
