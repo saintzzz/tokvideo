@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-22T20:10:59.506Z",
+  "generatedAt": "2026-11-29T21:11:16.586Z",
   "preferMotifs": [
     "hu-ma-ga",
-    "den-dau-xanh",
-    "chiec-khan-trang"
+    "buc-vai-do",
+    "den-dau-xanh"
   ],
   "avoidMotifs": [
     "dung-tra-loi",
@@ -11,15 +11,16 @@
     "dem-kham-liem"
   ],
   "motifHints": [
-    "mộ",
-    "vong",
+    "oan",
     "bóng",
-    "gà"
+    "giếng",
+    "vong",
+    "làng"
   ],
   "gapHints": [],
   "notes": [
     "Top motif: hu-ma-ga (353 avg teaser views)",
     "Avoid: dung-tra-loi, chuyen-do-dem, dem-kham-liem - teasers averaging under 5 views",
-    "Market hints (3w VN \"truyện ma\" meta): mộ, vong, bóng, gà"
+    "Market hints (3w VN \"truyện ma\" meta): oan, bóng, giếng, vong, làng"
   ]
 }
