@@ -1,5 +1,69 @@
 # Weekly Improver Log - Truyen Ma Dai Ky
 
+## 2026-11-29 (fourth run)
+
+**Data seen:**
+- channel-report-vi (28d): 12351 views (was 9292), 2730 watch-min (was
+  1631), +52 net subs (was +39), 307 subs. Fourth consecutive week up.
+- channel-review.md is one week stale - the Sunday 13:00 UTC cron has not
+  fired yet as of this run (last week it landed ~7h late). Report data is
+  fresh (regenerated today 14:55 VN), so decisions below rest on it.
+- Last week's thumbnail repair verified COMPLETE: all 8 regenerated
+  tofu-box thumbs are pushed (thumb-sync.json md5s match local files).
+- Retention: 3/7 videos under 15% avg - chuong-chua longs taps 02/04/05
+  on 0/8/5 views. Audited the beat text: these are post-fix episodes and
+  open correctly on concrete disturbing events; at 5-8 views the numbers
+  are noise. No hook action warranted.
+- Longs now get real browse impressions: chuong-chua-tap-04 1270 imp @
+  2.83% CTR, ghe-mua-lu-tap-03 204 @ 1.47%, ghe-mua-lu-tap-01 94 @ 1.06%.
+- Visual audit pairs CTR to thumb content: figure/body-horror thumbs
+  (muddy feet tap-04, bloody eye ghe-tap-03, statue face ong-tho-duc-tap-01)
+  run 1.5-2.8%; figure-less scenery/prop stills run ~0.5-1% -
+  quan-tai-troi-tap-01 dark water 0.58% on 2911 imp (flagged last week,
+  second data point), chuong-chua-tap-05 blurry ledger 0.54% on 367,
+  ghe-mua-lu-tap-01 misty empty boat 1.06% on 94.
+- Root cause found: ARC_SUBJECT in gen-thumb-visuals.mjs lacks entries for
+  all 4 newest arcs (chuong-chua, ghe-mua-lu, ong-tho-duc, buc-vai-do) -
+  their thumbs generate with NO frightening-figure anchor, so quality is a
+  coin flip on whatever thumbnailSubjects the writer produced.
+- Measurement gap: the reach table filters to the recent-25 uploads, so
+  the 8 repaired thumbs and quan-tai-troi-tap-01 (2911 imp) are all
+  invisible - last week's fix literally cannot be measured from the report.
+
+**Decision:** one theme - figure-bearing thumbnails and their
+measurability. Restore the intended anchor+subject compose for the new
+arcs, widen the reach table so catalog thumbs stay measurable after they
+age out of recent-25, and re-roll the 3 confirmed figure-less thumbs.
+
+**Changes:**
+- `scripts/gen-thumb-visuals.mjs`: added ARC_SUBJECT entries for
+  chuong-chua (ghost monk + buried bell), ghe-mua-lu (drowned woman in
+  sampan), ong-tho-duc (reversed bronze head + face in molten metal),
+  buc-vai-do (ghost face under red cloth on kapok tree). New warn when an
+  arc has no anchor and no thumbPrompt - future arcs fail loudly instead
+  of silently shipping scenery thumbs. New SEED_OFFSET env to nudge the
+  deterministic seed for re-rolls (otherwise FORCE regenerates the
+  identical image on an unchanged prompt).
+- `scripts/channel-report.mjs`: reach table now includes older catalog
+  videos with >=20 impressions in the window (top 15, marked `*`);
+  zero-impressions counter stays scoped to recent uploads.
+- Regenerated thumb.jpg + thumb-composed.jpg for quan-tai-troi-tap-01
+  (SEED_OFFSET=23 - drowned face under coffin edge), chuong-chua-tap-05
+  (anchor roll - hooded monk by the bell), ghe-mua-lu-tap-01 (anchor roll -
+  drowned woman rising between planks). All verified visually. Watchdog's
+  fix-thumbnails md5-diff pushes them next ticks (3 < 6-push cap).
+
+**Not changed, and why:**
+- Hooks/queue-refill: low-retention longs are 5-8 view samples on
+  correctly-hooked episodes; teasers retain 21-75%. No evidence.
+- Titles: CTR spread is explained by thumbnail content; title-order test
+  still premature per last week's reasoning.
+- Cadence/render.yml: teasers still spiky (0-956), subs rising, watchdog
+  handled dropped ticks itself (dispatched ong-tho-duc-tap-02). No change.
+- channel-review CI delay: the job runs but lands hours late on Sundays;
+  acceptable since channel-report already covers funnel+reach.
+- Ledgers, quarantine, thumb-sync.json: untouched (watchdog owns sync).
+
 ## 2026-11-22 (third run)
 
 **Data seen:**

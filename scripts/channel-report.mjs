@@ -350,9 +350,22 @@ async function main() {
           }
         }
         const recent = new Set(videoIds);
-        const agg = [...byVideo.entries()]
-          .filter(([vid]) => recent.has(vid))
-          .sort((a, b) => b[1].imp - a[1].imp);
+        // Recent uploads always appear (zero impressions = distribution
+        // check). Older catalog videos join when they still pull >=20
+        // impressions in the window — thumbnail/title fixes on them
+        // would otherwise be unmeasurable once they age out of the
+        // recent-25 list (2026-11-29: the 8 repaired tofu thumbs and
+        // quan-tai-troi-tap-01's 2911-imp still all sat outside it).
+        const recentRows = [...byVideo.entries()].filter(([vid]) =>
+          recent.has(vid)
+        );
+        const catalogRows = [...byVideo.entries()]
+          .filter(([vid, a]) => !recent.has(vid) && a.imp >= 20)
+          .sort((a, b) => b[1].imp - a[1].imp)
+          .slice(0, 15);
+        const agg = [...recentRows, ...catalogRows].sort(
+          (a, b) => b[1].imp - a[1].imp
+        );
         lines.push(`## Reach per video (impressions/CTR)`);
         lines.push("");
         if (agg.length === 0) {
@@ -361,14 +374,21 @@ async function main() {
           lines.push("| videoId | Impressions | CTR% |");
           lines.push("|---|---|---|");
           for (const [vid, a] of agg) {
+            const mark = recent.has(vid) ? "" : " *";
             lines.push(
-              `| ${vid} | ${a.imp} | ${a.imp ? ((a.ctrW / a.imp) * 100).toFixed(2) : "0"} |`
+              `| ${vid}${mark} | ${a.imp} | ${a.imp ? ((a.ctrW / a.imp) * 100).toFixed(2) : "0"} |`
             );
           }
           lines.push("");
-          const zero = agg.filter(([, a]) => a.imp === 0).length;
+          if (catalogRows.length > 0) {
+            lines.push(
+              "\\* older catalog video still getting >=20 impressions (outside the recent-25 list)."
+            );
+            lines.push("");
+          }
+          const zero = recentRows.filter(([, a]) => a.imp === 0).length;
           lines.push(
-            `Videos with zero impressions: ${zero}/${agg.length} — 0 means YouTube never surfaced it (distribution problem), not a click problem.`
+            `Videos with zero impressions: ${zero}/${recentRows.length} recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.`
           );
         }
         lines.push("");

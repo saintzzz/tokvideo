@@ -9,6 +9,9 @@
 //   node scripts/gen-thumb-visuals.mjs            # all missing thumbs
 //   node scripts/gen-thumb-visuals.mjs <slug>...  # specific episodes
 //   FORCE=1 ...                                    # regenerate existing
+//   FORCE=1 SEED_OFFSET=7 ...                      # re-roll: nudge the
+//                                                  # deterministic seed so a
+//                                                  # weak thumb gets a new draw
 
 import { existsSync } from "node:fs";
 import { mkdir, writeFile, unlink, readdir } from "node:fs/promises";
@@ -49,6 +52,14 @@ const ARC_SUBJECT = {
     "a strip of white funeral cloth wrapped around a ghost's neck hanging from a wooden beam inside a dark old Vietnamese house, the ghost's swollen purple face just below the frame edge, bloodshot eyes staring down at the camera, moonlight through cracks",
   "den-dau-xanh":
     "a drowned ghost face lit from below by a ghostly blue-green flame at night over a dark flooded marsh, hollow black eyes, wet hair, the flame's cold light revealing rotting cheeks, faint silhouette of an old man with a lamp behind",
+  "chuong-chua":
+    "a ghost monk in a mud-stained saffron robe standing beside an ancient bronze temple bell half-buried in rubble at night, rotting grey face under the hood, hollow black eyes, mud-covered hand pressed flat on the bell, thin fog",
+  "ghe-mua-lu":
+    "a drowned ghost woman in a soaked ao ba ba sitting upright in a wooden sampan on black floodwater at night, floor-length wet hair hiding a rotting face, hollow eyes through the hair, black water dripping upward from her bare feet",
+  "ong-tho-duc":
+    "a bronze Buddha statue head twisted backwards on its shoulders inside a dark foundry, a woman's rotting ghost face pushing through the molten bronze surface, hollow black eyes, molten metal dripping like blood, ember-orange glow",
+  "buc-vai-do":
+    "a strip of blood-red funeral cloth twisted around a massive old kapok tree at night, a drowned ghost woman's swollen face pressed out through the bark under the cloth, hollow black eyes, dead white chicken feet dangling from the aerial roots, thin fog",
 };
 
 const THUMB_STYLE =
@@ -119,6 +130,13 @@ for (const file of files) {
   const subjects = Array.isArray(episode.thumbnailSubjects) ? episode.thumbnailSubjects : [];
   const epSubject = subjects[epIdx % Math.max(subjects.length, 1)] ?? episode.thumbPrompt;
   const arcAnchor = ARC_SUBJECT[arcBase(slug)];
+  // 2026-11-29: reach data shows anchor-less thumbs (prop/scenery stills)
+  // convert at ~0.5-1% CTR vs 1.5-2.8% for figure-bearing ones — a new
+  // arc without an ARC_SUBJECT entry must fail loudly, not silently ship
+  // a scenery thumbnail.
+  if (!arcAnchor && !episode.thumbPrompt) {
+    console.warn(`${slug}: arc "${arcBase(slug)}" has no ARC_SUBJECT entry — thumbnail will lack the figure anchor. Add one.`);
+  }
   const subject = arcAnchor && epSubject
     ? `${arcAnchor}, set within: ${epSubject}`
     : epSubject ?? arcAnchor;
@@ -129,7 +147,7 @@ for (const file of files) {
   const prompt = `${subject}. ${THUMB_STYLE}`;
   const seed = Math.abs(
     [...slug].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % 2147483647
-  );
+  ) + (parseInt(process.env.SEED_OFFSET ?? "0", 10) || 0);
 
   await mkdir(outDir, { recursive: true });
   const rawFile = `${outFile}.raw.jpg`;
