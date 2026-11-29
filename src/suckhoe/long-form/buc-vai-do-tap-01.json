@@ -129,5 +129,17 @@
       "caption": "Chị Lụa đang gọi em",
       "text": "Tôi lay Tấn dậy, nhưng chưa kịp gọi thành lời thì mẹ nó đã ngồi bật lên, nhìn thẳng vào chiếc giỏ mà thưa chị Lụa. Bà bảo tôi giữ đèn cho sáng, xin đừng để chị phải đứng ngoài cửa thêm đêm nào nữa, rồi bất chợt lấy tay bịt chặt miệng. Dưới cái sàng, tiếng đàn bà ngưng ho, hỏi rất khẽ sao em đã nhận ra chị mà còn chưa chịu mở."
     }
-  ]
+  ],
+  "sceneImages": {
+    "gao_knot_cut": "images/suckhoe-long/buc-vai-do-tap-01/gao_knot_cut.jpg",
+    "root_rooster": "images/suckhoe-long/buc-vai-do-tap-01/root_rooster.jpg",
+    "stretcher_path": "images/suckhoe-long/buc-vai-do-tap-01/stretcher_path.jpg",
+    "basket_cloth": "images/suckhoe-long/buc-vai-do-tap-01/basket_cloth.jpg",
+    "porridge_reveal": "images/suckhoe-long/buc-vai-do-tap-01/porridge_reveal.jpg",
+    "cloth_seam": "images/suckhoe-long/buc-vai-do-tap-01/cloth_seam.jpg",
+    "mother_warning": "images/suckhoe-long/buc-vai-do-tap-01/mother_warning.jpg",
+    "wedding_memory": "images/suckhoe-long/buc-vai-do-tap-01/wedding_memory.jpg",
+    "shadow_door": "images/suckhoe-long/buc-vai-do-tap-01/shadow_door.jpg",
+    "night_basket": "images/suckhoe-long/buc-vai-do-tap-01/night_basket.jpg"
+  }
 }

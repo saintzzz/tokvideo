@@ -1235,5 +1235,12 @@
     "publishedAt": "2026-11-29T07:49:36.975Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "buc-vai-do-tap-01": {
+    "videoId": "HooSNpn5u-8",
+    "publishedAt": "2026-11-29T11:31:33.185Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "thumbnailPending": false
   }
 }
