@@ -123,5 +123,17 @@
       "caption": "Bà chỉ về phía chuồng gà cũ",
       "text": "Bà Mến lau nước mắt, rồi chỉ qua sân, về phía chuồng gà cũ sau bếp. Bà bảo món đồ làm chứng vẫn nằm trong nhà ông Phúc, gần chỗ đàn gà thường bới đất. Tấn chưa kịp hỏi sâu thì dưới nền chuồng vang lên ba tiếng cộc. Ông Phúc quay phắt lại, mặt trắng bệch như vừa nghe người chết gọi tên."
     }
-  ]
+  ],
+  "sceneImages": {
+    "red_cloth_floor": "images/suckhoe-long/buc-vai-do-tap-03/red_cloth_floor.jpg",
+    "child_at_banyan": "images/suckhoe-long/buc-vai-do-tap-03/child_at_banyan.jpg",
+    "old_road": "images/suckhoe-long/buc-vai-do-tap-03/old_road.jpg",
+    "midwife_room": "images/suckhoe-long/buc-vai-do-tap-03/midwife_room.jpg",
+    "rice_debt": "images/suckhoe-long/buc-vai-do-tap-03/rice_debt.jpg",
+    "field_hut_birth": "images/suckhoe-long/buc-vai-do-tap-03/field_hut_birth.jpg",
+    "confession": "images/suckhoe-long/buc-vai-do-tap-03/confession.jpg",
+    "phuc_house": "images/suckhoe-long/buc-vai-do-tap-03/phuc_house.jpg",
+    "red_strands": "images/suckhoe-long/buc-vai-do-tap-03/red_strands.jpg",
+    "chicken_coop": "images/suckhoe-long/buc-vai-do-tap-03/chicken_coop.jpg"
+  }
 }
