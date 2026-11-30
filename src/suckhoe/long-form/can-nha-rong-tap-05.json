@@ -128,5 +128,17 @@
       "caption": "Nhát chổi cuối cùng rồi im hẳn",
       "text": "Đêm cuối, tôi cùng Lâm ngồi ngoài căn nhà, nghe tiếng chổi trở lại thật khẽ bên trong ngưỡng cửa. Nó quét hết lớp bụi còn sót, dừng đúng chỗ thanh chặn từng đặt, rồi im hẳn; nền gạch khô ráo, chẳng còn dấu chân ướt nào. Sáng ra, tôi mang nước sang lau chiếc phản để bà con dùng phát gạo, hai cánh cửa mở suốt buổi mà không cần thanh chặn nữa."
     }
-  ]
+  ],
+  "sceneImages": {
+    "threshold": "images/suckhoe-long/can-nha-rong-tap-05/threshold.jpg",
+    "ledger": "images/suckhoe-long/can-nha-rong-tap-05/ledger.jpg",
+    "testimony": "images/suckhoe-long/can-nha-rong-tap-05/testimony.jpg",
+    "well": "images/suckhoe-long/can-nha-rong-tap-05/well.jpg",
+    "confession": "images/suckhoe-long/can-nha-rong-tap-05/confession.jpg",
+    "restitution": "images/suckhoe-long/can-nha-rong-tap-05/restitution.jpg",
+    "surrender": "images/suckhoe-long/can-nha-rong-tap-05/surrender.jpg",
+    "burial": "images/suckhoe-long/can-nha-rong-tap-05/burial.jpg",
+    "vindication": "images/suckhoe-long/can-nha-rong-tap-05/vindication.jpg",
+    "last-sweep": "images/suckhoe-long/can-nha-rong-tap-05/last-sweep.jpg"
+  }
 }
