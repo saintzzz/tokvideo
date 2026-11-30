@@ -1,0 +1,133 @@
+{
+  "id": "can-nha-rong-tap-04",
+  "arc": "can-nha-rong",
+  "arcTitle": "CĂN NHÀ RỖNG",
+  "episode": 4,
+  "slug": "can-nha-rong-tap-04",
+  "title": "Đốt Sổ Nợ, Tro Hiện Tên Người - Tiếng Chổi Khép Quanh Giường",
+  "description": "Bà Thu tỉnh lại, thú nhận đêm chị Sen bị đẩy xuống giếng cùng sự im lặng đã chôn kín nỗi oan. Ông Phúc đốt sổ nợ để xóa dấu vết, nhưng tro giấy hiện tên những nhà mất ruộng, còn tiếng chổi bắt đầu khép từng lối thoát quanh giường ông. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "can-nha-rong"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Burned ledger ashes crawling into handwritten family names beside a trembling bare foot",
+    "Terrified elderly Vietnamese man gripping a bedpost above a wet circular broom trail",
+    "Waterlogged straw broom bristles emerging through a woven sleeping mat"
+  ],
+  "thumbTitle": "TRO GỌI TÊN NGƯỜI",
+  "scenePrompts": {
+    "thu-wakes": "Photorealistic cinematic Vietnamese folk horror, rural northern Vietnam before electricity, Thu, a frail Vietnamese woman in her late sixties wearing a faded brown blouse, suddenly sitting upright on a wooden bed, black water staining a ceramic basin, an elderly Vietnamese woman with a gray bun supporting her shoulders, Lam, a young Vietnamese man in an indigo shirt, beside the bed, oil lamp lighting, disturbed woven mat, intimate medium shot, realistic skin, restrained supernatural dread, no gore, no modern objects, widescreen 16:9.",
+    "cold-rice": "Photorealistic cinematic close-up of a chipped ceramic bowl of rice porridge beside an old Vietnamese wooden bed, an unnatural black water streak dividing the porridge surface, thin vapor, wrinkled female fingers gripping the bed frame in the background, warm oil lamp against deep shadows, tactile food and ceramic textures, Vietnamese folk horror, no modern objects, widescreen 16:9.",
+    "rice-memory": "Photorealistic cinematic historical flashback in a rural Vietnamese village, younger Thu in a brown cotton blouse kneeling outside a locked timber room, passing banana-leaf-wrapped rice mixed with sweet potato and a small portion of braised perch through a narrow opening, Sen, a thin Vietnamese woman in a patched dark blouse, receiving the meal from inside, bamboo basket, oil lamp, compassionate expressions under oppressive shadows, no modern objects, widescreen 16:9.",
+    "bracelet-memory": "Photorealistic cinematic close-up in a rural Vietnamese timber house, younger Thu passing a simple worn wedding bracelet through a narrow door crack to Sen's trembling hand, a banana-leaf rice parcel below, Phuc, a stern middle-aged Vietnamese man in a dark traditional tunic, standing partly concealed near the kitchen passage, oil lamp illumination, realistic period clothing, tense composition, no modern objects, widescreen 16:9.",
+    "well-memory": "Photorealistic cinematic Vietnamese folk horror flashback, old stone well in an enclosed earthen courtyard, Phuc in a dark traditional tunic thrusting Sen backward against the low well rim, Sen clutching a small cloth money pouch, younger Thu reaching toward her from the ground, suspended moment before the fall, lantern light, realistic human proportions, implied violence without injury detail, no modern objects, widescreen 16:9.",
+    "filled-well": "Photorealistic cinematic historical rural Vietnam, a frightened Vietnamese farmer shoveling earth into a stone well under coercion, his older brother Phuc looming nearby holding a hoe, younger Thu frozen beside them holding an oil lantern, freshly disturbed soil and partly buried well stones, exhausted faces, claustrophobic night composition, no gore, no modern objects, widescreen 16:9.",
+    "ledger-warning": "Photorealistic cinematic Vietnamese folk horror, Hanh, a Vietnamese seamstress in her thirties wearing a faded moss-green blouse, opening an indigo cloth bundle containing several aged handwritten debt ledger pages with ink entries and fingerprints, elderly gray-haired female storyteller and Lam nearby, battered wooden table, sewing scissors in the background, urgent expressions, oil lamp lighting, no modern objects, widescreen 16:9.",
+    "burning-ledger": "Photorealistic cinematic rural Vietnamese courtyard at night, elderly Phuc with a lined face and thinning gray hair pressing a handwritten debt ledger into a burning earthen brazier with a wooden stick, curled paper edges and glowing embers, elderly female storyteller, Lam and Hanh arriving at the courtyard gate, realistic smoke, warm fire against cool darkness, no modern objects, widescreen 16:9.",
+    "ash-names": "Photorealistic cinematic macro view of charred ledger fragments and gray ashes gathering into irregular handwritten family-name shapes on old Vietnamese brick steps, an elderly man's sandal trying to erase the marks, damp black footprints beside the ash, villagers watching in soft-focus background, low firelight, tactile ash particles, unsettling practical realism, no digital typography, no modern objects, widescreen 16:9.",
+    "broom-circles": "Photorealistic cinematic Vietnamese folk horror inside an old bedroom, elderly Phuc in a dark loose tunic crouching barefoot on a wooden bed and gripping a bedpost, concentric clean broom trails cutting through floor dust, wet black earth beneath sinking bed legs, waterlogged straw bristles emerging through a woven sleeping mat, bamboo window shutter pressed inward, Lam and an elderly woman visible through a narrow doorway gap, dim oil lamp, grounded supernatural dread, no gore, no modern objects, widescreen 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "thu-wakes",
+      "caption": "Dưới chiếu có người quét",
+      "text": "Bà Thu bật dậy, nôn ra một ngụm nước đen ngòm ngay trước mặt. Dưới chiếc chiếu đang nằm, tiếng chổi bỗng cào lên ràn rạt liên hồi. Tôi níu vai bà, chạm phải một mảng áo lạnh buốt đến tê dại. Bà chỉ xuống gầm giường, thều thào: chị Sen đang đợi tôi khai chuyện."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cold-rice",
+      "caption": "Người dưới giếng đợi lời khai",
+      "text": "Ai đang quét dưới giường khi cả nhà đứng trước mặt tôi thế này? Bà Thu bấu tay Lâm, van đừng cho bác Phúc tới đây đêm nay. Bên chân giường, bát cháo bỗng bốc mùi cơm thiu nồng nặc khó chịu. Trên mặt cháo, một vệt nước đen chậm rãi rẽ làm đôi không ngừng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice-memory",
+      "caption": "Bữa cơm mang vào nhà nhốt",
+      "text": "Tôi đỡ bà Thu uống nước gừng trong chén sành mẻ miệng đã nguội. Ngoài ngõ làng Đông Hạ, Hạnh tới cùng bà Bảy, mặt mày thất sắc. Thu nhìn rá cơm, nhận đã nuôi Sen trong căn nhà ấy ngày trước. Khi Phúc khóa cửa, ép Sen nhận tội trộm tiền cứu đói năm ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice-memory",
+      "caption": "Chị Sen chẳng chịu nhận tội",
+      "text": "Bà Thu kể, bữa đầu bà mang cơm độn khoai với chút cá rô kho, gói trong tàu lá chuối để giấu người nhà. Chị Sen ăn được hai miếng đã hỏi tiền cứu đói còn đủ chia cho những nhà hết gạo không, rồi nhất quyết chẳng chịu điểm chỉ vào tờ nhận tội Phúc soạn sẵn. Tôi nghe đến đó, nhớ cái hồi người làng vừa ăn cháo cám vừa ném đất đuổi chị khỏi đình mà nghẹn tận cổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bracelet-memory",
+      "caption": "Chiếc vòng đổi đường trốn",
+      "text": "Tới đêm thứ ba, Thu tháo chiếc vòng cưới, dúi qua khe cửa cho Sen làm lộ phí về quê ngoại. Bà dặn chồng, cũng là cha Lâm, đợi anh ruột ngủ rồi mở thanh chặn cửa sau, đưa chị ra lối bờ tre. Nhưng ông Phúc còn thức, đã nghe tiếng hai người bàn nhau bên chái bếp; Thu vừa đặt rá cơm xuống thì thấy ông đứng chắn ngay lối vào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-memory",
+      "caption": "Bàn tay đẩy xuống giếng",
+      "text": "Tôi thấy Thu ghì hai bàn tay vào thành giường khi nhắc đến miệng giếng sau nhà, móng tay bật cả máu. Bà kể Phúc giằng tay Sen, đòi lại cái vòng vì tưởng chị đã mua chuộc người nhà, còn chị cứ giữ túi tiền mà kêu phải đem trả dân. Thu chạy tới ôm lấy chị, nhưng Phúc hất bà sang một bên rồi đẩy Sen qua thành giếng; tiếng kêu tắt dưới một tiếng nước dội lên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "filled-well",
+      "caption": "Người cha bị bắt lấp giếng",
+      "text": "Thu bảo chồng bà đã quỳ xuống xin thả dây cứu người, Phúc lại dí chiếc cuốc vào ngực em, dọa sẽ vu cả hai cùng Sen lấy trộm tiền. Ông bắt em xúc đất lấp giếng ngay đêm ấy, còn Thu đứng giữ đèn, nghe tiếng móng tay cào đá thưa dần bên dưới. Tôi nhìn Lâm cúi gập người bên mẹ; cha nó đã mất, mà bấy lâu nó chỉ nhớ ông sợ tiếng thùng gầu va vào thành giếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thu-wakes",
+      "caption": "Bấy lâu tôi đã im lặng",
+      "text": "Thu nắm vạt áo tôi, nói bà từng định ra đình kể hết, nhưng mỗi lần bước khỏi cổng lại thấy Phúc đứng đợi ở đầu ngõ. Bà nhận mình đã im miệng để giữ yên mái nhà, mặc chị Sen nằm dưới đất và chịu tiếng ăn cắp đến tận hôm nay. Tôi kéo tay bà khỏi vạt áo, đặt vào tay Lâm rồi bảo: còn nói được thì phải nói trước mặt những người từng đuổi đánh chị ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger-warning",
+      "caption": "Sổ nợ đã bị lấy mất",
+      "text": "Hạnh vừa nghe xong đã mở bọc vải, lấy ra mấy trang sổ cha cô từng ghi những khoản vay từ tiền cứu đói, có chỗ mang dấu tay ông Phúc. Cô nói đã giữ riêng những trang ấy sau khi thấy Phúc lảng vảng trước tiệm may, nhưng quyển sổ gốc vẫn cất trong rương. Đúng lúc đó, đứa cháu học may chạy tới, khóc bảo ông vừa xông vào lấy quyển sổ đem đi, miệng nói phải đốt thứ giấy gây họa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burning-ledger",
+      "caption": "Ông Phúc đốt sổ nợ",
+      "text": "Tôi nhờ bà Bảy ở lại với Thu, rồi cùng Lâm và Hạnh chạy sang sân nhà Phúc, thấy lửa đã liếm kín gáy sổ trong chiếc chậu đất. Ông lấy que ấn từng tờ giấy xuống than, cười khẩy rằng chữ của người chết chẳng làm ai mất được một thước ruộng. Hạnh ôm chặt bọc vải trong áo, còn tôi chợt ngửi thấy mùi cơm thiu từ dưới chậu lửa xộc lên, y như mùi bên giường Thu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ash-names",
+      "caption": "Tro viết tên nhà mất ruộng",
+      "text": "Một tàn giấy bay khỏi chậu, rơi xuống thềm rồi bò ngược chiều gió, kéo theo cả đám tro thành những nét ngoằn ngoèo. Tôi nhận ra tên nhà ông Được trước tiên, kế đến nhà bà Mến, rồi nhà anh Sửu, những người từng phải gán ruộng vì món vay mua gạo. Từng cái tên nằm ngay ngắn trước mũi dép Phúc; ông lấy chân xóa đến đâu, lớp tro lại tụ về chỗ cũ đến đó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ash-names",
+      "caption": "Tên người gọi dậy ngoài cổng",
+      "text": "Tôi gọi bà Mến đang bán bánh đúc đầu ngõ tới nhìn, bà vừa đọc tên nhà mình đã ngồi thụp xuống thềm. Bà nói ngày chồng mất, Phúc vẫn tới đòi lãi, buộc bà giao mảnh ruộng hương hỏa để có gạo lo ma chay; ngoài cổng, mấy người nghe chuyện cũng kéo vào. Phúc quát họ cút đi rồi lùi vào buồng, nhưng dấu dép ông kéo trên tro lại in thành hai vệt ướt đen dẫn tới chân giường."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "broom-circles",
+      "caption": "Vòng chổi đầu khóa cửa buồng",
+      "text": "Tôi theo tới cửa buồng, thấy Phúc trèo lên giường, hai chân co sát bụng như tránh một vật đang bò dưới đất. Quanh bốn chân giường, bụi tự rẽ thành một vòng sạch, tiếng chổi kéo dài từ đầu nằm xuống cuối chiếu. Khi vòng ấy khép lại, cánh cửa sau lưng tôi đập sầm, then gỗ tự trượt vào mộng; tôi níu lấy tay Lâm kịp trước lúc hai cánh cửa chạm nhau."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "broom-circles",
+      "caption": "Mỗi vòng khép một lối thoát",
+      "text": "Qua khe cửa, tôi thấy Phúc giật tấm phên cửa sổ, thò chân ra định trèo xuống sân thì tiếng chổi bắt đầu vòng thứ hai. Phên tre ép ngược vào trong, dồn ông ngã trở lại mặt chiếu, còn ô cửa tối đen như bị trét kín bằng bùn giếng. Đến vòng thứ ba, khói từ chiếc đèn dầu bị kéo thẳng vào cổ họng ông; Phúc há miệng gọi mà chỉ nhả ra tiếng nước sục."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger-warning",
+      "caption": "Những trang giấy còn nguyên",
+      "text": "Hạnh ghé bọc vải vào khe cửa, giở những trang sổ còn nguyên cho Phúc thấy rồi gọi lớn rằng đốt giấy cũng không xóa được người từng mất ruộng. Tiếng nước trong họng ông ngừng lại, nhưng nhát chổi vẫn quét chậm quanh giường, mỗi lần gần khép vòng là một chân giường lún xuống. Tôi nhắc Thu đã tỉnh và chịu ra làm chứng, ông phải cùng Lâm về căn nhà ấy, nói rõ mọi chuyện trước dân làng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "broom-circles",
+      "caption": "Chiếc giường đang chìm xuống",
+      "text": "Phúc lắc đầu, ôm chặt cột giường, miệng lắp bắp rằng bước vào căn nhà ấy thì Sen sẽ giữ ông lại. Tôi cúi nhìn qua khe cửa: mặt đất dưới giường đã sẫm nước, một sợi rơm chổi ướt vừa luồn qua chỗ chân ông bấu. Lâm đặt tay lên then, gọi bác chọn đi cùng mình hay chờ nhát chổi khép nốt; ngay lúc đó, từ dưới chiếu vang lên một tiếng gõ vào thành giếng."
+    }
+  ]
+}

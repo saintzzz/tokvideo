@@ -1,0 +1,133 @@
+{
+  "id": "can-nha-rong-tap-03",
+  "arc": "can-nha-rong",
+  "arcTitle": "CĂN NHÀ RỖNG",
+  "episode": 3,
+  "slug": "can-nha-rong-tap-03",
+  "title": "Đồng Tiền Đen - Nhặt Lên Là Có Người Quét Trước Cửa",
+  "description": "Mỗi đêm, tiếng chổi trong căn nhà bỏ trống lại đẩy lên một đồng tiền đen, mang bóng người đàn bà tới cửa nhà kẻ nhặt. Lần theo cuốn sổ cha để lại, Hạnh tìm thấy món tiền cứu đói biến thành nợ lãi và dấu vết chị Sen từng bị giam ngay trong căn nhà ấy. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "can-nha-rong"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A blackened square-holed coin embedded in a wet human palm",
+    "A faceless Vietnamese woman sweeping directly against a locked wooden door",
+    "Pale swollen fingers pushing a black coin through a cracked floor tile"
+  ],
+  "thumbTitle": "NHẶT TIỀN RƯỚC MA",
+  "scenePrompts": {
+    "coin-emerges": "Photorealistic cinematic Vietnamese folk horror, extreme low angle on cracked terracotta floor tiles inside an abandoned rural Southern Vietnamese house, pale swollen female fingers emerging from a narrow floor crack, a blackened square-holed brass coin caught in wet straw broom fibers, oil lamp illumination, damp earth, restrained supernatural realism, deep shadows, vertical composition, no text, no watermark.",
+    "locked-door": "Photorealistic cinematic Vietnamese folk horror, interior of a modest rural Vietnamese home at night, tightly latched weathered wooden double door, wet straw broom fibers protruding beneath the door, a blackened coin on the packed earth floor, elderly Vietnamese woman watching from the foreground, cold moonlight through wooden gaps mixed with warm oil lamp light, vertical composition, no text, no watermark.",
+    "tan-threshold": "Photorealistic cinematic Vietnamese folk horror, a faceless barefoot Vietnamese woman in a faded brown traditional blouse standing directly outside a rural doorway at night, long wet hair concealing her face, both hands gripping a worn straw broom, broom pressed against the threshold, frightened Vietnamese man in his forties visible inside, realistic village architecture, vertical composition, no text, no watermark.",
+    "village-coins": "Photorealistic cinematic Vietnamese folk horror, three blackened square-holed coins arranged separately on a chipped ceramic plate atop an old wooden table, elderly Vietnamese village women and a young Vietnamese man examining them with fear, bowls of untouched sweet potato porridge nearby, humble Southern Vietnamese kitchen at dawn, muted natural light, vertical composition, no text, no watermark.",
+    "hanh-sewing-room": "Photorealistic cinematic rural Vietnamese mystery, young Vietnamese seamstress Hanh in a plain indigo blouse opening the hidden lower compartment of her late father's wooden document chest beside a vintage black sewing machine, elderly Vietnamese woman holding an oil lamp, folded mourning cloth and aged stitched account books, modest Southern Vietnamese tailoring room, vertical composition, no text, no watermark.",
+    "debt-ledger": "Photorealistic cinematic macro shot of an old hand-bound Vietnamese debt ledger with aged yellow paper, faded handwritten accounting columns and red ink circles, a young seamstress's finger tracing corresponding entries, blackened square-holed coin resting beside the book, warm oil lamp glow, shallow depth of field, writing indistinct and not legible, vertical composition, no watermark.",
+    "land-loss": "Photorealistic cinematic rural Vietnamese drama, elderly Vietnamese widow in a faded brown blouse sitting beside a cold clay cooking stove, holding an old folded land document with trembling hands, young Vietnamese seamstress and elderly female narrator listening closely, sparse home with an empty rice jar and patched woven baskets, overcast daylight, vertical composition, no text, no watermark.",
+    "sen-confinement": "Photorealistic cinematic Vietnamese folk horror, cramped locked rear room of an old rural house, thin Vietnamese woman Sen in a worn patched brown blouse seated beside a small bowl of rice and a straw broom, wrists marked by rough restraint, heavy wooden door with an exterior iron hasp visible through a narrow opening, oppressive oil lamp light, non-graphic, vertical composition, no text, no watermark.",
+    "phuc-confrontation": "Photorealistic cinematic Vietnamese village thriller, elderly wealthy Vietnamese man Phuc wearing a dark traditional shirt standing rigidly across a wooden table from his young adult nephew Lam, elderly female narrator observing, chipped teacup tipped over and tea spreading across the wood, ancestral altar blurred behind them, tense afternoon light, vertical composition, no text, no watermark.",
+    "thu-bedside": "Photorealistic cinematic Vietnamese folk horror, unconscious middle-aged Vietnamese woman Thu lying on a simple wooden bed under a thin cotton blanket, elderly female narrator and worried young adult son beside her, a wet blackened square-holed coin resting beneath her tightly curled fingers, faint straw broom fibers beneath the bed, single oil lamp, intimate ominous framing, vertical composition, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "coin-emerges",
+      "caption": "Đồng tiền trồi khỏi nền gạch",
+      "text": "Đồng tiền đen trồi khỏi khe gạch, mắc giữa những sợi chổi ướt. Tôi thấy năm ngón tay trắng bệch khép quanh cán chổi mục. Người đứng cạnh cúi nhặt đồng tiền, giấu vội vào túi áo ngực. Dưới chân chúng tôi, bàn tay kia rút ngược vào nền gạch lạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked-door",
+      "caption": "Tiếng chổi đã theo về",
+      "text": "Nửa đêm, anh ta đập cửa nhà tôi, hai bàn tay đầy bùn. Ai đang quét trước cửa, khi sân nhà anh chẳng có người? Đồng tiền vừa vứt ngoài ngõ đã nằm trong túi áo trở lại. Sau lưng anh, từng sợi chổi ướt luồn qua khe cửa cài kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tan-threshold",
+      "caption": "Bóng đàn bà chặn cửa",
+      "text": "Tôi theo anh Tấn về cuối xóm Cầu Dừa, mang đèn dầu nhỏ. Một người đàn bà cúi mặt, quét mãi đúng thanh ngưỡng cửa thấp. Thằng Lâm chạy tới, nhận ra vạt áo chị Sen dưới giếng. Bóng ấy ngẩng đầu, để lộ chỗ khuôn mặt chỉ toàn tóc ướt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tan-threshold",
+      "caption": "Trả tiền vẫn không yên",
+      "text": "Tấn quỳ thụp xuống, đặt đồng tiền ngay trước hai bàn chân trần rồi lạy như tế sao. Tôi nghe anh nấc lên, bảo chỉ tính đem về xâu vào sợi dây cho đứa nhỏ đeo chơi. Nhát chổi gạt đồng tiền trở lại phía anh, kéo theo một vệt bùn dài tới tận chân bàn thờ. Người đàn bà vẫn đứng đó, quét suốt đến lúc gà gáy sáng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-coins",
+      "caption": "Mỗi đêm thêm một đồng",
+      "text": "Ba đêm liền, cứ tiếng quét dứt trong căn nhà bỏ trống là nền gạch lại đội lên một đồng tiền đen. Ngoài Tấn, bà Mười bán bánh và lão Được cũng lượm được, rồi nhà ai nấy đều có bóng đàn bà quét cửa. Tôi bưng nồi cháo khoai sang mà chẳng người nào nuốt nổi. Riêng những nhà chỉ đứng nhìn, không đụng tới tiền, đêm vẫn yên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-coins",
+      "caption": "Những nhà từng mất ruộng",
+      "text": "Bà Bảy ngồi nhặt trầu bên tôi, nghe tên ba người thì bỗng ngừng tay. Bà kể cả ba nhà đều từng cầm ruộng trong vụ đói năm ấy, đúng hồi chị Sen bị vu lấy tiền cứu làng. Con Hạnh xin tôi mượn đĩa tiền đem soi dưới nắng, rồi cứ miết ngón tay vào vết khuyết trên một đồng. Nó nói hồi nhỏ từng thấy cha xâu thứ tiền này vào bìa một cuốn sổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hanh-sewing-room",
+      "caption": "Ngăn hòm cha để lại",
+      "text": "Chiều đó, tôi theo Hạnh về tiệm may, giúp nó nhấc chiếc máy khâu khỏi cái hòm gỗ cha để lại. Dưới lớp vải tang đã ngả vàng có một ngăn mỏng, nhét hai cuốn sổ buộc bằng dây gai. Cha nó ngày trước chép giấy nợ thuê cho ông Phúc, bác ruột thằng Lâm. Hạnh tháo nút dây, còn tôi giữ đèn vì tay nó run đến mức không lật nổi trang đầu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "debt-ledger",
+      "caption": "Tiền cứu đói thành nợ lãi",
+      "text": "Cuốn thứ nhất ghi tiền các nhà góp gửi đình để mua gạo phát không, có từng khoản cha Hạnh nhận rồi bàn giao cho ông Phúc. Cuốn thứ hai lại chép đúng số tiền ấy thành vốn cho vay, tính lãi sau mỗi vụ gặt. Tôi ghé sát, thấy ngày nhận tiền cứu đói và ngày lập giấy nợ chỉ cách nhau một bữa. Hạnh dò lại ba lần, môi mím chặt đến trắng bệch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "land-loss",
+      "caption": "Một thúng gạo mất ba sào",
+      "text": "Chúng tôi mang tên người vay sang hỏi bà Mười, người vừa gặp bóng quét cửa đêm trước. Bà lục trong ống tre lấy ra tờ giấy cầm ruộng, kể chồng mình vay mua một thúng gạo rồi trả mãi vẫn thiếu lãi. Tôi đặt tờ giấy cạnh sổ, thấy ngày tháng và dấu tay đều khớp. Bà nhìn con số ba sào ruộng đã mất, lấy vạt áo che miệng mà khóc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "debt-ledger",
+      "caption": "Một dòng tiền nuôi người",
+      "text": "Trở về tiệm, Hạnh tìm thấy mấy khoản không ghi tên người vay, chỉ đề tiền cơm cho Sen ở nhà sau. Bên cạnh là tiền mua khóa, tiền thuê người canh và một dòng cha nó viết nhỏ sát gáy sách. Tôi phải kéo ngọn đèn lại gần mới đọc được: ông Phúc giữ chìa, chưa cho Sen ra đình. Dòng cuối ghi rõ ông bắt chị nhận đã lấy cả túi tiền."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sen-confinement",
+      "caption": "Căn nhà từng nhốt chị Sen",
+      "text": "Tôi đem chuyện hỏi bà Bảy, bà mới nhớ những bữa thấy người đưa cơm qua cửa hông căn nhà ấy. Hồi đó ông Phúc bảo chị Sen tự trốn trong nhà vì sợ dân làng đánh, nên chẳng ai dám tới gần. Bà Bảy từng nghe chị xin mở cửa, nhưng tiếng quát bên trong át mất. Nghe tới đó, tôi lạnh cả gáy, nhớ cái then cửa nằm phía ngoài căn buồng sau."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "coin-emerges",
+      "caption": "Chổi quét tới chân cửa buồng",
+      "text": "Đêm ấy, tôi cùng Lâm và Hạnh quay lại căn nhà, để nguyên những đồng tiền trên nền, chẳng ai dám nhặt. Tiếng chổi nổi lên ngay bên chân rồi kéo bụi thành hai vệt, chạy thẳng tới cửa buồng sau. Lâm giơ đèn, thấy bên dưới ổ khóa cũ còn những vết cào nhỏ chồng lên nhau. Một đồng tiền mới chui khỏi khe gạch, dừng đúng chỗ người bị nhốt phải quỳ xin mở cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "debt-ledger",
+      "caption": "Giữ lại những trang chứng",
+      "text": "Lâm ngồi xuống bậc cửa, cứ hỏi tôi có khi nào cha Hạnh ghi lầm tên bác nó. Hạnh mở cả hai cuốn, đặt ngày giao tiền cạnh ngày cho vay để nó tự dò từng dòng. Tôi bảo muốn hỏi chuyện phải giữ được giấy, rồi cùng Hạnh tháo chỉ lấy những tờ liên quan, giấu trong lớp lót giỏ may. Hai cuốn sổ được khâu lại, bọc vải như cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc-confrontation",
+      "caption": "Ông Phúc lỡ miệng",
+      "text": "Sáng sau, tôi theo Lâm qua nhà ông Phúc, chỉ hỏi vì sao tiền cứu đói lại có tên trong giấy vay. Ông hất chén trà, quát rằng cha con Hạnh chết rồi còn bới chuyện căn buồng sau làm gì. Lâm chưa hề nhắc tới căn buồng ấy, nên tôi thấy mặt nó sượng hẳn. Ông Phúc đứng lên đòi mang sổ tới ngay, bàn tay giữ mép bàn nổi từng đường gân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked-door",
+      "caption": "Tiếng quét gọi tên bà Thu",
+      "text": "Tối đó, Hạnh đem hai cuốn sổ bọc vải sang nhờ tôi giữ, còn những trang đã tháo vẫn giấu ở nơi khác. Tôi vừa cài cửa thì nghe tiếng quét sát bên ngoài, chậm rãi như có người dọn lối cho khách vào. Qua khe ván, tôi thấy một vệt nước kéo thẳng về phía nhà mẹ Lâm. Từ trong bóng tối, có tiếng đàn bà gọi rất khẽ: Thu ơi, mở cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thu-bedside",
+      "caption": "Bàn tay mê man giữ tiền",
+      "text": "Tôi chạy sang, thấy Lâm đang gỡ từng ngón tay mẹ khỏi một đồng tiền đen ướt sũng. Bà Thu vẫn nhắm mắt, nhưng môi động đậy đúng lúc tiếng chổi dưới gầm giường ngừng lại. Tôi cúi xuống nghe, bà chỉ thều thào được mấy tiếng: đừng khóa cửa, chị Sen còn trong đó. Ngoài sân, ông Phúc đã tới từ bao giờ, đứng nhìn bàn tay em dâu không chớp mắt."
+    }
+  ]
+}

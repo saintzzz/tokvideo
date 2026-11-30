@@ -1,0 +1,133 @@
+{
+  "id": "can-nha-rong-tap-02",
+  "arc": "can-nha-rong",
+  "arcTitle": "CĂN NHÀ RỖNG",
+  "episode": 2,
+  "slug": "can-nha-rong-tap-02",
+  "title": "Bàn Tay Xương Níu Áo - Chiếc Vòng Dưới Giếng Lấp",
+  "description": "Lâm và Hạnh cạy lớp gạch bịt giếng, đánh thức một bàn tay xương cùng bí mật bị chôn kín nhiều năm. Giữa bộ áo mục của người đàn bà chết oan, Lâm nhận ra chiếc vòng của mẹ mình, còn bà Bảy gọi bật một cái tên cả làng từng nguyền rủa. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "can-nha-rong"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A skeletal hand gripping the indigo hem of a Vietnamese seamstress, wet brick fragments surrounding the wrist",
+    "A tarnished silver bracelet with a tiny plum blossom engraving caught inside a decayed woman's sleeve",
+    "A collapsed cloth money pouch cradled against female skeletal ribs, blackened antique coins visible through torn fabric"
+  ],
+  "thumbTitle": "XƯƠNG NÍU ÁO AI",
+  "scenePrompts": {
+    "bone_grip": "Photorealistic cinematic Vietnamese folk horror, extreme close-up of a skeletal hand emerging through broken wet bricks and gripping the indigo hem of an adult Vietnamese seamstress, rusty chisel nearby, trembling kerosene lantern light, earthy muted palette, non-graphic, no text, no watermark",
+    "sealed_well": "Photorealistic cinematic interior of an abandoned rural Vietnamese house, a narrow clean path through thick floor dust leading to a partially uncovered brick-sealed well, three adult villagers crouching beside the opening, kerosene lantern, oppressive darkness below, no text, no watermark",
+    "listening_floor": "Photorealistic cinematic Vietnamese folk horror, an elderly Vietnamese woman pressing her palm against a dusty brick floor beside an opened well, a faint curved sweep mark forming in dust near her hand, low lantern light, realistic skin and textures, no text, no watermark",
+    "well_remains": "Photorealistic cinematic view down a shallow abandoned Vietnamese village well, female skeletal remains seated against damp masonry in collapsed layers of faded brown fabric, arms curved around a small decayed cloth pouch, fallen bricks and dark mud, non-graphic archaeological atmosphere, no text, no watermark",
+    "silver_bracelet": "Photorealistic cinematic macro shot of a tarnished silver bracelet caught inside a decayed brown sleeve beside skeletal wrist bones, tiny engraved plum blossom and a distinct old solder repair, wet mud, lantern reflections, non-graphic, no text, no watermark",
+    "seamstress_stitch": "Photorealistic cinematic close-up of an adult Vietnamese seamstress examining a faded brown garment edge with a distinctive triangular indigo patch and tiny hand stitches, her hands hovering without touching the fragile cloth, lantern illumination, no text, no watermark",
+    "bay_recognition": "Photorealistic cinematic portrait of an elderly rural Vietnamese woman frozen in recognition at the edge of an opened indoor well, trembling lips and wet eyes, faded black headscarf, blurred brown garment in foreground, restrained folk horror, no text, no watermark",
+    "sen_memory": "Photorealistic cinematic historical rural Vietnamese village memory, a thin adult Vietnamese woman wearing a brown patched blouse clutching a worn straw broom outside a communal house, hostile villagers pointing from the courtyard, an overturned empty rice measuring basket nearby, no physical violence, no text, no watermark",
+    "thu_bed": "Photorealistic cinematic interior of a modest rural Vietnamese bedroom, an unconscious older Vietnamese mother under a thin cotton blanket, one bare wrist resting on the bed edge, her adult son kneeling nearby, porcelain rice gruel bowl and dim oil lamp, ominous shadow beneath the bed, no text, no watermark",
+    "black_coin": "Photorealistic cinematic Vietnamese folk horror macro shot, one blackened antique square-holed coin protruding edge-first from a narrow crack between old floor bricks, fine dust pushed into a crescent resembling a broom stroke, warm lantern light against deep darkness, no text, no watermark"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "bone_grip",
+      "caption": "Năm ngón xương níu gấu áo",
+      "text": "Khe gạch vừa bật, năm ngón xương đã quặp chặt gấu áo Hạnh. Lâm vung chiếc đục, nhưng tôi giữ cứng cổ tay thằng nhỏ. Dưới chân chúng tôi, miệng giếng bỗng phả hơi lạnh tanh mùi bùn. Mảnh áo mắc trên xương khẽ động, dù chẳng ai dám thở mạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed_well",
+      "caption": "Ai vừa kéo áo từ dưới giếng?",
+      "text": "Hạnh đứng im, đường chỉ nơi gấu áo lần lượt căng rồi đứt. Ai đang kéo, khi bàn tay kia chẳng còn lấy chút thịt? Tôi soi đèn xuống, thấy xương cổ tay mắc dưới viên gạch nghiêng. Nhưng gấu áo vẫn bị giật xuống, thêm một lần thật mạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed_well",
+      "caption": "Lối sạch bụi dừng ở miệng giếng",
+      "text": "Lâm chèn thanh gỗ, nhấc viên gạch khỏi khúc xương đang mắc. Hạnh lùi sát tôi, gấu áo rách còn dính một vệt bùn. Sáng ấy, tôi theo hai đứa tới căn nhà giữa làng Đông Hạ. Lối sạch bụi đêm trước đã dẫn chúng tôi tới giếng bịt kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "listening_floor",
+      "caption": "Tiếng chổi nằm dưới lớp gạch",
+      "text": "Tôi bảo Hạnh buộc gọn tà áo rồi mới đưa đèn cho Lâm cạy tiếp, còn mình ngồi giữ thanh gỗ khỏi trượt. Mỗi viên gạch nhấc lên, dưới nền lại có tiếng sạt một cái, nghe y như chổi rơm kéo ngang sân đình sau buổi cúng. Đến viên cuối cùng, tiếng ấy dừng ngay dưới bàn tay tôi, khiến tôi rụt tay mà lòng bàn tay vẫn lạnh buốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_remains",
+      "caption": "Người đàn bà ôm túi dưới giếng",
+      "text": "Miệng giếng mở vừa đủ một người chui, bên dưới chỉ sâu quá đầu Lâm một quãng vì đất đá đã đổ gần đầy. Tôi hạ ngọn đèn bằng sợi dây gàu cũ, thấy một bộ xương đàn bà ngồi nghiêng trong hốc gạch, hai cánh tay khum trước bụng. Giữa vòng tay ấy là cái túi vải bẹp dúm, còn mảnh áo nâu phủ ngang đầu gối như người ta vừa ngồi xuống nghỉ chân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "seamstress_stitch",
+      "caption": "Miếng vá chàm trên áo người chết",
+      "text": "Hạnh vốn làm nghề may, mới nhìn xuống đã níu vai tôi, chỉ miếng vải chàm vá nhọn ở khuỷu áo người chết. Nó nói kiểu khâu giấu mũi ấy bền lắm, nhưng đường chỉ bên cạnh đã bục, đụng vào là áo rã ngay. Tôi nghe vậy liền dặn Lâm cứ để nguyên mọi thứ, chạy gọi bà Bảy cùng bác trưởng xóm tới chứng kiến rồi hãy tính chuyện đưa người lên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_remains",
+      "caption": "Đồng tiền đen trong túi mục",
+      "text": "Trong lúc đợi người, Lâm cúi soi chỗ túi vải thì một mảng vải mục tự bong, rơi xuống bùn nghe nhẹ hều. Bên trong lộ ra mấy đồng tiền lỗ vuông đen sì, xếp sát nhau thành một cục, cạnh đó còn những miếng giấy dính bết không đọc nổi. Nó vừa đưa cán đục định khều cho rõ, tôi đã kéo lại, bởi tiếng chổi dưới chân bỗng rít dài như ai đang nghiến răng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver_bracelet",
+      "caption": "Chiếc vòng của mẹ Lâm",
+      "text": "Ngọn đèn xoay một vòng, ánh bạc lóe lên trong ống tay áo còn ôm lấy xương cổ tay bên trái. Lâm nhìn trân trân rồi gọi mẹ, giọng nhỏ đến nỗi tôi tưởng nó hụt hơi, bởi trên chiếc vòng có bông mai năm cánh và một vết hàn ngang. Tôi biết chiếc ấy, bà Thu từng đeo lúc sang nhà tôi gói bánh ít, cứ trở tay là chạm mâm nghe lanh canh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thu_bed",
+      "caption": "Mẹ còn sống, sao vòng ở đây?",
+      "text": "Lâm nắm cổ tay mình, bảo hồi nhỏ từng thấy mẹ tháo vòng, lấy chỉ đỏ quấn quanh chỗ hàn để khỏi cấn da. Nó hỏi tôi sao vòng của mẹ lại nằm dưới giếng này, trong khi mẹ vẫn đang mê man trên giường nhà nó. Tôi chẳng trả lời được, chỉ nhớ bàn tay bà Thu đêm qua cứ lần tìm bên mép chiếu, như đang kiếm một món đồ đã đánh rơi từ lâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_recognition",
+      "caption": "Bà Bảy gọi tên chị Sen",
+      "text": "Bà Bảy tới cùng bác trưởng xóm, còn cầm nguyên cái rổ đậu vừa nhặt dở, nghe có xác người mà chẳng kịp đặt xuống. Tôi soi đèn cho bà nhìn miếng vá chàm, bà bỗng quỵ hai gối, đậu đổ lăn khắp nền mà không buồn nhặt. Bà gọi chị Sen ba lần, lần sau khản hơn lần trước, rồi cứ chắp tay trước miệng giếng, nói cái áo này chính tay bà đã vá."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sen_memory",
+      "caption": "Người quét đình bị gọi là kẻ trộm",
+      "text": "Tôi nhớ chị Sen, người đàn bà góa vẫn quét đình Đông Hạ mỗi tinh mơ, xong việc mới nhận bát cháo loãng bên bếp bà từ. Năm mất mùa ấy, tiền dân góp mua gạo cứu đói bỗng thất lạc, rồi có tiếng chỉ chị lấy vì chị thường ngủ nhờ gian bên. Tôi tận mắt thấy người ta giật chổi, đổ cả thúng áo của chị ra sân, lục tới tấm khăn đội đầu cũng chẳng tha."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sen_memory",
+      "caption": "Bà Bảy đã từng ném đất",
+      "text": "Bà Bảy bấu mép giếng, thú nhận hôm cả làng đuổi đánh chị Sen, bà cũng ném một cục đất vì nghe ai cũng bảo đã có chứng cớ. Tôi còn nhớ chị chạy chân không qua ngõ đình, ôm khuỷu áo rách mà kêu mình chưa từng lấy của người đói một đồng. Qua hôm sau không thấy chị nữa, người làng bảo chị trốn rồi, còn tôi nghe vậy cũng thôi, chẳng hỏi thêm một tiếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_recognition",
+      "caption": "Túi tiền không chứng được tội",
+      "text": "Bác trưởng xóm nhìn túi tiền rồi lẩm bẩm, vậy là của mất vẫn theo chị xuống đây, khiến bà Bảy quay phắt lại. Bà nói người đã chết dưới giếng bịt gạch thì phải tìm cho ra ai bịt, chứ mấy đồng tiền nằm đó chưa đủ buộc tội người ta. Tôi đỡ khuỷu tay bà, thấy bàn tay nhăn nheo cứ chà lên nhau, như muốn phủi mãi cục đất năm xưa mà không sạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed_well",
+      "caption": "Giữ nguyên giếng, gọi người tới",
+      "text": "Tôi nhờ bác trưởng xóm báo người có trách nhiệm đến xem xét, còn Hạnh ở lại giữ cửa, không cho đám đông chen vào làm sụp thêm lớp gạch. Lâm nhất định chưa về, cứ ngồi đối diện miệng giếng, mắt không rời chỗ chiếc vòng đang mắc trong tay áo. Bà Bảy đặt rổ đậu rỗng xuống bên chân nó, xin đừng ai gọi chị Sen là con ăn trộm nữa khi chưa rõ đầu đuôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thu_bed",
+      "caption": "Bà Thu gọi đừng quét nữa",
+      "text": "Chiều xuống, tôi đưa Lâm về thay người hàng xóm trông mẹ, mang theo bát cháo hành mà nó chẳng nuốt nổi một thìa. Vừa nghe nó nói tìm được chiếc vòng, bà Thu đang mê bỗng co bàn tay trái vào ngực, môi mấp máy mãi mới bật thành tiếng xin đừng quét nữa. Tôi cúi nhìn gầm giường, thấy một vệt bùn mảnh kéo từ chân giường tới đúng chỗ cổ tay bà buông xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black_coin",
+      "caption": "Đồng tiền đầu tiên trồi lên",
+      "text": "Tôi quay lại căn nhà lúc chạng vạng để mang cơm cho Hạnh, vừa qua ngưỡng đã nghe tiếng chổi sạt ngay dưới nền. Một đồng tiền đen từ từ dựng cạnh lên giữa khe gạch, bùn quanh nó còn sủi những bọt nhỏ, dù chỗ ấy cách xa miệng giếng. Hạnh cúi xuống định nhặt, nhưng từ dưới giếng vang lên một nhát quét dữ dội, hất ngọn đèn trong tay tôi tắt phụt."
+    }
+  ]
+}

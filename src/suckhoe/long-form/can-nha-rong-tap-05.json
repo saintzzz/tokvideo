@@ -1,0 +1,132 @@
+{
+  "id": "can-nha-rong-tap-05",
+  "arc": "can-nha-rong",
+  "arcTitle": "CĂN NHÀ RỖNG",
+  "episode": 5,
+  "slug": "can-nha-rong-tap-05",
+  "title": "Vòng Bụi Khóa Chân - Lời Thú Tội Bên Miệng Giếng",
+  "description": "Lâm đưa ông Phúc trở lại căn nhà bỏ trống, nơi tiếng chổi khép vòng quanh chân kẻ đang chối tội trước cả làng. Những trang sổ còn sót và lời chứng của bà Thu buộc ông phải trả lại những gì đã chiếm, còn chị Sen được gọi đúng tên trong buổi minh oan cuối cùng. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "can-nha-rong"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "An elderly Vietnamese man's bare ankles imprisoned inside a tightening ring of wet dust",
+    "A dead woman's tangled wet black hair crawling out of a cracked floor tile"
+  ],
+  "thumbTitle": "VÒNG CHỔI ĐÒI TỘI",
+  "scenePrompts": {
+    "threshold": "Photorealistic cinematic Vietnamese folk horror, low close-up of a terrified elderly Vietnamese man's bare ankles inside a perfect ring of wet dust at a rotten wooden threshold, a blackened coin standing upright, tangled wet black hair emerging between cracked terracotta tiles, no visible broom, a young Vietnamese man gripping the elder's arm, villagers partially visible outside, cold natural light mixed with oil lamp glow, grounded rural textures, restrained supernatural realism, no gore, no text, no watermark.",
+    "ledger": "Photorealistic cinematic interior of an abandoned rural Vietnamese house, Hanh, a Vietnamese seamstress in her late twenties with tied black hair and a faded brown blouse, spreading scorched handwritten ledger pages on an old wooden platform under a brick paperweight, an elderly Vietnamese woman narrator examining a thumbprint, a farmer with a missing little finger beside the table, anxious villagers crowding the doorway, close focus on paper and weathered hands, subdued daylight, no legible generated text, no watermark.",
+    "testimony": "Photorealistic cinematic Vietnamese village drama with folk horror atmosphere, Thu, a frail Vietnamese woman around sixty in a faded indigo blouse, seated on a low wooden chair holding a trembling cup of ginger water, confronting Phuc, a gaunt elderly Vietnamese man in a dark brown shirt, elderly women supporting her, Lam, her adult son in a faded gray shirt, standing nearby, abandoned house interior, warm cup steam against cool shadows, intimate eye-level composition, no text, no watermark.",
+    "well": "Photorealistic cinematic Vietnamese folk horror inside an abandoned village house, exposed mouth of an old well beneath removed floor bricks, a gaunt elderly Vietnamese man retreating toward it as narrow rings of dust curl around his bare feet without a visible broom, a black coin balanced upright on the well rim, an elderly Vietnamese woman pointing toward a basket containing a preserved fragment of decayed clothing, witnesses watching in silence, eerie practical lighting, no gore, no text, no watermark.",
+    "confession": "Photorealistic cinematic scene of confession in a rural Vietnamese house, Phuc, an elderly gaunt Vietnamese man in a dark brown shirt, kneeling beside an old wooden platform, wet dust encircling his bare feet, Lam in a faded gray shirt placing paper and a pen before him, Hanh holding surviving ledger pages, Thu crying quietly behind them, villagers witnessing with solemn expressions, medium framing, oil lamp and dawn light, no text, no watermark.",
+    "restitution": "Photorealistic cinematic rural Vietnamese communal hall in morning light, an elderly Vietnamese man surrendering old land documents and bundles of money across a plain wooden table before village witnesses, Hanh recording each restitution in a ledger, elderly farming families waiting with solemn faces, an elderly Vietnamese woman in a brown blouse seated beside a woven mat, dignified natural performances, realistic aged paper and wood, no legible generated text, no watermark.",
+    "surrender": "Photorealistic cinematic documentary-style scene at a modest Vietnamese commune office, Lam, a young Vietnamese man in a faded gray shirt, accompanying his elderly uncle Phuc through the entrance, Hanh carrying a cloth folder of scorched ledger pages and written testimony, two elderly Vietnamese women watching from the courtyard edge, quiet daylight, restrained body language, rural administrative setting, no readable signage, no text overlays, no watermark.",
+    "burial": "Photorealistic cinematic Vietnamese village reburial ceremony at the edge of cultivated fields, a small ceramic ossuary respectfully covered with clean white cloth, elderly Vietnamese women kneeling beside offerings of white rice porridge and sticky rice with mung beans, Thu bowing in remorse, Lam standing with his mother's old bracelet resting in his open palm, Hanh carrying incense, modest white mourning headbands, soft morning light, respectful framing, no exposed remains, no gore, no text, no watermark.",
+    "vindication": "Photorealistic cinematic rural Vietnamese communal temple interior, villagers listening solemnly as a caretaker reads a written public record of a wrongfully accused woman's innocence, Hanh placing an open transparent relief-fund ledger on a wooden table beside modest contributions and sacks of rice, an elderly Vietnamese woman adding a few saved coins, incense haze and soft daylight, documentary realism, no legible generated text, no watermark.",
+    "last-sweep": "Photorealistic cinematic Vietnamese folk horror resolution, view from inside a once-abandoned village house toward its open wooden doorway at night, the last thin line of floor dust moving toward the threshold under an unseen gentle broom, perfectly dry terracotta tiles behind it, an elderly Vietnamese woman and Lam seated outside with a small oil lamp, no visible ghost, peaceful darkness, subtle supernatural realism, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "threshold",
+      "caption": "Đồng tiền dựng giữa vòng bụi",
+      "text": "Tiếng chổi nghiến sát gót ông Phúc ngay giữa ngưỡng cửa mục nát. Tôi thấy một đồng tiền đen dựng đứng trong vòng bụi ướt lạnh ngắt. Lâm ghì chặt khuỷu tay bác, kéo thẳng vào căn buồng tối hun hút. Dưới chân họ, từng nhúm tóc ướt trườn qua những kẽ gạch nứt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "threshold",
+      "caption": "Ai đang quét quanh người sống?",
+      "text": "Ông Phúc lùi bước, nhưng vệt bụi sau lưng bỗng khép kín lại. Ai đang quét vòng quanh người sống bằng thứ chổi dưới giếng sâu thẳm? Tôi kéo vạt áo khỏi vòng bụi đang bò tới bàn chân trần lạnh. Lâm chặn trước mặt bác, giơ mấy trang giấy cháy sém còn nguyên chữ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Tên người chết trên trang sổ",
+      "text": "Tôi nhận ra tên chồng mình trên trang giấy Hạnh vừa trải trước mặt. Bên cạnh là dấu ngón tay của người chết năm đói khủng khiếp ấy. Bà con làng Đông Trạch đứng chen kín quanh chiếc phản gỗ mục ruỗng. Ngoài ngưỡng, bà Bảy dìu mẹ Lâm qua vệt nước đen ngòm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Tiền cứu đói thành món nợ",
+      "text": "Hạnh đặt một hòn gạch lên xấp giấy rồi mới buông tay, như sợ ông Phúc lại giật lấy mà đốt. Cô bảo cha mình từng chép thuê sổ cho ông, những tờ này kẹp trong cuốn sổ nợ cha để lại trước lúc mất. Tôi nhìn từng khoản tiền cứu đói biến thành tiền vay, lãi chồng lên lãi, cuối dòng ghi cả thửa ruộng người ta phải cấn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Bàn tay khuyết làm chứng",
+      "text": "Ông Phúc đập tay xuống phản, bảo giấy của người chết thì ai muốn viết sao cũng được. Hạnh lật sang trang có dấu điểm chỉ của bác Năm, người đang đứng sát bên tôi với bàn tay cụt ngón út. Bác đặt bàn tay xuống cạnh vết mực cũ, nói chính mình đã giao ruộng vì món gạo đáng lẽ được phát không; tiếng xì xào ngoài cửa tắt ngấm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "testimony",
+      "caption": "Bà Thu chỉ thẳng người anh chồng",
+      "text": "Bà Thu ngồi xuống chiếc ghế tôi vừa kê, hai tay ôm chén nước gừng còn run lẩy bẩy. Bà nói chính bà mang cơm cho chị Sen, trao chiếc vòng để chị bán lấy tiền trốn khỏi người anh chồng. Rồi bà nhìn thẳng ông Phúc, kể rõ ông đã đẩy chị xuống giếng, bắt chồng bà lấp lại; bấy lâu bà biết mà không dám mở miệng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well",
+      "caption": "Vòng bụi ép sát miệng giếng",
+      "text": "Ông Phúc quát em dâu mê sảng, nhưng tiếng chổi bất thần rít lên ngay dưới chân phản. Tôi thấy bụi cuộn thành những vòng nhỏ, ép ông lùi dần tới miệng giếng đã cạy gạch. Bà Bảy chỉ vào cái áo mục được giữ trong rổ, nhận lại đường vá mình từng khâu cho chị Sen, rồi hỏi ông đã nhốt chị ở đây để ép nhận tội hay chưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well",
+      "caption": "Chị Sen đã đợi lâu quá rồi",
+      "text": "Mặt ông Phúc xám ngoét khi một đồng tiền đen lăn ngược lên mép giếng rồi đứng sững. Ông chụp vai Lâm, năn nỉ đưa về, hứa cúng lớn bao nhiêu cũng chịu; Lâm gỡ từng ngón tay bác khỏi áo. Tôi nghe cậu nói rất nhỏ rằng bà con đang đợi bác trả lời, còn chị Sen đã đợi dưới giếng lâu quá rồi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Lời nhận tội bên chiếc phản",
+      "text": "Ông Phúc quỵ xuống bên chiếc phản, miệng há mấy lần mới bật ra được lời nhận tội. Ông nhận đã lấy tiền cứu đói cho vay lãi, giam chị Sen vì chị phát hiện, rồi xô chị xuống giếng khi chị định kêu dân làng. Tôi nghe cả tiếng ông thú nhận đã bắt em trai lấp giếng, trong lúc bà Thu cúi gập người, khóc đến không thành hơi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Gọi lại tên từng mảnh ruộng",
+      "text": "Tiếng chổi ngừng một nhịp, nhưng vòng bụi vẫn ôm kín hai bàn chân ông. Lâm đưa giấy bút, yêu cầu bác khai từng nhà bị chiếm ruộng và số tiền lãi đã lấy; Hạnh đọc đối chiếu, bà con lần lượt lên nhận. Tôi trải thêm chiếc chiếu cói cho người già ngồi, nghe tên những mảnh ruộng đã nuôi cả nhà mình được gọi lại giữa căn buồng ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "restitution",
+      "caption": "Trả ruộng trước mặt dân làng",
+      "text": "Sáng hôm sau, tôi theo bà con tới đình, thấy ông Phúc giao giấy ruộng cùng tiền bạc trước mặt người làm chứng. Việc hoàn trả được ghi từng nhà, có người nhận lại ruộng, có người nhận khoản lãi cha mẹ đã oằn lưng đóng thuở trước. Bà Thu cũng nhận lỗi im lặng, xin góp phần của mình lo hậu sự cho chị Sen, chẳng ai vỗ tay hay nói lời tha thứ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "surrender",
+      "caption": "Ông Phúc ra trình diện",
+      "text": "Lâm cùng Hạnh mang những trang sổ còn lại và bản lời khai, đưa ông Phúc ra trình diện ở xã. Tôi đứng bên bà Bảy nhìn ông bước qua cổng, lần đầu thấy hai bàn tay ấy buông thõng, không còn chỉ trỏ ai. Đến chiều, người ở xã xuống căn nhà ghi nhận miệng giếng và những thứ tìm được, rồi mới cho bà con lo việc cải táng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burial",
+      "caption": "Đưa chị Sen về nơi yên nghỉ",
+      "text": "Ngày đưa chị Sen ra đồng, tôi nấu nồi cháo trắng, gói thêm nắm xôi đậu đặt lên mâm cúng. Bà Bảy tự tay phủ tấm vải sạch lên tiểu, còn bà Thu quỳ bên cạnh, gọi tên chị rồi xin lỗi cả chuyện chồng mình đã làm. Lâm trả chiếc vòng về cho mẹ giữ làm điều nhắc nhớ, còn túi tiền mục được đặt riêng để lưu cùng hồ sơ nỗi oan."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vindication",
+      "caption": "Tên chị được gọi giữa đình",
+      "text": "Tại đình Đông Trạch, tôi đứng nghe người coi đình đọc bản ghi nỗi oan trước khi treo lên chỗ sáng. Trên đó ghi rõ chị Sen bị vu lấy tiền cứu đói, bị giam rồi sát hại; những người từng hùa theo đuổi đánh cũng bước ra nhận lỗi. Bà Bảy nhắc phải ghi cả việc chị từng quét đình, bởi người ta đã gọi chị là quân trộm lâu hơn gọi tên chị."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vindication",
+      "caption": "Cuốn sổ mới dành cho người đói",
+      "text": "Phần tiền lãi hoàn lại thuộc từng nhà được trả đủ, bà con mới bàn góp riêng một phần lập quỹ cứu đói. Tôi góp mấy đồng dành mua trầu, Hạnh mở sổ mới, ghi tiền vào ra để ai cũng xem được mỗi buổi họp đình. Sau đó, khoản tiền cứu đói gốc thu hồi từ ông Phúc được đưa vào quỹ, đúng việc chị Sen đã liều mình giữ lấy năm xưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "last-sweep",
+      "caption": "Nhát chổi cuối cùng rồi im hẳn",
+      "text": "Đêm cuối, tôi cùng Lâm ngồi ngoài căn nhà, nghe tiếng chổi trở lại thật khẽ bên trong ngưỡng cửa. Nó quét hết lớp bụi còn sót, dừng đúng chỗ thanh chặn từng đặt, rồi im hẳn; nền gạch khô ráo, chẳng còn dấu chân ướt nào. Sáng ra, tôi mang nước sang lau chiếc phản để bà con dùng phát gạo, hai cánh cửa mở suốt buổi mà không cần thanh chặn nữa."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "can-nha-rong-tap-01",
+  "arc": "can-nha-rong",
+  "arcTitle": "CĂN NHÀ RỖNG",
+  "episode": 1,
+  "slug": "can-nha-rong-tap-01",
+  "title": "Tiếng Chổi Dưới Gầm Giường - Dấu Chân Ướt Qua Ngưỡng Cửa",
+  "description": "Lâm vừa mở cửa căn nhà bỏ trống thì một nhát chổi quét qua ngưỡng, kéo theo những dấu chân ướt về tận nhà mình. Khi tiếng quét vang dưới giường người mẹ mê man, tôi cùng bà Bảy trở lại căn nhà và thấy một lối sạch bụi dẫn tới chiếc giếng bị lấp. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "can-nha-rong"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A frayed black straw broom sweeping outward through a forbidden wooden threshold, its handle disappearing into darkness",
+    "Fresh wet human footprints ending beneath an unconscious Vietnamese mother's wooden bed on a completely dry brick floor"
+  ],
+  "thumbTitle": "CHỔI QUÉT GẦM GIƯỜNG",
+  "scenePrompts": {
+    "door_bar": "Photorealistic cinematic Vietnamese folk horror, close shot of Lam, a lean Vietnamese man aged thirty in a faded brown shirt, lifting a heavy wooden door bar from an abandoned village house, elderly Vietnamese woman Bay in a black ao ba ba clutching the back of his shirt, elderly female storyteller Tu holding an oil lantern beside them, a few frayed broom fibers emerging through the narrow doorway, dry red brick threshold, practical dusk lighting, restrained supernatural dread, no text, no watermark.",
+    "wet_footprints": "Photorealistic cinematic Vietnamese folk horror, ground-level close shot of fresh wet barefoot human prints appearing across completely dry red bricks, toes pointing away from an abandoned doorway toward an inhabited courtyard, no person making the prints, a lantern held by an elderly Vietnamese woman illuminating the water, realistic surface detail, deep natural shadows, no text, no watermark.",
+    "village_lane": "Photorealistic cinematic rural southern Vietnam, elderly female storyteller Tu wearing a dark brown ao ba ba standing with Lam, a lean Vietnamese man in a faded brown shirt, beside an abandoned tiled-roof house in a narrow village lane, communal-house roof visible beyond neighboring gardens, a bamboo basket containing a covered bowl of rice porridge, grounded Vietnamese village details, late afternoon, no text, no watermark.",
+    "thu_bedroom": "Photorealistic cinematic Vietnamese folk horror, Thu, a frail Vietnamese woman in her late fifties with gray-streaked hair, lying unconscious under a thin cotton sheet on an old wooden bed, her son Lam sitting beside her, elderly female storyteller Tu holding a small bowl of rice porridge, modest rural bedroom with woven mat and mosquito net, warm oil lamp, anxious intimate composition, no text, no watermark.",
+    "courtyard_warning": "Photorealistic cinematic rural Vietnamese family courtyard at dusk, Phuc, a stocky Vietnamese man in his sixties wearing a dark buttoned shirt, standing beside a water jar and speaking sternly to his nephew Lam in a faded brown shirt, elderly female storyteller Tu watching from the kitchen doorway, old tiled roof and realistic household objects, subdued tension, no text, no watermark.",
+    "kitchen_lamp": "Photorealistic cinematic Vietnamese folk horror, elderly female storyteller Tu in a dark brown ao ba ba and elderly woman Bay in a black ao ba ba sitting beside a small kitchen oil lamp, a bowl of untouched white rice porridge and a cold clay stove between them, both women listening toward an unseen bedroom, believable rural Vietnamese interior, oppressive stillness, no text, no watermark.",
+    "beneath_bed": "Photorealistic cinematic Vietnamese folk horror, floor-level view beneath an old wooden bed occupied by an unconscious woman, completely empty space containing only a rolled woven mat and an earthen chamber pot, a fresh narrow wet streak crossing dry red bricks, Lam kneeling outside the bed with an oil lantern while elderly storyteller Tu watches behind him, terrifying absence, no visible ghost, no text, no watermark.",
+    "night_vigil": "Photorealistic cinematic Vietnamese folk horror, elderly storyteller Tu and elderly Bay keeping vigil beside unconscious Thu on a wooden bed, Lam gripping his mother's hand, a thin wet trail appearing beside one bed leg while the rest of the floor stays dry, low oil-lamp lighting and mosquito-net shadows, grief and dread, no visible apparition, no text, no watermark.",
+    "dust_path": "Photorealistic cinematic Vietnamese folk horror, interior of an abandoned rural Vietnamese house in pale morning light, one narrow freshly swept path cutting through thick undisturbed dust toward a rectangular patch of mismatched floor bricks, elderly storyteller Tu holding a lantern beside Lam, elderly Bay remaining at the doorway, soot-dark rafters and closed wooden shutters, no text, no watermark.",
+    "sealed_well": "Photorealistic cinematic Vietnamese folk horror, close view of a sealed old well hidden beneath mismatched red floor bricks inside an abandoned Vietnamese house, one loosened brick exposing a tiny black gap with water beading along dry mortar, Lam kneeling with a small iron pry bar, elderly storyteller Tu crouching beside him, elderly Bay watching in distress behind them, pale morning light, no skeleton visible, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "door_bar",
+      "caption": "Nhát chổi vượt qua ngưỡng",
+      "text": "Lâm vừa nhấc thanh chặn, một nhát chổi đã quét qua ngưỡng. Bà Bảy túm áo nó, giật ngược khỏi khe cửa tối đen. Tôi đứng sát bên, nghe tiếng nan chổi cào ngay dưới chân. Trên nền gạch khô, một dấu bàn chân ướt bỗng hiện ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_footprints",
+      "caption": "Dấu chân tìm về nhà ai?",
+      "text": "Dấu chân thứ hai hiện ra, hướng thẳng về sân nhà Lâm. Tôi níu tay bà Bảy, hỏi ai đang bước trước mặt mình. Bả không đáp, chỉ nhìn những vệt nước bò qua chân cổng. Trong nhà ấy, má thằng Lâm đang nằm mê suốt ba ngày."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_lane",
+      "caption": "Căn nhà giữa làng Bình Đước",
+      "text": "Chuyện xảy ra ở làng Bình Đước, ngay sau đình thờ Thành hoàng. Chiều đó, tôi mang cháo đậu xanh qua cho má thằng Lâm. Nó chặn tôi ngoài ngõ, chỉ căn nhà khóa cửa bên đường. Từ bên trong, tiếng chổi cứ quét đều trên nền gạch khô."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "door_bar",
+      "caption": "Bên ngoài khóa, bên trong ai quét?",
+      "text": "Ổ khóa ngoài cửa đã sét, nhưng thanh chặn chỉ gác hờ qua hai khoen sắt. Lâm bảo đêm trước nó cũng nghe tiếng quét, tưởng có người lẻn vào trú nên định mở coi. Tôi vừa đặt giỏ cháo xuống thì nó nhấc thanh gỗ, còn bà Bảy từ hàng rào bên kia chạy sang, dép tuột mất một chiếc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_footprints",
+      "caption": "Nước chỉ có trong dấu chân",
+      "text": "Bà Bảy đẩy cửa khép lại, hai tay run tới nỗi không gài nổi thanh chặn. Tôi cúi nhìn cái ngưỡng, chỉ thấy mấy cọng chổi đen mắc trong dằm gỗ; phía sau cửa chẳng có bước người lui vào. Những dấu chân ngoài sân cứ nối thêm từng cái, nước đọng trong lòng dấu mà đất chung quanh vẫn khô rang."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thu_bedroom",
+      "caption": "Má Lâm gọi người ngoài cửa",
+      "text": "Tới nhà Lâm, tôi thấy vệt cuối cùng nằm ngay chân giường chị Thu. Chị mê mấy bữa, đút nước cơm cũng chảy ra khóe miệng, vậy mà lúc đó bỗng mấp máy môi: thôi, đừng quét nữa, để tôi ngủ. Lâm hỏi má nói với ai, chị chỉ co những ngón chân dưới tấm mền rồi lại nằm im, hơi thở mỏng như người vừa khóc mệt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "courtyard_warning",
+      "caption": "Bác Phúc bắt gài lại cửa",
+      "text": "Ông Phúc, bác ruột thằng Lâm, tới lúc tôi đang hâm cháo trong bếp. Nghe cháu kể chuyện mở cửa, ổng đặt mạnh ca nước xuống, dặn từ rày đừng bén mảng sang đó, mái mục sập chết người. Nhưng khi Lâm nhắc những dấu chân ướt, ổng bước ra nhìn tận giường chị Thu, rồi sai nó quay lại gài thanh chặn trước khi trời tối."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen_lamp",
+      "caption": "Bà Bảy không chịu về",
+      "text": "Tối ấy bà Bảy đem qua nắm lá trầu, nói ở lại phụ tôi thức canh người bệnh. Tôi hỏi hồi chiều bả sợ cái gì, bả cứ lấy móng tay bấm cuống trầu cho tới dập nát. Mãi khi Lâm ra sau hè vo gạo, bả mới ghé tai tôi: nhà đó đêm nào cũng quét, nhưng chưa bữa nào tôi thấy nhát chổi ra tới bên ngoài."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "beneath_bed",
+      "caption": "Tiếng quét ở dưới giường",
+      "text": "Chén cháo vừa nguội thì dưới giường chị Thu vang lên một tiếng soạt dài. Tôi tưởng con mèo cào chiếc chiếu cuộn, cúi xuống gọi, nhưng tiếng thứ hai đi từ đầu giường tới cuối giường, sát từng chân gỗ. Lâm cầm đèn quỳ xuống, còn tôi đứng giữ màn; ánh sáng lọt tới vách, soi rõ cái bô sành và khoảng trống không một con vật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "beneath_bed",
+      "caption": "Chổi quét ngay trước mặt",
+      "text": "Ngay giữa khoảng trống ấy, bụi bỗng dồn thành một lằn mỏng trước mũi đèn. Tôi nghe tiếng nan chổi xòe ra, cạ từng viên gạch, rồi lằn bụi dịch về phía bàn tay Lâm đang chống dưới đất. Nó rụt tay lại vừa kịp; một vệt nước lạnh quét qua chỗ ấy, kéo theo mùi bùn lâu ngày bị khui khỏi đáy ao."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_vigil",
+      "caption": "Bà Thu giấu hai bàn tay",
+      "text": "Chị Thu bật ngồi dậy, mắt vẫn nhắm nghiền, hai bàn tay giấu quặt sau lưng. Tôi đỡ vai chị thì nghe chị van rất nhỏ: phần cơm tôi để ngoài rồi, đừng bắt tôi mở cửa. Bà Bảy đang đứng bên chân giường bỗng quỵ xuống, còn Lâm ôm lấy má, gọi đến khản tiếng mà chị chẳng nhận ra con mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_vigil",
+      "caption": "Tiếng chổi chờ ngoài màn",
+      "text": "Lâm đỡ má nằm xuống, kéo màn cho kín rồi ngồi giữ lấy tay chị. Tôi ngồi cạnh bà Bảy suốt đêm, nghe tiếng quét cứ trở lại dưới giường, mỗi lần dừng thì mép mền phía chân chị Thu lại lõm xuống. Gần sáng, một dấu bàn chân ướt hiện sát chỗ Lâm ngồi; nó nhấc ghế tránh, nhưng vẫn nắm chặt bàn tay má."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_lane",
+      "caption": "Trở lại trước khi làng thức",
+      "text": "Gà đình vừa gáy, tiếng chổi dưới giường mới ngừng, chị Thu cũng thở đều hơn. Lâm nhờ cô Hạnh thợ may sát vách qua coi má, rồi cầm đòn gánh đòi sang căn nhà ấy tìm cho ra người trêu. Tôi sợ nó nóng nảy sinh chuyện nên đi theo, bà Bảy lặng lẽ bám sau; tới cửa, chính bả đưa tay hạ thanh chặn xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dust_path",
+      "caption": "Lối sạch bụi giữa nhà hoang",
+      "text": "Cửa mở ra, tôi thấy bụi phủ dày trên bàn thờ trống, ghế gãy và cả những mảnh ngói rơi. Riêng giữa nền có một lối vừa đủ hai bàn chân, sạch bóng từ ngưỡng cửa tới tận gian sau. Lâm đưa đèn thấp xuống, tôi thấy hai bên lối là những vồng bụi mới vun, còn đường đi ở giữa ẩm lạnh như vừa được lau bằng nước giếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed_well",
+      "caption": "Dưới nền từng có một cái giếng",
+      "text": "Lối sạch dừng ở một khoảnh gạch khác màu, vuông vức dưới chỗ mái nhà còn nguyên. Bà Bảy bấu vai tôi, bảo hồi trẻ bả từng tới đây xin nước, cái miệng giếng nằm đúng chỗ thằng Lâm đang quỳ. Tôi hỏi ai lấp, bả nhìn ra cửa rồi lắc đầu; dưới lớp gạch, có tiếng chổi quét một vòng, nghe rỗng và sâu hun hút."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed_well",
+      "caption": "Ai đang quét dưới giếng?",
+      "text": "Lâm lấy đầu sắt cây đòn gánh nạy thử viên gạch ngoài rìa, lớp hồ cũ bật lên thành miếng. Từ khe đen, nước rịn ra làm ướt đầu ngón tay tôi, dù những viên bên cạnh vẫn khô trắng. Rồi có ba tiếng gõ dưới nền, thong thả như người xin mở cửa; bà Bảy chụp lấy cổ tay Lâm, nhưng viên gạch đã nhấc khỏi miệng khe."
+    }
+  ]
+}
