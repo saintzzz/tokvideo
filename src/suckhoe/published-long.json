@@ -1264,25 +1264,29 @@
     "videoId": "Uv02_wOVxHY",
     "publishedAt": "2026-11-29T22:14:47.963Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxU-axlKfBVeWYRy994AaABAg"
   },
   "buc-vai-do-tap-03": {
     "videoId": "_frMoZoS2xA",
     "publishedAt": "2026-11-30T00:50:28.356Z",
     "locale": "vi",
     "privacyStatus": "public",
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgyTW2zzkAtXkS2qx214AaABAg"
   },
   "buc-vai-do-tap-04-teaser": {
     "videoId": "xK7A4O14jYY",
     "publishedAt": "2026-11-30T04:16:45.898Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyuZBuxncr0Hma4tnF4AaABAg"
   },
   "buc-vai-do-tap-04": {
     "videoId": "jy1tQ46BS2o",
     "publishedAt": "2026-11-30T04:16:39Z",
-    "locale": "vi"
+    "locale": "vi",
+    "pinnedCommentId": "UgwJP-Voj6y2--cZXDd4AaABAg"
   },
   "can-nha-rong-tap-05-teaser": {
     "videoId": "1Wgmx0syFu4",
