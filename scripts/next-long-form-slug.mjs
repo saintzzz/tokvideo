@@ -143,15 +143,19 @@ const activeArc = lastSlug ? arcOf(lastSlug) : null;
 const canStartArc = arcStartsToday();
 
 let picked = null;
+const stalledArcs = new Set();
 for (const c of candidates) {
-  const continuing = activeArc && arcOf(c.slug) === activeArc;
+  const arc = arcOf(c.slug);
+  // Mid-arc order is narrative — publishing tap-05 while tap-02 lacks
+  // stills ships the story backwards. A stalled arc holds only itself:
+  // other arcs (their own next-tap ready) stay eligible — new arcs still
+  // need the morning window.
+  if (stalledArcs.has(arc)) continue;
+  const continuing = activeArc && arc === activeArc;
   if (!continuing && !canStartArc) continue; // new arc outside window
   if (!ready(c.episode, c.slug)) {
     console.error(`Skipping "${c.slug}" — committed audio/visuals incomplete (CI cannot synthesize).`);
-    // Mid-arc order is narrative — publishing tap-05 while tap-02 lacks
-    // stills ships the story backwards. Hold the whole arc: green no-op
-    // until the asset chain lands the missing files.
-    if (continuing) break;
+    stalledArcs.add(arc);
     continue;
   }
   picked = c.slug;
