@@ -128,5 +128,17 @@
       "caption": "Ai đang quét dưới giếng?",
       "text": "Lâm lấy đầu sắt cây đòn gánh nạy thử viên gạch ngoài rìa, lớp hồ cũ bật lên thành miếng. Từ khe đen, nước rịn ra làm ướt đầu ngón tay tôi, dù những viên bên cạnh vẫn khô trắng. Rồi có ba tiếng gõ dưới nền, thong thả như người xin mở cửa; bà Bảy chụp lấy cổ tay Lâm, nhưng viên gạch đã nhấc khỏi miệng khe."
     }
-  ]
+  ],
+  "sceneImages": {
+    "door_bar": "images/suckhoe-long/can-nha-rong-tap-01/door_bar.jpg",
+    "wet_footprints": "images/suckhoe-long/can-nha-rong-tap-01/wet_footprints.jpg",
+    "village_lane": "images/suckhoe-long/can-nha-rong-tap-01/village_lane.jpg",
+    "thu_bedroom": "images/suckhoe-long/can-nha-rong-tap-01/thu_bedroom.jpg",
+    "courtyard_warning": "images/suckhoe-long/can-nha-rong-tap-01/courtyard_warning.jpg",
+    "kitchen_lamp": "images/suckhoe-long/can-nha-rong-tap-01/kitchen_lamp.jpg",
+    "beneath_bed": "images/suckhoe-long/can-nha-rong-tap-01/beneath_bed.jpg",
+    "night_vigil": "images/suckhoe-long/can-nha-rong-tap-01/night_vigil.jpg",
+    "dust_path": "images/suckhoe-long/can-nha-rong-tap-01/dust_path.jpg",
+    "sealed_well": "images/suckhoe-long/can-nha-rong-tap-01/sealed_well.jpg"
+  }
 }
