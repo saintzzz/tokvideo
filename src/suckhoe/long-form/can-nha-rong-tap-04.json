@@ -129,5 +129,17 @@
       "caption": "Chiếc giường đang chìm xuống",
       "text": "Phúc lắc đầu, ôm chặt cột giường, miệng lắp bắp rằng bước vào căn nhà ấy thì Sen sẽ giữ ông lại. Tôi cúi nhìn qua khe cửa: mặt đất dưới giường đã sẫm nước, một sợi rơm chổi ướt vừa luồn qua chỗ chân ông bấu. Lâm đặt tay lên then, gọi bác chọn đi cùng mình hay chờ nhát chổi khép nốt; ngay lúc đó, từ dưới chiếu vang lên một tiếng gõ vào thành giếng."
     }
-  ]
+  ],
+  "sceneImages": {
+    "thu-wakes": "images/suckhoe-long/can-nha-rong-tap-04/thu-wakes.jpg",
+    "cold-rice": "images/suckhoe-long/can-nha-rong-tap-04/cold-rice.jpg",
+    "rice-memory": "images/suckhoe-long/can-nha-rong-tap-04/rice-memory.jpg",
+    "bracelet-memory": "images/suckhoe-long/can-nha-rong-tap-04/bracelet-memory.jpg",
+    "well-memory": "images/suckhoe-long/can-nha-rong-tap-04/well-memory.jpg",
+    "filled-well": "images/suckhoe-long/can-nha-rong-tap-04/filled-well.jpg",
+    "ledger-warning": "images/suckhoe-long/can-nha-rong-tap-04/ledger-warning.jpg",
+    "burning-ledger": "images/suckhoe-long/can-nha-rong-tap-04/burning-ledger.jpg",
+    "ash-names": "images/suckhoe-long/can-nha-rong-tap-04/ash-names.jpg",
+    "broom-circles": "images/suckhoe-long/can-nha-rong-tap-04/broom-circles.jpg"
+  }
 }

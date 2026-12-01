@@ -129,5 +129,17 @@
       "caption": "Đồng tiền đầu tiên trồi lên",
       "text": "Tôi quay lại căn nhà lúc chạng vạng để mang cơm cho Hạnh, vừa qua ngưỡng đã nghe tiếng chổi sạt ngay dưới nền. Một đồng tiền đen từ từ dựng cạnh lên giữa khe gạch, bùn quanh nó còn sủi những bọt nhỏ, dù chỗ ấy cách xa miệng giếng. Hạnh cúi xuống định nhặt, nhưng từ dưới giếng vang lên một nhát quét dữ dội, hất ngọn đèn trong tay tôi tắt phụt."
     }
-  ]
+  ],
+  "sceneImages": {
+    "bone_grip": "images/suckhoe-long/can-nha-rong-tap-02/bone_grip.jpg",
+    "sealed_well": "images/suckhoe-long/can-nha-rong-tap-02/sealed_well.jpg",
+    "listening_floor": "images/suckhoe-long/can-nha-rong-tap-02/listening_floor.jpg",
+    "well_remains": "images/suckhoe-long/can-nha-rong-tap-02/well_remains.jpg",
+    "silver_bracelet": "images/suckhoe-long/can-nha-rong-tap-02/silver_bracelet.jpg",
+    "seamstress_stitch": "images/suckhoe-long/can-nha-rong-tap-02/seamstress_stitch.jpg",
+    "bay_recognition": "images/suckhoe-long/can-nha-rong-tap-02/bay_recognition.jpg",
+    "sen_memory": "images/suckhoe-long/can-nha-rong-tap-02/sen_memory.jpg",
+    "thu_bed": "images/suckhoe-long/can-nha-rong-tap-02/thu_bed.jpg",
+    "black_coin": "images/suckhoe-long/can-nha-rong-tap-02/black_coin.jpg"
+  }
 }
