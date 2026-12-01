@@ -1318,5 +1318,12 @@
     "locale": "vi",
     "privacyStatus": "public",
     "thumbnailPending": false
+  },
+  "can-nha-rong-tap-02": {
+    "videoId": "UBFEHcY1N-M",
+    "publishedAt": "2026-12-01T15:50:49.999Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "thumbnailPending": false
   }
 }
