@@ -99,10 +99,29 @@ const arcStartsToday = () => {
 // the same state into a green no-op and the next tick retries.
 const audioDir = (slug) =>
   path.join(root, "public", "audio", "suckhoe-long", slug);
+// Visual readiness mirrors verify-scene-visuals.mjs: every beat resolves
+// beatImages[i] ?? sceneImages[scene] ?? sceneVideos[scene] and each
+// referenced file exists under public/. Picking an episode without
+// visuals used to render a full cycle then die red at the coverage gate
+// (can-nha-rong-tap-02, 2026-12-01) — holding is a green no-op until the
+// local asset chain lands the stills (CI can't: pollinations 402s
+// runner IPs, scene footage best-effort only).
+const visualsReady = (episode) => {
+  const refs = [
+    ...Object.values(episode.sceneImages ?? {}),
+    ...Object.values(episode.beatImages ?? {}),
+    ...Object.values(episode.sceneVideos ?? {}),
+  ];
+  if (!refs.length) return false;
+  if (episode.beats.some(
+    (b, i) => !episode.beatImages?.[i] && !episode.sceneImages?.[b.scene] && !episode.sceneVideos?.[b.scene],
+  )) return false;
+  return refs.every((rel) => existsSync(path.join(root, "public", rel)));
+};
 const ready = (episode, slug) =>
   episode.beats.every((_, i) =>
     sanityCheckAudio(path.join(audioDir(slug), `beat-${i}.mp3`)).ok
-  );
+  ) && visualsReady(episode);
 
 // 2026-11-07 starvation bug: candidates are alphabetical, so after
 // mieu-hoang-tap-01 published, EVERY later tick evaluated cau-khi-tap-01
@@ -128,7 +147,11 @@ for (const c of candidates) {
   const continuing = activeArc && arcOf(c.slug) === activeArc;
   if (!continuing && !canStartArc) continue; // new arc outside window
   if (!ready(c.episode, c.slug)) {
-    console.error(`Skipping "${c.slug}" — committed audio incomplete (CI cannot synthesize, Edge TTS 403s runner IPs).`);
+    console.error(`Skipping "${c.slug}" — committed audio/visuals incomplete (CI cannot synthesize).`);
+    // Mid-arc order is narrative — publishing tap-05 while tap-02 lacks
+    // stills ships the story backwards. Hold the whole arc: green no-op
+    // until the asset chain lands the missing files.
+    if (continuing) break;
     continue;
   }
   picked = c.slug;
@@ -142,7 +165,7 @@ if (picked) {
   console.error(
     holds.length
       ? `Holding new arc "${arcOf(holds[0].slug)}" — arcs only start on the first daily slot (VN 05:00-08:59).`
-      : `Holding "${candidates[0].slug}" — committed audio incomplete; CI cannot synthesize.`
+      : `Holding "${candidates[0].slug}" — committed audio/visuals incomplete; CI cannot synthesize.`
   );
 }
 // Queue drained — empty stdout, callers should no-op.
