@@ -129,5 +129,17 @@
       "caption": "Bàn tay mê man giữ tiền",
       "text": "Tôi chạy sang, thấy Lâm đang gỡ từng ngón tay mẹ khỏi một đồng tiền đen ướt sũng. Bà Thu vẫn nhắm mắt, nhưng môi động đậy đúng lúc tiếng chổi dưới gầm giường ngừng lại. Tôi cúi xuống nghe, bà chỉ thều thào được mấy tiếng: đừng khóa cửa, chị Sen còn trong đó. Ngoài sân, ông Phúc đã tới từ bao giờ, đứng nhìn bàn tay em dâu không chớp mắt."
     }
-  ]
+  ],
+  "sceneImages": {
+    "coin-emerges": "images/suckhoe-long/can-nha-rong-tap-03/coin-emerges.jpg",
+    "locked-door": "images/suckhoe-long/can-nha-rong-tap-03/locked-door.jpg",
+    "tan-threshold": "images/suckhoe-long/can-nha-rong-tap-03/tan-threshold.jpg",
+    "village-coins": "images/suckhoe-long/can-nha-rong-tap-03/village-coins.jpg",
+    "hanh-sewing-room": "images/suckhoe-long/can-nha-rong-tap-03/hanh-sewing-room.jpg",
+    "debt-ledger": "images/suckhoe-long/can-nha-rong-tap-03/debt-ledger.jpg",
+    "land-loss": "images/suckhoe-long/can-nha-rong-tap-03/land-loss.jpg",
+    "sen-confinement": "images/suckhoe-long/can-nha-rong-tap-03/sen-confinement.jpg",
+    "phuc-confrontation": "images/suckhoe-long/can-nha-rong-tap-03/phuc-confrontation.jpg",
+    "thu-bedside": "images/suckhoe-long/can-nha-rong-tap-03/thu-bedside.jpg"
+  }
 }
