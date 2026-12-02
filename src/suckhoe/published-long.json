@@ -1341,5 +1341,12 @@
     "publishedAt": "2026-12-02T02:35:49.104Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "can-nha-rong-tap-03": {
+    "videoId": "WUmWafLN5Eg",
+    "publishedAt": "2026-12-02T02:48:57.117Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "thumbnailPending": false
   }
 }
