@@ -1,0 +1,133 @@
+{
+  "id": "dan-oc-den-tap-04",
+  "arc": "dan-oc-den",
+  "arcTitle": "ĐÀN ỐC ĐEN",
+  "episode": 4,
+  "slug": "dan-oc-den-tap-04",
+  "title": "Cuốn Sổ Tự Viết Tên Người Chết",
+  "description": "Cuốn sổ cũ của cai tổng Phúc hé lộ chuyện thuê người giả ma để che vụ bà Mão bị thủ tiêu. Khi bầy ốc đen dẫn dân làng tới nơi chôn linh cốt, những món nợ cũ bắt đầu gọi tên từng nhà. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dan-oc-den"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A moldy village ledger with a wet black snail trail crossing names written in faded ink",
+    "A mud-stained human skull wrapped in a rotting straw mat",
+    "A cracked red seal beside a blackened thumbprint on an old land deed"
+  ],
+  "thumbTitle": "SỔ GHI NỢ ÂM",
+  "scenePrompts": {
+    "shrine_ledger": "Photorealistic cinematic close-up inside a rural Vietnamese ancestral shrine at night, an old damp ledger lying open on a wooden altar, black snail slime crossing faded handwritten names, candlelight, deep shadows, restrained folk horror, no text overlay.",
+    "snail_threshold": "Photorealistic cinematic view of black snails arranged in a precise line across a weathered Vietnamese village house threshold, wet earth and dim oil lamp light, ominous folk horror, no text overlay.",
+    "cai_house": "Photorealistic cinematic interior of an old Vietnamese village house, a worried middle-aged man standing beside a locked wooden chest, incense haze and low amber light, folk horror atmosphere, no text overlay.",
+    "sealed_chest": "Photorealistic cinematic close-up of a rusted key turning in an old wooden chest lock, black slime seeping from the lid, rough hands trembling, rural Vietnamese setting, no text overlay.",
+    "false_ghost": "Photorealistic cinematic night scene on a Vietnamese rice-field path, a hired figure in a white shroud holding a dim lantern, villagers watching from a distance, staged apparition revealed by grounded details, no text overlay.",
+    "wet_dream": "Photorealistic cinematic folk-horror vision of a drowned Vietnamese woman with wet hair and a mud-smeared face appearing beside a dry village well, faint moonlight, no text overlay.",
+    "old_granary": "Photorealistic cinematic view inside a decaying rural Vietnamese rice granary, a rotting straw mat half-buried under packed earth, black snails tracing its edge, no text overlay.",
+    "black_procession": "Photorealistic cinematic overhead view of a long procession of black snails crossing a muddy Vietnamese field toward an old granary, pale moonlight and mist, no text overlay.",
+    "village_meeting": "Photorealistic cinematic village gathering in a rural Vietnamese communal courtyard, elders and landholding families facing an open ledger under lantern light, tense folk-horror mood, no text overlay.",
+    "buried_page": "Photorealistic cinematic close-up of the final page of an old ledger, a fresh black wet mark forming beside a rough map, a straw-wrapped bundle in soft focus, no text overlay."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "shrine_ledger",
+      "caption": "Cuốn sổ tự bật trên bàn thờ",
+      "text": "Cuốn sổ cũ tự bật tung trên bàn thờ nhà cai Phúc giữa đêm. Một giọt nhớt đen rơi trúng hàng tên bà Mão, loang như mực máu. Ngay dưới đó, nét chữ đỏ tự nổi lên từng nét, dù trang giấy đã khô queo. Tôi còn nghe tiếng vỏ ốc gõ lách cách bên trong chiếc rương khóa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "snail_threshold",
+      "caption": "Ốc đen xếp hàng trước cửa",
+      "text": "Ai đã viết lời thú tội vào cuốn sổ của người chết ngay lúc nửa đêm? Sao nét mực ấy còn ướt trong căn nhà khóa kín suốt ba hôm? Con trai cai Phúc đứng chết trân, bàn tay siết chìa chiếc rương. Ngoài sân, ốc đen nối hàng thẳng vào cửa, không con nào bò lệch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cai_house",
+      "caption": "Người giữ sổ muốn đốt nó",
+      "text": "Làng Vàm Cạn quê tôi thường ăn cá rô kho với rau vườn sau buổi gặt. Tối ấy, con trai cai Phúc khóa cổng, giữ cuốn sổ trong buồng thờ. Nó định đem đốt sổ trước ngày cúng thất, để chuyện đất cũ chôn theo. Nhưng mùi bùn tanh trong nhà cứ dày lên, lẫn mùi nhang tắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cai_house",
+      "caption": "Cường mở lời về cuốn sổ",
+      "text": "Cường mời tôi, Lý với Hậu sang nhà, rồi đặt chìa khóa lên mâm trầu. Nó nói cha mình đã chết lâu rồi, chuyện trong sổ có khi chỉ là chữ nghĩa người ta bịa thêm. Nhưng mỗi lần nhắc tới bà Mão, mắt nó lại liếc về chiếc rương dưới bàn thờ. Ngoài hiên, bầy ốc vẫn nằm im, đầu râu chĩa vào cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed_chest",
+      "caption": "Tên người bị ép bán ruộng",
+      "text": "Khi rương bật mở, mùi giấy mốc xộc ra, nghe giống mùi thóc ẩm trong kho cũ. Cuốn sổ ghi tên từng nhà đã ký bán ruộng, bên cạnh là số thửa và dấu ngón tay lem mực. Có tên người đã mất, có tên con cháu đang ngồi quanh mâm. Cường cúi gằm, còn Hậu lặng lẽ đếm từng dòng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine_ledger",
+      "caption": "Tiền thuê người giả ma",
+      "text": "Ở giữa mấy trang sổ, tôi thấy những khoản tiền lẻ ghi bằng nét chữ của cai tổng Phúc. Dưới mỗi khoản là mấy chữ: thuê người mặc áo trắng, làm dân sợ mà tránh bờ tre. Có cả ngày tháng, trùng với những đêm người làng đồn thấy ma bà Mão. Mấy tiếng xì xào quanh mâm cơm bỗng tắt ngấm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "false_ghost",
+      "caption": "Bóng ma năm ấy là người sống",
+      "text": "Người già trong làng nhớ lại bóng trắng thường hiện bên bờ ruộng khi nước dâng. Một bác từng làm công cho cai tổng kể rằng có kẻ đội khăn liệm, cầm đèn đi vòng quanh lối vào xóm. Họ dựng tiếng rên để bà con khiếp vía, rồi bảo hồn bà Mão về đòi thóc. Vậy mà đêm ấy, tiếng rên lại vang lên từ phía giếng cạn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine_ledger",
+      "caption": "Dòng chữ về đêm nước lớn",
+      "text": "Tôi lật tới trang cuối của năm bà Mão mất tích, nơi giấy bị nước làm nhòe gần hết. Nét mực còn đọc được ghi rõ đêm nước lớn, người của cai tổng đưa bà ra sau kho lúa rồi thủ tiêu. Bên dưới là khoản tiền để dựng chuyện ma, cùng dấu son đỏ của ông ta. Cường buông rơi chén trà, nước tràn qua bậc cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_meeting",
+      "caption": "Mỗi nhà đều có tên trong sổ",
+      "text": "Không ai trong chúng tôi nói ngay được lời nào, bởi người bị gọi tên trong sổ đều có mặt ở đó. Có nhà nhận mảnh ruộng sát mương, có nhà lấy phần đất trồng khoai của bà Mão. Mấy người già cúi đầu, nhớ rằng năm đó họ nghe tiếng kêu nhưng sợ liên lụy nên đóng cửa. Đèn dầu chao nhẹ, dù trong đình không có gió."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_dream",
+      "caption": "Bà Mão chỉ về giếng cạn",
+      "text": "Hậu kéo tay áo tôi, kể đêm qua nó lại nghe tiếng bà Mão đếm đấu thóc dưới giếng cạn. Trong mộng, bà mặc áo nâu sũng nước, đứng sát bờ đất rồi chỉ về kho lúa cũ. Cường bảo kho ấy đã bỏ hoang từ hồi cha nó còn sống. Vừa dứt lời, dưới chân chúng tôi vang lên một tiếng gõ khô khốc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black_procession",
+      "caption": "Đoàn ốc tìm về kho cũ",
+      "text": "Ngoài sân, những con ốc đen rời hàng, cùng bò về phía cánh đồng sau làng. Tôi với Lý theo chúng qua bờ mương, còn Hậu cầm chiếc đèn bão đi trước. Chúng không tản ra ruộng, cũng chẳng bò xuống giếng, mà nối nhau thẳng tới kho lúa bỏ hoang. Dấu nhớt đen kéo dài trên đất như một lối chỉ đường."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old_granary",
+      "caption": "Manh chiếu dưới nền kho",
+      "text": "Sau kho, bầy ốc tụ kín một góc nền đất, đúng chỗ ông Tư Độ từng lặng lẽ đào lên rồi chôn lại bộ xương. Ông đứng cạnh cột kho, tay ôm chiếc nón lá, mãi mới chịu kể rằng ông đã đưa linh cốt về nơi bà Mão bị vùi ban đầu. Đêm đó, tiếng gõ vỏ dưới đất dồn dập hơn cả tiếng mưa rào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old_granary",
+      "caption": "Tư Độ nhận ra chỗ chôn",
+      "text": "Ông Tư Độ nói khi tìm thấy bộ xương, ông sợ người của nhà cai Phúc lấy mất nên giữ kín chuyện. Sau đó ông lần theo dấu ghi chú trong sổ, đem linh cốt về chôn lại sau kho lúa, nơi bà Mão bị giấu năm xưa. Tôi nghe ông nói mà thấy sống lưng lạnh ngắt. Những con ốc đen bò vòng quanh đúng một khoảng đất vuông."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_meeting",
+      "caption": "Cường không thể chối món nợ",
+      "text": "Cường nhìn dòng tên cha mình rồi bảo nó không thể thay người chết trả lời thay ông. Nhưng cuốn sổ còn ghi rõ nhà nó đang giữ phần ruộng lớn nhất của bà Mão, cùng tên những người đã bị ép ký. Mấy người ngồi quanh bắt đầu nhận ra món nợ ấy vẫn nằm trong bờ thửa của mình. Không ai dám nhìn thẳng vào Hậu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "buried_page",
+      "caption": "Trang cuối chỉ đường ra đình",
+      "text": "Trang cuối có một sơ đồ thửa đất vẽ tay, nối kho lúa cũ với sân đình bằng nét mực nhòe. Bên cạnh là danh sách những nhà từng nhận ruộng, mỗi tên được đóng dấu son của cai tổng Phúc. Cường định gấp sổ lại, nhưng một vệt nhớt đen trườn qua trang giấy rồi dừng ngay trước tên nhà nó. Nó nhìn tôi, lần đầu không còn cãi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "snail_threshold",
+      "caption": "Tiếng gõ gọi cả làng ra đình",
+      "text": "Tôi nói sáng mai phải đem cuốn sổ ra đình, trước bàn thờ làng mà đọc hết tên người bị ép và người hưởng ruộng. Cường gật đầu, nhưng tiếng gõ dưới nền kho bỗng bật lên ngay sau lưng chúng tôi. Một con ốc đen bò lên manh chiếu mục, để lại vệt nhớt chạy thẳng về phía đình. Rồi từ trong bọc xương vang lên ba tiếng gõ."
+    }
+  ]
+}

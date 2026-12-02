@@ -1,0 +1,133 @@
+{
+  "id": "dan-oc-den-tap-02",
+  "arc": "dan-oc-den",
+  "arcTitle": "ĐÀN ỐC ĐEN",
+  "episode": 2,
+  "slug": "dan-oc-den-tap-02",
+  "title": "Bộ Xương Trong Chiếu Mục - Ai Lén Đem Chôn Lại?",
+  "description": "Bầy ốc đen bò qua ruộng, giếng và sân đình, để lại những giấc mộng giống hệt nhau về cô gái ướt sũng chỉ tay về bờ tre. Dưới chỗ ốc tụ dày nhất, bà con đào thấy bộ xương bó trong chiếu mục, nhưng ông Tư Độ lại lặng lẽ đem chôn khi chưa ai kịp nhận người. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dan-oc-den"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A pale submerged female hand gripping a wooden well bucket tangled with long black hair",
+    "A tightly curled human skeleton bound inside a rotten sedge mat",
+    "An elderly Vietnamese man's muddy hands secretly lowering a bundled burial mat into fresh earth"
+  ],
+  "thumbTitle": "AI CHÔN LẠI XÁC",
+  "scenePrompts": {
+    "well-hand": "Photorealistic cinematic Vietnamese folk horror, close view into an old rural brick well, a pale female hand emerging beneath dark water and gripping a weathered wooden bucket, long black hair tangled around its rim, glossy black freshwater snails clinging to the wet wood, an elderly Vietnamese woman's trembling hand holding the rope above, cold natural dawn light, realistic textures, restrained supernatural dread, historical agrarian Vietnam, no modern objects, no text, no watermark, 16:9.",
+    "snails-field": "Photorealistic cinematic Vietnamese folk horror, countless glossy black freshwater snails advancing in narrow orderly columns across flooded rice paddies and over a muddy irrigation bank, rice plants heavy with emerging grain, an elderly Vietnamese woman in a faded brown blouse accompanying a young woman and a small boy along the bank, abandoned communal well visible ahead, overcast daylight, grounded rural detail, unsettling deliberate movement, no modern objects, no text, no watermark, 16:9.",
+    "wet-girl": "Photorealistic cinematic Vietnamese folk horror dream, a barefoot young Vietnamese woman soaked from head to toe, long wet black hair stuck to her cheeks and faded indigo traditional blouse, water dripping from her sleeves, one pale arm pointing toward a thorny bamboo grove beyond a dark rural kitchen doorway, bamboo drying trays and a cloth hammock nearby, dim oil lamp, eerie stillness, no gore, no modern objects, no text, no watermark, 16:9.",
+    "communal-yard": "Photorealistic cinematic scene in a historical northern Vietnamese village communal house courtyard, mossy stone steps and old red bricks, a frightened Vietnamese vegetable seller holding a basket of water spinach, black snails gathered in the outline of a bare footprint beside her, an elderly Vietnamese woman in a brown blouse listening closely, timber pillars, muted daylight, intimate folk horror atmosphere, no modern objects, no text, no watermark, 16:9.",
+    "bamboo-mound": "Photorealistic cinematic Vietnamese folk horror, ground beneath a dense thorny bamboo grove behind a small village earth deity shrine, thick clusters of glossy black freshwater snails surrounding a clean human-sized patch of bare mud, villagers cautiously holding worn farming tools at the edge, a thin incense trail, tangled bamboo roots, low camera angle, realistic damp earth, no modern objects, no text, no watermark, 16:9.",
+    "unearthed-mat": "Photorealistic cinematic archaeological discovery in a Vietnamese village bamboo grove, shallow muddy grave revealing a tightly curled weathered human skeleton inside a torn decaying sedge mat, rotten bamboo bindings around the wrists, a small mother-of-pearl clothing button beside the jaw, villagers' careful hands and a small shovel at the edge, black snails withdrawing from the grave, solemn non-graphic treatment, soft daylight, no fresh tissue, no text, no watermark, 16:9.",
+    "do-warning": "Photorealistic cinematic portrait of Tu Do, a thin elderly Vietnamese man with sparse white hair, a deeply lined face, faded dark brown traditional tunic and one worn sandal with a crooked strap, gripping a wooden walking stick beside an opened grave, his eyes fixed on a small mother-of-pearl button resting near a covered bamboo bier, fearful recognition, bamboo shade across his face, historical rural Vietnam, no modern objects, no text, no watermark, 16:9.",
+    "empty-bier": "Photorealistic cinematic Vietnamese folk horror inside a shaded timber lean-to beside a village communal house, an empty woven bamboo bier with a crumpled brown covering cloth, a severed wet bamboo binding on the dirt floor, a fresh muddy drag mark leading through the rear doorway, a sturdy Vietnamese farmer waking against a wooden pillar while an elderly woman crouches over the footprints, late afternoon light, no modern objects, no text, no watermark, 16:9.",
+    "secret-burial": "Photorealistic cinematic Vietnamese folk horror, an elderly thin Vietnamese man in a dark brown tunic kneeling alone beside a freshly dug hole behind thorny bamboo, quietly lowering a bundled rotten sedge mat into the earth, his walking stick and crooked worn sandals nearby, an elderly Vietnamese woman watching from behind bamboo stems, fading dusk light, secretive tense composition, no gore, no modern objects, no text, no watermark, 16:9.",
+    "kitchen-measure": "Photorealistic cinematic Vietnamese folk horror in a humble earthen-floor kitchen, an overturned old wooden grain measure encircled by glossy black freshwater snails, two pale unhusked rice grains lying beneath its rim, a frightened Vietnamese mother holding her small son beside a cold clay stove, an elderly woman's hand clutching a mother-of-pearl button in the hem of her brown blouse in the foreground, flickering oil lamp, ominous close composition, no modern objects, no text, no watermark, 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "well-hand",
+      "caption": "Bàn tay níu gàu dưới giếng",
+      "text": "Dưới miệng giếng sâu, một bàn tay trắng bệch đang giữ chặt gàu nước. Tôi giật sợi dây, năm ngón tay ấy liền chìm xuống lớp vỏ ốc. Chiếc gàu trồi lên, mắc nguyên một mớ tóc đen dài quá khuỷu tay. Từng con ốc trong ấy đồng loạt gõ vỏ vào thành gỗ đã mục."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-hand",
+      "caption": "Ai đợi chúng tôi đem chiếu tới?",
+      "text": "Ai đang níu gàu dưới giếng, khi tối qua tôi vừa múc cạn sạch? Tôi chưa kịp gọi, Lý đã kéo thằng Hậu khỏi bờ gạch rêu phong. Dấu nhớt đen bỗng quấn lấy cổ chân thằng nhỏ như sợi lạt buộc. Nó chỉ xuống đáy, bảo có chị đang đợi chúng tôi đem chiếu tới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "snails-field",
+      "caption": "Ốc bò ngược nước về giếng đình",
+      "text": "Tôi dắt hai mẹ con chạy về phía sân đình làng Đồng Sậy. Ngoài ruộng trũng, bầy ốc đen bò ngược dòng nước tháo qua cống nhỏ. Chúng vượt bờ đất, nối thành từng hàng sát gốc lúa đang trổ. Trước chân tôi, hàng ốc đầu tiên rẽ thẳng về giếng đình bỏ hoang."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "communal-yard",
+      "caption": "Dấu chân bằng vỏ ốc",
+      "text": "Tới sân đình, tôi gặp chị Dần ôm thúng rau muống đứng khóc cạnh bậc đá, chỗ bầy ốc vừa dừng thành một vệt đen hình bàn chân. Chị kể trưa qua ngủ gục bên nồi cám, chị thấy một cô gái ướt sũng đứng sát võng, tóc nhỏ nước xuống tận ngực áo. Cô gái chẳng xin cơm, chẳng xin áo, chỉ giơ cánh tay tím tái về phía bờ tre sau đình, rồi nước trong mộng dâng ngập miệng chị."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet-girl",
+      "caption": "Cả ba nhà cùng mơ một người",
+      "text": "Tôi nghe tới đó thì buông cả sợi dây gàu, bởi đêm rồi mình cũng nằm mộng thấy đúng người con gái ấy, đứng giữa nong khoai khô dưới bếp. Lúc tỉnh dậy, tôi cứ ngỡ mái dột làm ướt vạt màn, ai dè trên đất còn in hai dấu chân bé bằng bàn tay. Lý đứng cạnh bỗng níu áo tôi, nói mẹ chồng cô cũng mơ như vậy, ngay sau khi ốc đen phủ kín chân giường."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "communal-yard",
+      "caption": "Mọi dấu vết đều về bờ tre",
+      "text": "Chúng tôi lần từng chỗ bầy ốc dừng lại, từ thửa ruộng nhà chị Dần tới giếng nhà Lý, rồi vòng qua sân đình, đều gặp người kể cùng một giấc mộng. Tôi lấy que vạch những chỗ ấy lên đất, thử nối lại, mới thấy chúng dẫn về một bụi tre gai nằm khuất sau miếu thổ thần. Bấy giờ, ông từ đình bưng bát cháo kê ra chưa kịp ăn, đã đặt xuống vì nghe tiếng vỏ ốc lách cách nổi lên từ đúng hướng đó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo-mound",
+      "caption": "Bầy ốc chừa một chỗ người nằm",
+      "text": "Tôi cùng mấy người men theo bờ mương, chân ai cũng dính thứ bùn lạnh như vừa bước khỏi chum nước để qua đêm. Dưới bụi tre, ốc đen chồng lên nhau dày đến nỗi chẳng thấy đất, vậy mà chúng chừa giữa đám một khoảng dài vừa thân người nằm. Khi anh Bảy đưa cán cuốc chạm thử vào khoảng trống, cả bầy đồng loạt quay miệng về phía anh, tiếng gõ vỏ bỗng tắt hẳn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "unearthed-mat",
+      "caption": "Góc chiếu mục dưới lớp bùn",
+      "text": "Tôi bảo anh Bảy khoan bổ cuốc, rồi nhờ ông từ thắp nén hương xin phép người khuất mặt, theo lệ làng mỗi khi động tới đất nghi có mộ. Chúng tôi chỉ gạt lớp bùn bằng xẻng nhỏ, chưa xuống quá đầu gối đã chạm một dải lạt thâm đen, buộc quanh thứ cói mục. Mùi nước ao tù bốc lên cùng một góc chiếu, trên đó vẫn mắc mấy sợi tóc dài y hệt mớ tóc trong gàu tôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "do-warning",
+      "caption": "Chưa ai nói, ông đã biết có dây",
+      "text": "Ông Tư Độ chống gậy tới ngay lúc ấy, dép lệch quai mà chẳng buồn sửa, mắt cứ nhìn cái nút lạt đang lộ dưới đất. Tôi nhớ chính ông từng đập bàn ở đình, cấm đám trẻ hỏi chuyện đêm nước lớn năm xưa, bảo nhắc nữa là rước họa vào nhà. Nay chưa ai nói đào được thứ gì, ông đã quát đừng cắt dây, rồi lập tức ngậm miệng khi thấy chúng tôi quay cả lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "unearthed-mat",
+      "caption": "Bộ xương bị bó trong chiếu",
+      "text": "Anh Bảy gạt thêm một lớp đất, manh chiếu rách dọc, để lộ chiếc sọ nghiêng sát hai đầu gối co lên trước ngực. Tôi phải vịn vào gốc tre mới đứng nổi, bởi bộ xương bị bó gọn trong chiếu, hai cổ tay còn nằm chung một vòng lạt đã mục gần đứt. Ngay cạnh xương hàm là một chiếc khuy áo bằng vỏ trai, còn bầy ốc quanh hố bắt đầu bò lùi, nhường chỗ cho chúng tôi đưa người ấy lên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "do-warning",
+      "caption": "Ông che chiếc khuy vỏ trai",
+      "text": "Tôi trải tấm phên tre vừa mượn, nhặt từng đoạn xương theo tay anh Bảy đặt lên, rồi phủ mảnh vải nâu của ông từ mang tới. Ông Tư Độ nhìn chiếc khuy vỏ trai lâu lắm, bàn tay run đến mức cây gậy gõ cộc cộc vào miệng hố. Tôi hỏi ông có nhận ra ai không, ông chỉ giục đưa vào mái chái đình tránh nắng, còn cái khuy thì ông lấy vạt áo che lại trước khi người khác kịp nhìn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet-girl",
+      "caption": "Cô gái chỉ về tiếng gậy",
+      "text": "Chúng tôi đặt tấm phên trong mái chái, cử anh Bảy ngồi trông rồi ra giếng rửa tay, ai cũng tưởng rồi sẽ phải gọi các cụ trong làng tới nhận người. Tôi vừa cúi xuống đã thấy mặt nước hiện nguyên bóng cô gái ướt sũng, dù quanh giếng chỉ có mình tôi và Lý. Lần này cánh tay cô không chỉ bờ tre nữa, mà trỏ qua vai tôi, về phía mái chái đang vang lên một tiếng gậy chống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "empty-bier",
+      "caption": "Bộ xương đã biến mất",
+      "text": "Tôi chạy về thì anh Bảy ngủ gục bên cột, gọi mấy tiếng mới tỉnh, còn trên tấm phên chỉ sót mảnh vải nâu và một vệt bùn kéo ra cửa sau. Anh nói ông Tư Độ bảo về lấy hương, anh mới ngồi xuống một lát đã mê đi, trong mộng cũng gặp cô gái đứng chỉ về bờ tre. Tôi cúi nhặt được một đoạn lạt ướt, đầu dây mắc dưới dấu dép lệch quai còn mới nguyên trên đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "secret-burial",
+      "caption": "Ông Tư Độ lén chôn lại",
+      "text": "Chiều xuống, tôi dặn Lý giữ thằng Hậu trong nhà rồi lén men theo vệt bùn, qua luống khoai tới gò đất khuất sau bụi tre gai. Ông Tư Độ đang quỳ bên một hố mới, tự tay hạ bọc chiếu xuống, không gọi ai, cũng chẳng có lấy một nén hương. Tôi núp sau bẹ tre, nghe ông vừa lấp đất vừa thở dốc, miệng lặp đi lặp lại rằng đã giấu được bao nhiêu năm, sao còn tìm về."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo-mound",
+      "caption": "Chiếc khuy trồi khỏi mộ mới",
+      "text": "Tôi chờ ông chống gậy khuất hẳn mới bước ra, định cắm một cành tre làm dấu để sáng gọi bà con tới, chứ chẳng dám để người chết nằm lén lút lần nữa. Đất trên nấm chôn còn tơi, vậy mà một dòng nước đã rịn lên, đẩy ra đúng chiếc khuy vỏ trai tôi thấy ban trưa. Khi tôi nhặt nó bằng vạt áo, tiếng vỏ ốc lại nổi quanh chân, từng hàng đen nối nhau bò về phía bếp nhà Lý."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen-measure",
+      "caption": "Nhà mình còn giữ ruộng của ai?",
+      "text": "Tôi vừa tới cửa bếp đã thấy Lý ôm thằng Hậu, trước mặt hai mẹ con là cái đấu đong thóc úp ngược, quanh vành bám kín ốc đen. Thằng nhỏ bảo vừa chợp mắt đã gặp chị áo ướt, chị đặt tay lên cái đấu rồi hỏi nhà nó còn giữ ruộng của ai. Tôi nhìn xuống chiếc khuy trong vạt áo, còn từ đáy đấu rỗng, một hạt thóc bỗng rơi ra, tiếp theo là một hạt nữa."
+    }
+  ]
+}

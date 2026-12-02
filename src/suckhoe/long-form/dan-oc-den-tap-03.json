@@ -1,0 +1,133 @@
+{
+  "id": "dan-oc-den-tap-03",
+  "arc": "dan-oc-den",
+  "arcTitle": "ĐÀN ỐC ĐEN",
+  "episode": 3,
+  "slug": "dan-oc-den-tap-03",
+  "title": "Tiếng Đếm Thóc Dưới Giếng Cạn",
+  "description": "Ốc đen bò vào bếp những nhà từng nhận ruộng của bà Mão, người đàn bà mất tích sau lời vu ăn cắp thóc. Khi Hậu nghe tiếng đếm vọng lên từ giếng cạn, món nợ cả làng giấu kín bắt đầu hiện hình. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dan-oc-den"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A dead woman's pale wet hand counting rice grains inside a cracked wooden grain measure",
+    "A terrified Vietnamese boy with a muddy black snail emerging between his tightly closed fingers",
+    "An overturned clay rice pot spilling glossy black snails onto cold hearth ashes"
+  ],
+  "thumbTitle": "AI ĐẾM DƯỚI GIẾNG",
+  "scenePrompts": {
+    "snail-rice-pot": "Photorealistic cinematic Vietnamese folk horror, historical rural northern Vietnam, overturned earthenware rice pot spilling glossy black freshwater snails onto cold hearth ashes, elderly Vietnamese woman's trembling hand holding a small oil lamp, soot-blackened clay stove, extreme close-up, realistic textures, warm amber light and deep shadows, no text, no modern objects, widescreen 16:9.",
+    "hau-hearth": "Photorealistic cinematic Vietnamese folk horror, a ten-year-old Vietnamese boy named Hau in a faded brown cotton shirt crouching beside a traditional clay hearth, wet black snails aligned near his bare feet, elderly Vietnamese woman watching in alarm, flickering oil lamp, intimate low angle, historical rural setting, no text, widescreen 16:9.",
+    "ly-kitchen": "Photorealistic cinematic historical Vietnamese village kitchen, young Vietnamese woman Ly wearing a plain indigo blouse holding an untouched bowl of sweet potato rice, black snails gathering around an old wooden grain measure beside a clay stove, elderly mother-in-law standing silently behind her, restrained dread, natural anatomy, no text, no modern objects, widescreen 16:9.",
+    "land-boundary": "Photorealistic cinematic historical northern Vietnamese village, elderly woman in dark brown traditional clothing and young woman in indigo inspecting a narrow rice field embankment, broken laterite boundary marker partly buried in mud, distant villagers standing apart, overcast natural light, realistic rural textures, no text, no modern objects, widescreen 16:9.",
+    "mao-memory": "Photorealistic cinematic Vietnamese folk horror flashback, impoverished middle-aged Vietnamese widow Mao in a patched brown blouse standing beside two modest rice baskets in a communal granary, villagers accusing her while avoiding her eyes, wooden measuring scoop on packed earth, muted lantern light, dignified distressed expression, no text, no modern objects, widescreen 16:9.",
+    "grain-measure": "Photorealistic cinematic macro shot of an aged square wooden grain measure with a chipped corner and three shallow knife notches, a single black snail inside, elderly Vietnamese woman's wrinkled fingers touching the damaged edge, oil lamp lighting, historical Vietnamese kitchen, shallow depth of field, no letters, no text, widescreen 16:9.",
+    "dry-well": "Photorealistic cinematic Vietnamese folk horror, elderly Vietnamese woman and ten-year-old boy Hau beside an abandoned brick well, dry cracked earth visible deep below, boy gripping the mossy rim, bamboo shadows crossing old brickwork, small oil lamp illuminating worried faces, historical rural northern Vietnam, no ghost visible, no text, widescreen 16:9.",
+    "well-apparition": "Photorealistic cinematic Vietnamese folk horror viewed down a dry brick well, spectral middle-aged Vietnamese widow Mao with soaked black hair and a patched brown blouse kneeling on cracked earth, pale hands tipping an empty wooden grain measure, wet footprints surrounding her despite the dry ground, subtle supernatural realism, dim amber light from above, no gore, no text, widescreen 16:9.",
+    "tu-do-door": "Photorealistic cinematic historical Vietnamese folk horror, elderly Vietnamese man Tu Do in a faded dark tunic standing rigidly inside a timber doorway, his muddy hand gripping the doorpost, elderly woman and young woman confronting him outside, a tightly closed wooden chest behind him, anxious restrained expressions, oil lamp light, no text, no modern objects, widescreen 16:9.",
+    "sealed-slip": "Photorealistic cinematic Vietnamese folk horror, close-up of a damp folded antique land receipt bearing a blurred faded red seal with no legible writing, elderly Vietnamese woman's hands opening it beside an oil lamp, a black snail resting on the paper edge, young woman in indigo watching from darkness, ominous realistic textures, no readable text, no modern objects, widescreen 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "snail-rice-pot",
+      "caption": "Ốc bò ra từ nồi cơm đậy kín",
+      "text": "Tôi nhấc vung, một búi ốc đen tràn xuống nền bếp lạnh ngắt. Nồi cơm vẫn đậy kín từ chiều, chẳng ai từng động đũa vào. Những chiếc vỏ nghiến nhau, nghe như răng người va giữa cơn rét. Hậu đứng sau lưng tôi, hai bàn tay bịt chặt lấy miệng mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hau-hearth",
+      "caption": "Dưới giếng có người gọi Hậu",
+      "text": "Ai nhét được bầy ốc vào chiếc nồi còn nguyên dây buộc vung? Hậu chỉ xuống chân bếp, nơi những vệt nhớt đang thành hàng thẳng. Thằng nhỏ bảo dưới giếng có người gọi đúng tên tục của nó. Tôi kéo nó lùi lại, một vỏ ốc rơi khỏi bàn tay khép."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ly-kitchen",
+      "caption": "Bầy ốc cũng vào bếp nhà Lý",
+      "text": "Lý chạy sang, vạt áo còn vương những hạt cơm độn khoai nguội. Bếp nhà nó cũng đầy ốc, nằm kín quanh chiếc đấu gỗ cũ. Tại làng Đông Bãi, chưa ai từng thấy ốc chui qua nắp chum. Tôi cầm đèn đi theo, Hậu nhất quyết nắm chặt lấy vạt áo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ly-kitchen",
+      "caption": "Mẹ chồng Lý giấu chiếc đấu",
+      "text": "Mẹ chồng Lý ngồi cạnh bếp, cứ lấy gấu áo chùi một chiếc đấu đong thóc đã sứt góc, mặc cho nhớt ốc dính đầy đầu gối. Thấy tôi nhìn, bà úp nó xuống rồi bảo nhà chẳng thiếu gạo, sao cái giống ấy còn tìm vào tận chỗ nấu ăn. Tôi chưa kịp hỏi, ngoài ngõ đã có người gọi nhau vì bếp nhà ông Bảy cũng đầy ốc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "land-boundary",
+      "caption": "Ốc chỉ tìm đúng những nhà ấy",
+      "text": "Tôi cùng Lý lần lượt ghé từng nhà, thấy ốc nằm trong tro nguội, dưới hũ muối, cả chỗ người ta đặt rá cơm cúng mùng một. Riêng bếp nhà bà Sáu sát bên vẫn sạch trơn, dù sân bà thấp hơn và nước mưa từng tràn tận cửa. Đến khi đứng trước mảnh ruộng cuối xóm, tôi mới nhận ra những nhà có ốc đều đang cấy trên đất cũ của bà Mão."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mao-memory",
+      "caption": "Tôi nhớ người đàn bà bị mất ruộng",
+      "text": "Bà Mão góa chồng sớm, sống nhờ mấy sào ruộng ngoài bờ tre, ngày mùa vẫn đem cho tôi nắm nếp nấu chè. Thuở ấy tôi từng thấy bà gánh thóc vào kho đình, xin gửi nhờ vì mái nhà đang dột, hai đầu quang gánh còn buộc giẻ đỏ cho khỏi lẫn. Vậy mà ít hôm sau, người ta kéo bà ra sân, buộc tội lấy trộm chính số thóc bà vừa gửi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mao-memory",
+      "caption": "Đêm nước dâng, bà Mão mất tích",
+      "text": "Tôi còn nhớ bà đứng chân đất trước cửa kho, cứ xin được lấy chiếc đấu của mình ra đong lại, nhưng chẳng ai chịu mở. Đêm ấy nước ngoài đồng dâng qua ngõ, tôi nghe tiếng bà gọi một lần rồi mất hút trong tiếng chó sủa. Sáng ra chỉ còn chiếc khăn nâu mắc hàng rào, còn dân làng được bảo bà xấu hổ bỏ đi biệt xứ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grain-measure",
+      "caption": "Ba vết khía trên chiếc đấu",
+      "text": "Trở lại bếp nhà Lý, tôi xin cầm chiếc đấu, ngón tay vừa chạm góc sứt đã nhận ra ba vết khía nằm sát nhau dưới đáy. Tôi từng ngồi nhìn bà Mão khía chúng bằng dao bổ cau, để phân biệt đồ nhà mình mỗi lần mang ra đình góp thóc. Mẹ chồng Lý bấu chặt mép chõng, thú nhận chiếc đấu được đem về cùng phần ruộng người ta chia sau ngày bà mất tích."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ly-kitchen",
+      "caption": "Nhà tôi cũng nhận ruộng bà Mão",
+      "text": "Lý hỏi ai chia, bà chỉ lắc đầu, nói ngày ấy nhà nào thiếu ăn cũng nhận, chẳng ai dám hỏi thêm một tiếng. Tôi đặt chiếc đấu xuống, bụng lạnh đi vì nhớ ra chồng tôi cũng từng mang về một tờ giấy nhận nửa sào, bảo ruộng bỏ hoang thì làng cho cấy. Nồi cơm đầy ốc ban nãy ở chính bếp nhà tôi, cái nhà vẫn nhận mình chẳng can dự chuyện bà Mão."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry-well",
+      "caption": "Giếng cạn vang tiếng thóc đổ",
+      "text": "Chập tối, Hậu níu tay tôi ra chiếc giếng bỏ sau kho đình, bảo tiếng gọi ban chiều lại nổi lên từ đó. Tôi ghé đèn xuống, đáy giếng khô nứt, chiếc gàu mục nằm nghiêng cạnh một hòn gạch, vậy mà tiếng thóc đổ rào rào nghe rõ từng lượt. Hậu cúi sát vành giếng, đáp rất khẽ rằng nó đã nghe rồi, người dưới ấy đừng gọi nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-apparition",
+      "caption": "Một đấu, hai đấu, còn thiếu",
+      "text": "Rồi tôi cũng nghe tiếng đàn bà đếm một đấu, hai đấu, ba đấu, cứ đến bảy lại dừng mà nói còn thiếu. Đó là giọng bà Mão, cái giọng khàn vẫn gọi tôi sang ăn khoai nướng những buổi chợ tan, giờ vọng lên qua lớp gạch khô như sát bên tai. Hậu bảo nó thấy một người tóc ướt đang vét chiếc đấu rỗng, vét mãi mà chẳng rơi ra được hạt nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry-well",
+      "caption": "Dưới giếng gọi tên từng nhà",
+      "text": "Tiếng đếm bỗng đổi thành tên chồng tôi, rồi tên ông Bảy, rồi đến người cha đã mất của mẹ chồng Lý. Sau mỗi tên lại có tiếng đấu gỗ gõ một cái, và bầy ốc dưới chân chúng tôi đồng loạt xoay đầu về phía căn bếp mang tên ấy. Tôi ôm Hậu lùi khỏi miệng giếng, nghe nó khóc rằng bà chỉ xin đong cho đủ phần đã bị lấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tu-do-door",
+      "caption": "Ông Tư Độ nhận ra tiếng đếm",
+      "text": "Tôi đưa Hậu đến nhà ông Tư Độ, người vừa đem bộ xương bọc chiếu chôn lại sau buổi đào ở bờ tre. Nghe thằng nhỏ nhắc chuyện bảy đấu thóc, ông đánh rơi chén nước chè, bàn tay dính đất cứ quờ mãi trên mặt bàn trống. Tôi hỏi bộ xương có phải bà Mão không, ông khép cửa một nửa rồi nói chỉ chiếc vòng chân còn đó thì mới biết được."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tu-do-door",
+      "caption": "Vật chưa ai kể đã bị nhắc tên",
+      "text": "Lý đứng bên tôi chợt hỏi vì sao ông biết phải tìm vòng chân, khi hôm đào lên chẳng ai nhìn thấy vật ấy trong manh chiếu. Ông Tư Độ mím môi rất lâu, cuối cùng chỉ bảo chúng tôi về lấy giấy nhận ruộng mà xem, những tờ giấy đó còn nhớ rõ hơn người sống. Lúc cửa đóng lại, tôi nghe phía trong có tiếng ông kéo một vật nặng chắn ngang."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-slip",
+      "caption": "Dấu son trong tờ giấy nhận ruộng",
+      "text": "Đêm ấy tôi mở rương lấy tờ giấy chồng để lại, còn Lý mang sang tờ giấy mẹ chồng giấu dưới đáy thúng vá áo. Cả hai cùng có một dấu son và một dòng ghi đã nhận đủ thóc bán ruộng, bên dưới là dấu ngón tay mang tên bà Mão. Tôi nhớ bàn tay bà cong cứng vì đau khớp, vậy mà trên giấy lại hiện một vệt ngón dài, thẳng và rõ đến rợn người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-slip",
+      "caption": "Cuốn sổ còn ở nhà cai Phúc",
+      "text": "Hậu đang ngủ bỗng ngồi bật dậy, lấy ngón tay miết xuống nền đúng bảy lần rồi nói bằng cái giọng khàn dưới giếng rằng cuốn sổ còn ở nhà cai Phúc. Tôi cúi giữ vai nó, lòng bàn tay thằng nhỏ lạnh ngắt, trong khi Lý soi đèn vào dấu son vừa đọc được tên người cai tổng đã chết. Ngoài ngõ, bầy ốc nối thành một hàng, bò thẳng về cánh cổng nhà con trai ông ấy."
+    }
+  ]
+}

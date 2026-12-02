@@ -1,0 +1,133 @@
+{
+  "id": "dan-oc-den-tap-05",
+  "arc": "dan-oc-den",
+  "arcTitle": "ĐÀN ỐC ĐEN",
+  "episode": 5,
+  "slug": "dan-oc-den-tap-05",
+  "title": "Đốt Xương Kẹp Trong Sổ Ruộng - Đọc Tên Người Mắc Nợ",
+  "description": "Lý và Hậu đưa linh cốt bà Mão ra đình, buộc gia đình cai Phúc mở cuốn sổ ruộng trước mặt cả làng. Khi từng người nhận phần đất chiếm đoạt đứng lên trả nợ, tiếng gõ vỏ ốc bỗng im bặt và người đàn bà chịu oan trở về nhận lời minh oan. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dan-oc-den"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A human finger bone wedged across a red fingerprint inside a soaked antique land ledger",
+    "An overturned wooden rice measure surrounded by black snails, pale wet fingers emerging from its shadow",
+    "A sorrowful Vietnamese female ghost with joined hands beside her newly inscribed grave marker"
+  ],
+  "thumbTitle": "XƯƠNG KẸP SỔ RUỘNG",
+  "scenePrompts": {
+    "altar": "Photorealistic cinematic Vietnamese folk horror, historical rural northern Vietnam, close view of an open small ceramic ossuary containing old dry human bones, a finger bone caught inside a water-stained handwritten land ledger before a village communal altar, black snails crawling across a woven mat, trembling oil lamp, incense smoke, cold moonlight, restrained non-graphic imagery, authentic Vietnamese architecture and objects, no modern items, no text overlays.",
+    "vigil": "Photorealistic cinematic scene inside an old northern Vietnamese communal house under late-season moonlight, villagers seated closely on woven sedge mats, an elderly Vietnamese woman in a brown cotton blouse helping Ly, a young Vietnamese woman in a faded indigo blouse, arrange clean cloth around a ceramic ossuary, Hau, a thin Vietnamese boy, kneeling nearby, a bowl of sweet potato dessert beside an oil lamp, solemn intimate atmosphere, no modern objects, no text overlays.",
+    "ledger": "Photorealistic cinematic close-up of a damp antique Vietnamese land ledger with faded handwritten entries and red fingerprints, a small human finger bone resting across one fingerprint, torn binding thread and a scrap of burial cloth, a folded payment note beside the ledger, elderly female hands holding the pages flat, warm oil light against deep cold shadows, historical rural Vietnam, non-graphic, no modern objects, no text overlays.",
+    "confession": "Photorealistic cinematic Vietnamese folk horror, an elderly Vietnamese man named Tu Do kneeling with his forehead near the brick floor of a communal house, shaking hands and tearful face, Son, a middle-aged Vietnamese man in a dark traditional tunic wearing an old gold ring, standing behind him, villagers watching in silence, black snail shells clustered around a ceramic ossuary, low oil lamps, realistic faces, no modern objects, no text overlays.",
+    "rice-measure": "Photorealistic cinematic supernatural moment inside a historical Vietnamese communal house, an overturned wooden rice measure on a woven mat, black snails surrounding its rim, a scorched folded paper rescued beside a flickering oil lamp, Ly gripping the wrist of Son in a dark traditional tunic while Hau holds the saved paper, frightened villagers in soft background focus, restrained eerie realism, no modern objects, no text overlays.",
+    "names": "Photorealistic cinematic historical Vietnamese village gathering, Hau, a thin Vietnamese boy, reading an antique land ledger beside an elderly female storyteller holding an oil lamp, Ly in a faded indigo blouse standing to acknowledge her household's debt, her elderly mother-in-law placing granary keys onto a woven mat, villagers rising one by one, communal altar behind them, solemn accountability, no modern objects, no text overlays.",
+    "restitution": "Photorealistic cinematic historical rural Vietnamese restitution ceremony, elderly female hands writing with a brush beside an inkstone, returned land papers and a wooden rice measure arranged on a low wooden chest, villagers presenting cloth sacks of rice, Son and Tu Do kneeling before the village altar, black snails motionless at the doorway, dawn beginning beyond the courtyard, authentic materials, no modern objects, no text overlays.",
+    "burial": "Photorealistic cinematic historical northern Vietnamese countryside, villagers building a modest proper grave at the exact burial site beside a bamboo hedge, Ly and Hau carrying a small ceramic ossuary wrapped in clean cloth, Son kneeling to place a simple stone marker, an elderly woman setting down white rice with neatly paired chopsticks, baskets of bricks and sacks of rice nearby, gentle morning light, respectful non-graphic funeral scene, no modern objects, no text overlays.",
+    "apparition": "Photorealistic cinematic Vietnamese folk ghost story, Ba Mao, a sorrowful middle-aged Vietnamese woman with wet hair and a soaked brown cotton blouse, appearing beside her newly built grave at night, clean bare feet and hands joined in gratitude, an elderly female storyteller, Ly and Hau watching with tears, incense drifting through low mist, faint moonlight illuminating the ghost as her outline dissolves, tender eerie atmosphere, no modern objects, no text overlays.",
+    "departure": "Photorealistic cinematic historical rural northern Vietnam, low close camera following a long orderly procession of black freshwater snails leaving a newly built grave along an earthen path toward rice paddies, a bowl of white rice and neatly paired chopsticks on the grave ledge, quiet moonlight and thinning mist, peaceful resolution to a Vietnamese folk horror story, realistic shell textures, no modern objects, no text overlays."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "altar",
+      "caption": "Đốt xương kẹp giữa sổ ruộng",
+      "text": "Chiếc tiểu sành đựng xương bật nắp ngay trước bàn thờ đình tối om. Tôi thấy một đốt ngón tay mắc giữa hai trang sổ ruộng ướt nhòe. Hậu vừa nhấc cuốn sổ lên, tiếng vỏ ốc gõ dồn dập dưới chiếu. Lý ôm chặt chiếc tiểu, vạt áo thấm nước đen như bùn giếng đặc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar",
+      "caption": "Ai giấu xương trong cuốn sổ khóa?",
+      "text": "Ai đã nhét đốt xương khô ấy vào cuốn sổ vẫn cài then khóa? Tôi nhìn ông Sơn, con cai Phúc, đứng chắn ngang cửa gian thờ chính. Ông giật ngọn đèn khỏi tay Hậu, đòi đốt sạch từng trang giấy mục. Dưới chân ông, bầy ốc dựng vỏ, bịt kín lối ra sân đình làng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vigil",
+      "caption": "Đưa bà về trước mặt cả làng",
+      "text": "Đêm trăng cuối mùa ấy, làng Đồng Trằm mang chiếu đến ngồi chật cứng. Tôi đặt bát chè khoai xuống, đỡ Lý thay manh vải bọc xương mới. Chiều đó, chúng tôi xin ông Tư Độ chỉ chỗ chôn lại bà Mão. Giờ bộ xương bà Mão nằm đây, trước những người từng nhận ruộng oan."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Đốt xương lăn lên dấu tay đỏ",
+      "text": "Tôi kéo ngọn đèn về giữa chiếu, thấy sợi chỉ khâu gáy sổ đã đứt từ trước, mảnh vải liệm còn mắc ở đó. Lý kể chính tay mình mở rương lấy sổ chiều nay, rồi nhặt đốt xương vướng trong chiếu mục, gói vào trang có tên bà Mão để khỏi thất lạc. Vậy mà trước mặt tôi, mảnh vải tự rời nút thắt, để đốt xương lăn đúng lên dấu tay đỏ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Hai mươi đấu thóc chưa từng giao",
+      "text": "Ông Sơn bảo cha mình mua bán đàng hoàng, người chết vì nước lớn thì phải chịu số, đừng đem xương cốt đến làm nhục cửa đình. Tôi giữ mép sổ cho Hậu đọc dòng ngay dưới tên bà Mão: ba sào đất, giá hai mươi đấu thóc, đã giao đủ. Lý đặt bên cạnh một tờ giấy gấp tư tìm trong cùng chiếc rương, trên đó ghi tiền thuê người phao chuyện ma ngoài bờ tre."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Người giữ kho cúi đầu nhận tội",
+      "text": "Tôi chưa kịp hỏi, ông Tư Độ đã chống gối bò ra khỏi hàng chiếu, trán chạm nền gạch lạnh. Ông nhận từng giữ cửa kho cho cai Phúc, tận mắt thấy hai mươi đấu thóc vẫn nằm nguyên trong cót sau ngày lập giấy bán ruộng. Chính ông nghe cai sai người vu bà Mão lấy trộm, rồi thấy họ áp giải bà ra bờ tre giữa đêm nước dâng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Nửa sào ruộng đổi lấy im lặng",
+      "text": "Ông Tư Độ kể đến đoạn bà bị trói trong chiếu thì nghẹn cứng, hai bàn tay cứ cào vào gạch. Tôi nghe ông nhận đã đi cùng đám người ấy, đã lấp đất, rồi nhận nửa sào ruộng để ngậm miệng suốt mấy chục năm. Quanh chiếc tiểu, vỏ ốc va nhau rào rào như một hàng người đang nghiến răng, còn ông Sơn cúi mặt nhìn chiếc nhẫn của cha trên tay mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice-measure",
+      "caption": "Tiếng đếm trong chiếc đấu úp",
+      "text": "Tôi tưởng ông Sơn sẽ chịu mở lời, dè đâu ông giật tờ giấy thuê người, dúi ngay vào đĩa đèn dầu. Lý chụp cổ tay ông, Hậu kéo giấy ra, nhưng một góc đã cháy quăn, mùi khét xộc tận mái đình. Bấy giờ chiếc đấu thóc dùng cúng làng bỗng lật úp, từ trong lòng gỗ vang tiếng đàn bà đếm đủ hai mươi lần, rõ đến nỗi tôi quên cả thở."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Trang cuối ghi tiền bịt miệng",
+      "text": "Ông Sơn khuỵu xuống, thú nhận đã đọc lời cha ghi ở cuối sổ, biết bà Mão không lấy một hạt thóc nào. Tôi nhìn Hậu lật tới trang cuối, nơi cai Phúc ghi tiền cho từng người khiêng chiếu, tiền bịt miệng người giữ kho và phần ruộng chia sau đó. Sơn đã thuê thêm người giả tiếng khóc ngoài tre để bà con sợ, khỏi đào lại chỗ vùi xương mà cha hắn để lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "names",
+      "caption": "Tên nhà chồng Lý được đọc lên",
+      "text": "Tôi ngồi sát Hậu, châm thêm dầu để thằng nhỏ đọc hết từng tên trong sổ, từ nhà cai Phúc tới những hộ nhận đất chia phần. Tên nhà chồng Lý vang lên giữa đình, cô đứng dậy nhận ngay một sào bãi đang trồng đậu là đất của bà Mão. Tôi thấy mẹ chồng cô tháo chùm chìa khóa kho, đặt xuống chiếu, xin đem cả giấy đất lẫn thóc giống ra trả."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "names",
+      "caption": "Không bỏ sót một người mắc nợ",
+      "text": "Đọc hết trang cuối, Hậu còn rà lại từng dòng, đối với lời những người già đang ngồi trước mặt tôi, không bỏ một nhà nào. Ông Tư Độ nhận trả nửa sào cùng phần hoa lợi còn dành được; ông Sơn giao giấy ruộng và chiếc rương giữ sổ cho làng kiểm lại. Tôi lấy nghiên mực, chấm từng cái tên đã đứng lên nhận phần nợ, còn ngoài cửa, bầy ốc vẫn chưa nhúc nhích."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "restitution",
+      "caption": "Trả đất, góp thóc, lập người chứng",
+      "text": "Trong họ bà Mão không còn ai sống ở Đồng Trằm, tôi bèn cùng các cụ hỏi sang làng ngoại để tìm người thừa tự. Trước mắt, những thửa hoàn trả được cắm lại mốc, giao đình trông giữ riêng, hoa lợi lo hương khói cho bà, chẳng ai được chia tiếp. Nhà nghèo đã lỡ ăn phần hoa lợi thì góp thóc theo sức, còn đất gốc vẫn phải trả đủ, có người làm chứng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "restitution",
+      "caption": "Gạch lời vu oan khỏi sổ làng",
+      "text": "Tôi kê giấy lên mặt hòm, ghi từng thửa ruộng, từng đấu thóc góp dựng mộ rồi đọc lại cho cả đình nghe. Trước bàn thờ làng, Sơn nhận cha mình vu oan, sai người giết bà Mão, còn hắn thuê người giả ma để che giấu. Ông Tư Độ nhận phần chôn xác, xin ghi cả lời thú tội vào sổ làng. Các cụ gạch bỏ tiếng ăn cắp bên tên bà Mão; ngòi bút vừa nhấc, tiếng gõ dưới nền cũng dứt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burial",
+      "caption": "Bà Mão có mộ, có tên",
+      "text": "Sáng ra, tôi theo Lý và Hậu đưa linh cốt trở về bờ tre, nơi bà từng bị vùi, nay đã vun thành nấm mộ ngay ngắn. Bà con gánh thóc tới đủ số đã nhận, người xếp gạch, người nấu cháo đậu xanh cho những người đắp mộ, ông Sơn tự tay đặt tấm bia mang đúng tên bà. Tôi đặt lên đó bát cơm trắng với đôi đũa ngay ngắn, lần đầu không ai phải ngoái nhìn xem có người cấm mình gọi tên người chết."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "apparition",
+      "caption": "Bóng áo nâu cúi đầu cảm tạ",
+      "text": "Tối ấy, khi tôi cùng Lý thắp nén nhang cuối, một người đàn bà áo nâu ướt đứng bên mộ, hai bàn chân đã sạch bùn. Bà nhìn Hậu, rồi chắp tay cúi đầu trước chúng tôi, khẽ nói lời cảm tạ vì đã trả lại tên và chỗ nằm cho bà. Tôi nghe Lý bật khóc, còn bóng bà Mão mỏng dần trong màn sương, chỉ để lại mùi cơm mới thoảng qua đầu bờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "departure",
+      "caption": "Đoàn quân đã qua hết con đường",
+      "text": "Bầy ốc đen rời chân mộ, nối nhau theo lối đất xuống cánh đồng, tiếng vỏ chạm nhau nhỏ dần rồi mất hẳn. Vụ sau, tôi thấy Hậu mang bó lúa đầu tiên từ ruộng hoàn trả đặt trước bia bà Mão, Lý đứng bên nhổ cỏ, áo còn vương bụi rơm. Đêm mưa trở lại, thềm nhà cô sạch ráo, gian thờ yên tiếng, và bát cơm trên mộ bà chỉ còn vết một con chim sẻ ghé ăn."
+    }
+  ]
+}

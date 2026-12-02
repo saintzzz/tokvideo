@@ -101,6 +101,11 @@ import CanNhaRongTap02 from "./can-nha-rong-tap-02.json";
 import CanNhaRongTap03 from "./can-nha-rong-tap-03.json";
 import CanNhaRongTap04 from "./can-nha-rong-tap-04.json";
 import CanNhaRongTap05 from "./can-nha-rong-tap-05.json";
+import DanOcDenTap01 from "./dan-oc-den-tap-01.json";
+import DanOcDenTap02 from "./dan-oc-den-tap-02.json";
+import DanOcDenTap03 from "./dan-oc-den-tap-03.json";
+import DanOcDenTap04 from "./dan-oc-den-tap-04.json";
+import DanOcDenTap05 from "./dan-oc-den-tap-05.json";
 export const LONG_FORM_EPISODES: LongFormEpisode[] = [
   baNgayTruocDamCuoi,
   threeDaysBeforeTheWedding,
@@ -251,4 +256,9 @@ export const LONG_FORM_EPISODES: LongFormEpisode[] = [
   CanNhaRongTap03,
   CanNhaRongTap04,
   CanNhaRongTap05,
+  DanOcDenTap01,
+  DanOcDenTap02,
+  DanOcDenTap03,
+  DanOcDenTap04,
+  DanOcDenTap05,
 ] as LongFormEpisode[];

@@ -1,0 +1,133 @@
+{
+  "id": "dan-oc-den-tap-01",
+  "arc": "dan-oc-den",
+  "arcTitle": "ĐÀN ỐC ĐEN",
+  "episode": 1,
+  "slug": "dan-oc-den-tap-01",
+  "title": "Bầy Ốc Bò Thẳng Vào Gian Thờ",
+  "description": "Sau trận mưa đỏ, Lý quét bầy ốc đen khỏi thềm dù mẹ chồng hết lời ngăn cản. Sáng hôm sau, dấu nhớt kéo vào gian thờ và tiếng gõ dưới nền đất làm cả làng nhớ lại lời cấm xưa. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dan-oc-den"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A black snail with a chipped shell oozing red slime",
+    "A glistening snail trail ending at an ancestral incense burner",
+    "A black snail shell pressed against a cracked earthen floor"
+  ],
+  "thumbTitle": "ỐC GÕ DƯỚI ĐẤT",
+  "scenePrompts": {
+    "doorstep_snails": "Photorealistic cinematic Vietnamese folk horror, close view of a bamboo broom sweeping a dense cluster of glossy black snails off the stone doorstep of a rural Vietnamese house, one broken shell leaking dark red fluid, tense lantern light, wet textures, no text.",
+    "broom_road": "Photorealistic cinematic night scene on a narrow village road in northern Vietnam, black snails scattered across wet earth after being swept from a doorstep, a nervous woman holding a bamboo broom in the distance, dramatic low lantern light, no text.",
+    "red_rain_village": "Photorealistic cinematic Vietnamese countryside just after an uncanny red rain, muddy courtyard, red-stained rainwater in a ceramic jar, old tiled roofs and banana leaves dripping, eerie overcast dawn, no people in focus, no text.",
+    "snail_formation": "Photorealistic macro cinematic shot of black snails moving in unnaturally neat parallel lines across a rural Vietnamese threshold, a narrow empty path between them, wet dark shells catching weak oil-lamp light, no text.",
+    "kitchen_lamp": "Photorealistic cinematic interior of a humble Vietnamese village kitchen, an elderly mother-in-law gripping a broom beside a clay stove and a simple meal of greens, anxious faces in warm oil-lamp light, folk horror mood, no text.",
+    "mud_floor_knocking": "Photorealistic cinematic close-up of an old packed-earth floor beneath a wooden bed, tiny ripples forming in a cup of water as if something knocks from below, dim lantern shadows, Vietnamese rural home, no text.",
+    "ancestral_altar": "Photorealistic cinematic Vietnamese ancestral altar in a dark wooden room, incense burner and offering cups, a single black snail below the altar with a glistening trail crossing the floor, pale morning light, no text.",
+    "elder_gate": "Photorealistic cinematic scene of a weathered village elder leaning on a cane at an open wooden gate, villagers listening in uneasy silence, wet courtyard and black snail shells at their feet, Vietnamese folk horror, no text.",
+    "bamboo_gate": "Photorealistic cinematic view through a rear gate opening toward flooded rice fields and a bamboo grove, a thin procession of black snails crossing the muddy yard, dusk mist, ominous stillness, no text.",
+    "dry_well": "Photorealistic cinematic close view of a village boy peering into an old dry well near a bamboo grove, a faint woman's reflection in the dark water below though nobody stands beside him, black snails gathering at the well rim, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "doorstep_snails",
+      "caption": "Chiếc chổi hất bầy ốc khỏi thềm",
+      "text": "Chiếc chổi tre già hất cả mảng ốc đen bóng nhẫy xuống đường trước cổng. Mẹ chồng Lý thét lên, hai tay bấu chặt khung cửa gỗ mục. Dưới chân tôi, một vỏ ốc vỡ rịn thứ nước đỏ quạch, tanh nồng. Cả bầy lập tức ngóc đầu, quay về phía bàn thờ tối om sau lưng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "broom_road",
+      "caption": "Tiếng gõ vọng lên từ bậc thềm",
+      "text": "Con ốc dưới gót Lý bò ngược lên cán chổi sũng nước. Tôi kéo tay nó, nghe tiếng gõ vọng lên từ bên dưới bậc thềm. Cổng đã cài then lúc mưa tạnh, vậy thứ gì vẫn bò được vào nhà? Mẹ chồng nó giằng chiếc chổi, nhưng cán tre cứ rung bần bật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "red_rain_village",
+      "caption": "Mưa đỏ còn vương trên chum nước",
+      "text": "Tôi sang nhà Lý bên kia con mương, trả chiếc rá vo gạo. Làng Đồng Trằm vừa hứng trận mưa đỏ ngầu, đặc quánh như nước rửa lòng. Mẹ nó chỉ những vệt đỏ bám quanh chum nước sành ngoài sân. Trong rá tre, mấy hạt gạo rung theo tiếng gõ vọng dưới nền đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "snail_formation",
+      "caption": "Bầy ốc chừa một lối giữa sân",
+      "text": "Ốc ở đồng quê tôi vốn chẳng lạ, cứ qua mùa gặt là trẻ con xách giỏ đi mò về luộc sả. Nhưng bầy này con nào cũng đen nhánh, vỏ thuôn dài, xếp thành từng hàng sát nhau mà bò lên thềm. Tôi đưa ngọn đèn dầu xuống thấp, thấy chúng chừa một lối nhỏ ở giữa, rộng vừa bàn chân người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen_lamp",
+      "caption": "Lý vẫn quét dù mẹ đã cấm",
+      "text": "Lý đang lúi húi dọn mâm cơm có bát canh rau tập tàng, sợ ốc bò vào nồi nên mới vớ chổi. Bà mẹ chồng đã quát từ trong bếp rằng đừng quét sạch, cứ để chúng qua, vậy mà nó vẫn hất cả đám xuống đường. Bấy giờ bà cầm được cán chổi, đem dựng ngược sau cửa, hai bàn tay run tới mức làm rơi cả cái đóm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen_lamp",
+      "caption": "Lời cấm chỉ còn trong ký ức",
+      "text": "Tôi hỏi bà sao phải sợ mấy con ốc, bà chỉ bảo thuở nhỏ từng thấy ông nội mở cổng giữa một đêm mưa như thế. Bà không nhớ ông nói gì, chỉ nhớ ông cấm cả nhà bước qua dòng ốc trước sân. Thằng Hậu, con Lý, đang ngồi bên chõng bỗng kéo áo tôi, hỏi sao dưới đất có người gõ chén."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud_floor_knocking",
+      "caption": "Ba tiếng gõ chạy vào chân cột",
+      "text": "Tôi ghé tai xuống nền đất nện, nghe lách cách ba tiếng rồi im, hệt hai cái vỏ ốc khẽ chạm nhau. Chồng Lý lấy cán cuốc gõ thử ngoài thềm, tiếng đáp lại liền chạy vào sát chân cột cái. Anh ta ngừng tay, dưới nền vẫn gõ thêm một hồi, còn ngọn đèn trên chõng cứ chao về gian thờ dù cửa đã đóng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen_lamp",
+      "caption": "Tiếng vỏ nghiến ngoài cánh cửa",
+      "text": "Đêm ấy tôi ở lại với mẹ chồng Lý, hai người ngồi têm trầu mà chẳng ai nuốt nổi miếng nào. Lý bế con trong buồng, chồng nó chặn thêm chiếc cối đá vào chân cổng, bảo sáng sẽ tìm hang chuột. Gần canh ba, từ ngoài đường vọng vào tiếng vỏ nghiến trên gạch, rồi một tiếng phụ nữ thở dài ngay sau cánh cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ancestral_altar",
+      "caption": "Dấu nhớt dẫn thẳng vào gian thờ",
+      "text": "Sáng ra, Lý đánh rơi gáo nước gọi cả nhà, tôi chạy tới đã thấy nền gạch loang một vệt nhớt rộng bằng chiếc đòn gánh. Vệt ấy bắt đầu bên trong cánh cổng còn nguyên then, vượt qua cối đá, kéo thẳng tới gian thờ. Dưới chân bát hương có một con ốc đen nằm úp, vỏ nó sứt đúng một mảnh như con bị giẫm tối qua."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ancestral_altar",
+      "caption": "Chiếc chén nước rung dưới bàn thờ",
+      "text": "Chồng Lý cầm lá chuối định nhấc con ốc ra, mẹ anh giữ tay lại, bảo để người già trong làng đến xem đã. Tôi cúi nhìn dưới gầm án thờ, thấy vệt nhớt kết thúc ở đường nứt trên nền đất sát chân tường. Anh vừa bước tới, tiếng lách cách nổi lên dưới lòng bàn chân, làm chén nước cúng rung thành những vòng tròn nhỏ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "elder_gate",
+      "caption": "Đêm mưa lạ phải mở cổng",
+      "text": "Tới trưa, tôi dìu cụ Nghiên ở cuối xóm sang, cụ bắt chúng tôi dọn chiếc cối rồi mở hết hai cánh cổng. Cụ đứng nép bên dòng nhớt, chống gậy rất lâu mới nói đêm mưa lạ phải mở cổng cho đoàn quân mượn đường. Ai đã để họ vào thì chớ chắn lối ra, càng không được dùng chổi đánh tạt họ xuống đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "elder_gate",
+      "caption": "Người làng nhớ những đêm mưa màu đỏ",
+      "text": "Tôi hỏi đoàn quân ấy đi đâu, cụ vuốt mãi đầu gậy, bảo người sống chỉ biết chừa đường mà tránh. Nghe chuyện, mấy bà đứng ngoài cổng mới nhớ ngày bé từng bị người nhà giấu chổi vào những đêm mưa có màu. Riêng bà mẹ chồng Lý bật khóc, nói bà đã nhớ ra lời ông nội, nhưng đêm qua lại để con trai chặn thêm lối."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "broom_road",
+      "caption": "Vỏ ốc cùng quay về phía sau nhà",
+      "text": "Lý quỳ cạnh ngưỡng cửa, xin phép nhặt những mảnh vỏ vương ngoài đường vào chiếc lá chuối, miệng gọi khẽ cho chúng đi qua. Tôi đứng giữ cổng, nhìn tới khi nắng xế mà chẳng thấy một con ốc nào bò ra. Đến lúc nó đặt chiếc lá xuống bậc thềm, cả đám vỏ vỡ bỗng xê dịch, đầu nhọn cùng xoay về phía sau nhà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo_gate",
+      "caption": "Ông Tư Độ vội cắt ngang câu chuyện",
+      "text": "Cụ Nghiên bảo chúng tôi tránh khỏi lối ấy, rồi tự tay mở cả cánh cửa hậu dẫn ra ruộng trũng. Tôi theo cụ ra sân, gặp ông Tư Độ đang đứng bên hàng rào, mắt nhìn chằm chằm chiếc lá đựng vỏ ốc. Vừa nghe cụ nhắc trận mưa đỏ ngày trước, ông vội ngắt lời, bảo trẻ con không được nghe, rồi bỏ đi không chào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo_gate",
+      "caption": "Dòng ốc in dấu chân trần",
+      "text": "Chiều xuống, tiếng gõ dưới gian thờ thưa dần, lần lượt chuyển ra cửa hậu như có ai vừa đi vừa đếm bước. Tôi đỡ mẹ chồng Lý đứng nép vào vách, nhìn một hàng ốc đen trồi lên từ kẽ đất dưới chân án. Chúng nối nhau qua sân, để lại hai bên lối đi những vệt bùn ướt in lõm như dấu gót chân trần."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry_well",
+      "caption": "Tiếng đàn bà gọi tên Lý dưới giếng",
+      "text": "Tôi theo dòng ốc tới giếng chung thì Hậu từ phía sau níu chặt vạt áo, mặt nó trắng bệch dưới ráng chiều. Nó chỉ xuống mặt nước, hỏi sao cô đứng bên bờ tre lại có bóng ở dưới giếng, áo còn nhỏ nước. Tôi ngẩng lên, chỉ thấy đám ốc đang tụ kín một gốc tre, còn dưới giếng vừa nổi lên tiếng đàn bà gọi tên Lý."
+    }
+  ]
+}
