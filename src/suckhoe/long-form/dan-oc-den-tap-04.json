@@ -129,5 +129,17 @@
       "caption": "Tiếng gõ gọi cả làng ra đình",
       "text": "Tôi nói sáng mai phải đem cuốn sổ ra đình, trước bàn thờ làng mà đọc hết tên người bị ép và người hưởng ruộng. Cường gật đầu, nhưng tiếng gõ dưới nền kho bỗng bật lên ngay sau lưng chúng tôi. Một con ốc đen bò lên manh chiếu mục, để lại vệt nhớt chạy thẳng về phía đình. Rồi từ trong bọc xương vang lên ba tiếng gõ."
     }
-  ]
+  ],
+  "sceneImages": {
+    "shrine_ledger": "images/suckhoe-long/dan-oc-den-tap-04/shrine_ledger.jpg",
+    "snail_threshold": "images/suckhoe-long/dan-oc-den-tap-04/snail_threshold.jpg",
+    "cai_house": "images/suckhoe-long/dan-oc-den-tap-04/cai_house.jpg",
+    "sealed_chest": "images/suckhoe-long/dan-oc-den-tap-04/sealed_chest.jpg",
+    "false_ghost": "images/suckhoe-long/dan-oc-den-tap-04/false_ghost.jpg",
+    "wet_dream": "images/suckhoe-long/dan-oc-den-tap-04/wet_dream.jpg",
+    "old_granary": "images/suckhoe-long/dan-oc-den-tap-04/old_granary.jpg",
+    "black_procession": "images/suckhoe-long/dan-oc-den-tap-04/black_procession.jpg",
+    "village_meeting": "images/suckhoe-long/dan-oc-den-tap-04/village_meeting.jpg",
+    "buried_page": "images/suckhoe-long/dan-oc-den-tap-04/buried_page.jpg"
+  }
 }

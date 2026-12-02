@@ -129,5 +129,17 @@
       "caption": "Đoàn quân đã qua hết con đường",
       "text": "Bầy ốc đen rời chân mộ, nối nhau theo lối đất xuống cánh đồng, tiếng vỏ chạm nhau nhỏ dần rồi mất hẳn. Vụ sau, tôi thấy Hậu mang bó lúa đầu tiên từ ruộng hoàn trả đặt trước bia bà Mão, Lý đứng bên nhổ cỏ, áo còn vương bụi rơm. Đêm mưa trở lại, thềm nhà cô sạch ráo, gian thờ yên tiếng, và bát cơm trên mộ bà chỉ còn vết một con chim sẻ ghé ăn."
     }
-  ]
+  ],
+  "sceneImages": {
+    "altar": "images/suckhoe-long/dan-oc-den-tap-05/altar.jpg",
+    "vigil": "images/suckhoe-long/dan-oc-den-tap-05/vigil.jpg",
+    "ledger": "images/suckhoe-long/dan-oc-den-tap-05/ledger.jpg",
+    "confession": "images/suckhoe-long/dan-oc-den-tap-05/confession.jpg",
+    "rice-measure": "images/suckhoe-long/dan-oc-den-tap-05/rice-measure.jpg",
+    "names": "images/suckhoe-long/dan-oc-den-tap-05/names.jpg",
+    "restitution": "images/suckhoe-long/dan-oc-den-tap-05/restitution.jpg",
+    "burial": "images/suckhoe-long/dan-oc-den-tap-05/burial.jpg",
+    "apparition": "images/suckhoe-long/dan-oc-den-tap-05/apparition.jpg",
+    "departure": "images/suckhoe-long/dan-oc-den-tap-05/departure.jpg"
+  }
 }
