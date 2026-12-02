@@ -62,12 +62,26 @@ function episodeNumber(slug) {
 // Keyword-first title. Always <= 100 chars (YouTube hard limit); if the
 // full form overflows, the hook is truncated with an ellipsis rather
 // than dropping the searchable lead.
-export function longFormTitle(episode, slug) {
+// globalEp (2026-12-02): continuous channel-wide episode number folded
+// into the lead ("Truyện Ma Có Thật Tập 47") — the Chú 3 Duy pattern
+// ("TẬP 629"), a catalog-depth + "đang theo series" signal the per-arc
+// "Tập 4" alone can't carry. Arc-relative number shortens to #N to
+// avoid a doubled "Tập". Absent globalEp keeps the legacy format.
+export function longFormTitle(episode, slug, globalEp) {
   const isEn = episode.locale === "en";
   const lead = isEn ? SEARCH_LEAD_EN : SEARCH_LEAD_VI;
   const arc = arcDisplayName(episode, slug);
   const num = episodeNumber(slug);
   const hook = hookPart(episode);
+  const epTag = globalEp ? (isEn ? ` EP${globalEp}` : ` Tập ${globalEp}`) : "";
+
+  if (globalEp && num) {
+    const suffix = `${lead}${epTag} | ${arc} #${num}: `;
+    const full = suffix + hook;
+    if ([...full].length <= 100) return full;
+    const budget = 100 - [...suffix].length - 1;
+    return suffix + [...hook].slice(0, budget).join("") + "…";
+  }
 
   const full = num
     ? `${lead} | ${arc} - Tập ${num}: ${hook}`
@@ -77,6 +91,19 @@ export function longFormTitle(episode, slug) {
   const suffix = num ? `${lead} | ${arc} - Tập ${num}: ` : `${lead} | ${arc}: `;
   const budget = 100 - [...suffix].length - 1;
   return suffix + [...hook].slice(0, budget).join("") + "…";
+}
+
+// Channel-wide continuous episode number: count of published long-form
+// entries (teaser/fb derived keys excluded) + 1 for the one being
+// uploaded. Persisted into the ledger entry at upload so the number is
+// stable forever — update-long-metadata backfills missing ones by
+// publishedAt order.
+export function nextGlobalEp(ledger) {
+  return (
+    Object.entries(ledger).filter(
+      ([k, e]) => !/-(teaser\d*|fb)$/.test(k) && e?.videoId,
+    ).length + 1
+  );
 }
 
 export function playlistUrl(playlistId) {

@@ -13,7 +13,7 @@
 //   DRY_RUN=1 node scripts/update-long-metadata.mjs  # diff only, no writes
 
 import { existsSync } from "node:fs";
-import { readdir, readFile } from "node:fs/promises";
+import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { google } from "googleapis";
@@ -61,6 +61,30 @@ function siblingVideoId(slug, delta) {
   return ledger[sib]?.videoId ?? null;
 }
 
+// Backfill continuous channel-wide episode numbers for longs published
+// before the field existed. Order by publishedAt so numbering matches
+// the real channel sequence; numbers already stamped at upload time
+// are preserved (never renumbered — they're embedded in live titles).
+{
+  const pubs = Object.entries(ledger)
+    .filter(([k, e]) => !/-(teaser\d*|fb)$/.test(k) && e?.videoId)
+    .sort((a, b) => (a[1].publishedAt ?? "").localeCompare(b[1].publishedAt ?? ""));
+  const used = new Set(pubs.map(([, e]) => e.globalEp).filter((n) => n != null));
+  let next = 1;
+  let dirty = false;
+  for (const [, e] of pubs) {
+    if (e.globalEp != null) continue;
+    while (used.has(next)) next++;
+    e.globalEp = next++;
+    used.add(e.globalEp);
+    dirty = true;
+  }
+  if (dirty && !DRY_RUN) {
+    await writeFile(ledgerPath, JSON.stringify(ledger, null, 2) + "\n");
+    console.log(`Stamped globalEp on ${pubs.length} published longs.`);
+  }
+}
+
 const jobs = [];
 for (const slug of slugs) {
   const entry = ledger[slug];
@@ -82,7 +106,7 @@ for (const slug of slugs) {
   jobs.push({
     slug,
     videoId: entry.videoId,
-    title: longFormTitle(episode, slug),
+    title: longFormTitle(episode, slug, entry.globalEp),
     description: longFormDescription(episode, {
       playlistId,
       prevVideoId: siblingVideoId(slug, -1),

@@ -9,8 +9,11 @@
 // doubles Shorts inventory on the existing catalog without new
 // writing. Published-long episodes sort first so the pinned-comment
 // bridge works immediately.
+// Round 3 (variant=3): teaser-1 AND teaser-2 exist → emit the
+// final-act "hồi kết" cut (~85% window, `-teaser3`) — one more Short
+// per episode on the only surface that converts.
 //
-// Output: slug=<s> variant=<1|2>  (slug empty when nothing to do)
+// Output: slug=<s> variant=<1|2|3>  (slug empty when nothing to do)
 
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
@@ -69,6 +72,24 @@ for (const slug of slugs) {
     candidates.push({
       ...info,
       variant: 2,
+      published: !!ledger[slug]?.videoId,
+    });
+  }
+  // Round 3: final-act cut — same window formula as make-long-teaser
+  // (85% mark, capped at beats-4), needs >=3 committed beats past it.
+  // Only offered after the climax cut exists (teaser keys land in order).
+  const finalBeat = Math.min(
+    Math.floor(info.ep.beats.length * 0.85),
+    Math.max(0, info.ep.beats.length - 4),
+  );
+  if (
+    ledger[teaserKeyFor(slug, 2)]?.videoId &&
+    !ledger[teaserKeyFor(slug, 3)]?.videoId &&
+    info.mp3s - finalBeat >= 3
+  ) {
+    candidates.push({
+      ...info,
+      variant: 3,
       published: !!ledger[slug]?.videoId,
     });
   }

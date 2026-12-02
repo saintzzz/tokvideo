@@ -28,7 +28,9 @@ const wanted = (episode, slug, variant = 1) => {
   const epNum = slug.match(/-tap-(\d+)$/)?.[1] ?? "";
   const arcName = arcDisplayName(episode, slug);
   const premise = (episode.title || "").split("|")[0].trim();
-  const suffix = ` | ${arcName} #${parseInt(epNum, 10) || "?"} ${variant > 1 ? "(cao trào)" : "(xem trước)"} #Shorts`;
+  const variantTag =
+    variant === 3 ? "(hồi kết)" : variant === 2 ? "(cao trào)" : "(xem trước)";
+  const suffix = ` | ${arcName} #${parseInt(epNum, 10) || "?"} ${variantTag} #Shorts`;
   return (premise.length > 100 - suffix.length ? premise.slice(0, 100 - suffix.length).replace(/\s+\S*$/, "") : premise) + suffix;
 };
 

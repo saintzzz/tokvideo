@@ -83,7 +83,9 @@ const premise = (episode.title || `Tập ${parseInt(epNum, 10) || "?"}`)
   .trim();
 // Variant suffix stays in the title — dedupe + fix-teaser-titles derive
 // the variant back from it, and "(cao trào)" is honest CTR copy anyway.
-const suffix = ` | ${arcName} #${parseInt(epNum, 10) || "?"} ${variant > 1 ? "(cao trào)" : "(xem trước)"} #Shorts`;
+const variantTag =
+  variant === 3 ? "(hồi kết)" : variant === 2 ? "(cao trào)" : "(xem trước)";
+const suffix = ` | ${arcName} #${parseInt(epNum, 10) || "?"} ${variantTag} #Shorts`;
 const title = (premise.length > 100 - suffix.length ? premise.slice(0, 100 - suffix.length).replace(/\s+\S*$/, "") : premise) + suffix;
 
 // Prefer the arc's own playlist ("xem trọn bộ arc này") over the generic

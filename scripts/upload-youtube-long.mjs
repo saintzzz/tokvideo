@@ -12,6 +12,7 @@ import {
   videoUrl,
   arcBase,
   arcDisplayName,
+  nextGlobalEp,
 } from "./lib/long-metadata.mjs";
 
 // Uploads one rendered long-form Suc Khoe episode. Manual/dispatch-only —
@@ -78,7 +79,10 @@ const videoPath = path.join(import.meta.dirname, "..", "out", `SucKhoeLong-${slu
 // 2026-08-22 (a 108-char title silently killed an otherwise-successful
 // render/upload). Fail loudly and early instead of burning another full
 // render on a title that was always going to be rejected.
-const title = longFormTitle(episode, slug);
+// Continuous channel-wide episode number (Chú 3 Duy "TẬP N" pattern) —
+// computed once here so the title and the ledger entry carry the same N.
+const globalEp = nextGlobalEp(ledger);
+const title = longFormTitle(episode, slug, globalEp);
 if ([...title].length > 100) {
   console.error(
     `Episode title is ${[...title].length} characters, over YouTube's 100-char limit: "${title}"`
@@ -216,6 +220,7 @@ try {
         videoId: vid,
         publishedAt: dup.snippet.publishedAt ?? new Date().toISOString(),
         locale: localeKeyEarly,
+        globalEp,
       };
       await writeFile(ledgerPath, JSON.stringify(ledger, null, 2) + "\n");
       process.exit(0);
@@ -282,6 +287,7 @@ ledger[slug] = {
   publishedAt: new Date().toISOString(),
   locale: isEn ? "en" : "vi",
   privacyStatus: PRIVACY_STATUS,
+  globalEp,
 };
 await writeFile(ledgerPath, JSON.stringify(ledger, null, 2) + "\n");
 console.log(`Ledger updated: published-long.json[${slug}] = ${res.data.id}`);

@@ -4,11 +4,18 @@
 // Remotion, no TTS, so it runs fine on CI where Edge TTS is blocked.
 //
 // Variant 2 ("climax cut") builds a second, different Short from the
-// mid-episode beats (~55% in) with that beat's scene image — doubles
-// the Shorts inventory per episode without writing new content.
+// mid-episode beats (~55% in) with that beat's scene image.
+// Variant 3 ("hồi kết" / final-act cut) opens at ~85% — the reckoning
+// window — tripling the Shorts inventory per episode.
+// Variant 1 got a cold open (2026-12-02): the ~75% "punch" beat + its
+// scene still lead the Short for its duration before the normal
+// beats-0 cut — the first 3s decide the swipe, and 6/9 uploads sat
+// under 15% avg viewed because beat-0 opens with a slower setup line.
+// 75% keeps the open distinct from v2's 55% and v3's 85% windows so the
+// three Shorts from one episode never share a first frame.
 //
 // Usage: node scripts/make-long-teaser.mjs <slug> [variant=1]
-// Output: out/teaser-<slug>.mp4 / out/teaser2-<slug>.mp4
+// Output: out/teaser-<slug>.mp4 / out/teaserN-<slug>.mp4
 //         → uploaded by upload-long-teaser.mjs
 
 import { execFileSync } from "node:child_process";
@@ -36,12 +43,14 @@ if (!episode.beats.every((b) => b.speaker === "narrator")) {
   process.exit(1);
 }
 
-// Climax cut: start ~55% into the episode (arcs escalate toward the
-// end), keep >=5 beats for a usable tail.
+// Window per variant: v2 ~55% (climax), v3 ~85% (final act) — arcs
+// escalate toward the end, keep >=4-5 beats for a usable tail.
 const startBeat =
-  variant > 1
-    ? Math.min(Math.floor(episode.beats.length * 0.55), Math.max(0, episode.beats.length - 5))
-    : 0;
+  variant === 3
+    ? Math.min(Math.floor(episode.beats.length * 0.85), Math.max(0, episode.beats.length - 4))
+    : variant > 1
+      ? Math.min(Math.floor(episode.beats.length * 0.55), Math.max(0, episode.beats.length - 5))
+      : 0;
 
 const imgDir = path.join(repoRoot, "public", "images", "suckhoe-long", slug);
 const sceneMap = episode.sceneImages || episode.images || {};
@@ -86,6 +95,26 @@ if (!beats.length) {
 }
 console.log(`Teaser audio: ${beats.length} beats, ~${total.toFixed(1)}s -> capped at ${TARGET_SEC}s`);
 
+// Cold open (variant 1): the ~75% punch beat's own scene still + mp3
+// play before the normal beats-0 cut. Skipped silently when its audio
+// or image is missing — the single-image layout stays the fallback.
+let coldSeg = null;
+if (variant === 1) {
+  const pb = Math.min(
+    Math.floor(episode.beats.length * 0.75),
+    episode.beats.length - 1,
+  );
+  const mp3 = path.join(audioDir, `beat-${pb}.mp3`);
+  const sceneRef = episode.sceneImages?.[episode.beats[pb]?.scene];
+  const img = sceneRef ? path.join(repoRoot, "public", sceneRef) : null;
+  if (existsSync(mp3) && img && existsSync(img)) {
+    coldSeg = { img, mp3, sec: probeDurationSeconds(mp3) ?? 0 };
+  }
+  if (coldSeg?.sec) {
+    console.log(`Cold open: beat ${pb} (${coldSeg.sec.toFixed(1)}s) -> ${path.basename(img)}`);
+  }
+}
+
 const outDir = path.join(repoRoot, "out");
 await mkdir(outDir, { recursive: true });
 const outPath = path.join(
@@ -99,19 +128,39 @@ if (!ffmpeg) {
   process.exit(1);
 }
 
-// Inputs: 0 = hook image (looped), 1..N = beat mp3s.
-const inputs = ["-loop", "1", "-i", hookPath];
-for (const b of beats) inputs.push("-i", b.file);
+const sceneFilter = (src, tag) =>
+  `${src}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=16:3[bg${tag}];` +
+  `${src}scale=1080:-2:force_original_aspect_ratio=decrease[fg${tag}];` +
+  `[bg${tag}][fg${tag}]overlay=(W-w)/2:(H-h)/2[ov${tag}]`;
 
-const audioIns = beats.map((_, i) => `[${i + 1}:a]`).join("");
 const fadeStart = TARGET_SEC - 3;
-const filter = [
-  `${audioIns}concat=n=${beats.length}:v=0:a=1[ca]`,
-  `[ca]atrim=0:${TARGET_SEC},afade=t=out:st=${fadeStart}:d=3[aout]`,
-  `[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=16:3[bg]`,
-  `[0:v]scale=1080:-2:force_original_aspect_ratio=decrease[fg]`,
-  `[bg][fg]overlay=(W-w)/2:(H-h)/2[v]`,
-].join(";");
+let inputs, filter;
+if (coldSeg) {
+  // Inputs: 0 = punch image, 1 = hook image, 2 = punch mp3, 3..N = beats.
+  inputs = ["-loop", "1", "-i", coldSeg.img, "-loop", "1", "-i", hookPath, "-i", coldSeg.mp3];
+  for (const b of beats) inputs.push("-i", b.file);
+  const audioIns = beats.map((_, i) => `[${i + 3}:a]`).join("");
+  filter = [
+    `[2:a]${audioIns}concat=n=${beats.length + 1}:v=0:a=1[ca]`,
+    `[ca]atrim=0:${TARGET_SEC},afade=t=out:st=${fadeStart}:d=3[aout]`,
+    sceneFilter("[0:v]", "C"),
+    `[ovC]trim=0:${coldSeg.sec},setpts=PTS-STARTPTS[v1]`,
+    sceneFilter("[1:v]", "H"),
+    `[ovH]setpts=PTS-STARTPTS[v2]`,
+    `[v1][v2]concat=n=2:v=1[v]`,
+  ].join(";");
+} else {
+  // Inputs: 0 = hook image (looped), 1..N = beat mp3s.
+  inputs = ["-loop", "1", "-i", hookPath];
+  for (const b of beats) inputs.push("-i", b.file);
+  const audioIns = beats.map((_, i) => `[${i + 1}:a]`).join("");
+  filter = [
+    `${audioIns}concat=n=${beats.length}:v=0:a=1[ca]`,
+    `[ca]atrim=0:${TARGET_SEC},afade=t=out:st=${fadeStart}:d=3[aout]`,
+    sceneFilter("[0:v]", "H"),
+    `[ovH]setpts=PTS-STARTPTS[v]`,
+  ].join(";");
+}
 
 execFileSync(
   ffmpeg,
