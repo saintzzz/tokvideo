@@ -1298,7 +1298,8 @@
     "videoId": "Bi-_kh1qsL4",
     "publishedAt": "2026-11-30T14:05:37.029Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugzu3SnzdtojB4yVbT94AaABAg"
   },
   "ong-tho-duc-tap-03-teaser": {
     "videoId": "I2hyw4dxe08",
@@ -1310,20 +1311,23 @@
     "videoId": "tSq-MSfesVQ",
     "publishedAt": "2026-12-01T05:59:00.327Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyefNcKIfwFWUcDUG54AaABAg"
   },
   "can-nha-rong-tap-01": {
     "videoId": "2GWp-1c8cQU",
     "publishedAt": "2026-12-01T06:30:53.792Z",
     "locale": "vi",
     "privacyStatus": "public",
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugz1eJyQ1J5C2w19wxZ4AaABAg"
   },
   "can-nha-rong-tap-02": {
     "videoId": "UBFEHcY1N-M",
     "publishedAt": "2026-12-01T15:50:49.999Z",
     "locale": "vi",
     "privacyStatus": "public",
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugxys7OQ42rMM2nAdZt4AaABAg"
   }
 }
