@@ -129,5 +129,17 @@
       "caption": "Nhà mình còn giữ ruộng của ai?",
       "text": "Tôi vừa tới cửa bếp đã thấy Lý ôm thằng Hậu, trước mặt hai mẹ con là cái đấu đong thóc úp ngược, quanh vành bám kín ốc đen. Thằng nhỏ bảo vừa chợp mắt đã gặp chị áo ướt, chị đặt tay lên cái đấu rồi hỏi nhà nó còn giữ ruộng của ai. Tôi nhìn xuống chiếc khuy trong vạt áo, còn từ đáy đấu rỗng, một hạt thóc bỗng rơi ra, tiếp theo là một hạt nữa."
     }
-  ]
+  ],
+  "sceneImages": {
+    "well-hand": "images/suckhoe-long/dan-oc-den-tap-02/well-hand.jpg",
+    "snails-field": "images/suckhoe-long/dan-oc-den-tap-02/snails-field.jpg",
+    "wet-girl": "images/suckhoe-long/dan-oc-den-tap-02/wet-girl.jpg",
+    "communal-yard": "images/suckhoe-long/dan-oc-den-tap-02/communal-yard.jpg",
+    "bamboo-mound": "images/suckhoe-long/dan-oc-den-tap-02/bamboo-mound.jpg",
+    "unearthed-mat": "images/suckhoe-long/dan-oc-den-tap-02/unearthed-mat.jpg",
+    "do-warning": "images/suckhoe-long/dan-oc-den-tap-02/do-warning.jpg",
+    "empty-bier": "images/suckhoe-long/dan-oc-den-tap-02/empty-bier.jpg",
+    "secret-burial": "images/suckhoe-long/dan-oc-den-tap-02/secret-burial.jpg",
+    "kitchen-measure": "images/suckhoe-long/dan-oc-den-tap-02/kitchen-measure.jpg"
+  }
 }
