@@ -1,14 +1,46 @@
 #!/bin/bash
 # Refill chain: codex writes arc when queue thin -> repair EVERY gap in
 # unpublished episodes (audio+captions -> thumb -> scene visuals) -> push.
-# Fired by selfheal-monitor on any missing-file list or ready<5.
+# Fired by selfheal-monitor on any missing-file list or ready<8.
 export PATH="/Users/kazu.nx/.npm-global/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"
 export HOME=/Users/kazu.nx
 cd /Users/kazu.nx/devin_app/tokvideo || exit 1
 
+# commit + push, with race recovery: a failed rebase (CI watchdog refill
+# pushed a colliding arc mid-run) gets aborted and the tree reset to
+# origin — the remote's same-slug content is canonical, our duplicate
+# commit is dropped instead of wedging every future pull (CR-003).
+commit_push() {
+  msg=$1
+  git diff --staged --quiet && return 0
+  git commit -m "$msg" || return 0
+  git pull --rebase -X ours || { git rebase --abort 2>/dev/null; git reset --hard origin/main; }
+  git push
+}
+
 # New-arc writing only when the queue is actually thin — a gap-repair
 # trigger must not burn a codex session writing an unneeded arc.
-node scripts/queue-refill.mjs --write --agent codex || true
+# Cooldown (CR-003): a hard failure (exit 1 — codex outage/dead key)
+# stamps a 60-min cooldown so the monitor's 10-min cadence doesn't
+# burn a session every tick while the backend is down. Exit 3 (wrote
+# arcs but still under MIN_QUEUE) is progress, not failure.
+COOLDOWN=/tmp/tokvideo-refill-cooldown
+if [ -f "$COOLDOWN" ] && [ $(( $(date +%s) - $(stat -f %m "$COOLDOWN") )) -lt 3600 ]; then
+  echo "queue-refill skipped (codex cooldown $(( (3600 - ($(date +%s) - $(stat -f %m "$COOLDOWN"))) / 60 ))min left)"
+else
+  rm -f "$COOLDOWN"
+  node scripts/queue-refill.mjs --write --agent codex || { rc=$?; [ "$rc" = 1 ] && touch "$COOLDOWN"; true; }
+fi
+
+# Land the arc JSONs IMMEDIATELY (CR-003): the CI watchdog refill picks
+# the same deterministic first-fresh motif — whoever pushes first wins,
+# so committing now shrinks the race window from ~15min (old: JSONs sat
+# uncommitted through voiceover) to seconds. On a real collision
+# "rebase -X ours" keeps the REMOTE (upstream) version — the remote's
+# same-slug arc is canonical and our duplicate JSONs get dropped
+# cleanly instead of wedging a permanent rebase conflict.
+git add -f src/suckhoe/long-form/ 2>/dev/null
+commit_push "arc refill: episode JSONs"
 
 # Gap probe: emit "slug:gap1,gap2" per unpublished episode missing files.
 # Mirrors selfheal-monitor's queue_probe — quarantined slugs excluded.
@@ -45,7 +77,7 @@ for line in $GAP; do
     node scripts/gen-thumb-visuals.mjs "$s";; esac
 done
 git add -f public/audio/suckhoe-long/ public/captions/ public/images/suckhoe-long/ src/suckhoe/long-form/ 2>/dev/null
-git diff --staged --quiet || { git commit -m "arc refill: episodes + audio + captions + thumbs" && git pull --rebase && git push; }
+commit_push "arc refill: episodes + audio + captions + thumbs"
 
 # Scene visuals last - slowest stage (pollinations retries), so audio/
 # thumbs land and push first.
@@ -55,5 +87,5 @@ for line in $GAP; do
     node scripts/generate-story-visuals.mjs --long "$s";; esac
 done
 git add -f public/images/suckhoe-long/ src/suckhoe/long-form/ 2>/dev/null
-git diff --staged --quiet || { git commit -m "arc refill: scene visuals" && git pull --rebase && git push; }
+commit_push "arc refill: scene visuals"
 echo "refill chain done"

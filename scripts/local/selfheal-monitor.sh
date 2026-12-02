@@ -3,7 +3,7 @@
 #   1. report new CI failures
 #   2. any unpublished episode missing a required file (audio/captions/
 #      thumb/visual coverage) -> refill chain repairs it
-#   3. fewer than 5 fully-ready episodes -> refill chain writes a new arc
+#   3. fewer than 8 fully-ready episodes -> refill chain writes a new arc
 # Env: needs gh auth + codex CLI on PATH for the refill branch.
 #
 # 2026-12-01 design note: the trigger is the MISSING-FILE LIST itself,
@@ -63,7 +63,31 @@ while true; do
   NEED=${PROBE#*|}
   LAST=$(node -e "const l=require('./src/suckhoe/published-long.json');const t=Object.values(l).map(e=>e.publishedAt).filter(Boolean).sort().pop();console.log(t?((Date.now()-Date.parse(t))/36e5).toFixed(1):'?')")
   echo "$TS ready:$READY need:[${NEED}] last_upload:${LAST}h fails:${FAILS:-none}" >> "$LOG"
-  if { [ -n "$NEED" ] || [ "$READY" -lt 5 ]; } && [ ! -f "$LOCK" ]; then
+
+  # CR-003: a chain killed mid-run leaves the lock forever and the
+  # monitor silently stops firing — sweep locks older than 90 min.
+  if [ -f "$LOCK" ] && [ $(( $(date +%s) - $(stat -f %m "$LOCK") )) -gt 5400 ]; then
+    echo "$TS stale refill lock cleared (>90min)" >> "$LOG"
+    rm -f "$LOCK"
+  fi
+
+  # CR-003: track consecutive cycles where the queue is still short or
+  # gaps persist while NO chain is running — 6 ticks (~1h) of unmet
+  # need with an idle chain means refill is failing, not working.
+  # (While the lock is held the chain is actively repairing; a healthy
+  # full refill legitimately spans >6 ticks, so don't count those.)
+  if { [ -n "$NEED" ] || [ "$READY" -lt 8 ]; } && [ ! -f "$LOCK" ]; then
+    SHORT=$((SHORT + 1))
+  elif [ -f "$LOCK" ]; then
+    : # chain running — hold the count, don't reset
+  else
+    SHORT=0
+  fi
+  if [ "$SHORT" -ge 6 ]; then
+    echo "$TS ALERT: queue unhealed for $SHORT cycles (ready:$READY need:$NEED) — chain is failing, check /tmp/tokvideo-refill.log" >> "$LOG"
+  fi
+
+  if { [ -n "$NEED" ] || [ "$READY" -lt 8 ]; } && [ ! -f "$LOCK" ]; then
     echo "$TS ${NEED:+gaps:$NEED }${READY:+ready:$READY} -> refill chain" >> "$LOG"
     touch "$LOCK"
     ( /Users/kazu.nx/devin_app/tokvideo/scripts/local/refill-chain.sh >> /tmp/tokvideo-refill.log 2>&1; rm -f "$LOCK" ) &

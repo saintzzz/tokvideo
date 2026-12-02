@@ -29,13 +29,17 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { isTeaserKey } from "./lib/teaser-keys.mjs";
+import { loadQuarantine, isBlocked } from "./lib/quarantine.mjs";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const LONG_DIR = path.join(ROOT, "src/suckhoe/long-form");
 const INDEX_TS = path.join(LONG_DIR, "index.ts");
 const LEDGER = path.join(ROOT, "src/suckhoe/published-long.json");
-const MIN_QUEUE = Number(process.env.MIN_QUEUE || 5);
+const MIN_QUEUE = Number(process.env.MIN_QUEUE || 10);
 const ARC_SIZE = Number(process.env.ARC_SIZE || 5);
+// Cap per invocation so a single chain run can't burn an hour of agent
+// sessions; the monitor refires until pending >= MIN_QUEUE anyway.
+const MAX_ARCS_PER_RUN = Number(process.env.MAX_ARCS_PER_RUN || 2);
 const WRITE = process.argv.includes("--write");
 const agentIdx = process.argv.indexOf("--agent");
 const AGENT = agentIdx > -1 ? process.argv[agentIdx + 1] : process.env.LOCAL_AGENT || "";
@@ -54,6 +58,35 @@ const MOTIF_POOL = [
   { arc: "can-nha-rong", title: "CĂN NHÀ RỖNG", hook: "căn nhà bỏ trống giữa làng, đêm nào cũng có tiếng quét nhà nhưng vào thì không có ai" },
   { arc: "dan-oc-den", title: "ĐÀN ỐC ĐEN", hook: "bầy ốc đen kéo về đồng sau trận mưa lạ, bà con bảo là đoàn quân đi mượn đường" },
   { arc: "hom-go-so", title: "HÒM GỖ SỒI", hook: "chiếc hòm gỗ sồi trôi về bãi sông, mở ra thấy đầy tóc người bện thành bím" },
+  { arc: "xac-song", title: "XÁC SÔNG", hook: "xác chết trôi về bãi sông, đêm tới nhà nạn nhân nghe tiếng gõ cửa ướt sũng" },
+  { arc: "tieng-khan-phat", title: "TIẾNG KHẤN PHẬT", hook: "tiếng khấn Phật vọng ra từ căn nhà đã niêm phong mười năm" },
+  { arc: "dam-cuoi-do", title: "ĐÁM CƯỚI ĐỎ", hook: "đám cưới rước dâu ban đêm trên đường làng, khách mời toàn mặt trắng bệch" },
+  { arc: "ao-sen", title: "AO SEN", hook: "ao sen sát mộ phần, đêm hè đom đóm bay thành vòng trên mặt nước đứng" },
+  { arc: "ben-do-cu", title: "BẾN ĐÒ CŨ", hook: "bến đò cũ bỏ trống ba năm, đêm mưa vẫn có tiếng mái chèo khua nước" },
+  { arc: "cai-guong-tho", title: "CÁI GƯƠNG THỜ", hook: "cái gương thờ trên ban ông bà, đêm nào cũng phản chiếu người lạ đứng sau lưng" },
+  { arc: "thap-tram-nam", title: "THẠP TRĂM NĂM", hook: "thạp cổ trăm năm giữa đồng, khai quật tìm vàng chỉ thấy tóc rối quấn quanh xương" },
+  { arc: "khuc-song-trang", title: "KHÚC SÔNG TRẮNG", hook: "khúc sông cát trắng nổi cồn, ban đêm có tiếng chèo ghe mà không thấy ghe" },
+  { arc: "ong-dat-cop", title: "ÔNG ĐẤT CỌP", hook: "tượng ông đất cọp trước cổng nhà quan, đêm nửa đầu tượng tự quay vào trong sân" },
+  { arc: "ban-tay-in", title: "BÀN TAY IN", hook: "bàn tay in trên tường nhà mới xây, trát lại xong sáng nào cũng thêm một cái" },
+  { arc: "xom-bo-hoang", title: "XÓM BỎ HOANG", hook: "xóm ven rừng bỏ hoang sau dịch tả năm xưa, đám cưới đi ngang phải thắp hương xin lối" },
+  { arc: "cai-chu-sau", title: "CÁI CHÙ SÂU", hook: "cái chù sâu bàn cổ trong tủ phòng thờ, ai chạm vào tối đó liệt nửa người" },
+  { arc: "den-long-do", title: "ĐÈN LỒNG ĐỎ", hook: "đèn lồng đỏ treo đầu hẻm mỗi đêm rằm, nhà treo lên thì đứa nhỏ ngủ không tỉnh" },
+  { arc: "cai-ao-mo-co", title: "CÁI AO MỘ CÔ", hook: "cái ao cạnh mộ cô hồn, rằm tháng bảy mặt nước dâng đen ngòm" },
+  { arc: "ngoi-am-tren-nui", title: "NGÔI AM TRÊN NÚI", hook: "ngôi am trên núi khóa cửa cả chục năm, đêm mưa đèn sáng lên có tiếng tụng kinh" },
+  { arc: "chiec-phao-ngo", title: "CHIẾC PHÁO NGÕ", hook: "chiếc pháo ngõ cổ trong rương gỗ mẹ để lại, đêm trước giỗ có tiếng kéo khóa" },
+  { arc: "con-duong-co-ho", title: "CON ĐƯỜNG CỎ HỒ", hook: "con đường đất qua bãi cát ven sông, đi đêm phải đếm đủ mười hai cột mốc" },
+  { arc: "giuong-go-cu", title: "GIƯỜNG GỖ CŨ", hook: "chiếc giường gỗ lim cũ đem từ nhà bác về, đêm nào cũng có vết nước loang ở đầu giường" },
+  { arc: "doi-giay-cu", title: "ĐÔI GIÀY CŨ", hook: "đôi giày vải cũ xếp ngay ngắn trước cửa phòng trọ, chủ trọ bảo đừng động vào" },
+  { arc: "nha-nan-tren-nui", title: "NHÀ NÀN TRÊN NÚI", hook: "nhà nàn thợ rừng bỏ lại sau mùa khai thác, đêm có khói bếp mà không ai" },
+  { arc: "con-suoi-lat", title: "CON SUỐI LẶT", hook: "con suối lặt sau chùa, người ta bảo đứng bên suối lúc hoàng hôn sẽ thấy mặt mình già đi" },
+  { arc: "cai-gio-trau", title: "CÁI GIỎ TRẦU", hook: "cái giỏ trầu cau để trên bàn thờ gia tiên, trầu tươi đêm nào cũng khô héo" },
+  { arc: "bui-chuoi-thieu", title: "BỤI CHUỐI THIÊU", hook: "bụi chuối thiêu đốt từ đợt dọn đất, tàn cháy đêm vẫn đỏ lòm mấy chục năm" },
+  { arc: "co-gai-ban-bun", title: "CÔ GÁI BÁN BÚN", hook: "cô gái bán bún đậu đầu chợ sớm, khách mua về mở túi ra toàn sâu bọ" },
+  { arc: "can-phong-cuoi", title: "CĂN PHÒNG CUỐI", hook: "căn phòng cuối dãy trọ luôn đóng cửa, ban đêm bóng đèn tự sáng tự tắt" },
+  { arc: "buc-hoa-dia-nguc", title: "BỨC HỌA ĐỊA NGỤC", hook: "bức họa địa ngục treo trong chánh điện chùa cổ, đêm nào mắt quỷ trong tranh cũng đổi hướng" },
+  { arc: "lang-hoa-trang", title: "LÀNG HOA TRẮNG", hook: "vườn hoa trắng nở cả làng đúng đêm rằm, hoa hái về cắm bên giường thì đứa nhỏ mê sảng" },
+  { arc: "nguoi-ban-ve-so", title: "NGƯỜI BÁN VÉ SỐ", hook: "người bán vé số quen mặt qua xóm mỗi chiều, hóa ra mất từ đợt lũ năm trước" },
+  { arc: "ong-gia-om-goi", title: "ÔNG GIÀ ÔM GỐI", hook: "ông già ôm gối ngủ ngoài hiên mấy đêm liền, sáng dậy mới biết gối vắt đầy tóc" },
 ];
 
 function loadJson(p) { return JSON.parse(readFileSync(p, "utf8")); }
@@ -61,10 +94,16 @@ function loadJson(p) { return JSON.parse(readFileSync(p, "utf8")); }
 function unpublishedSlugs() {
   const ledger = existsSync(LEDGER) ? loadJson(LEDGER) : {};
   const published = new Set(Object.keys(ledger));
+  const quarantine = loadQuarantine();
   const src = readFileSync(INDEX_TS, "utf8");
   const slugs = [...src.matchAll(/from "\.\/([a-z0-9-]+)\.json"/g)].map(m => m[1]);
   return slugs.filter(s => {
     if (published.has(s) || isTeaserKey(s)) return false;
+    // Quarantined episodes are not inventory either (black-gated like
+    // quan-tai-troi-tap-03 — counting them inflates pending and delays
+    // the refill the same way the dead stubs did).
+    const fp = path.join(LONG_DIR, `${s}.json`);
+    if (isBlocked(quarantine, s, fp)) return false;
     // Unpickable episodes are not inventory (same gates as
     // next-long-form-slug.mjs): legacy dialogue format and dead stubs
     // without scenePrompts/sceneImages. ba-ngay-truoc-dam-cuoi +
@@ -101,7 +140,15 @@ function pickMotif() {
   const dirs = loadDirectives();
   const avoid = new Set(dirs?.avoidMotifs ?? []);
   const fresh = MOTIF_POOL.filter(m => !used.has(m.arc) && !avoid.has(m.arc));
-  return fresh[0] ?? MOTIF_POOL.find(m => !used.has(m.arc)) ?? MOTIF_POOL[Math.floor(Math.random() * MOTIF_POOL.length)];
+  if (fresh.length) return fresh[0];
+  const unused = MOTIF_POOL.find(m => !used.has(m.arc));
+  if (unused) return unused;
+  // 2026-12-02: the old fallback returned a random USED motif and the
+  // writer then overwrite an existing <arc>-tap-0N.json in place — new
+  // beats on an old slug desyncs every committed asset. Fail loudly.
+  throw new Error(
+    `motif pool exhausted (${MOTIF_POOL.length} motifs all used) — add new motifs to MOTIF_POOL`,
+  );
 }
 
 // ------------------------------------------------------------- prompt ---
@@ -266,33 +313,56 @@ function register(slugs) {
 }
 
 // ---------------------------------------------------------------- main ---
-const pending = unpublishedSlugs();
+let pending = unpublishedSlugs();
 console.log(`queue-refill: ${pending.length} unpublished episodes (min ${MIN_QUEUE})`);
 if (pending.length >= MIN_QUEUE) { console.log("queue OK - nothing to do"); process.exit(0); }
 if (!WRITE) { console.log("QUEUE LOW - rerun with --write to generate an arc"); process.exit(2); }
 
-const motif = pickMotif();
-console.log(`writing arc "${motif.title}" (${motif.arc}) via ${AGENT || "api/pollinations"}`);
+const allWritten = [];
+let arcsWritten = 0;
+// Keep writing until the queue is back above MIN_QUEUE — one arc per
+// call left the buffer at ~5 episodes, thin enough that a single bad
+// week of asset generation drained it (CR-003).
+while (pending.length < MIN_QUEUE && arcsWritten < MAX_ARCS_PER_RUN) {
+  const motif = pickMotif();
+  console.log(`writing arc "${motif.title}" (${motif.arc}) via ${AGENT || "api/pollinations"}`);
 
-const outline = extractJson(await generate(arcPrompt(motif)));
-const premises = (outline.premises || []).slice(0, ARC_SIZE);
-if (premises.length !== ARC_SIZE) throw new Error(`outline gave ${premises.length} premises`);
+  const outline = extractJson(await generate(arcPrompt(motif)));
+  const premises = (outline.premises || []).slice(0, ARC_SIZE);
+  if (premises.length !== ARC_SIZE) throw new Error(`outline gave ${premises.length} premises`);
 
-const written = [];
-for (let i = 0; i < ARC_SIZE; i++) {
-  let ep = null, lastErr = null;
-  for (let attempt = 0; attempt < 3 && !ep; attempt++) {
-    try { ep = normalizeEpisode(extractJson(await generate(epPrompt(motif, premises, i))), motif, i); }
-    catch (e) { lastErr = e; console.warn(`  tap-0${i + 1} attempt ${attempt + 1}: ${e.message}`); }
+  const written = [];
+  for (let i = 0; i < ARC_SIZE; i++) {
+    let ep = null, lastErr = null;
+    for (let attempt = 0; attempt < 3 && !ep; attempt++) {
+      try { ep = normalizeEpisode(extractJson(await generate(epPrompt(motif, premises, i))), motif, i); }
+      catch (e) { lastErr = e; console.warn(`  tap-0${i + 1} attempt ${attempt + 1}: ${e.message}`); }
+    }
+    if (!ep) throw new Error(`tap-0${i + 1} failed: ${lastErr?.message}`);
+    const file = path.join(LONG_DIR, `${ep.slug}.json`);
+    // Never overwrite an existing episode — a slug collision here means
+    // the motif picker regressed, and rewriting beats under committed
+    // audio/captions/images corrupts every downstream asset.
+    if (existsSync(file)) {
+      throw new Error(`refusing to overwrite existing episode file: ${file}`);
+    }
+    writeFileSync(file, JSON.stringify(ep, null, 2) + "\n");
+    written.push(ep.slug);
+    console.log(`  wrote ${ep.slug} (${ep.beats.length} beats)`);
   }
-  if (!ep) throw new Error(`tap-0${i + 1} failed: ${lastErr?.message}`);
-  const file = path.join(LONG_DIR, `${ep.slug}.json`);
-  writeFileSync(file, JSON.stringify(ep, null, 2) + "\n");
-  written.push(ep.slug);
-  console.log(`  wrote ${ep.slug} (${ep.beats.length} beats)`);
+
+  register(written);
+  console.log(`registered in index.ts: ${written.join(", ")}`);
+  allWritten.push(...written);
+  arcsWritten++;
+  pending = unpublishedSlugs();
 }
 
-register(written);
-console.log("registered in index.ts");
-execSync("node scripts/validate-episodes.mjs", { cwd: ROOT, stdio: "inherit" });
-console.log("QUEUE REFILLED:", written.join(", "));
+if (allWritten.length) {
+  execSync("node scripts/validate-episodes.mjs", { cwd: ROOT, stdio: "inherit" });
+  console.log(`QUEUE REFILLED: ${allWritten.join(", ")}`);
+}
+if (pending.length < MIN_QUEUE) {
+  console.log(`still short: ${pending.length} < ${MIN_QUEUE} after ${arcsWritten} arc(s) — next chain run continues`);
+  process.exit(3);
+}
