@@ -129,5 +129,17 @@
       "caption": "Cuốn sổ còn ở nhà cai Phúc",
       "text": "Hậu đang ngủ bỗng ngồi bật dậy, lấy ngón tay miết xuống nền đúng bảy lần rồi nói bằng cái giọng khàn dưới giếng rằng cuốn sổ còn ở nhà cai Phúc. Tôi cúi giữ vai nó, lòng bàn tay thằng nhỏ lạnh ngắt, trong khi Lý soi đèn vào dấu son vừa đọc được tên người cai tổng đã chết. Ngoài ngõ, bầy ốc nối thành một hàng, bò thẳng về cánh cổng nhà con trai ông ấy."
     }
-  ]
+  ],
+  "sceneImages": {
+    "snail-rice-pot": "images/suckhoe-long/dan-oc-den-tap-03/snail-rice-pot.jpg",
+    "hau-hearth": "images/suckhoe-long/dan-oc-den-tap-03/hau-hearth.jpg",
+    "ly-kitchen": "images/suckhoe-long/dan-oc-den-tap-03/ly-kitchen.jpg",
+    "land-boundary": "images/suckhoe-long/dan-oc-den-tap-03/land-boundary.jpg",
+    "mao-memory": "images/suckhoe-long/dan-oc-den-tap-03/mao-memory.jpg",
+    "grain-measure": "images/suckhoe-long/dan-oc-den-tap-03/grain-measure.jpg",
+    "dry-well": "images/suckhoe-long/dan-oc-den-tap-03/dry-well.jpg",
+    "well-apparition": "images/suckhoe-long/dan-oc-den-tap-03/well-apparition.jpg",
+    "tu-do-door": "images/suckhoe-long/dan-oc-den-tap-03/tu-do-door.jpg",
+    "sealed-slip": "images/suckhoe-long/dan-oc-den-tap-03/sealed-slip.jpg"
+  }
 }

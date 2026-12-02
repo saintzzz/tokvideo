@@ -129,5 +129,17 @@
       "caption": "Tiếng đàn bà gọi tên Lý dưới giếng",
       "text": "Tôi theo dòng ốc tới giếng chung thì Hậu từ phía sau níu chặt vạt áo, mặt nó trắng bệch dưới ráng chiều. Nó chỉ xuống mặt nước, hỏi sao cô đứng bên bờ tre lại có bóng ở dưới giếng, áo còn nhỏ nước. Tôi ngẩng lên, chỉ thấy đám ốc đang tụ kín một gốc tre, còn dưới giếng vừa nổi lên tiếng đàn bà gọi tên Lý."
     }
-  ]
+  ],
+  "sceneImages": {
+    "doorstep_snails": "images/suckhoe-long/dan-oc-den-tap-01/doorstep_snails.jpg",
+    "broom_road": "images/suckhoe-long/dan-oc-den-tap-01/broom_road.jpg",
+    "red_rain_village": "images/suckhoe-long/dan-oc-den-tap-01/red_rain_village.jpg",
+    "snail_formation": "images/suckhoe-long/dan-oc-den-tap-01/snail_formation.jpg",
+    "kitchen_lamp": "images/suckhoe-long/dan-oc-den-tap-01/kitchen_lamp.jpg",
+    "mud_floor_knocking": "images/suckhoe-long/dan-oc-den-tap-01/mud_floor_knocking.jpg",
+    "ancestral_altar": "images/suckhoe-long/dan-oc-den-tap-01/ancestral_altar.jpg",
+    "elder_gate": "images/suckhoe-long/dan-oc-den-tap-01/elder_gate.jpg",
+    "bamboo_gate": "images/suckhoe-long/dan-oc-den-tap-01/bamboo_gate.jpg",
+    "dry_well": "images/suckhoe-long/dan-oc-den-tap-01/dry_well.jpg"
+  }
 }
