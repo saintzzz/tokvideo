@@ -79,17 +79,6 @@ const videoPath = path.join(import.meta.dirname, "..", "out", `SucKhoeLong-${slu
 // 2026-08-22 (a 108-char title silently killed an otherwise-successful
 // render/upload). Fail loudly and early instead of burning another full
 // render on a title that was always going to be rejected.
-// Continuous channel-wide episode number (Chú 3 Duy "TẬP N" pattern) —
-// computed once here so the title and the ledger entry carry the same N.
-const globalEp = nextGlobalEp(ledger);
-const title = longFormTitle(episode, slug, globalEp);
-if ([...title].length > 100) {
-  console.error(
-    `Episode title is ${[...title].length} characters, over YouTube's 100-char limit: "${title}"`
-  );
-  process.exit(1);
-}
-
 // The ledger is needed before upload too: the previous arc episode's
 // videoId feeds the "Tập trước" link in this description, and after the
 // upload the previous video's description gets patched with the link to
@@ -100,6 +89,19 @@ const ledgerPath = path.join(import.meta.dirname, "..", "src", "suckhoe", "publi
 // can predate another run's just-published commit (2026-11-19 incident);
 // the double-dispatch guard below is only as good as the ledger is fresh.
 let ledger = freshLongLedger();
+
+// Continuous channel-wide episode number (Chú 3 Duy "TẬP N" pattern) —
+// computed once here so the title and the ledger entry carry the same N.
+// Must sit BELOW the fresh-ledger load (2026-12-03 bug: it used to run
+// above `let ledger` → TDZ crash killed every long upload).
+const globalEp = nextGlobalEp(ledger);
+const title = longFormTitle(episode, slug, globalEp);
+if ([...title].length > 100) {
+  console.error(
+    `Episode title is ${[...title].length} characters, over YouTube's 100-char limit: "${title}"`
+  );
+  process.exit(1);
+}
 // Watchdog can dispatch the same slug a delayed cron also picks — bail
 // early when the ledger already has this episode so double-dispatch is
 // a no-op instead of a duplicate upload (2026-11-07 missed-tick fix).

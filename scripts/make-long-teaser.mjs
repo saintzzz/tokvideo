@@ -144,9 +144,12 @@ if (coldSeg) {
     `[2:a]${audioIns}concat=n=${beats.length + 1}:v=0:a=1[ca]`,
     `[ca]atrim=0:${TARGET_SEC},afade=t=out:st=${fadeStart}:d=3[aout]`,
     sceneFilter("[0:v]", "C"),
-    `[ovC]trim=0:${coldSeg.sec},setpts=PTS-STARTPTS[v1]`,
+    // concat() rejects inputs with mismatched pix_fmt/fps/timebase —
+    // the two stills decode differently (yuvj444p vs yuv420p), which
+    // killed every cold-open build on CI (-22 Invalid argument).
+    `[ovC]trim=0:${coldSeg.sec},setpts=PTS-STARTPTS,format=yuv420p,fps=30,settb=AVTB,setsar=1[v1]`,
     sceneFilter("[1:v]", "H"),
-    `[ovH]setpts=PTS-STARTPTS[v2]`,
+    `[ovH]setpts=PTS-STARTPTS,format=yuv420p,fps=30,settb=AVTB,setsar=1[v2]`,
     `[v1][v2]concat=n=2:v=1[v]`,
   ].join(";");
 } else {
