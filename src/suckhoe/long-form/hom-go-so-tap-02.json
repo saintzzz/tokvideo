@@ -1,0 +1,133 @@
+{
+  "id": "hom-go-so-tap-02",
+  "arc": "hom-go-so",
+  "arcTitle": "HÒM GỖ SỒI",
+  "episode": 2,
+  "slug": "hom-go-so-tap-02",
+  "title": "Bím Tóc Siết Cổ Tay - Những Cái Tên Bị Cạo Khỏi Sổ Nợ",
+  "description": "Bóng đàn bà hiện dưới giếng, những bím tóc ướt tìm đến cổ tay các gia đình từng vay thóc cứu đói. Lần theo mảnh vải buộc tóc, Hạnh tìm thấy cuốn sổ bị xé giấu dưới miếu, mang những cái tên đã bị sửa bằng nét mực khác. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "hom-go-so"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A dripping black human hair braid tightly coiled around an elderly Vietnamese woman's wrist",
+    "A faceless long-haired woman reflected in well water beneath an empty stone rim",
+    "A torn antique debt ledger with scraped names and wet black hair trapped between its pages"
+  ],
+  "thumbTitle": "TÓC ĐÒI NỢ",
+  "scenePrompts": {
+    "well_reflection": "Photorealistic cinematic folk horror in an old rural Vietnamese village before electricity, close overhead view into a circular brick well, reflection of a motionless Vietnamese woman with extremely long black hair covering her face, empty well rim clearly visible above, oil lantern glow against black water, restrained supernatural dread, realistic textures, no text, no watermark, widescreen 16:9.",
+    "bound_wrist": "Photorealistic cinematic close-up of an elderly Vietnamese peasant woman's thin wrist tightly wrapped in a dripping braided lock of human hair, indigo cloth knot caught in the braid, spilled rice porridge on a wooden table, warm oil lamp light, period rural Vietnam, unsettling realism, no gore, no text, no watermark, widescreen 16:9.",
+    "poor_house": "Photorealistic cinematic interior of an impoverished rural Vietnamese thatched home before electricity, elderly female storyteller in a faded brown ao ba ba beside a frightened young Vietnamese woman named Hanh wearing a plain indigo blouse, elderly borrower sitting near a cold clay stove, cassava porridge and empty grain basket, oil lamp shadows, no text, no watermark, widescreen 16:9.",
+    "hair_cloth": "Photorealistic cinematic macro shot of a frayed indigo cotton strip with distinctive white three-stitch repairs tied around wet black human hair, young Vietnamese woman's hands examining the knot beneath an oil lamp, rough bamboo tray and old sewing basket behind, historical rural Vietnam, no text, no watermark, widescreen 16:9.",
+    "debt_households": "Photorealistic cinematic rural Vietnamese village lane before electricity, three impoverished farming families gathered in adjoining earthen doorways, adults showing wet black hair braids wound around their wrists, an elderly Vietnamese woman holding an oil lantern observes them, oppressive intimate folk horror, period clothing, no text, no watermark, widescreen 16:9.",
+    "midwife_memory": "Photorealistic cinematic portrait of an elderly Vietnamese midwife named Man wearing a faded brown blouse, weathered hands holding a repaired indigo cloth strip, young daughter Hanh in an indigo blouse listening beside a bamboo sewing basket, oil lamp lighting, old thatched house, emotional unease, no text, no watermark, widescreen 16:9.",
+    "shrine_steps": "Photorealistic cinematic folk horror at a small weathered rural Vietnamese communal shrine before electricity, young woman Hanh in an indigo blouse crouching beside a displaced foundation brick, young peasant man Phuc holding an oil lantern, elderly woman watching behind, a thin wet hair strand disappearing beneath the brick, realistic moss and clay, no text, no watermark, widescreen 16:9.",
+    "hidden_ledger": "Photorealistic cinematic close-up of a torn handmade debt ledger wrapped in decayed indigo cotton inside a shallow cavity beneath a Vietnamese shrine foundation, ragged stitched spine, missing pages, damp black hair between yellowed sheets, lantern glow, historical rural Vietnam, no readable text, no watermark, widescreen 16:9.",
+    "altered_names": "Photorealistic cinematic extreme close-up of an antique Vietnamese village debt ledger on a bamboo tray, scraped paper fibers beneath overwritten handwritten names, mismatched ink tones, altered grain quantities and a smeared old red seal, young woman's fingertip hovering above the damaged entries, oil lamp raking light, no legible typography, no watermark, widescreen 16:9.",
+    "receding_well": "Photorealistic cinematic overhead view of an ancient rural Vietnamese brick well before dawn, water unnaturally receding to reveal successive wet rings and dark interior bricks, long black hair hanging over the rim, young Vietnamese man Phuc and woman Hanh holding a lantern beside an elderly storyteller, tense realistic folk horror, no visible remains, no text, no watermark, widescreen 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "well_reflection",
+      "caption": "Dưới giếng có người đứng",
+      "text": "Dưới mặt giếng, người đàn bà đứng im, tóc phủ kín khuôn mặt. Tôi giơ ngọn đèn dầu sát thành gạch đã mòn vì dây gàu. Trên miệng giếng chẳng có ai ngoài bóng tôi đang run bần bật. Vậy mà bóng ấy vẫn ngửa đầu, tóc trườn ngược lên từng chút."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bound_wrist",
+      "caption": "Ai đang siết cổ tay bà?",
+      "text": "Từ căn chòi cạnh giếng, bà Năm gào thất thanh gọi cứu. Tôi chạy sang, thấy bím tóc ướt quấn chặt cổ tay bà. Ai đem tóc trong hòm buộc vào người đang nằm ngủ ấy? Hạnh vừa chạm mảnh vải buộc tóc, nút thắt bỗng siết sâu thêm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "poor_house",
+      "caption": "Chén cháo đổ dưới chân",
+      "text": "Tôi đỡ bà Năm ngồi xuống cạnh chén cháo khoai vừa đổ. Ngoài ngõ làng Vạn Bến, tiếng kêu cứu nổi thêm từng nhà. Phúc chạy tới, hai bàn tay còn xước vì nạy chiếc hòm. Hạnh giữ cổ tay bà Năm, mắt nhìn những ngón đang tím."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bound_wrist",
+      "caption": "Càng kéo, tóc càng siết",
+      "text": "Tôi luồn đầu cán muỗng dưới bím tóc, định nới cho bà Năm đỡ đau, nhưng cứ nhấc lên là bà lại rú. Hạnh vội giữ tay tôi, lấy khăn thấm nước ấm áp quanh chỗ bị siết. Lạ thay, bím tóc lạnh đến nỗi nước vừa chạm đã khiến bà Năm rùng mình, còn mùi bùn giếng cứ bốc lên giữa căn bếp tắt lửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "debt_households",
+      "caption": "Tóc chỉ tìm nhà từng vay thóc",
+      "text": "Tôi sang hai nhà vừa kêu ngoài ngõ, nhà nào cũng thấy một người lớn bị tóc quấn cổ tay. Đến khi hỏi chuyện cũ, tôi mới biết cả ba nhà đều từng vay thóc cứu đói hồi mất mùa. Nhà bác thợ rèn sát vách vẫn bình yên, dù con bác vừa múc nước cùng giếng chiều ấy; bác bảo nhà mình chưa từng ghi tên vay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "poor_house",
+      "caption": "Món nợ đã trả từ lâu",
+      "text": "Bà Năm nghe nhắc chuyện vay thì khóc, bảo mấy thúng thóc ấy vợ chồng bà đã trả đủ từ hồi đứa út chưa cai sữa. Tôi nhớ chính tay mình từng giúp bà phơi thóc trước lúc đem nộp, vậy mà sau đó ruộng vẫn bị giữ vì khoản lãi mới mọc thêm. Hạnh nghe hết, rồi cúi xuống nhìn cái nút vải nằm sát cổ tay bà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hair_cloth",
+      "caption": "Ba mũi chỉ trắng trên nút vải",
+      "text": "Dưới ngọn đèn tôi cầm, mảnh vải buộc tóc hiện rõ màu chàm bạc, mép vá bằng ba mũi chỉ trắng. Hạnh bảo mẹ mình từng giữ một dải giống vậy trong rổ kim, nhưng chưa dám nhận chắc. Nó chỉ nâng đầu vải rời lên xem; một sợi tóc mảnh bỗng duỗi khỏi bím, bò qua mép phản rồi hướng về cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midwife_memory",
+      "caption": "Bà Mận nhận ra mảnh vải",
+      "text": "Tôi nhờ người trông bà Năm rồi đưa Hạnh về hỏi bà Mận, mẹ nó, vốn làm nghề đỡ đẻ trong làng. Nhìn ba mũi vá Hạnh vẽ lại, bà lấy trong rổ kim một mẩu vải chàm còn đúng đường khâu ấy. Bà nói năm đó từng xé áo cũ cho mấy chị đi vay thóc buộc tóc, sau buổi phát chẩn ở miếu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midwife_memory",
+      "caption": "Tóc đã bị lấy ở miếu",
+      "text": "Tôi hỏi sao đi nhận thóc lại phải buộc tóc, bà Mận cứ vuốt mẩu vải mãi mới trả lời. Có chị trở về với tóc cụt ngang gáy, giấu trong khăn cả tháng, còn người phát thóc bảo đó là chuyện cầm cố đã thuận lòng. Hạnh nhìn mẹ, hỏi người đó có ghi vào sổ không; bà gật, rồi dặn chúng tôi coi chừng người sống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine_steps",
+      "caption": "Sợi tóc chui dưới chân miếu",
+      "text": "Trở lại nhà bà Năm, tôi thấy sợi tóc mảnh vẫn nằm qua ngưỡng cửa, kéo thành một vệt ướt về phía miếu. Hạnh xin Phúc cầm đèn đi cùng, còn tôi lẽo đẽo theo sau với nắm nhang chưa đốt. Đến bậc thềm, chúng tôi thấy đầu sợi tóc mắc vào một nút vải chàm, nửa nút khuất dưới viên gạch nền bị lệch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hidden_ledger",
+      "caption": "Cuốn sổ dưới viên gạch lệch",
+      "text": "Phúc vừa nhấc viên gạch, một mùi giấy mục phả lên, tanh lẫn mùi tóc lâu ngày ngâm nước. Tôi ghé đèn xuống thì thấy cuốn sổ bọc trong vải chàm, gáy bị giật bung, nhiều trang chỉ còn chân giấy. Hạnh trải khăn đón lấy, cẩn thận giữ nguyên cả lớp vải, bởi nút thắt ở góc bọc giống hệt nút đang siết tay bà Năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altered_names",
+      "caption": "Tên người vay bị cạo sửa",
+      "text": "Hạnh có học chữ, nó kê sổ lên chiếc khay tôi đem đựng nhang rồi đọc từng dòng dưới đèn. Ngay khoản vay nhà bà Năm, tên chồng bà bị cạo mỏng cả giấy, đè lên bằng tên một người đàn bà khác. Tôi nghiêng đèn cho nó soi; bên dưới nét mực sẫm, vẫn còn nét cuối của cái tên cũ mà bà Năm vừa nhắc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altered_names",
+      "caption": "Một món thóc mang hai tên",
+      "text": "Qua mấy trang còn liền, tôi nghe Hạnh đọc ra cùng ngày vay, cùng lượng thóc, nhưng tên người nhận đã bị đổi. Có dòng ghi trả xong bằng mực nhạt, phía trên lại chèn khoản thiếu mới bằng nét bút đậm hơn. Phúc đưa tay chặn ngọn đèn khỏi gió, bảo phải hỏi từng nhà trước khi kết luận, rồi nhờ tôi nhớ giúp những người còn sống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hidden_ledger",
+      "caption": "Giấy rách vẫn giữ một dấu tay",
+      "text": "Ở gần gáy sổ, Hạnh tìm được nửa trang còn dính dấu điểm chỉ đỏ và mấy chữ nói về tóc giữ làm tin. Phần ghi tên đã bị xé mất, chỉ còn một mảnh giấy nhỏ kẹt trong đường chỉ khâu. Tôi ngăn Phúc gỡ ra vì giấy đang ướt, rồi bọc cả cuốn vào khăn, định đợi sáng mang cho bà Mận nhận mặt chữ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bound_wrist",
+      "caption": "Bím tóc tự nới khỏi cổ tay",
+      "text": "Khi chúng tôi đem sổ về, bím tóc quanh tay bà Năm chợt lỏng ra, rơi xuống bên chén cháo đã nguội. Tôi vừa thở được một hơi thì người hai nhà kia cũng chạy sang, ôm những cổ tay hằn vết đỏ. Hạnh đặt cuốn sổ giữa phản cho mọi người nhìn, còn Phúc cúi nhặt bím tóc; đầu tóc ướt kéo dài, hướng thẳng về giếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "receding_well",
+      "caption": "Nước giếng đang tụt xuống",
+      "text": "Tôi theo Phúc và Hạnh ra giếng, thấy bóng đàn bà vẫn in dưới nước, một cánh tay giơ lên sát vách. Hạnh ôm cuốn sổ lùi lại khi tiếng gàu gỗ va liên hồi trong lòng giếng, dù dây treo đứng yên. Ngay dưới đèn tôi cầm, mặt nước tụt qua từng hàng gạch, để lộ một vệt tóc đen còn kéo xuống chỗ tối chưa nhìn thấy đáy."
+    }
+  ]
+}

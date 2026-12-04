@@ -1,0 +1,132 @@
+{
+  "id": "hom-go-so-tap-01",
+  "arc": "hom-go-so",
+  "arcTitle": "HÒM GỖ SỒI",
+  "episode": 1,
+  "slug": "hom-go-so-tap-01",
+  "title": "Hòm Đầy Bím Tóc Ướt - Tiếng Giếng Gọi Tên Mẹ",
+  "description": "Phúc nạy chiếc hòm gỗ sồi mắc ngoài bãi sông, để lộ hàng chục bím tóc ướt sũng giữa lúc giếng làng gọi đúng tên mẹ mình. Khi dân chài kể lại lời cấm phải chôn vật trôi dạt trước hoàng hôn, tôi mới hiểu vì sao mẹ thằng nhỏ run rẩy đến thế. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "hom-go-so"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "An open waterlogged oak chest packed with dozens of severed wet human braids tied with rotten brown cloth",
+    "A silver human braid rising from a wooden chest toward a young man's bare wrist",
+    "A long-haired woman's impossible upright reflection inside a dark village well"
+  ],
+  "thumbTitle": "HÒM TÓC GỌI MẸ",
+  "scenePrompts": {
+    "open_chest": "Photorealistic cinematic Vietnamese folk horror, historical rural northern Vietnam, close low angle of a waterlogged oak chest bursting open on a muddy riverbank, dozens of wet severed human braids coiled inside, one silver braid rising unnaturally, Phuc a lean young Vietnamese man in a faded brown tunic recoiling beside an elderly Vietnamese woman with a silver bun and indigo blouse, broken iron lock, dripping strands, late afternoon light, realistic anatomy and textures, 16:9, no text, no modern objects.",
+    "calling_well": "Photorealistic cinematic Vietnamese folk horror, an ancient circular brick village well seen beyond two frightened villagers, bamboo bucket hanging absolutely still above the black opening, Phuc a lean young Vietnamese man in a faded brown tunic turning toward the well, elderly Vietnamese woman with a silver bun and indigo blouse beside him, ominous depth and restrained natural light, historical rural northern Vietnam, 16:9, no text, no modern objects.",
+    "river_witness": "Photorealistic cinematic Vietnamese folk horror, Nam an elderly Vietnamese fisherman in a patched dark tunic kneeling in riverbank mud beside an open oak chest covered with a fishing net, his torn conical hat lying behind him, trembling muddy hands, elderly Vietnamese woman with a silver bun and indigo blouse watching beside Phuc in a faded brown tunic, historical rural northern Vietnam, intimate documentary realism, 16:9, no text.",
+    "oak_details": "Photorealistic cinematic macro detail of a waterlogged oak chest beneath a partially lifted coarse fishing net, dozens of black and gray human braids with uneven cut ends, rotten brown cloth ties, one tie stitched with green thread, strands slipping through the bottom plank seams into river mud, rusted iron bands, oppressive tactile realism, Vietnamese folk horror, 16:9, no text.",
+    "village_meal": "Photorealistic cinematic historical Vietnamese rural interior, a chipped ceramic bowl of sweet potato rice porridge held by an elderly woman in an indigo blouse, Lieu a gaunt middle-aged Vietnamese mother resting on a bamboo bed behind her, patched earthen kitchen with a visibly damaged thatched roof, modest household utensils, intimate muted daylight, grounded folk horror atmosphere, 16:9, no text, no modern objects.",
+    "burial_bank": "Photorealistic cinematic Vietnamese folk horror, villagers digging a shallow grave on a raised muddy riverbank beside a net-covered oak chest, elderly fisherman Nam directing them, elderly Vietnamese woman with a silver bun holding a bamboo carrying pole across the chest lid, dark water seeping into the grave, final amber sunlight touching the soil, historical rural northern Vietnam, 16:9, no text.",
+    "mother_door": "Photorealistic cinematic Vietnamese folk horror, Lieu a feverish gaunt middle-aged Vietnamese woman standing barefoot beside a thorny hedge on a village path near a riverbank, one hand clutching her collar, terrified gaze fixed on a brown cloth hair tie beneath a fishing net, her son Phuc in a faded brown tunic standing close, elderly woman with a silver bun supporting her arm, late afternoon, 16:9, no text.",
+    "shrine_path": "Photorealistic cinematic Vietnamese folk horror, Bay an elderly former village chief in a dark formal traditional tunic lifting a coarse fishing net with his wooden cane beside a waterlogged oak chest, fisherman Nam gripping the cane, Lieu shielding her young adult son behind an elderly woman in an indigo blouse, small weathered village shrine on the path behind them, tense restrained expressions, sunset, 16:9, no text.",
+    "night_well": "Photorealistic cinematic Vietnamese folk horror, historical rural village well at night, elderly Vietnamese woman with a silver bun holding a small oil lamp beside Phuc a lean young man in a faded brown tunic and Hanh a young Vietnamese woman in a plain earth-colored blouse, wet human braid tied with brown cloth and green stitching hanging over a bamboo bucket, an impossible upright reflection of a long-haired woman visible in the black well water, practical lamplight, deep shadows, 16:9, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "open_chest",
+      "caption": "Hòm bật nắp, tóc còn nhỏ nước",
+      "text": "Phúc vừa nạy khóa, nắp hòm gỗ sồi bật giáng vào đầu gối tôi. Hàng chục bím tóc ướt nằm cuộn kín lòng hòm đen như ổ rắn. Nước từ những đuôi tóc rỏ xuống những ngón chân trần của thằng nhỏ. Một bím bạc bỗng dựng lên, quệt ngang mu bàn tay tôi lạnh ngắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "calling_well",
+      "caption": "Dưới giếng, ai gọi tên mẹ Phúc?",
+      "text": "Từ giếng làng, tiếng đàn bà gọi rõ tên mẹ Phúc là chị Liễu. Tôi quay phắt lại, chỉ thấy chiếc gàu treo bất động trên thành giếng. Ai dưới đáy giếng lại biết tên người đang nằm bệnh trong nhà? Phúc vừa hé miệng đáp, bím tóc bạc đã trườn tới cổ tay nó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "river_witness",
+      "caption": "Tóc trong hòm không chịu nằm yên",
+      "text": "Tôi chộp cổ áo Phúc, kéo nó lùi khỏi đám tóc đang ngóc dậy. Chú Năm chài lội qua bãi bùn, chiếc nón rách nát rơi sau lưng. Chú nhìn lòng hòm rồi quỳ sụp xuống, hai bàn tay run bần bật. Tận bến làng Vạn Sậy, chưa từng thấy chú khiếp đảm đến như vậy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "river_witness",
+      "caption": "Lời cấm chỉ được kể sau khi mở",
+      "text": "Chú Năm giật tấm lưới khỏi vai, phủ vội lên miệng hòm rồi mới bảo tôi gọi người mang cuốc. Chú nói hồi nhỏ từng nghe ông nội dặn, thứ gì trôi dạt sau lũ phải chôn lại trước hoàng hôn, đừng đem về cửa. Tôi hỏi vì sao chú không nói sớm, chú cứ nhìn cái khóa vừa gãy, môi mấp máy mà chẳng thành lời."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "oak_details",
+      "caption": "Những đầu bím buộc vải nâu",
+      "text": "Tôi lấy cán rổ vén một góc lưới, thấy mỗi bím tóc đều buộc bằng một dải vải nâu đã mục. Có bím dài đến khuỷu tay, có bím ngắn ngủn, chỗ chân tóc bị cắt nham nhở như người cầm kéo đang giận dữ. Phúc bảo chỉ định kiếm mấy tấm ván sửa mái bếp cho mẹ, nào ngờ thứ nó cạy được lại khiến chú Năm không dám đứng gần."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_meal",
+      "caption": "Bát cháo khoai còn trên tay tôi",
+      "text": "Bữa ấy, tôi mang bát cháo khoai sang cho chị Liễu, tiện gọi Phúc về ăn rồi mới gặp nó ngoài bãi. Nhà chị vừa mất luống đậu sau trận lũ, cơm phải độn khoai, mái bếp còn thủng một khoảng bằng cái nia. Nghe thằng nhỏ kể chuyện lấy ván, tôi thương đến thắt ruột, nhưng bàn tay vừa chạm tóc vẫn lạnh mãi không thôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "oak_details",
+      "caption": "Chiếc hòm nặng như có người giữ",
+      "text": "Chú Năm nhận ra gỗ sồi nhờ mấy năm vá thuyền chở hàng tận bến tỉnh, vậy mà chẳng đoán nổi chiếc hòm từ đâu trôi tới. Hai người đánh cá buộc thừng kéo nó lên doi đất cao, hòm chỉ nhích được một gang rồi đứng khựng. Tôi nhìn xuống, dưới đáy không mắc rễ cây nào, chỉ có những sợi tóc luồn qua khe ván, bám chặt vào bùn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burial_bank",
+      "caption": "Nắng còn, đất đã lạnh buốt",
+      "text": "Doi đất cao cạnh bãi là chỗ khô hiếm hoi, dân chài thường vá lưới ở đó sau mùa nước nổi. Chú Năm chọn chỗ ấy đào huyệt, còn tôi lấy chiếc đòn gánh chặn ngang nắp hòm cho Phúc khỏi phải chạm vào. Mỗi nhát cuốc bật lên một cục đất lạnh buốt, mặc dù nắng xế vẫn còn rọi đỏ bàn tay người đào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother_door",
+      "caption": "Mẹ Phúc nhận ra tiếng gọi",
+      "text": "Đang đào dở, Phúc níu áo tôi, chỉ về phía đường làng, nơi mẹ nó đứng chân trần bên bụi duối. Chị Liễu vốn sốt nằm ba hôm, vậy mà lúc ấy đã lần ra tận bãi, tay giữ cổ áo như sợ ai giật mất. Tôi đỡ chị ngồi xuống, chị chỉ hỏi giọng nào vừa gọi mình, rồi nhìn thấy một dải vải nâu thò dưới tấm lưới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother_door",
+      "caption": "Chị Liễu không dám gọi lại",
+      "text": "Tôi kể đúng tiếng gọi dưới giếng, chị Liễu cắn môi đến bật máu rồi bảo Phúc tuyệt đối đừng thưa. Chị nhận là có nghe, còn người gọi là ai thì nhất định không nói, chỉ xin tôi đưa thằng nhỏ về trước khi tối. Đến lúc chú Năm hỏi chị có nhận ra dải vải không, chị đang nắm tay tôi bỗng buông ra, giấu cả hai bàn tay vào nách."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burial_bank",
+      "caption": "Tiếng gõ nằm dưới lưỡi cuốc",
+      "text": "Huyệt vừa sâu ngang đầu gối thì dưới lớp đất chưa đào vang lên ba tiếng gõ, thong thả như gõ cửa nhà quen. Người cầm cuốc đứng sững, chú Năm cũng ngừng tay, bởi chiếc hòm vẫn nằm cách đó mấy bước. Tôi cúi nhìn đáy huyệt, thấy một vệt nước đen rịn lên theo từng tiếng gõ, mang theo mùi bồ kết cháy khét."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine_path",
+      "caption": "Ông Bảy bảo đem hòm đốt",
+      "text": "Ông Bảy, người từng làm lý trưởng, chống gậy từ lối miếu đi xuống, hỏi ai cho đào bãi rồi nhìn chằm chằm chiếc hòm. Ông bảo tóc rác sau lũ thì đem đốt, chôn ở đây chỉ tổ bẩn đất, còn lấy gậy hất thử tấm lưới. Chị Liễu lập tức kéo Phúc ra sau lưng tôi, động tác gấp đến nỗi chiếc khăn trên vai rơi xuống mà chị không nhặt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burial_bank",
+      "caption": "Bím tóc mắc giữa hai mép ván",
+      "text": "Chú Năm ôm chặt đầu gậy, xin ông Bảy để dân chài làm theo lệ cũ, rồi giục mọi người hạ hòm xuống huyệt. Khi đậy nắp, tôi thấy một bím tóc mắc ngang mép ván, đầu bím buộc mảnh vải có đường khâu chỉ xanh. Tôi dùng đòn gánh gạt nó vào, vậy mà dưới lớp lưới, cả đám tóc bỗng dồn về phía Phúc đang đứng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burial_bank",
+      "caption": "Đất phủ kín khi nắng vừa tắt",
+      "text": "Mấy người đàn ông phải cùng ghì nắp mới đóng được chiếc hòm, rồi lấp đất trong lúc vệt nắng cuối bò khỏi doi cao. Chú Năm cắm ba nén nhang bên nấm đất, dặn ai về nhà nấy, nghe gọi ngoài ngõ cũng đừng mở cửa. Tôi nhìn làn khói vừa lên đã ép sát mặt bùn, còn chị Liễu cứ hỏi đi hỏi lại rằng chúng tôi có chôn kịp hay không."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_well",
+      "caption": "Gàu nước trở lên đầy tóc",
+      "text": "Tối ấy, Hạnh, con gái bà đỡ Mận, chạy sang tìm tôi vì sợi dây gàu ở giếng cứ tự tuột xuống. Tôi cầm đèn dầu theo nó ra, gặp Phúc đang ghì đầu dây, bảo mẹ khát mà nước kéo lên lần nào cũng đen. Hạnh giúp nó nhấc gàu qua thành giếng, dưới ánh đèn của tôi, một bím tóc buộc vải chỉ xanh nằm vắt trên miệng gàu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_well",
+      "caption": "Bóng tóc đứng dưới mặt giếng",
+      "text": "Tôi nhận ra đường chỉ xanh, tay cầm đèn chao mạnh, dầu nóng đổ cả xuống ngón cái mà chẳng thấy đau. Hạnh giữ vai Phúc, còn tôi rọi xuống lòng giếng, thấy bóng một người đàn bà tóc dài đứng thẳng trên mặt nước. Trên bờ chỉ có ba chúng tôi, vậy mà cái bóng ngẩng mặt, cất tiếng gọi chị Liễu rồi hỏi rõ từng lời: chị còn giữ tờ giấy ấy không?"
+    }
+  ]
+}

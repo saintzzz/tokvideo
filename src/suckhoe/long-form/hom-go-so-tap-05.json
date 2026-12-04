@@ -1,0 +1,133 @@
+{
+  "id": "hom-go-so-tap-05",
+  "arc": "hom-go-so",
+  "arcTitle": "HÒM GỖ SỒI",
+  "episode": 5,
+  "slug": "hom-go-so-tap-05",
+  "title": "Bím Tóc Bò Vào Mâm Giỗ - Người Dưới Giếng Đòi Lại Tên",
+  "description": "Bím tóc ướt bò vào mâm giỗ, níu chân ông Bảy trước cuộc đối chất bên miệng giếng. Cuốn sổ nợ, chiếc trâm gãy và lời chứng bị chôn giấu buộc kẻ có tội trả lại ruộng thóc, để cô Lành được về nằm cạnh người thân. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "hom-go-so"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A dripping human hair braid crawling into a plate of Vietnamese sticky rice, bamboo chopsticks standing upright by themselves",
+    "Wet black braids tightly encircling an elderly village headman's ankles, dark water seeping through cracked bricks",
+    "A drowned Vietnamese woman's pale face reflected upside down in well water, her hair parting to reveal sorrowful eyes"
+  ],
+  "thumbTitle": "MÂM GIỖ ĐẦY TÓC",
+  "scenePrompts": {
+    "offering": "Photorealistic cinematic Vietnamese folk horror, historical rural northern Vietnam, intimate close-up of a dripping black human hair braid crawling into a ceramic plate of white sticky rice on a woven offering mat beside an ancient brick well, two bamboo chopsticks standing upright unnaturally, open dark oak chest nearby, incense smoke and flickering oil lamp, tactile wet strands, restrained supernatural dread, deep shadows, realistic materials, no text, no watermark.",
+    "bound": "Photorealistic cinematic Vietnamese folk horror, elderly former village headman wearing a dark brown traditional tunic, recoiling as wet black human hair braids coil around both ankles, black water spreading through cracked courtyard bricks, frightened villagers standing beyond the puddle, a young Vietnamese woman clutching a weathered ledger, ancient well behind them, oil lamp illumination, historically consistent rural clothing, no text, no watermark.",
+    "evidence": "Photorealistic cinematic historical Vietnamese village mystery, overhead close-up of a restored handwritten rice debt ledger and a separate water-damaged copied sheet beside a broken brass hairpin and a faded hand-sewn cloth ribbon on a bamboo winnowing tray, young Vietnamese woman's hands pointing to altered ink entries, villagers examining the evidence under an oil lamp, well courtyard at night, realistic worn paper and fabric, no readable text, no watermark.",
+    "witness": "Photorealistic cinematic historical rural Vietnam, a distressed middle-aged Vietnamese mother with hair tied in a plain cloth cord kneeling beside a woven mat, her young adult son supporting her shoulder, an elderly village midwife and an elderly Vietnamese woman holding a bowl of dark bean pudding nearby, villagers listening in silence, ancient brick well and modest memorial offerings, warm oil lamp light, intimate emotional realism, no text, no watermark.",
+    "flame": "Photorealistic cinematic Vietnamese folk horror action scene, an elderly former headman tipping a small ceramic oil cup toward a rice debt ledger while striking a flint, a young Vietnamese man snatching the ledger clear and a young woman stamping out a small flame on a reed mat, behind them a mass of wet black hair rises from an ancient brick well with pale gray lips barely visible between strands, dramatic practical firelight, no gore, no text, no watermark.",
+    "apparition": "Photorealistic cinematic Vietnamese folk horror, close view of still water inside an ancient brick well reflecting a sorrowful drowned Vietnamese woman upside down, long black hair extending across the water toward the rim, her hair slowly parting to reveal human eyes, incense and a ceramic offering bowl at the edge, villagers softly out of focus, supernatural image grounded in realistic water and stone, muted blue shadows and amber lamp light, no gore, no text, no watermark.",
+    "confession": "Photorealistic cinematic historical Vietnamese village confrontation, elderly former village headman kneeling on damp bricks beside a memorial mat, face trembling in shame, young Vietnamese woman reading a weathered ledger while poor village women raise wrists marked by faint red indentations, village elder recording testimony with a brush, two village guards standing nearby, a broken brass hairpin visible among the evidence, solemn oil lamp lighting, no readable text, no watermark.",
+    "restitution": "Photorealistic cinematic historical rural Vietnam, solemn restitution inside an old rice storehouse, villagers measuring grain with a traditional wooden measure leveled across the rim, a young Vietnamese woman checking a handwritten household list, an elderly Vietnamese woman watching beside a widow receiving a cloth sack of rice, through the doorway farmers reset boundary stakes in reclaimed paddies, natural daylight, humble authentic clothing, no readable text, no watermark.",
+    "burial": "Photorealistic cinematic historical Vietnamese countryside, respectful reburial on a grassy mound beside an older family grave, a small ceramic ossuary wrapped in clean white cloth being lowered carefully, elderly village midwife and elderly Vietnamese woman kneeling nearby, bereaved mother and adult son bowing before a simple new stone marker, women holding individual cloth bundles containing recovered hair braids, incense, quiet afternoon light, no exposed remains, no readable text, no watermark.",
+    "departure": "Photorealistic cinematic Vietnamese folk tale ending, empty dark oak chest sliding from a dry sandy riverbank into a quiet river at night, its lid gently closing, a thin trail of moisture on dry sand, elderly Vietnamese woman and a young adult man witnessing from the bank, old ferry landing beyond a bend, pale moonlight on realistic oak grain and water, peaceful release after haunting, no threatening figure, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "offering",
+      "caption": "Tóc bò vào mâm giỗ",
+      "text": "Từ miệng giếng, bím tóc ướt lạnh trườn thẳng vào đĩa xôi đang cúng. Đôi đũa bằng tre dựng đứng rồi chậm rãi quay về phía ông Bảy. Tôi thấy dưới chân ông, nước đen ngòm rịn qua từng kẽ gạch nứt. Trong chiếc hòm mở nắp, những nút bện đồng loạt co giật, siết chặt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bound",
+      "caption": "Ai đang níu chân ông Bảy?",
+      "text": "Ông Bảy giật lùi, nhưng bím tóc đã quấn kín cả hai mắt cá. Ai đang níu ông, khi mọi người vẫn đứng ngoài vòng nước đen ngòm? Hạnh ôm chặt cuốn sổ, bỗng nghe tiếng đàn bà rít dưới lòng giếng. Tiếng ấy đòi trả lại tên người chết trước khi nén nhang cháy hết."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "evidence",
+      "caption": "Giỗ muộn bên miệng giếng",
+      "text": "Đêm ấy, người làng Vạn Sậy làm giỗ muộn cho cô Lành chết oan. Tôi bưng chè kho, đứng cạnh bà Mận và mẹ thằng Phúc đang khóc. Trên nia, chiếc trâm gãy nằm sát mảnh vải vớt lên cùng hài cốt. Hạnh đặt sổ xuống chiếu, chặn tay ông Bảy lén lần tìm đá lửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "evidence",
+      "caption": "Tên người sống bị sửa",
+      "text": "Hạnh mở đúng trang sổ dán lại từ những mảnh giấu dưới miếu, đưa từng người soi dưới đèn dầu. Tôi nhìn thấy tên chồng chị Dậu nằm đè lên tên một người đã chết từ trước vụ đói, còn món vay hai đấu thành tám đấu. Phúc đặt bên cạnh tờ sao chép lấy từ giếng, những nét chữ chưa sửa khớp từng ngày lĩnh thóc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "evidence",
+      "caption": "Mảnh vải nhận ra chủ",
+      "text": "Bà Mận cầm mảnh vải buộc tóc, ngón tay già run tới mức tôi phải đỡ khuỷu bà. Bà chỉ đường khâu lệch do chính mình vá cho Lành trước hôm cô mất tích, rồi lật mặt vải cho những người đứng gần nhìn rõ mũi chỉ chàm. Mẹ Phúc đặt phần trâm còn giữ vào đầu trâm gãy, hai vết nứt khít nhau ngay trước mắt ông Bảy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "witness",
+      "caption": "Lời chứng của mẹ Phúc",
+      "text": "Mẹ Phúc quỳ xuống mép chiếu, nói chính bà đã giúp Lành sao lại những khoản nợ giả. Đêm Lành mang bản sao đi tố, bà đứng sau bụi duối và thấy ông Bảy giằng cô tới thành giếng; chiếc trâm của bà gãy lúc lao ra giữ tay Lành. Tôi nghe bà kể tới đó thì nghẹn, bởi bao năm nay bà vẫn buộc tóc bằng dây vải."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "witness",
+      "caption": "Nỗi sợ giữ miệng người sống",
+      "text": "Ông Bảy gằn giọng hỏi sao bà im đến tận bây giờ, rồi chỉ vào Phúc như muốn nhắc một điều cũ. Bà kéo con đứng cạnh mình, kể lời dọa sẽ thả thằng bé xuống giếng nếu bà hé miệng; hồi ấy nó còn ngủ trong thúng. Tôi thấy Phúc thôi siết nắm tay, chỉ cúi xuống đỡ mẹ, để bà tự nói hết lời mình đã nuốt mấy chục năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "flame",
+      "caption": "Ngọn lửa chạm vào cuốn sổ",
+      "text": "Lúc mọi người xúm lại nghe, ông Bảy hất chén dầu về phía cuốn sổ rồi bật đá lửa đã giấu trong lòng bàn tay. Phúc giật sổ lên vừa kịp, còn Hạnh đạp tắt đốm cháy trên mép chiếu cói. Tôi chưa kịp kêu thì mặt giếng trồi lên một búi tóc dài, trong đó lộ đôi môi xám đang mấp máy đúng tên mẹ Phúc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "apparition",
+      "caption": "Người dưới giếng đòi lại tên",
+      "text": "Bóng đàn bà đứng ngược trên mặt nước, tóc chạm tới chỗ ông Bảy quỵ xuống, nhưng không hề níu ai khác. Ông nhìn chiếc trâm, rồi nhìn tờ sao chép trong tay Phúc, hai hàm răng va nghe cầm cập. Tôi nghe rõ ông gọi Lành, xin cô buông chân, và thú nhận chính mình đã xô cô xuống khi cô không chịu giao chứng cứ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Từng bím tóc được trả lời",
+      "text": "Hạnh không cho ông lấp lời bằng tiếng khóc, cứ đọc từng khoản rồi hỏi tên người đã nộp tóc. Ông Bảy nhận đã sửa nợ, ép đàn bà cắt tóc làm tin, đem tóc nhốt vào hòm để dọa họ bỏ ruộng mà trừ. Tôi nhìn những cổ tay gầy giơ lên quanh chiếu, vết hằn còn đỏ; các bà lần lượt xác nhận món vay và thửa đất bị lấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "apparition",
+      "caption": "Lành không hề trộm thóc",
+      "text": "Phúc hỏi thẳng chuyện thóc mất, ông Bảy cúi đầu nhận đã vu cho Lành để không ai tin lời cô. Bà Mận nói lớn trước bàn giỗ rằng Lành chết vì giữ chứng cứ cho xóm nghèo, nào có bỏ làng theo trai hay ăn cắp của ai. Tôi thay bát nước cúng đã đục, thấy cái bóng dưới giếng lần đầu ngẩng mặt, tóc rẽ khỏi đôi mắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Lời nhận tội có người giữ",
+      "text": "Ông trưởng làng cho chép hết lời nhận tội, ghi riêng từng ruộng, từng món thóc, để các nhà bị hại cùng điểm chỉ làm chứng. Hai trai đinh giữ ông Bảy lại chờ giải lên huyện, còn sổ gốc, bản sao và chiếc trâm được gói riêng trước mặt mọi người. Tôi nhìn Hạnh giữ tờ kê trả của, dặn phải trả đủ cho cả những nhà đã dạt đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "restitution",
+      "caption": "Trả ruộng, trả thóc cho dân",
+      "text": "Những ngày sau, tôi theo Hạnh tới kho ông Bảy, nhìn từng đấu thóc được gạt ngang miệng, đong trả theo bảng kê có người làm chứng. Các bờ ruộng chiếm của dân được cắm lại mốc cũ; nhà nào đã mất người thì phần trả giao cho con cháu. Chị Dậu ôm túi thóc về nấu cháo cúng chồng, còn ông Bảy bị giải đi sau khi việc hoàn trả đã lập giấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burial",
+      "caption": "Đưa Lành khỏi đáy giếng",
+      "text": "Đợi các nhà nhận đủ phần mình, làng mới làm lễ cải táng Lành lên gò đất cạnh mộ mẹ cô. Tôi cùng bà Mận gói hài cốt bằng vải sạch, đặt những bím tóc đã nhận chủ vào từng vuông khăn để các bà tự mang về chôn. Mẹ Phúc cúi xin lỗi trước tiểu sành; Phúc đỡ bà, rồi khắc lại tên Lành trên tấm bia chẳng còn lời nhơ nhuốc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "apparition",
+      "caption": "Bím tóc cuối cùng tan đi",
+      "text": "Chiều hạ huyệt, tôi trở lại giếng thu mâm cúng thì thấy bóng tóc cuối cùng trải mỏng dưới làn nước trong. Hạnh đọc tên Lành một lần, báo ruộng và thóc đã trả đủ, mộ cũng nằm cạnh người thân như cô từng mong. Sợi tóc đen tan chậm, đôi đũa trên mâm ngả xuống; từ giếng chẳng còn tiếng gọi tên mẹ Phúc nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "departure",
+      "caption": "Chiếc hòm rời bãi sông",
+      "text": "Đêm đó, chiếc hòm đặt trên bãi cao bỗng rỉ nước, trượt qua vệt cát khô rồi xuống sông trước mắt tôi và Phúc. Nắp hòm khép êm, lòng hòm trống không, cứ theo dòng mà khuất sau khúc quanh có bến đò cũ. Sáng sau, tôi múc nước giếng vo gạo nấu nồi chè cúng Lành; mẹ Phúc ngồi bên hiên, chải tóc một lần mà tay không còn run."
+    }
+  ]
+}

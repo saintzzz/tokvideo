@@ -1,0 +1,134 @@
+{
+  "id": "hom-go-so-tap-03",
+  "arc": "hom-go-so",
+  "arcTitle": "HÒM GỖ SỒI",
+  "episode": 3,
+  "slug": "hom-go-so-tap-03",
+  "title": "Hài Cốt Dưới Giếng Cạn - Chiếc Trâm Của Mẹ",
+  "description": "Giếng làng cạn chỉ sau một đêm, để lộ hài cốt người đàn bà từng bị vu là trộm thóc. Chiếc trâm của mẹ Phúc và trang giấy ghi những món nợ cầm bằng tóc khiến lời đồn bỏ trốn bắt đầu rạn vỡ. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "hom-go-so"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Mud-stained skeletal hand tangled in glossy black hair, clutching rotten brown fabric",
+    "Tarnished silver rice-ear hairpin with one broken tip beside human teeth",
+    "Water-damaged debt record wrapped with a severed braid of human hair"
+  ],
+  "thumbTitle": "TRÂM BÊN HÀI CỐT",
+  "scenePrompts": {
+    "well-bones": "Photorealistic cinematic Vietnamese folk horror, close view into an ancient drained brick well, mud-stained skeletal hand caught in glossy black hair, scattered finger bones beneath a chipped wooden bucket, tarnished silver rice-ear hairpin near human teeth, cold reflected daylight, restrained non-graphic imagery, vertical composition, no text.",
+    "hair-turns": "Photorealistic cinematic Vietnamese folk horror, view over an elderly Vietnamese woman's shoulder into a deep village well, a young Vietnamese woman holding an oil lantern above the opening, a wet mass of black hair unnaturally oriented toward the lantern, taut coarse bucket rope, young Vietnamese man in faded indigo clothes gripping the stone rim, intimate dread, no text.",
+    "claw-marks": "Photorealistic cinematic detail of the interior of an old rural Vietnamese well, fresh black mud tide line high above the exposed bottom, distinct human fingernail scratches climbing damp green stone and old bricks, pale morning light falling into darkness, realistic textures, no text.",
+    "well-descent": "Photorealistic cinematic rural Vietnam in an unspecified pre-electricity era, young Vietnamese man in faded indigo clothes descending a bamboo ladder inside an empty village well, fishermen steadying coarse ropes at the rim, young Vietnamese woman with an oil lantern, elderly woman in a brown blouse watching anxiously, old oak chest covered by a woven rush mat visible in the nearby shrine courtyard, no text.",
+    "silver-hairpin": "Photorealistic cinematic macro shot of a young Vietnamese woman's hands using a plain cotton cloth to lift a muddy silver hairpin, delicate rice-ear ornament with one broken tip, exposed old brick recess and indistinct skeletal remains behind it, warm oil-lamp highlights against cool damp darkness, no gore, no text.",
+    "bamboo-record": "Photorealistic cinematic close-up, cracked wax seals on a short bamboo document tube beside a carefully unfolded aged sheet on a dry bamboo tray, four small stones securing its corners, faded handwritten Vietnamese names and accounting marks without clean legible lettering, elderly weathered hands nearby, bowl of spilled ginger water, no overlay text.",
+    "ledger-comparison": "Photorealistic cinematic overhead view of an elderly Vietnamese woman and a young Vietnamese woman comparing a torn village debt ledger with a separate preserved handwritten sheet, visibly scraped paper fibers and altered ink in the ledger, woven bamboo tray on a rough wooden table, daylight from shrine doorway, historical rural setting, no readable typography.",
+    "man-recognizes": "Photorealistic cinematic Vietnamese folk horror, elderly rural midwife with a walking stick recognizing a rotted brown blouse fragment on clean burial cloth beside respectfully covered skeletal remains, distinctive green thread stitching shaped like centipede legs, faded spool of green thread in her trembling hand, elderly female witness supporting her, grief and recognition, no graphic detail, no text.",
+    "covered-remains": "Photorealistic cinematic Vietnamese village shrine courtyard, recovered skeletal remains respectfully arranged on clean cotton cloth under banana-leaf shade, white head covering slipping as a wet black braid curls beneath its edge, incense smoke, young Vietnamese woman kneeling nearby, elderly woman frozen beside her, unsettling practical realism, no gore, no text.",
+    "mother-witness": "Photorealistic cinematic rural Vietnamese shrine interior, middle-aged Vietnamese mother with ash on her bare feet seated on the ground beside covered remains, two matching silver rice-ear hairpins on a bamboo tray, one missing a tip, her adult son kneeling beside her, old scar across her wrist partly exposed beneath a plain brown sleeve, emotional candlelit realism, no text.",
+    "bay-at-gate": "Photorealistic cinematic Vietnamese folk horror, elderly former village headman in a dark traditional tunic standing at a rural shrine gate, eyes fixed on an old document guarded by an elderly Vietnamese woman, wet black braid stretching across brick paving toward his sandals, one hand hidden behind his back tightly holding a small matchbox, deep doorway shadows, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "well-bones",
+      "caption": "Bàn tay trắng dưới đáy giếng",
+      "text": "Dưới đáy giếng sâu hoắm, bàn tay trắng hếu mắc trong búi tóc đen. Tôi thả chiếc gàu sứt miệng xuống, mấy đốt xương liền rơi lách cách. Phúc quỳ sụp bên thành đá, ngón tay bấu đến bật máu. Một chiếc trâm bạc lóe lên, nằm sát những chiếc răng còn nguyên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hair-turns",
+      "caption": "Sao trâm của mẹ nằm dưới ấy?",
+      "text": "Sao chiếc trâm bạc của mẹ Phúc lại nằm cạnh bộ xương mục ấy? Hạnh nghiêng ngọn đèn dầu cũ, búi tóc dưới giếng xoay về phía nó. Sợi dây thừng căng cứng, dù chiếc gàu gỗ chưa chạm đáy giếng. Tôi nắm chặt vạt áo Phúc, nghe tiếng đàn bà thở sau gáy mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "claw-marks",
+      "caption": "Dấu móng tay cào ngược lên",
+      "text": "Giếng cổ làng nghèo Cồn Dâu chưa từng cạn, kể cả mùa đói khát. Đêm trước, tôi còn múc nước giếng nấu cháo khoai cho bà Mận già. Sáng nay, vệt bùn đen thẫm ướt nhẹp nằm cao quá đầu người lớn. Dưới vệt ấy, những dấu móng tay cào ngược lên thành đá xanh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-descent",
+      "caption": "Nắp hòm gõ đúng ba lần",
+      "text": "Tôi sai người gọi mấy bác dân chài, đem thang tre cùng dây chão tới. Đợi họ xem xét lòng giếng, Phúc mới theo thang xuống, Hạnh đứng trên soi đèn cho nó. Chiếc hòm gỗ sồi vẫn để ngoài sân miếu, đậy bằng tấm chiếu cũ; vậy mà lúc chân Phúc chạm bùn, từ phía ấy lại vang lên tiếng nắp gỗ gõ ba lần."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-bones",
+      "caption": "Tóc còn quấn quanh cổ tay",
+      "text": "Phúc gạt lớp rong mỏng, để lộ bộ xương nghiêng dưới hốc gạch sụt. Quanh cổ tay còn mấy vòng tóc bện, đen nhánh như vừa được chải dầu bồ kết. Tôi nghe nó gọi với lên rằng có mảnh áo mắc dưới xương vai, rồi giọng nó tắt hẳn khi một bím tóc từ từ trượt qua mu bàn tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-hairpin",
+      "caption": "Bông lúa bạc gãy một cánh",
+      "text": "Hạnh bảo Phúc khoan đụng thêm, rồi nhờ bác chài hạ nó xuống bằng chiếc thang thứ hai. Từ miệng giếng, tôi thấy con nhỏ lấy khăn nâng chiếc trâm bạc khỏi bùn. Đầu trâm chạm hình bông lúa, một cánh đã gãy; Phúc nhìn đúng chỗ gãy ấy rồi nói mẹ nó vẫn cất chiếc trâm còn lại trong rương áo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo-record",
+      "caption": "Ống tre nằm cạnh hài cốt",
+      "text": "Ngay cạnh khuỷu tay bộ xương có một ống tre ngắn, hai đầu bịt sáp đã nứt. Hạnh đỡ lấy, quấn khăn mang lên trước; tôi ngồi chờ bên nong, tay run đến mức làm đổ cả bát nước gừng. Bên trong ống là tờ giấy gấp nhỏ, mép thấm nước nhưng phần giữa còn đọc được từng hàng tên đàn bà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo-record",
+      "caption": "Vay thóc phải cầm bằng tóc",
+      "text": "Tôi trải giấy lên chiếc mẹt khô, lấy bốn hòn sỏi chặn các góc. Dưới tên mỗi người là số thóc đã vay, rồi đến một hàng chữ nhỏ: nộp một bím tóc làm vật cầm. Có tên người tôi từng ngồi ăn bánh đúc chung, có người đã chết từ mùa giáp hạt, vậy mà khoản nợ vẫn được ghi nối sang năm sau."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger-comparison",
+      "caption": "Hai trang giấy, hai người mắc nợ",
+      "text": "Hạnh đem cuốn sổ rách tìm dưới miếu tối qua đặt cạnh tờ giấy. Tôi nhìn theo ngón tay nó: cùng một ngày vay, cùng một số thóc, nhưng tên người chịu nợ ở hai bên khác nhau. Chỗ giấy trong sổ bị cạo mỏng gần thủng, còn tờ trong ống tre giữ nguyên nét mực cũ, bên lề có chữ sao lại để làm chứng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "man-recognizes",
+      "caption": "Bà Mận nhận ra đường chỉ vá",
+      "text": "Đến khi người ta đưa hài cốt lên tấm vải sạch, bà Mận mới chống gậy bước vào. Tôi đỡ bà ngồi, thấy bà cứ nhìn chằm chằm mảnh áo nâu dính dưới xương vai. Đường vá hình chân rết bằng chỉ xanh còn đó; bà sờ túi áo mình, lôi ra cuộn chỉ đã bạc màu rồi gọi một tiếng Lành nghe đứt cả hơi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "man-recognizes",
+      "caption": "Lành đã chẳng hề bỏ trốn",
+      "text": "Bà Mận nói chính tay bà vá chỗ áo ấy, buổi chiều trước hôm cô Lành mất tích. Hôm đó Lành ghé xin bát cháo, còn nhờ bà xem vết cắt sát chân tóc, đau đến không nằm ngửa được. Tôi nhớ sau đó cả làng chỉ nghe chuyện cô lấy trộm thóc rồi bỏ trốn, chẳng nhà nào chịu giữ lại manh áo cho cô."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger-comparison",
+      "caption": "Nét chữ thứ hai trên tờ sao",
+      "text": "Tôi châm thêm nén nhang, bà Mận lại cúi xuống gần tờ giấy. Bà nhận ra nét chữ tròn ở mấy hàng đầu là của Lành, còn những hàng sau nhỏ và nghiêng hơn. Bà quay sang Phúc, hỏi mẹ nó có còn giữ nghiên mực sứt miệng không; ngày ấy bà từng thấy hai người đàn bà ngồi chép giấy dưới ngọn đèn dầu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "covered-remains",
+      "caption": "Tiếng răng dưới tấm khăn",
+      "text": "Phúc chạy đi đón mẹ, còn tôi ở lại che nắng cho những mảnh xương bằng tàu lá chuối. Hạnh vừa phủ khăn lên đầu lâu thì bím tóc cạnh đó co lại, kéo góc khăn tuột xuống. Tôi không dám đưa tay giữ nữa; dưới lớp vải, tiếng răng chạm nhau lộc cộc, đều như có người đang rét."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-witness",
+      "caption": "Mẹ Phúc từng chép chứng cứ",
+      "text": "Mẹ Phúc tới, chân còn dính tro bếp, tay ôm chiếc trâm bạc cùng kiểu. Tôi đặt hai chiếc cạnh nhau, cùng hình bông lúa, riêng chiếc vớt từ giếng mất một cánh. Bà nhìn hài cốt rồi ngồi bệt xuống, thú nhận đã cho Lành mượn trâm ghim tóc và giúp chép lại tờ chứng cứ trước đêm cô mất tích."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-witness",
+      "caption": "Vết sẹo giấu dưới tay áo",
+      "text": "Tôi hỏi sao bấy lâu chị để người ta gọi Lành là kẻ trộm, chị chỉ kéo tay áo lên. Một vết sẹo cũ vắt ngang cổ tay, đúng chỗ những bím tóc đang quấn các nhà vay thóc. Chị chưa kịp nói nữa thì Hạnh giật tay tôi, chỉ bóng người đứng ngoài cổng miếu; ông Bảy đã tới từ lúc nào, mắt dán vào tờ giấy trên mẹt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay-at-gate",
+      "caption": "Hộp diêm sau lưng ông Bảy",
+      "text": "Ông Bảy bảo giấy dưới bùn dễ sinh tà, phải đốt ngay cho người chết yên. Tôi kéo chiếc mẹt về phía mình, còn mẹ Phúc bỗng chụp lấy tay con, nói đừng để ông ấy lấy tờ sao. Dưới tấm khăn, bím tóc ướt trườn dài tới đôi dép ông Bảy; ông lùi lại, bàn tay giấu sau lưng đang bóp chặt một hộp diêm."
+    }
+  ]
+}

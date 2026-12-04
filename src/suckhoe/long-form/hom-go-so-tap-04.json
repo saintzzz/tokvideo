@@ -1,0 +1,133 @@
+{
+  "id": "hom-go-so-tap-04",
+  "arc": "hom-go-so",
+  "arcTitle": "HÒM GỖ SỒI",
+  "episode": 4,
+  "slug": "hom-go-so-tap-04",
+  "title": "Cuốn Sổ Cháy Bò Ra Tóc - Mẹ Phúc Chỉ Mặt Kẻ Giết Người",
+  "description": "Ông Bảy tìm cách thiêu cuốn sổ nợ rồi đẩy tội sang Phúc, nhưng một bím tóc ướt bò ra từ ngọn lửa. Trước những trang giấy cháy dở, mẹ Phúc kể lại đêm cô Lành bị sát hại dưới giếng và bí mật những món nợ đổi bằng tóc người. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "hom-go-so"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A wet human braid crawling from a burning handwritten debt ledger",
+    "Rusty scissors closing by themselves around a silver hair",
+    "A named cloth tied around a dripping braid strangling an elderly man's cane"
+  ],
+  "thumbTitle": "TÓC BÒ KHỎI LỬA",
+  "scenePrompts": {
+    "burning_ledger": "Photorealistic cinematic Vietnamese folk horror, close-up of a wet black human braid crawling from a burning handwritten debt ledger on a clay cooking hearth, spilled rice porridge steaming on embers, an elderly Vietnamese man's wrinkled hand recoiling, rural northern Vietnam in the early twentieth century, amber firelight against deep shadows, realistic paper and hair textures, no gore, no text overlay.",
+    "accusing_finger": "Photorealistic cinematic scene inside an early twentieth-century Vietnamese village kitchen, elderly former village chief Bay wearing a dark silk tunic thrusting a scorched ledger toward young Vietnamese fisherman Phuc in a faded brown cotton shirt, accusing finger near his face, elderly female storyteller in an indigo blouse standing protectively beside him, villagers crowding the doorway, tense expressions, smoky oil-lamp lighting, no modern objects, no text overlay.",
+    "wet_scissors": "Photorealistic cinematic macro shot of old rusted iron scissors closing around a single silver hair on a damp beaten-earth kitchen floor, droplets gathering beneath the metal despite the dry surroundings, blurred bare feet and brown cotton hems in the background, early twentieth-century rural Vietnam, low oil-lamp lighting, unsettling realistic detail, no gore, no text overlay.",
+    "altered_debts": "Photorealistic cinematic close-up of young Vietnamese woman Hanh in a plain earth-brown blouse holding a charred handwritten debt page beside a bamboo tray of cold rice cakes, overwritten numerals and scraped names visible as indistinct ink marks, elderly midwife Man gripping the wrist of a man holding a wooden cane, villagers examining the evidence under an oil lamp, historical Vietnamese kitchen, no text overlay.",
+    "mother_testimony": "Photorealistic cinematic Vietnamese folk horror, exhausted middle-aged Vietnamese mother in a faded brown blouse sitting on a bamboo cot, trembling hands beside an old silver hairpin with a chipped grain-shaped tip, elderly woman in an indigo blouse supporting her, young fisherman kneeling nearby, dark wooden room lit by a small oil lamp, intimate emotional realism, no modern objects, no text overlay.",
+    "grain_measure": "Photorealistic cinematic historical flashback in a Vietnamese village grain store during a famine, young Vietnamese woman Lanh in a faded brown cotton blouse carefully watching a wooden grain measure beside rice sacks, elderly village chief Bay writing in a ledger behind a rough desk, thin villagers holding nearly empty baskets, early twentieth-century rural northern Vietnam, dusty light entering through bamboo slats, no text overlay.",
+    "hair_collateral": "Photorealistic cinematic historical Vietnamese folk horror, open oak chest containing tightly braided human hair tied with faded cloth identification strips, old iron scissors resting beside the chest, a frightened Vietnamese peasant woman clutching her cropped hair at the nape, wealthy village chief's dark silk sleeve in the foreground, dim grain store, realistic subdued colors, no blood, no text overlay.",
+    "copied_evidence": "Photorealistic cinematic close-up of two generations of Vietnamese women carefully opening the stitched inner seam of an old padded cotton jacket, folded yellowed handmade paper emerging from the lining, scorched ledger pages and a tarnished silver hairpin on a bamboo mat nearby, young fisherman guarding the wooden doorway, early twentieth-century rural Vietnam, warm oil-lamp illumination, no text overlay.",
+    "well_memory": "Photorealistic cinematic historical flashback at an old Vietnamese stone village well, elderly village chief Bay in a dark silk tunic looming over young woman Lanh at the stone rim, another Vietnamese woman half concealed behind the masonry with one hand reaching forward, a silver hairpin suspended above black water, tense restrained composition, cold moonlight and distant shrine lantern glow, no graphic violence, no text overlay.",
+    "summons_at_well": "Photorealistic cinematic Vietnamese folk horror, close-up of an empty low wooden chair pressed against an ancient stone well rim, a dripping black braid coiled on its seat and tied with a faded cloth name strip bearing indistinct ink marks, elderly Vietnamese woman holding an oil lamp at the edge of frame, black well water reflecting a faint curtain of female hair, historical rural Vietnam, ominous stillness, no text overlay."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "burning_ledger",
+      "caption": "Bím tóc bò khỏi lửa",
+      "text": "Một bím tóc đàn bà ướt bò khỏi cuốn sổ đang cháy trên bếp. Tôi hất nồi cháo xuống, dập lửa ngay dưới bàn tay nhăn nheo ấy. Ông Bảy choạng lùi, đánh rơi chiếc kéo còn vướng mấy sợi tóc bạc. Phúc vừa chạy tới cửa, ông đã chỉ thẳng mặt nó, kêu cướp sổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "accusing_finger",
+      "caption": "Ai đặt sổ vào tay Phúc?",
+      "text": "Ông Bảy dúi cuốn sổ cháy vào tay Phúc, rồi giằng cánh cửa bếp. Ngoài sân, tiếng mõ thúc người tới bắt đứa vừa đào giếng tìm xương. Tôi kéo tay nó ra, thấy tóc siết thành những vệt tím bầm. Ai đang siết chặt nó trước mặt kẻ thiêu sổ còn đứng trơ trơ?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_scissors",
+      "caption": "Chiếc kéo tự khép lại",
+      "text": "Chiếc kéo hoen gỉ dưới chân tôi tự khép, cắt phựt một sợi tóc. Bà Mận níu chặt cửa, chặn đám trai làng vừa xông vào bắt Phúc. Hạnh nhặt mảnh giấy cháy nham nhở, giấu dưới rá bánh đúc nguội ngắt. Tôi nghe mẹ Phúc gọi từ buồng, giọng khản đặc như vừa khóc nghẹn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "accusing_finger",
+      "caption": "Lời vu bên bếp cháy",
+      "text": "Tôi đứng chắn trước Phúc, kể rõ ông Bảy đã vào bếp lúc nó còn ngoài giếng, nhưng ông cứ gõ gậy xuống nền, lấn át từng lời. Ông bảo chính Phúc mở hòm gọi ma, nay đốt sổ để giấu chuyện lấy trộm đồ chôn dưới giếng làng Vạn Sậy. Mấy người còn đội ơn thóc cứu đói của ông liền nắm vai nó, chẳng chịu nhìn vạt áo ông đang ám khói."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altered_debts",
+      "caption": "Một đấu hóa mười đấu",
+      "text": "Hạnh bưng rá bánh đúc ra giữa bếp, lật mảnh giấy còn nóng trước mặt mọi người, rồi chỉ hai nét mực chồng lên nhau. Tôi ghé đèn mới thấy món vay một đấu thóc của nhà chị Dậu bị thêm thành mười, còn tên người đã trả bị cạo mất một nửa. Ông Bảy vung gậy hất rá bánh, nhưng bà Mận chụp lấy cổ tay ông, bảo giấy này phải để người vay nhận chữ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother_testimony",
+      "caption": "Mẹ Phúc nhận chiếc trâm",
+      "text": "Mẹ Phúc bước khỏi buồng, hai tay vịn khuôn cửa, mắt cứ dán vào chiếc kéo nằm dưới đất. Tôi đỡ bà ngồi xuống chiếc chõng, đặt bên bà chiếc trâm đã tìm được cạnh hài cốt cô Lành. Bà nhận đúng vết sứt hình hạt gạo ở đầu trâm, rồi xin mọi người ở lại nghe cho hết, bởi điều bà giấu bấy lâu đang khiến con mình phải chịu oan."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grain_measure",
+      "caption": "Thóc cứu đói thành nợ ruộng",
+      "text": "Tôi ngồi sát bên, nghe mẹ Phúc kể lại mùa đói năm ấy, khi nhiều nhà phải nấu cháo cám cầm hơi. Cô Lành từng phụ đong thóc ở kho ông Bảy, biết nhà nào nhận bao nhiêu, ngày nào đã trả, nên phát hiện số nợ trong sổ cứ tự dưng phình lớn. Những dấu điểm chỉ trên giấy nhận thóc được ông vin vào để bắt người ta giao ruộng, cả những nhà đã trả đủ cũng chẳng thoát."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hair_collateral",
+      "caption": "Mỗi bím tóc một lời dọa",
+      "text": "Mẹ Phúc nói tới đây thì đưa tay ôm gáy, khiến tôi nhận ra dưới khăn bà vẫn còn một lọn tóc ngắn chẳng buộc được vào búi. Ông Bảy bắt đàn bà mắc nợ nộp tóc, dọa đem tóc yểm trước bàn thờ tổ nếu họ dám cãi số thóc ghi trong sổ. Những bím tóc bị buộc vải ghi tên rồi khóa trong hòm gỗ sồi, để ai bước vào kho cũng thấy cái giá của việc mở miệng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "copied_evidence",
+      "caption": "Hai người đàn bà chép sổ",
+      "text": "Tôi hỏi vì sao chiếc trâm của bà lại nằm dưới giếng, bà nhìn Phúc rồi mới kể tiếp được. Cô Lành đã mang những tờ ghi thóc thật tới nhờ bà đối lại từng nhà, hai người thức bên đèn dầu sao tên cùng số thóc lên giấy bản. Khi phát hiện bị theo dõi, cô xé giấu phần sổ làm chứng dưới miếu, còn bà giữ bản chép trong đường nẹp chiếc áo bông cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_memory",
+      "caption": "Tiếng kéo bên miệng giếng",
+      "text": "Mẹ Phúc kể bà hẹn cô Lành bên giếng sau buổi cúng miếu, để cùng đem giấy lên trình người trên huyện. Tôi nghe mà lạnh cả chân khi bà nhắc tiếng kéo khép giữa đêm, rồi tiếng ông Bảy quát đòi những trang sổ bị lấy mất. Bà nấp sau thành giếng, tận mắt thấy ông giữ cô Lành bên mép đá, trong khi cô cứ gọi tên bà, xin mang chứng cứ chạy đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_memory",
+      "caption": "Cô Lành chưa từng bỏ trốn",
+      "text": "Bà nói ông Bảy đẩy cô Lành xuống giếng trước mắt mình, rồi chặn bà lại khi bà lao ra kêu cứu. Tôi nắm bàn tay đang run của bà, nghe bà kể chiếc trâm tuột khỏi búi tóc lúc giằng co, rơi theo tiếng nước cuối cùng. Sáng sau, ông loan tin cô Lành trộm thóc bỏ trốn, còn bà phải câm miệng vì ông dọa đứa con nhỏ ở nhà sẽ gặp nạn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_scissors",
+      "caption": "Chiếc kéo đã cắt tóc mẹ",
+      "text": "Phúc quỳ xuống trước mẹ, gỡ khăn cho bà, lộ khoảng tóc mọc lởm chởm sát gáy. Tôi nhìn chiếc kéo dưới nền rồi nhìn vết lõm trên một lưỡi kéo, đúng chỗ bà vừa tả trước khi cúi xuống. Bà bảo ông Bảy đã cắt tóc bà ngay đêm ấy, nhốt cùng tóc các con nợ để buộc bà nhớ lời đe dọa, còn bà sống từng ngày chỉ mong con lớn đủ sức nghe sự thật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altered_debts",
+      "caption": "Tên người sống dưới mực đen",
+      "text": "Ông Bảy gằn giọng bảo một người đàn bà sợ ma thì kể gì chẳng được, nhưng Hạnh đã gọi chị Dậu từ ngoài sân vào. Tôi nghe chị đọc đúng ngày mang thóc trả, rồi nhận nét điểm chỉ cạnh dòng chữ bị bôi, còn bà Mận nhớ hôm ấy chính mình đi đỡ đẻ ngang kho. Người giữ vai Phúc chậm rãi buông tay, trong bếp chỉ còn tiếng nước nhỏ từ một bím tóc mắc trên gấu áo ông Bảy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "copied_evidence",
+      "caption": "Bản chép trong áo bông",
+      "text": "Tôi theo mẹ Phúc vào buồng, lấy chiếc áo bông cất dưới đáy rương rồi ngồi tháo đường nẹp cho bà. Những tờ giấy bản ố vàng hiện ra, có dòng ghi cô Lành đã giấu phần sổ gốc dưới miếu trước ngày mất tích. Hạnh đặt chúng cạnh những trang nhặt được và tờ tìm cùng hài cốt, đối từng khoản trước mặt người vay, còn Phúc đứng giữ cửa, mắt không rời ông Bảy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burning_ledger",
+      "caption": "Ông Bảy giật lấy ngọn đèn",
+      "text": "Ông Bảy bất thần chộp ngọn đèn, chực hất vào xấp giấy, tôi ôm rá chứng cứ lùi sát vách. Phúc giữ được tay ông, dầu đổ xuống nền mà bấc vừa tắt, để lại một mùi tanh ngai ngái như tóc ngâm lâu ngày. Từ cổ tay ông, bím tóc ướt tuột xuống quấn quanh cán gậy, kéo ông khuỵu trước cửa bếp, đúng nơi mọi người đều nhìn thấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "summons_at_well",
+      "caption": "Chiếc ghế trống cạnh giếng",
+      "text": "Tôi giao giấy cho Hạnh bọc vào lá chuối khô, nhờ bà Mận cùng hai nhà mắc nợ giữ tới buổi giỗ bên giếng đêm sau. Mẹ Phúc bằng lòng ra trước làng làm chứng, còn ông Bảy bị những người từng giao ruộng cho ông giữ lại chờ đối chất. Khi tôi đem đèn ra giếng, một chiếc ghế đã nằm sát miệng đá, trên mặt ghế là bím tóc buộc mảnh vải ghi tên ông Bảy."
+    }
+  ]
+}
