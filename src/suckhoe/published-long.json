@@ -1371,7 +1371,8 @@
     "videoId": "CF6at1CQxrE",
     "publishedAt": "2026-12-03T14:06:57.236Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyECDETwy3DE-_i0-54AaABAg"
   },
   "can-nha-rong-tap-05": {
     "videoId": "Ig2qV_eaWGU",
@@ -1388,19 +1389,22 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 92,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgzoNnMbq_2v7BNm5rF4AaABAg"
   },
   "dan-oc-den-tap-02-teaser": {
     "videoId": "g-sqaxvmId8",
     "publishedAt": "2026-12-04T05:11:07.365Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugx-r19rOqQW7Zryze54AaABAg"
   },
   "dan-oc-den-tap-03-teaser": {
     "videoId": "6Y-x8wTmcCo",
     "publishedAt": "2026-12-04T08:47:37.088Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgywB3FktWEjMyW18ix4AaABAg"
   },
   "dan-oc-den-tap-02": {
     "videoId": "xRf8wx2m5wE",
@@ -1408,7 +1412,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 93,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugy3_MHYMwEZPuBMuLl4AaABAg"
   },
   "dan-oc-den-tap-03": {
     "videoId": "imgqiIQwR7A",
@@ -1416,6 +1421,7 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 94,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgzYJ_30RqHKxaLBcc14AaABAg"
   }
 }
