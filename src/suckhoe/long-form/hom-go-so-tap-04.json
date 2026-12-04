@@ -129,5 +129,17 @@
       "caption": "Chiếc ghế trống cạnh giếng",
       "text": "Tôi giao giấy cho Hạnh bọc vào lá chuối khô, nhờ bà Mận cùng hai nhà mắc nợ giữ tới buổi giỗ bên giếng đêm sau. Mẹ Phúc bằng lòng ra trước làng làm chứng, còn ông Bảy bị những người từng giao ruộng cho ông giữ lại chờ đối chất. Khi tôi đem đèn ra giếng, một chiếc ghế đã nằm sát miệng đá, trên mặt ghế là bím tóc buộc mảnh vải ghi tên ông Bảy."
     }
-  ]
+  ],
+  "sceneImages": {
+    "burning_ledger": "images/suckhoe-long/hom-go-so-tap-04/burning_ledger.jpg",
+    "accusing_finger": "images/suckhoe-long/hom-go-so-tap-04/accusing_finger.jpg",
+    "wet_scissors": "images/suckhoe-long/hom-go-so-tap-04/wet_scissors.jpg",
+    "altered_debts": "images/suckhoe-long/hom-go-so-tap-04/altered_debts.jpg",
+    "mother_testimony": "images/suckhoe-long/hom-go-so-tap-04/mother_testimony.jpg",
+    "grain_measure": "images/suckhoe-long/hom-go-so-tap-04/grain_measure.jpg",
+    "hair_collateral": "images/suckhoe-long/hom-go-so-tap-04/hair_collateral.jpg",
+    "copied_evidence": "images/suckhoe-long/hom-go-so-tap-04/copied_evidence.jpg",
+    "well_memory": "images/suckhoe-long/hom-go-so-tap-04/well_memory.jpg",
+    "summons_at_well": "images/suckhoe-long/hom-go-so-tap-04/summons_at_well.jpg"
+  }
 }

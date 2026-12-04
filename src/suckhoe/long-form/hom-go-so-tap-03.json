@@ -130,5 +130,18 @@
       "caption": "Hộp diêm sau lưng ông Bảy",
       "text": "Ông Bảy bảo giấy dưới bùn dễ sinh tà, phải đốt ngay cho người chết yên. Tôi kéo chiếc mẹt về phía mình, còn mẹ Phúc bỗng chụp lấy tay con, nói đừng để ông ấy lấy tờ sao. Dưới tấm khăn, bím tóc ướt trườn dài tới đôi dép ông Bảy; ông lùi lại, bàn tay giấu sau lưng đang bóp chặt một hộp diêm."
     }
-  ]
+  ],
+  "sceneImages": {
+    "well-bones": "images/suckhoe-long/hom-go-so-tap-03/well-bones.jpg",
+    "hair-turns": "images/suckhoe-long/hom-go-so-tap-03/hair-turns.jpg",
+    "claw-marks": "images/suckhoe-long/hom-go-so-tap-03/claw-marks.jpg",
+    "well-descent": "images/suckhoe-long/hom-go-so-tap-03/well-descent.jpg",
+    "silver-hairpin": "images/suckhoe-long/hom-go-so-tap-03/silver-hairpin.jpg",
+    "bamboo-record": "images/suckhoe-long/hom-go-so-tap-03/bamboo-record.jpg",
+    "ledger-comparison": "images/suckhoe-long/hom-go-so-tap-03/ledger-comparison.jpg",
+    "man-recognizes": "images/suckhoe-long/hom-go-so-tap-03/man-recognizes.jpg",
+    "covered-remains": "images/suckhoe-long/hom-go-so-tap-03/covered-remains.jpg",
+    "mother-witness": "images/suckhoe-long/hom-go-so-tap-03/mother-witness.jpg",
+    "bay-at-gate": "images/suckhoe-long/hom-go-so-tap-03/bay-at-gate.jpg"
+  }
 }

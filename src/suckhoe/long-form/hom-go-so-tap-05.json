@@ -129,5 +129,17 @@
       "caption": "Chiếc hòm rời bãi sông",
       "text": "Đêm đó, chiếc hòm đặt trên bãi cao bỗng rỉ nước, trượt qua vệt cát khô rồi xuống sông trước mắt tôi và Phúc. Nắp hòm khép êm, lòng hòm trống không, cứ theo dòng mà khuất sau khúc quanh có bến đò cũ. Sáng sau, tôi múc nước giếng vo gạo nấu nồi chè cúng Lành; mẹ Phúc ngồi bên hiên, chải tóc một lần mà tay không còn run."
     }
-  ]
+  ],
+  "sceneImages": {
+    "offering": "images/suckhoe-long/hom-go-so-tap-05/offering.jpg",
+    "bound": "images/suckhoe-long/hom-go-so-tap-05/bound.jpg",
+    "evidence": "images/suckhoe-long/hom-go-so-tap-05/evidence.jpg",
+    "witness": "images/suckhoe-long/hom-go-so-tap-05/witness.jpg",
+    "flame": "images/suckhoe-long/hom-go-so-tap-05/flame.jpg",
+    "apparition": "images/suckhoe-long/hom-go-so-tap-05/apparition.jpg",
+    "confession": "images/suckhoe-long/hom-go-so-tap-05/confession.jpg",
+    "restitution": "images/suckhoe-long/hom-go-so-tap-05/restitution.jpg",
+    "burial": "images/suckhoe-long/hom-go-so-tap-05/burial.jpg",
+    "departure": "images/suckhoe-long/hom-go-so-tap-05/departure.jpg"
+  }
 }
