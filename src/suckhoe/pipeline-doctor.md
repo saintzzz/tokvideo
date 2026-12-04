@@ -1,4 +1,4 @@
-# Pipeline doctor — 2026-12-03
+# Pipeline doctor — 2026-12-04
 
 ## Queue
 
@@ -6,9 +6,7 @@ Ready unpublished episodes: 9
 
 ## Failed workflow runs (last 24h)
 
-- 2026-12-03T11:48 3082f82 https://github.com/saintzzz/tokvideo/actions/runs/47099422173
-- 2026-12-03T02:18 ae6772e https://github.com/saintzzz/tokvideo/actions/runs/47018639749
-- 2026-12-03T02:18 ae6772e https://github.com/saintzzz/tokvideo/actions/runs/47018635006
+None — all runs green.
 
 ## Findings
 
