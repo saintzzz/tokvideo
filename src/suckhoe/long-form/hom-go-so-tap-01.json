@@ -128,5 +128,16 @@
       "caption": "Bóng tóc đứng dưới mặt giếng",
       "text": "Tôi nhận ra đường chỉ xanh, tay cầm đèn chao mạnh, dầu nóng đổ cả xuống ngón cái mà chẳng thấy đau. Hạnh giữ vai Phúc, còn tôi rọi xuống lòng giếng, thấy bóng một người đàn bà tóc dài đứng thẳng trên mặt nước. Trên bờ chỉ có ba chúng tôi, vậy mà cái bóng ngẩng mặt, cất tiếng gọi chị Liễu rồi hỏi rõ từng lời: chị còn giữ tờ giấy ấy không?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "open_chest": "images/suckhoe-long/hom-go-so-tap-01/open_chest.jpg",
+    "calling_well": "images/suckhoe-long/hom-go-so-tap-01/calling_well.jpg",
+    "river_witness": "images/suckhoe-long/hom-go-so-tap-01/river_witness.jpg",
+    "oak_details": "images/suckhoe-long/hom-go-so-tap-01/oak_details.jpg",
+    "village_meal": "images/suckhoe-long/hom-go-so-tap-01/village_meal.jpg",
+    "burial_bank": "images/suckhoe-long/hom-go-so-tap-01/burial_bank.jpg",
+    "mother_door": "images/suckhoe-long/hom-go-so-tap-01/mother_door.jpg",
+    "shrine_path": "images/suckhoe-long/hom-go-so-tap-01/shrine_path.jpg",
+    "night_well": "images/suckhoe-long/hom-go-so-tap-01/night_well.jpg"
+  }
 }
