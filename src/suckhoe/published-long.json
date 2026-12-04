@@ -1401,5 +1401,13 @@
     "publishedAt": "2026-12-04T08:47:37.088Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "dan-oc-den-tap-02": {
+    "videoId": "xRf8wx2m5wE",
+    "publishedAt": "2026-12-04T11:33:01.012Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 93,
+    "thumbnailPending": false
   }
 }
