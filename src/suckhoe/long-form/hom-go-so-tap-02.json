@@ -129,5 +129,17 @@
       "caption": "Nước giếng đang tụt xuống",
       "text": "Tôi theo Phúc và Hạnh ra giếng, thấy bóng đàn bà vẫn in dưới nước, một cánh tay giơ lên sát vách. Hạnh ôm cuốn sổ lùi lại khi tiếng gàu gỗ va liên hồi trong lòng giếng, dù dây treo đứng yên. Ngay dưới đèn tôi cầm, mặt nước tụt qua từng hàng gạch, để lộ một vệt tóc đen còn kéo xuống chỗ tối chưa nhìn thấy đáy."
     }
-  ]
+  ],
+  "sceneImages": {
+    "well_reflection": "images/suckhoe-long/hom-go-so-tap-02/well_reflection.jpg",
+    "bound_wrist": "images/suckhoe-long/hom-go-so-tap-02/bound_wrist.jpg",
+    "poor_house": "images/suckhoe-long/hom-go-so-tap-02/poor_house.jpg",
+    "hair_cloth": "images/suckhoe-long/hom-go-so-tap-02/hair_cloth.jpg",
+    "debt_households": "images/suckhoe-long/hom-go-so-tap-02/debt_households.jpg",
+    "midwife_memory": "images/suckhoe-long/hom-go-so-tap-02/midwife_memory.jpg",
+    "shrine_steps": "images/suckhoe-long/hom-go-so-tap-02/shrine_steps.jpg",
+    "hidden_ledger": "images/suckhoe-long/hom-go-so-tap-02/hidden_ledger.jpg",
+    "altered_names": "images/suckhoe-long/hom-go-so-tap-02/altered_names.jpg",
+    "receding_well": "images/suckhoe-long/hom-go-so-tap-02/receding_well.jpg"
+  }
 }
