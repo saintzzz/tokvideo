@@ -1,8 +1,8 @@
-# Channel report — 2026-12-02
+# Channel report — 2026-12-04
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
-Total views: 32
+Total views: 33
 Total videos: 14
 
 ## Last 28 days (channel-wide)
@@ -34,15 +34,18 @@ Videos under 15% avg retention: 4/4 — low % means viewers abandon early (hook 
 | videoId | Impressions | CTR% |
 |---|---|---|
 | 1ook5C5HtBs | 24 | 0.00 |
+| 3dcnsv3-Aas | 16 | 0.00 |
 | e1PQlrGSovM | 14 | 7.14 |
-| 3dcnsv3-Aas | 14 | 0.00 |
-| dN9w4Ixoqes | 10 | 0.00 |
-| dElz6HMW_J0 | 5 | 0.00 |
-| W2b3hBVNfic | 3 | 0.00 |
+| dN9w4Ixoqes | 12 | 0.00 |
+| dElz6HMW_J0 | 7 | 0.00 |
+| hU3zmJBJ3UM | 3 | 0.00 |
+| A85bT7_67XM | 2 | 0.00 |
+| W2b3hBVNfic | 2 | 0.00 |
+| Jr8ifVp_bjo | 1 | 0.00 |
 | Vf361_VAlJc | 1 | 0.00 |
 | HiJsHfuE6o4 | 1 | 0.00 |
 
-Videos with zero impressions: 0/8 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
+Videos with zero impressions: 0/11 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
 
 ## Most recent 14 videos
 
@@ -52,13 +55,13 @@ Videos with zero impressions: 0/8 recent uploads — 0 means YouTube never surfa
 | Sleepy Hollow, 1820 - the teacher who rode home at midnight and never arrived - Part 1 #Shorts | 4 | 0 | 0 | 2026-11-09 |
 | The Silver Bridge fell at rush hour - 46 people died - was it a warning? - Part 2 #Shorts | 1 | 0 | 0 | 2026-10-10 |
 | Point Pleasant 1966 - the red-eyed thing that warned the town - Part 1 #Shorts | 0 | 0 | 0 | 2026-10-10 |
-| Vasilisa outsmarts Baba Yaga - the skull-lanterns burn - Part 2 #Shorts | 6 | 0 | 0 | 2026-10-09 |
+| Vasilisa outsmarts Baba Yaga - the skull-lanterns burn - Part 2 #Shorts | 7 | 0 | 0 | 2026-10-09 |
 | The hut on chicken legs - the real Baba Yaga story - Part 1 #Shorts | 5 | 0 | 0 | 2026-10-09 |
 | The photograph on the mantel that explains everything - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | The girl in the pale dress on the lonely road - Part 1 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | They met in the middle of the field, each with a sack on his shoulder - Part 2 #Shorts | 10 | 0 | 0 | 2026-09-28 |
 | Two brothers split the harvest in half - then the piles stopped making sense - Part 1 #Shorts | 0 | 0 | 0 | 2026-09-28 |
-| Why a turnip became a pumpkin - the end of Stingy Jack - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-27 |
+| Why a turnip became a pumpkin - the end of Stingy Jack - Part 2 #Shorts | 1 | 0 | 0 | 2026-09-27 |
 | Stingy Jack tricked the Devil himself - Part 1 #Shorts | 3 | 0 | 0 | 2026-09-27 |
 | By square 40 the treasurers went pale - the math of the rice chessboard - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-27 |
 | The inventor asked for 'just rice' - the whole court laughed - Part 1 #Shorts | 2 | 0 | 0 | 2026-09-27 |
