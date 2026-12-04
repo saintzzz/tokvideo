@@ -1381,5 +1381,13 @@
     "globalEp": 91,
     "thumbnailPending": false,
     "pinnedCommentId": "UgzPBZkNzjCZWEBC6oV4AaABAg"
+  },
+  "dan-oc-den-tap-01": {
+    "videoId": "mywwV4DH3Sw",
+    "publishedAt": "2026-12-04T04:55:49.145Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 92,
+    "thumbnailPending": false
   }
 }
