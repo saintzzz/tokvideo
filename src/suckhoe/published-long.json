@@ -1389,5 +1389,11 @@
     "privacyStatus": "public",
     "globalEp": 92,
     "thumbnailPending": false
+  },
+  "dan-oc-den-tap-02-teaser": {
+    "videoId": "g-sqaxvmId8",
+    "publishedAt": "2026-12-04T05:11:07.365Z",
+    "locale": "vi",
+    "privacyStatus": "public"
   }
 }
