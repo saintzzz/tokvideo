@@ -7,12 +7,8 @@
   },
   "can-nha-rong-tap-05": {
     "kind": "black-gate",
-    "fails": 2,
+    "fails": 1,
     "lastRunId": 47018635006,
-    "lastFailAt": "2026-12-04T14:52:16.214Z",
-    "blocked": true,
-    "epMtime": 1796395890597.5454,
-    "quarantinedAt": "2026-12-04T14:52:21.337Z",
-    "expiresAt": "2026-12-07T14:52:21.337Z"
+    "lastFailAt": "2026-12-04T22:32:14.224Z"
   }
 }

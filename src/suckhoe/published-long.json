@@ -1428,7 +1428,8 @@
     "videoId": "mnt1C5qkJNY",
     "publishedAt": "2026-12-04T15:09:15.374Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugwzgb_0ez_c5bj3qeV4AaABAg"
   },
   "dan-oc-den-tap-05-teaser": {
     "videoId": "K4txGoozEtY",
@@ -1440,6 +1441,7 @@
     "videoId": "tdjq1Maof_8",
     "publishedAt": "2026-12-04T15:09:10Z",
     "locale": "vi",
-    "globalEp": 95
+    "globalEp": 95,
+    "pinnedCommentId": "UgwCDWuKY29y-CGBoxt4AaABAg"
   }
 }
