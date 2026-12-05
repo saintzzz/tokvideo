@@ -1492,7 +1492,8 @@
     "videoId": "rxefikcj6HY",
     "publishedAt": "2026-12-05T08:09:36.580Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugxobf3sFaQmb72vNVJ4AaABAg"
   },
   "hom-go-so-tap-02-teaser": {
     "videoId": "U150_1XBCCk",
@@ -1510,7 +1511,8 @@
     "videoId": "5-6zNKWJoV8",
     "publishedAt": "2026-12-05T08:09:30Z",
     "locale": "vi",
-    "globalEp": 100
+    "globalEp": 100,
+    "pinnedCommentId": "UgxQVHx8R00BIAX6EDB4AaABAg"
   },
   "hom-go-so-tap-04-teaser": {
     "videoId": "B2Unu3gKnPI",
