@@ -142,6 +142,38 @@ const lastSlug = Object.entries(ledger).find(([, v]) => v === latest)?.[0];
 const activeArc = lastSlug ? arcOf(lastSlug) : null;
 const canStartArc = arcStartsToday();
 
+// Orphaned-arc repair (2026-12-05): a mid-arc stall used to orphan the
+// whole arc — once another arc started, the old arc's remaining taps
+// became "new arcs", lost the morning window alphabetically, and never
+// shipped (ong-tho-duc tap-01 live since 2026-11-29 with tap-02..05
+// never published while dan-oc-den + hom-go-so leapfrogged it). An arc
+// with ANY published episode is unfinished business: its continuation
+// is window-free like the active arc, and outranks brand-new arcs.
+// Ordering: in-flight active arc first, then unfinished arcs by oldest
+// first-publish (viewers waiting longest), then new arcs.
+const arcFirstPublished = {};
+for (const [k, e] of Object.entries(ledger)) {
+  if (/-(teaser\d*|fb)$/.test(k) || !e?.videoId || !e.publishedAt) continue;
+  const a = arcOf(k);
+  if (!arcFirstPublished[a] || e.publishedAt < arcFirstPublished[a]) {
+    arcFirstPublished[a] = e.publishedAt;
+  }
+}
+const arcRank = (slug) => {
+  const a = arcOf(slug);
+  if (a === activeArc) return 0;
+  if (arcFirstPublished[a] != null) return 1;
+  return 2;
+};
+candidates.sort((a, b) => {
+  const ra = arcRank(a.slug), rb = arcRank(b.slug);
+  if (ra !== rb) return ra - rb;
+  if (ra === 1 && arcOf(a.slug) !== arcOf(b.slug)) {
+    return arcFirstPublished[arcOf(a.slug)].localeCompare(arcFirstPublished[arcOf(b.slug)]);
+  }
+  return a.priority - b.priority || a.slug.localeCompare(b.slug);
+});
+
 let picked = null;
 const stalledArcs = new Set();
 for (const c of candidates) {
@@ -152,7 +184,8 @@ for (const c of candidates) {
   // need the morning window.
   if (stalledArcs.has(arc)) continue;
   const continuing = activeArc && arc === activeArc;
-  if (!continuing && !canStartArc) continue; // new arc outside window
+  const resuming = !continuing && arcFirstPublished[arc] != null;
+  if (!continuing && !resuming && !canStartArc) continue; // brand-new arc outside window
   if (!ready(c.episode, c.slug)) {
     console.error(`Skipping "${c.slug}" — committed audio/visuals incomplete (CI cannot synthesize).`);
     stalledArcs.add(arc);
