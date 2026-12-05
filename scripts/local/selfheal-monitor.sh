@@ -98,5 +98,21 @@ while true; do
   # 2h test fails. Cheap — a few small page fetches per tick.
   EXP=$(node scripts/local/experiment-watch.mjs 2>&1 | tail -2 | tr '\n' ' ')
   [ -n "$EXP" ] && echo "$TS $EXP" >> "$LOG"
+
+  # CR-005 self-fixing loop: detect CI failures -> diagnose -> fix ->
+  # golive -> verify. Detached with its own lock (codex diagnosis takes
+  # minutes; the tick must not block). Stale lock swept at 30min —
+  # codex timeout is 10min, so 30 means the wrapper died.
+  FIXLOCK=/tmp/tokvideo-fix.lock
+  if [ -f "$FIXLOCK" ] && [ $(( $(date +%s) - $(stat -f %m "$FIXLOCK") )) -gt 1800 ]; then
+    rm -f "$FIXLOCK"
+  fi
+  # Fire on new failures OR when fix verification is still pending —
+  # the verify/revert passes must run even in green periods.
+  FIXPENDING=$(node -e "try{const s=require(process.env.HOME+'/.tokvideo-selfheal-fixes.json');process.stdout.write(Object.values(s.fixes||{}).some(f=>f.status==='pending')?'1':'')}catch{}" 2>/dev/null)
+  if { [ -n "$FAILS" ] || [ -n "$FIXPENDING" ]; } && [ ! -f "$FIXLOCK" ]; then
+    touch "$FIXLOCK"
+    ( node scripts/local/selfheal-fix.mjs >> /tmp/tokvideo-fix.log 2>&1; rm -f "$FIXLOCK" ) &
+  fi
   sleep 600
 done
