@@ -129,5 +129,17 @@
       "caption": "Cửa khép, người nhà được ngủ yên",
       "text": "Tôi đứng chờ cho chén cháo nguội, chỉ nghe nước vỗ đều vào chân cọc, chẳng còn dấu tay nào trên mạn đò. Thủy khép hộp đựng vòng, nắm tay mẹ đi về theo lối bờ tre, hai bóng người sát cạnh nhau dưới ngọn đèn tôi cầm. Từ bữa ấy, cửa nhà họ khép mỗi tối; tôi qua thăm nhiều lần, chưa lần nào nghe lại tiếng gõ thứ ba."
     }
-  ]
+  ],
+  "sceneImages": {
+    "hand-ledger": "images/suckhoe-long/xac-song-tap-05/hand-ledger.jpg",
+    "well-assembly": "images/suckhoe-long/xac-song-tap-05/well-assembly.jpg",
+    "receipts": "images/suckhoe-long/xac-song-tap-05/receipts.jpg",
+    "ferryman-confession": "images/suckhoe-long/xac-song-tap-05/ferryman-confession.jpg",
+    "grain-store": "images/suckhoe-long/xac-song-tap-05/grain-store.jpg",
+    "well-apparition": "images/suckhoe-long/xac-song-tap-05/well-apparition.jpg",
+    "landlord-admission": "images/suckhoe-long/xac-song-tap-05/landlord-admission.jpg",
+    "land-return": "images/suckhoe-long/xac-song-tap-05/land-return.jpg",
+    "family-offering": "images/suckhoe-long/xac-song-tap-05/family-offering.jpg",
+    "last-knock": "images/suckhoe-long/xac-song-tap-05/last-knock.jpg"
+  }
 }

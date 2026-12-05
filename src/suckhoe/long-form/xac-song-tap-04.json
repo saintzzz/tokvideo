@@ -129,5 +129,17 @@
       "caption": "Cửa nhà ông Nghị tự mở",
       "text": "Tới giếng, tôi thấy Thủy đặt cuốn sổ lên viên gạch, bên cạnh những tờ giấy người làng lần lượt mang ra. Phía nhà ông Nghị, tiếng gõ dồn đến nỗi con chó giữ cổng chui rúc dưới gầm phản, rồi hai cánh cửa từ từ hé mở. Ông ta đứng trong ngưỡng, áo lụa ướt từ bụng trở xuống; trước chân ông, những dấu tay bùn đang in từng cái một về phía chúng tôi."
     }
-  ]
+  ],
+  "sceneImages": {
+    "ferry_hand": "images/suckhoe-long/xac-song-tap-04/ferry_hand.jpg",
+    "tan_lantern": "images/suckhoe-long/xac-song-tap-04/tan_lantern.jpg",
+    "landing_witnesses": "images/suckhoe-long/xac-song-tap-04/landing_witnesses.jpg",
+    "ledger_memory": "images/suckhoe-long/xac-song-tap-04/ledger_memory.jpg",
+    "granary_crime": "images/suckhoe-long/xac-song-tap-04/granary_crime.jpg",
+    "wrapped_body": "images/suckhoe-long/xac-song-tap-04/wrapped_body.jpg",
+    "village_doors": "images/suckhoe-long/xac-song-tap-04/village_doors.jpg",
+    "deed_handprint": "images/suckhoe-long/xac-song-tap-04/deed_handprint.jpg",
+    "altar_hiding": "images/suckhoe-long/xac-song-tap-04/altar_hiding.jpg",
+    "dry_well_summons": "images/suckhoe-long/xac-song-tap-04/dry_well_summons.jpg"
+  }
 }
