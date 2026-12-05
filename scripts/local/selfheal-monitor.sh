@@ -92,5 +92,11 @@ while true; do
     touch "$LOCK"
     ( /Users/kazu.nx/devin_app/tokvideo/scripts/local/refill-chain.sh >> /tmp/tokvideo-refill.log 2>&1; rm -f "$LOCK" ) &
   fi
+
+  # Distribution experiment (2026-12-05): scrape public view counts of
+  # the clean-cohort teasers and auto-fire the lever ladder when the
+  # 2h test fails. Cheap — a few small page fetches per tick.
+  EXP=$(node scripts/local/experiment-watch.mjs 2>&1 | tail -2 | tr '\n' ' ')
+  [ -n "$EXP" ] && echo "$TS $EXP" >> "$LOG"
   sleep 600
 done

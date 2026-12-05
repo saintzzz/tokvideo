@@ -63,9 +63,13 @@ for (const slug of slugs) {
     continue;
   }
   // Round 2: climax cut needs >=5 committed beats past the 55% mark
-  // (16-beat arc -> window starts at beat 8, so ~11+ mp3s).
+  // (16-beat arc -> window starts at beat 8, so ~11+ mp3s). Gated by
+  // experiment-config.json — the distribution-recovery experiment may
+  // flip variant-2 off if the clean cohort fails the 2h view test.
+  const expCfg = JSON.parse(readFileSync(path.join(ROOT, "experiment-config.json"), "utf8"));
   const startBeat = Math.floor(info.ep.beats.length * 0.55);
   if (
+    expCfg.teaserVariant2 !== false &&
     !ledger[teaserKeyFor(slug, 2)]?.videoId &&
     info.mp3s - startBeat >= 5
   ) {
