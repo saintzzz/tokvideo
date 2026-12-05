@@ -1,14 +1,21 @@
 {
   "_comment": "CR-004 closed-loop distribution experiment. Flipped automatically by scripts/local/experiment-watch.mjs - never wait for a human. Levers are cumulative: each rung keeps previous rungs applied.",
-  "currentLever": 1,
-  "teaserVariant2": true,
+  "currentLever": 2,
+  "teaserVariant2": false,
   "titleMode": "suffix",
   "openingVisual": "hook",
   "leversApplied": [
     "cold-open-off",
-    "variant3-off"
+    "variant3-off",
+    "variant2-off"
   ],
   "experimentStartedAt": "2026-12-05T05:30:00.000Z",
-  "currentLeverAppliedAt": "2026-12-05T05:30:00.000Z",
-  "leverHistory": []
+  "currentLeverAppliedAt": "2026-12-05T09:59:04.324Z",
+  "leverHistory": [
+    {
+      "lever": 2,
+      "reason": "2h-fail",
+      "at": "2026-12-05T09:59:04.324Z"
+    }
+  ]
 }
