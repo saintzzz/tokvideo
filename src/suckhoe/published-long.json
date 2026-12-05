@@ -1505,5 +1505,11 @@
     "publishedAt": "2026-12-05T11:10:31.850Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "ong-tho-duc-tap-05": {
+    "videoId": "5-6zNKWJoV8",
+    "publishedAt": "2026-12-05T08:09:30Z",
+    "locale": "vi",
+    "globalEp": 100
   }
 }
