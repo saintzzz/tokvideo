@@ -129,5 +129,17 @@
       "caption": "Tiếng gõ nằm trong thành giếng",
       "text": "Tôi ôm Thủy lùi khỏi miệng giếng, dặn nó về gọi thầy giáo Bảy, người biết rõ từng nhà trong xóm. Con nhỏ vừa quay đi thì ba tiếng cộc vang lên trong thành gạch, sát chỗ bàn tay kia vừa chỉ. Một viên gạch rịn bùn đen, rồi từ khe tối bật ra giọng Nguyệt, nhỏ mà rõ: Bà Tư, đừng để họ lấp giếng."
     }
-  ]
+  ],
+  "sceneImages": {
+    "wet-bolt": "images/suckhoe-long/xac-song-tap-01/wet-bolt.jpg",
+    "forbidden-door": "images/suckhoe-long/xac-song-tap-01/forbidden-door.jpg",
+    "river-body": "images/suckhoe-long/xac-song-tap-01/river-body.jpg",
+    "mourning-room": "images/suckhoe-long/xac-song-tap-01/mourning-room.jpg",
+    "muddy-threshold": "images/suckhoe-long/xac-song-tap-01/muddy-threshold.jpg",
+    "silver-bracelet": "images/suckhoe-long/xac-song-tap-01/silver-bracelet.jpg",
+    "village-rumor": "images/suckhoe-long/xac-song-tap-01/village-rumor.jpg",
+    "mud-trail": "images/suckhoe-long/xac-song-tap-01/mud-trail.jpg",
+    "dry-well": "images/suckhoe-long/xac-song-tap-01/dry-well.jpg",
+    "well-apparition": "images/suckhoe-long/xac-song-tap-01/well-apparition.jpg"
+  }
 }

@@ -129,5 +129,17 @@
       "caption": "Có giấy dưới viên gạch lỏng",
       "text": "Tôi hạ ngọn đèn, thấy viên gạch ngay dưới chỗ lấy bọc vải đang nhích ra, để lộ một góc giấy nâu mỏng dính. Thủy quỳ xuống vừa đưa tay chạm thì từ đáy giếng khô vang lên tiếng đàn bà ho sặc nước, sát đến nỗi tôi tưởng có người đứng dưới chân mình. Thầy Bảy giữ tay nó lại, còn viên gạch bật thêm một chút, để lộ nét mực đầu tiên trên tờ giấy."
     }
-  ]
+  ],
+  "sceneImages": {
+    "mud-trail": "images/suckhoe-long/xac-song-tap-02/mud-trail.jpg",
+    "schoolroom": "images/suckhoe-long/xac-song-tap-02/schoolroom.jpg",
+    "abandoned-well": "images/suckhoe-long/xac-song-tap-02/abandoned-well.jpg",
+    "rusty-bucket": "images/suckhoe-long/xac-song-tap-02/rusty-bucket.jpg",
+    "hidden-pouch": "images/suckhoe-long/xac-song-tap-02/hidden-pouch.jpg",
+    "teacher-note": "images/suckhoe-long/xac-song-tap-02/teacher-note.jpg",
+    "rice-receipt": "images/suckhoe-long/xac-song-tap-02/rice-receipt.jpg",
+    "locked-door": "images/suckhoe-long/xac-song-tap-02/locked-door.jpg",
+    "silent-hamlet": "images/suckhoe-long/xac-song-tap-02/silent-hamlet.jpg",
+    "well-brick": "images/suckhoe-long/xac-song-tap-02/well-brick.jpg"
+  }
 }

@@ -129,5 +129,17 @@
       "caption": "Sợi dây nằm trong tay lão Tấn",
       "text": "Tôi hé cửa, nhận ra lão Tấn lái đò đứng co ro, bàn chân lấm bùn dù đường trước nhà đã khô từ trưa. Lão dẫn tôi tới chiếc đò cột sát bến, vừa cúi nới dây thì tôi thấy đúng nút bẹt ba tao vừa nổi trong chậu nước. Tôi còn chưa mở miệng, dưới lòng đò đã gõ lên tiếng thứ ba, còn lão Tấn quỵ xuống, van rằng đừng để nó gọi tên mình."
     }
-  ]
+  ],
+  "sceneImages": {
+    "ledger_handprint": "images/suckhoe-long/xac-song-tap-03/ledger_handprint.jpg",
+    "well_footprints": "images/suckhoe-long/xac-song-tap-03/well_footprints.jpg",
+    "well_retrieval": "images/suckhoe-long/xac-song-tap-03/well_retrieval.jpg",
+    "ledger_evidence": "images/suckhoe-long/xac-song-tap-03/ledger_evidence.jpg",
+    "widow_receipt": "images/suckhoe-long/xac-song-tap-03/widow_receipt.jpg",
+    "nghi_threshold": "images/suckhoe-long/xac-song-tap-03/nghi_threshold.jpg",
+    "basin_reflection": "images/suckhoe-long/xac-song-tap-03/basin_reflection.jpg",
+    "wrist_revelation": "images/suckhoe-long/xac-song-tap-03/wrist_revelation.jpg",
+    "night_vigil": "images/suckhoe-long/xac-song-tap-03/night_vigil.jpg",
+    "boat_rope": "images/suckhoe-long/xac-song-tap-03/boat_rope.jpg"
+  }
 }
