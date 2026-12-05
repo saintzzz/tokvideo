@@ -83,9 +83,19 @@ const premise = (episode.title || `Tập ${parseInt(epNum, 10) || "?"}`)
   .trim();
 // Variant suffix stays in the title — dedupe + fix-teaser-titles derive
 // the variant back from it, and "(cao trào)" is honest CTR copy anyway.
+// CR-004 lever 3 ("standalone" mode): drop the suffix entirely — the
+// parenthetical literally labels the Short as a cut-down trailer of
+// another video (derivative-content signal + weak click copy). Only
+// correct when variants are off: with variant2/3 live the suffix is
+// the dedupe key, so the mode auto-reverts if they come back.
+const expCfg = JSON.parse(readFileSync(path.join(repoRoot, "experiment-config.json"), "utf8"));
+const standalone =
+  expCfg.titleMode === "standalone" && expCfg.teaserVariant2 === false;
 const variantTag =
   variant === 3 ? "(hồi kết)" : variant === 2 ? "(cao trào)" : "(xem trước)";
-const suffix = ` | ${arcName} #${parseInt(epNum, 10) || "?"} ${variantTag} #Shorts`;
+const suffix = standalone
+  ? " #Shorts"
+  : ` | ${arcName} #${parseInt(epNum, 10) || "?"} ${variantTag} #Shorts`;
 const title = (premise.length > 100 - suffix.length ? premise.slice(0, 100 - suffix.length).replace(/\s+\S*$/, "") : premise) + suffix;
 
 // Prefer the arc's own playlist ("xem trọn bộ arc này") over the generic

@@ -19,7 +19,7 @@
 //         → uploaded by upload-long-teaser.mjs
 
 import { execFileSync } from "node:child_process";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { mkdir } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
@@ -54,6 +54,18 @@ const startBeat =
 
 const imgDir = path.join(repoRoot, "public", "images", "suckhoe-long", slug);
 const sceneMap = episode.sceneImages || episode.images || {};
+// CR-004 lever 4 ("punch" opening visual): lead with the punch beat's
+// scene still instead of hook.jpg — visual novelty in the feed without
+// the context-free audio rewind that made cold-open fail distribution.
+let punchImg = null;
+try {
+  const expCfg = JSON.parse(readFileSync(path.join(repoRoot, "experiment-config.json"), "utf8"));
+  if (variant === 1 && expCfg.openingVisual === "punch") {
+    const pb = Math.min(Math.floor(episode.beats.length * 0.75), episode.beats.length - 1);
+    const ref = sceneMap[episode.beats[pb]?.scene];
+    if (ref) punchImg = path.join(repoRoot, "public", ref);
+  }
+} catch {}
 const imgCandidates = [
   // Climax cut leads with the window beats' own scene images so the
   // second Short looks different from the first (same hook.jpg twice
@@ -65,6 +77,7 @@ const imgCandidates = [
         .filter(Boolean)
         .map((p) => path.join(repoRoot, "public", p))
     : []),
+  ...(punchImg ? [punchImg] : []),
   path.join(imgDir, "hook.jpg"),
   path.join(imgDir, "thumb.jpg"),
   ...Object.values(sceneMap).map((p) =>

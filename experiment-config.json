@@ -1,7 +1,14 @@
 {
-  "_comment": "Distribution-recovery experiment levers (2026-12-05). Flipped automatically by scripts/local/experiment-watch.mjs when the clean-cohort teasers fail the 2h view test. Manual flips are fine too - it is plain JSON.",
+  "_comment": "CR-004 closed-loop distribution experiment. Flipped automatically by scripts/local/experiment-watch.mjs - never wait for a human. Levers are cumulative: each rung keeps previous rungs applied.",
+  "currentLever": 1,
   "teaserVariant2": true,
-  "leversApplied": ["cold-open-off", "variant3-off"],
+  "titleMode": "suffix",
+  "openingVisual": "hook",
+  "leversApplied": [
+    "cold-open-off",
+    "variant3-off"
+  ],
   "experimentStartedAt": "2026-12-05T05:30:00.000Z",
-  "lever2AppliedAt": null
+  "currentLeverAppliedAt": "2026-12-05T05:30:00.000Z",
+  "leverHistory": []
 }

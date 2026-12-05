@@ -1,24 +1,26 @@
-// Distribution-recovery experiment watcher (2026-12-05).
+// CR-004: fully autonomous closed-loop distribution experiment.
+// Owner directive 2026-12-05: no human in the loop — the ladder covers
+// every reversible lever and terminates in a deliberate STEADY state,
+// never in a wait-for-human one.
 //
-// Owner directive: test the reverted teaser formula; if the first 1-2h
-// of a new upload shows no views, change immediately — autonomously.
+// Lever ladder (cumulative — each rung keeps the previous ones):
+//   1. cold-open off, variant-3 off        (applied manually)
+//   2. teaserVariant2 = false              (exact November formula)
+//   3. titleMode = "standalone"            (no "(xem trước)" repost label)
+//   4. openingVisual = "punch"             (scene-still first frame)
+//   5. STEADY — ladder exhausted; suppression recovery is time-based.
+//      Keep publishing, keep measuring, stop flipping.
 //
-// What it does each tick:
-//   1. Reads the teaser ledger from origin/main (no worktree touch).
-//   2. Scrapes public viewCount for teasers younger than 72h (no API
-//      key needed — view counts are public on the watch page).
-//   3. Classifies the clean cohort (teasers published after the revert
-//      landed): at age >=2h, <10 views = failed distribution test.
-//   4. Lever ladder (fires once per lever, then commits+pushes):
-//        lever 2: teaserVariant2=false  (exact November formula)
-//      After lever 2, further failures raise NEEDS_HUMAN — the next
-//      moves (title format, cadence, thumbnail frame) are judgment
-//      calls, not config flips.
-//   5. Recovery signal: any clean teaser >=20 views within 2h or
-//      >=50 within 24h -> experiment marked recovered, levers stop.
+// Advance rule (owner directive): a clean-cohort teaser (published
+// after the current lever landed) reaching age >=2h with <10 views =
+// failed distribution test -> advance immediately, commit, push.
+// Recovery (any post-experiment teaser >=20 views within 2h or >=50
+// within 24h) freezes the ladder at the current rung.
 //
-// State: ~/.tokvideo-experiment-state.json (survives reboots).
-// Logs to stdout — the selfheal monitor captures it per tick.
+// Config authority is origin/main — decisions read what CI actually
+// runs; flips write+push and retry next tick if the push fails.
+// State: ~/.tokvideo-experiment-state.json. Logs to stdout for the
+// selfheal monitor tick.
 
 import { execSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -28,10 +30,11 @@ const ROOT = path.join(import.meta.dirname, "..", "..");
 const STATE_PATH = `${process.env.HOME}/.tokvideo-experiment-state.json`;
 const CONFIG_PATH = path.join(ROOT, "experiment-config.json");
 
-const FAIL_VIEWS = 10;      // below this at 2h = distribution dead
+const FAIL_VIEWS = 10;
 const FAIL_AGE_H = 2;
-const RECOVER_2H = 20;      // healthy early signal
-const RECOVER_24H = 50;     // healthy day-one signal
+const RECOVER_2H = 20;
+const RECOVER_24H = 50;
+const MAX_LEVER = 5; // STEADY
 
 const sh = (cmd) => execSync(cmd, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
 
@@ -39,9 +42,18 @@ function loadState() {
   if (existsSync(STATE_PATH)) {
     try { return JSON.parse(readFileSync(STATE_PATH, "utf8")); } catch {}
   }
-  return { measurements: {}, lever2Fired: false, needsHuman: false, recovered: false };
+  return { measurements: {}, recovered: false };
 }
 const saveState = (s) => writeFileSync(STATE_PATH, JSON.stringify(s, null, 2));
+
+function originConfig() {
+  try {
+    sh("git fetch origin main");
+    return JSON.parse(sh("git show origin/main:experiment-config.json"));
+  } catch {}
+  try { return JSON.parse(readFileSync(CONFIG_PATH, "utf8")); } catch {}
+  return null;
+}
 
 async function viewCount(videoId) {
   for (let attempt = 0; attempt < 2; attempt++) {
@@ -58,15 +70,26 @@ async function viewCount(videoId) {
   return null;
 }
 
-function flipLever2() {
-  const cfg = JSON.parse(readFileSync(CONFIG_PATH, "utf8"));
-  cfg.teaserVariant2 = false;
-  cfg.lever2AppliedAt = new Date().toISOString();
-  cfg.leversApplied.push("variant2-off");
+// lever -> config mutation. Returns false when nothing to flip (already
+// terminal).
+function applyLever(cfg, lever) {
+  cfg.currentLever = lever;
+  cfg.currentLeverAppliedAt = new Date().toISOString();
+  if (lever === 2) { cfg.teaserVariant2 = false; }
+  else if (lever === 3) { cfg.teaserVariant2 = false; cfg.titleMode = "standalone"; }
+  else if (lever === 4) { cfg.teaserVariant2 = false; cfg.titleMode = "standalone"; cfg.openingVisual = "punch"; }
+  else if (lever === 5) { cfg.teaserVariant2 = false; cfg.titleMode = "standalone"; cfg.openingVisual = "punch"; }
+  else return false;
+  const names = { 2: "variant2-off", 3: "title-standalone", 4: "opening-punch-visual", 5: "STEADY-terminal" };
+  if (!cfg.leversApplied.includes(names[lever])) cfg.leversApplied.push(names[lever]);
+  return true;
+}
+
+function pushConfig(cfg, lever) {
   writeFileSync(CONFIG_PATH, JSON.stringify(cfg, null, 2) + "\n");
   try {
     sh("git add experiment-config.json");
-    sh('git commit -m "experiment: lever 2 - disable teaser variant-2 (clean cohort failed 2h view test)"');
+    sh(`git commit -m "experiment: advance to lever ${lever} (cohort failed 2h view test)"`);
     try {
       sh("git pull --rebase -X ours origin main");
     } catch {
@@ -77,17 +100,16 @@ function flipLever2() {
     sh("git push origin main");
     return true;
   } catch (e) {
-    console.error(`lever2 push failed: ${e.message}`);
+    console.error(`lever push failed: ${e.message.split("\n")[0]}`);
     return false;
   }
 }
 
 async function main() {
   const state = loadState();
-  const cfg = JSON.parse(readFileSync(CONFIG_PATH, "utf8"));
-  const expStart = new Date(cfg.experimentStartedAt).getTime();
+  const cfg = originConfig();
+  if (!cfg) { console.log("experiment: no config readable"); return; }
 
-  try { sh("git fetch origin main"); } catch {}
   let ledger;
   try {
     ledger = JSON.parse(sh("git show origin/main:src/suckhoe/published-long.json"));
@@ -96,70 +118,70 @@ async function main() {
   }
 
   const now = Date.now();
+  const expStart = new Date(cfg.experimentStartedAt).getTime();
+  const leverStart = new Date(cfg.currentLeverAppliedAt || cfg.experimentStartedAt).getTime();
+
   const teasers = Object.entries(ledger)
     .filter(([k, v]) => v.videoId && k.includes("-teaser") && v.publishedAt)
     .map(([k, v]) => ({ key: k, videoId: v.videoId, publishedAt: new Date(v.publishedAt).getTime() }))
     .filter((t) => now - t.publishedAt < 72 * 3600e3)
     .sort((a, b) => a.publishedAt - b.publishedAt);
 
-  const cohort = teasers.filter((t) => t.publishedAt >= expStart);
-  if (cohort.length === 0) {
-    console.log("experiment: no clean-cohort teaser yet");
-    saveState(state);
-    return;
-  }
+  const postExp = teasers.filter((t) => t.publishedAt >= expStart);
+  const cohort = postExp.filter((t) => t.publishedAt >= leverStart);
 
-  // Scrape views — cache per hour-of-measurement to limit fetches.
-  for (const t of cohort) {
+  // Scrape anything post-experiment still inside the measurement window.
+  for (const t of postExp) {
     const ageH = (now - t.publishedAt) / 3600e3;
-    if (ageH > 26) continue; // beyond the measurement window
+    if (ageH > 26) continue;
     const views = await viewCount(t.videoId);
     if (views == null) continue;
     const rec = (state.measurements[t.key] ??= { samples: [] });
-    rec.samples.push({ t: now, ageH: +ageH.toFixed(2), views });
-    if (rec.samples.length > 60) rec.samples = rec.samples.slice(-60);
+    const last = rec.samples.at(-1);
+    if (!last || last.views !== views || now - last.t > 1800e3) {
+      rec.samples.push({ t: now, ageH: +ageH.toFixed(2), views });
+      if (rec.samples.length > 60) rec.samples = rec.samples.slice(-60);
+    }
   }
 
-  const verdicts = [];
-  for (const t of cohort) {
-    const ageH = (now - t.publishedAt) / 3600e3;
+  // Recovery scan — any post-experiment teaser, any lever era.
+  for (const t of postExp) {
     const rec = state.measurements[t.key];
-    const latest = rec?.samples.at(-1);
-    if (!latest) { verdicts.push(`${t.key}: no-data`); continue; }
-
-    // Recovery signals — strongest first.
+    if (!rec) continue;
     if (rec.samples.some((s) => s.ageH <= 2.5 && s.views >= RECOVER_2H) ||
         rec.samples.some((s) => s.ageH <= 26 && s.views >= RECOVER_24H)) {
+      if (!state.recovered) console.log(`experiment: RECOVERY signal on ${t.key}`);
       state.recovered = true;
     }
-    const status = ageH < FAIL_AGE_H ? `measuring(${latest.views}v@${latest.ageH}h)`
+  }
+
+  const verdict = (t) => {
+    const rec = state.measurements[t.key];
+    const latest = rec?.samples.at(-1);
+    if (!latest) return "no-data";
+    const ageH = (now - t.publishedAt) / 3600e3;
+    return ageH < FAIL_AGE_H ? `measuring(${latest.views}v@${latest.ageH}h)`
       : latest.views < FAIL_VIEWS ? `FAILED(${latest.views}v@${latest.ageH}h)`
       : `ok(${latest.views}v)`;
-    verdicts.push(`${t.key}: ${status}`);
-  }
-  console.log(`experiment: ${verdicts.join(" | ")}${state.recovered ? " RECOVERED" : ""}`);
+  };
+  console.log(`experiment: lever=${cfg.currentLever ?? 1}${state.recovered ? " RECOVERED" : cfg.currentLever >= MAX_LEVER ? " STEADY" : ""} cohort:[${cohort.map((t) => `${t.key.replace(/-teaser\d?$/, "")}:${verdict(t)}`).join(" ")}]`);
 
-  if (state.recovered) { saveState(state); return; }
+  if (state.recovered || cfg.currentLever >= MAX_LEVER) { saveState(state); return; }
 
-  // Lever logic: any clean teaser failed at >=2h and lever2 not fired.
   const failed = cohort.some((t) => {
     const ageH = (now - t.publishedAt) / 3600e3;
     const latest = state.measurements[t.key]?.samples.at(-1);
     return ageH >= FAIL_AGE_H && latest && latest.views < FAIL_VIEWS;
   });
+  if (!failed) { saveState(state); return; }
 
-  if (failed && !state.lever2Fired && cfg.teaserVariant2 !== false) {
-    console.log("experiment: clean cohort FAILED 2h test -> firing lever 2 (variant2 off)");
-    if (flipLever2()) {
-      state.lever2Fired = true;
-      console.log("experiment: lever 2 pushed — next teasers use exact November formula");
-    }
-  } else if (failed && state.lever2Fired && !state.needsHuman) {
-    // Lever 2 already applied and still failing -> stop auto-changing.
-    state.needsHuman = true;
-    console.log("experiment: STILL FAILING after lever 2 — NEEDS_HUMAN. Next moves are judgment calls (title/thumb/cadence), not config flips.");
+  const next = (cfg.currentLever || 1) + 1;
+  console.log(`experiment: cohort FAILED 2h test -> advancing to lever ${next}`);
+  if (!applyLever(cfg, next)) { saveState(state); return; }
+  cfg.leverHistory = [...(cfg.leverHistory || []), { lever: next, reason: "2h-fail", at: cfg.currentLeverAppliedAt }];
+  if (pushConfig(cfg, next)) {
+    console.log(`experiment: lever ${next} live — next teasers measure the new rung`);
   }
-
   saveState(state);
 }
 
