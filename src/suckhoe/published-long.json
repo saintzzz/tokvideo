@@ -1228,7 +1228,8 @@
     "videoId": "Hc4x0JCV1iE",
     "publishedAt": "2026-11-29T07:47:33.394Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxxDeggUd6fBrimVxd4AaABAg"
   },
   "buc-vai-do-tap-01-teaser": {
     "videoId": "D7urqrwjEtA",
@@ -1306,7 +1307,8 @@
     "videoId": "I2hyw4dxe08",
     "publishedAt": "2026-12-01T05:51:01.288Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgzH_VxoQ7C48h-lTTZ4AaABAg"
   },
   "can-nha-rong-tap-02-teaser": {
     "videoId": "tSq-MSfesVQ",
@@ -1357,7 +1359,8 @@
     "videoId": "idpjRIzPTMo",
     "publishedAt": "2026-12-02T07:07:45.259Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgzJfrrK6y5rXs-sad54AaABAg"
   },
   "can-nha-rong-tap-04": {
     "videoId": "-XHRLvgBUo4",
@@ -1435,7 +1438,8 @@
     "videoId": "K4txGoozEtY",
     "publishedAt": "2026-12-04T18:13:07.520Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgykK5aMZWjsjz9u9c54AaABAg"
   },
   "dan-oc-den-tap-04": {
     "videoId": "tdjq1Maof_8",
@@ -1450,13 +1454,15 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 96,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugx9gjVswHPblkrVcjZ4AaABAg"
   },
   "ong-tho-duc-tap-02": {
     "videoId": "I_gdn1iioOw",
     "publishedAt": "2026-11-29T07:47:33Z",
     "locale": "vi",
-    "globalEp": 97
+    "globalEp": 97,
+    "pinnedCommentId": "Ugw16vXfuEe65OU1rQ54AaABAg"
   },
   "ong-tho-duc-tap-03": {
     "videoId": "4jT4Ox2VtBo",
@@ -1464,7 +1470,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 98,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugy1ifq_WfTCNy3owhd4AaABAg"
   },
   "ong-tho-duc-tap-04": {
     "videoId": "F-jA_K0xFGY",
@@ -1472,6 +1479,7 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 99,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugxs6N7k8t15p5NyxC14AaABAg"
   }
 }
