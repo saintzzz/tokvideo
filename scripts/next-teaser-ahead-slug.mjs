@@ -82,7 +82,12 @@ for (const slug of slugs) {
     Math.floor(info.ep.beats.length * 0.85),
     Math.max(0, info.ep.beats.length - 4),
   );
+  // 2026-12-05: round 3 paused — three near-duplicate Shorts per
+  // episode adds reused-content signal at exactly the time new-upload
+  // distribution collapsed. Re-enable via TEASER_VARIANT3=1 only as a
+  // deliberate experiment.
   if (
+    process.env.TEASER_VARIANT3 === "1" &&
     ledger[teaserKeyFor(slug, 2)]?.videoId &&
     !ledger[teaserKeyFor(slug, 3)]?.videoId &&
     info.mp3s - finalBeat >= 3

@@ -96,10 +96,14 @@ if (!beats.length) {
 console.log(`Teaser audio: ${beats.length} beats, ~${total.toFixed(1)}s -> capped at ${TARGET_SEC}s`);
 
 // Cold open (variant 1): the ~75% punch beat's own scene still + mp3
-// play before the normal beats-0 cut. Skipped silently when its audio
-// or image is missing — the single-image layout stays the fallback.
+// play before the normal beats-0 cut. DISABLED 2026-12-05 — the
+// cold-open cohort (dan-oc-den teasers, Dec 3-4) coincided exactly
+// with a distribution collapse: new uploads got 1-9 impressions vs
+// thousands before, because an 18s context-free climax line reads as
+// noise in the first 2s and the swipe-away kills the test batch. Gate
+// behind COLD_OPEN=1 so the lever can be re-tested deliberately.
 let coldSeg = null;
-if (variant === 1) {
+if (variant === 1 && process.env.COLD_OPEN === "1") {
   const pb = Math.min(
     Math.floor(episode.beats.length * 0.75),
     episode.beats.length - 1,
