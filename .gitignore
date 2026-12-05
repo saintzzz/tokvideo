@@ -55,3 +55,5 @@ blender/out
 .playwright-cli/
 scripts/queue-refill.log
 *.log
+public/audio/teaser-build/
+out/teaser-props-*

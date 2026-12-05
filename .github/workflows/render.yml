@@ -597,7 +597,15 @@ jobs:
 
       - name: Build teaser Short
         if: steps.pick.outputs.slug != ''
-        run: node scripts/make-long-teaser.mjs ${{ steps.pick.outputs.slug }} ${{ steps.pick.outputs.variant }}
+        # CR-006: cinematic renderer when experiment-config says so —
+        # it self-falls-back to the ffmpeg builder on any failure, so
+        # this branch is always safe.
+        run: |
+          if node -e "process.exit(JSON.parse(require('fs').readFileSync('experiment-config.json','utf8')).teaserRenderer==='cinematic'?0:1)" 2>/dev/null; then
+            node scripts/render-cinematic-teaser.mjs ${{ steps.pick.outputs.slug }} ${{ steps.pick.outputs.variant }}
+          else
+            node scripts/make-long-teaser.mjs ${{ steps.pick.outputs.slug }} ${{ steps.pick.outputs.variant }}
+          fi
 
       - name: Upload teaser Short
         if: steps.pick.outputs.slug != ''

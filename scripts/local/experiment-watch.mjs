@@ -34,7 +34,7 @@ const FAIL_VIEWS = 10;
 const FAIL_AGE_H = 2;
 const RECOVER_2H = 20;
 const RECOVER_24H = 50;
-const MAX_LEVER = 5; // STEADY
+const MAX_LEVER = 6; // STEADY — lever 5 is the cinematic renderer
 
 const sh = (cmd) => execSync(cmd, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
 
@@ -78,9 +78,10 @@ function applyLever(cfg, lever) {
   if (lever === 2) { cfg.teaserVariant2 = false; }
   else if (lever === 3) { cfg.teaserVariant2 = false; cfg.titleMode = "standalone"; }
   else if (lever === 4) { cfg.teaserVariant2 = false; cfg.titleMode = "standalone"; cfg.openingVisual = "punch"; }
-  else if (lever === 5) { cfg.teaserVariant2 = false; cfg.titleMode = "standalone"; cfg.openingVisual = "punch"; }
+  else if (lever === 5) { cfg.teaserVariant2 = false; cfg.titleMode = "standalone"; cfg.openingVisual = "punch"; cfg.teaserRenderer = "cinematic"; }
+  else if (lever === 6) { cfg.teaserVariant2 = false; cfg.titleMode = "standalone"; cfg.openingVisual = "punch"; cfg.teaserRenderer = "cinematic"; }
   else return false;
-  const names = { 2: "variant2-off", 3: "title-standalone", 4: "opening-punch-visual", 5: "STEADY-terminal" };
+  const names = { 2: "variant2-off", 3: "title-standalone", 4: "opening-punch-visual", 5: "cinematic-renderer", 6: "STEADY-terminal" };
   if (!cfg.leversApplied.includes(names[lever])) cfg.leversApplied.push(names[lever]);
   return true;
 }
