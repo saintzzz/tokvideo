@@ -1,0 +1,133 @@
+{
+  "id": "xac-song-tap-03",
+  "arc": "xac-song",
+  "arcTitle": "XÁC SÔNG",
+  "episode": 3,
+  "slug": "xac-song-tap-03",
+  "title": "Trang Sổ In Bàn Tay Ướt - Người Chết Chỉ Dấu Dây Siết",
+  "description": "Một trang sổ dưới thành giếng hé lộ những món nợ thóc đã trả đủ nhưng vẫn khiến nhiều gia đình mất ruộng vào tay ông Nghị. Khi bóng Nguyệt hiện trong chậu nước, dấu dây hằn quanh cổ tay cô kéo theo một sự thật đáng sợ hơn lời đồn tự trầm. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "xac-song"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A drowned Vietnamese woman's pale wrist bearing deep rope compression marks and a tarnished silver bracelet",
+    "A torn handwritten rice debt ledger page marked by a wet black handprint",
+    "A dead young woman's reflection pointing at her bound wrists beneath still basin water"
+  ],
+  "thumbTitle": "AI TRÓI NGƯỜI CHẾT",
+  "scenePrompts": {
+    "ledger_handprint": "Photorealistic cinematic close-up of a torn handwritten Vietnamese rice debt ledger page wedged beneath a loose brick inside an abandoned village well, a wet dark handprint slowly spreading across yellowed paper, an old iron knife beside the brick, weathered human fingers recoiling, historical rural southern Vietnam, muted earth tones, natural dim light, tactile damp textures, psychological folk horror, no modern objects, no graphic gore.",
+    "well_footprints": "Photorealistic cinematic ground-level view beside an abandoned dry brick well, fresh wet barefoot prints surrounding three villagers on completely dry cracked soil, a young Vietnamese woman in mourning clothes, an elderly Vietnamese woman in a brown ao ba ba and a middle-aged village teacher, historical rural southern Vietnam, tense composition, restrained supernatural horror, no modern objects.",
+    "well_retrieval": "Photorealistic cinematic medium shot of a middle-aged Vietnamese village teacher carefully retrieving fragile paper from beneath a loose well brick using a thin bamboo sliver, a young woman wrapping her hand in a strip of white mourning cloth, an elderly woman holding a banana-leaf parcel of sticky rice, historical rural Vietnamese village, intimate documentary realism, soft daylight, no modern objects.",
+    "ledger_evidence": "Photorealistic cinematic overhead close-up of an old handwritten rice debt ledger page drying on a bamboo tray, faded Vietnamese names and tally columns, a dark red thumbprint beside a repayment entry, faint older ink beneath darker overwritten debt figures, elderly hands holding the corners with bamboo sticks, historical rural Vietnam, realistic paper fibers, warm sidelight, no modern printed typography.",
+    "widow_receipt": "Photorealistic cinematic interior of a poor historical Vietnamese farmhouse, an elderly widowed woman opening an old bamboo betel box and unfolding a tiny handwritten rice repayment receipt wrapped in faded cloth, a cold hearth and a bowl of boiled cassava nearby, an elderly female visitor listening closely, emotional naturalism, no modern objects.",
+    "nghi_threshold": "Photorealistic cinematic view from inside a humble rural Vietnamese kitchen toward a narrow front doorway, an estate steward in dark traditional clothing standing outside holding a bamboo measuring rod, an elderly widow concealing paper in her sleeve, anxious elderly female witness in shadow, historical southern Vietnam, late afternoon light, grounded folk horror atmosphere, no modern objects.",
+    "basin_reflection": "Photorealistic cinematic close-up of a shallow black earthenware basin on an old wooden table, the reflection of a drowned young Vietnamese woman appearing in perfectly still water despite no woman standing above it, soaked black hair, pale solemn face, tarnished silver bracelet, a small oil lamp reflected at the rim, historical rural Vietnamese house, low-key lighting, no graphic gore.",
+    "wrist_revelation": "Photorealistic cinematic extreme close-up within dark basin water of a spectral Vietnamese young woman's pale wrists, paired deep rope compression marks beneath a tarnished silver bracelet, one translucent fingertip pointing deliberately at the marks, realistic water refraction and skin texture, sorrowful folk horror, dim oil lamp light, no blood, no graphic gore.",
+    "night_vigil": "Photorealistic cinematic interior of an old rural Vietnamese wooden house at night, an elderly woman and a young mourning woman watching a village teacher compare fragile receipts and ledger paper beside a small oil lamp, wet marks forming across dry wooden floorboards toward a closed door, historical southern Vietnam, tense intimate framing, no electricity, no modern objects.",
+    "boat_rope": "Photorealistic cinematic close-up at a historical Vietnamese river ferry landing before dawn, a weathered boatman's hand gripping an old damp braided mooring rope, its three-strand pattern and flattened knot clearly visible, wooden passenger boat edge and an elderly woman's tense partial silhouette nearby, subdued blue and amber light, psychological mystery, no modern objects."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "ledger_handprint",
+      "caption": "Bàn tay ướt in trên trang sổ",
+      "text": "Tờ giấy dưới thành giếng rịn nước, rồi in nguyên một bàn tay. Năm ngón bầm tím bấu chặt chỗ thầy Bảy vừa đặt lưỡi dao. Tôi níu Thủy, nghe tiếng móng cào ran trong kẽ gạch mục. Mảnh giấy phập phồng, còn vệt nước chậm chạp bò ngược lên thành giếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_footprints",
+      "caption": "Ai giữ giấy dưới giếng cạn?",
+      "text": "Ai đang giữ tờ giấy, khi dưới giếng chỉ toàn bùn khô nứt? Thủy vừa nhích tới, tiếng gõ liền chuyển xuống ngay dưới chân chúng tôi. Tôi kéo nó lại, thấy dấu chân ướt đang chặn kín đường về. Trong khe gạch, mảnh giấy bỗng trượt sâu thêm bằng một đốt ngón."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_retrieval",
+      "caption": "Mảnh giấy bật khỏi thành giếng",
+      "text": "Tôi mang theo nắm xôi đậu, định cúng người khuất ở làng Vàm. Thủy xé chiếc khăn tang, quấn quanh bàn tay đang run cầm cập. Thầy Bảy chèn thanh tre, khều mảnh giấy khỏi viên gạch long chân. Tiếng gõ ngừng bặt, nhưng phía sau thành giếng bỗng bật tiếng nấc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger_evidence",
+      "caption": "Đã trả đủ, sao vẫn còn nợ?",
+      "text": "Tôi lấy cái nia nhỏ đỡ trang giấy, chẳng dám hong trên lửa vì sợ nét mực tan mất. Thầy Bảy cúi sát, đọc được tên sáu nhà vay thóc cứu lũ, bên cạnh đều có hàng chữ đã nhận đủ cùng dấu tay người nộp. Vậy mà ngay cột kế bên, chính những nhà ấy lại bị chép thành còn thiếu, lấy ruộng bờ đông trừ nợ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger_evidence",
+      "caption": "Tên cha Nguyệt nằm dưới cùng",
+      "text": "Nghe tới tên cha mình ở cuối trang, Thủy quỳ thụp xuống, hai bàn tay cứ miết mãi đầu gối. Tôi ghé nhìn thì thấy ông chỉ đứng tên người nhận thóc trả vào kho, chẳng có dòng nào nói ông lấy riêng một hạt. Thầy Bảy giữ tay con nhỏ lại, bảo muốn gỡ tiếng ăn cắp cho cha nó, phải kiếm người còn giữ giấy giao thóc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "widow_receipt",
+      "caption": "Tờ biên nhận trong hộp trầu",
+      "text": "Tôi dẫn hai người tới nhà bà Sáu Mận, người đã mất ba công ruộng sau mùa nước ấy. Bà đang ăn khoai luộc chấm muối mè, nghe nhắc món nợ liền buông đũa, lôi từ đáy hộp trầu ra một mảnh giấy bọc vải điều. Bà nói Nguyệt cũng từng ngồi đúng chỗ tôi ngồi, xin xem tờ giấy này trước hôm mất tích."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "widow_receipt",
+      "caption": "Hai giấy cùng một ngày trả thóc",
+      "text": "Tôi cầm hai đầu vải cho thầy Bảy đặt giấy xuống, thấy ngày tháng trùng khít với trang sổ vừa tìm được. Bà Sáu trả đủ mười hai giạ, còn có dấu tay và tên người coi kho xác nhận, vậy mà tờ đòi nợ sau đó vẫn ghi nguyên mười hai giạ ấy. Bà nghẹn ngào kể ông Nghị đã cho người cắm cọc nhận ruộng, đúng lúc nhà bà đang làm tuần thất cho chồng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nghi_threshold",
+      "caption": "Người nhà ông Nghị tới cửa",
+      "text": "Chúng tôi chưa kịp gói giấy thì ngoài ngõ đã có tiếng thước tre quật vào hàng rào. Tôi nhận ra người coi ruộng cho ông Nghị, hắn đứng ngoài hỏi sáng giờ ai ra giếng, có nhặt thứ gì của chủ hắn đánh rơi không. Bà Sáu nhét biên nhận vào tay áo, còn tôi nhìn thầy Bảy, trong bụng lạnh ngắt vì chưa ai đem chuyện trang sổ ra khỏi căn bếp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nghi_threshold",
+      "caption": "Bùn ướt bò qua ngạch bếp",
+      "text": "Tôi bưng rổ khoai ra che trước mặt Thủy, nói tụi tôi chỉ ghé thăm người đau chân. Hắn nhìn quanh một lượt rồi đi, nhưng vừa khỏi ngạch, một vệt bùn ướt bỗng kéo dài từ gót hắn vào tận chân nia giấy. Bà Sáu ôm miệng bật khóc, nói đêm qua tiếng gõ cũng dừng ngay chỗ ấy, sau ba tiếng thì nghe giọng Nguyệt xin trả lại tên cha."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_vigil",
+      "caption": "Những người trả thóc cùng im lặng",
+      "text": "Chiều đó, tôi sang thêm hai nhà có tên trong sổ, nhà nào cũng nhận từng nộp đủ thóc mà chẳng ai dám đi cùng. Một ông già kéo tôi sát bàn thờ, bảo ruộng đã sang tay ông Nghị, con cháu còn phải làm thuê trên chính đất ấy. Tôi trở về khi đèn dầu vừa thắp, thấy Thủy ngồi trước chậu nước rửa bùn, hai mắt nhìn trân trân xuống đáy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "basin_reflection",
+      "caption": "Dưới chậu có người ngước mặt",
+      "text": "Tôi bước tới thì trong chậu không có bóng mặt Thủy, chỉ có Nguyệt đang ngước nhìn từ dưới làn nước đen. Tóc con nhỏ xõa ngang má, chiếc vòng bạc nằm lệch sát bàn tay, còn miệng cứ hé ra rồi khép lại mà chẳng nổi một bọt nước. Tôi giữ vai Thủy, nghe nó gọi chị một tiếng rất khẽ, vậy mà ngọn đèn trên bàn vụt nghiêng như vừa gặp gió."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wrist_revelation",
+      "caption": "Nguyệt chỉ vào vết dây siết",
+      "text": "Nguyệt giơ cổ tay trái lên, lấy đầu ngón bên kia chỉ mãi vào rãnh tím nằm khuất dưới chiếc vòng. Tôi nhìn rõ những vết hằn xoắn đều, chỗ da sát xương bị ép thành một đường lõm, rồi cổ tay bên phải cũng hiện lên mang dấu giống hệt. Thủy nấc lên, nói lúc thay áo liệm, nó đã thấy hai vết ấy nhưng người ta bảo xác mắc rễ cây."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wrist_revelation",
+      "caption": "Hai cổ tay từng bị buộc chặt",
+      "text": "Tôi chưa kịp đáp thì bóng Nguyệt chụm hai cổ tay ra sau lưng, hai vai giật mạnh như bị ai kéo ngược. Mặt nước vẫn phẳng lì, nhưng tôi nghe một tiếng thở nghẹn ngay bên tai, rồi dấu dây trên hai tay con nhỏ sẫm xuống. Thầy Bảy đứng cạnh tôi nói khẽ rằng những vòng siết ngay ngắn ấy không thể chỉ do xác trôi vướng phải rễ cây."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_vigil",
+      "caption": "Không thể gọi là tự trầm nữa",
+      "text": "Tôi lấy khăn phủ miệng chậu, bàn tay run đến nỗi làm rơi cả mép vải xuống nước. Chúng tôi chưa biết ai trói Nguyệt, nhưng từ những dấu siết ấy, không thể yên lòng nhận lời tự trầm mà chôn luôn câu hỏi nữa. Thầy Bảy gói riêng trang sổ và biên nhận, dặn tôi giữ kín, bởi một trang rời mới chứng được nợ gian, chưa chỉ được kẻ hại người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "basin_reflection",
+      "caption": "Nút dây nổi dưới chiếc vòng",
+      "text": "Thủy chợt níu tay tôi, bảo dưới khăn còn có vật gì đang cọ thành chậu. Tôi vén một góc lên, thấy trong bóng nước một nút dây bẹt nằm sát chiếc vòng, ba tao dây xoắn ép vào nhau, đầu thừa tưa như râu bắp. Hình ấy vừa tan, ngoài cửa đã vang hai tiếng gõ ướt sũng, rồi một giọng đàn ông khàn đặc gọi tôi ra bến."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "boat_rope",
+      "caption": "Sợi dây nằm trong tay lão Tấn",
+      "text": "Tôi hé cửa, nhận ra lão Tấn lái đò đứng co ro, bàn chân lấm bùn dù đường trước nhà đã khô từ trưa. Lão dẫn tôi tới chiếc đò cột sát bến, vừa cúi nới dây thì tôi thấy đúng nút bẹt ba tao vừa nổi trong chậu nước. Tôi còn chưa mở miệng, dưới lòng đò đã gõ lên tiếng thứ ba, còn lão Tấn quỵ xuống, van rằng đừng để nó gọi tên mình."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "xac-song-tap-01",
+  "arc": "xac-song",
+  "arcTitle": "XÁC SÔNG",
+  "episode": 1,
+  "slug": "xac-song-tap-01",
+  "title": "Tiếng Gõ Thứ Ba - Bàn Tay Ướt Sau Then Cửa",
+  "description": "Đêm xác Nguyệt dạt về bãi sông, một bàn tay ướt lạnh lần vào then cửa nhà cô sau ba tiếng gõ. Tôi cùng Thủy lần theo dấu nước, để rồi thấy chiếc vòng của người chết hiện dưới đáy một chiếc giếng cạn. Cả làng bảo Nguyệt tự trầm, nhưng có điều gì đó đang tìm đường trở về. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "xac-song"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Waterlogged pale fingers reaching through a wooden door crack toward an interior bolt",
+    "A drowned Vietnamese woman's muddy wrist wearing a cracked silver bracelet",
+    "A dead woman's upward staring face reflected in a dry brick well"
+  ],
+  "thumbTitle": "ĐỪNG MỞ THEN",
+  "scenePrompts": {
+    "wet-bolt": "Photorealistic cinematic Vietnamese folk horror, extreme close-up of an old wooden back door, pale waterlogged fingertips entering a narrow crack beside the interior wooden bolt, fresh muddy water running down the wood, oil lamp glow, deep shadows, historical rural Vietnam, no electricity, no text, 16:9.",
+    "forbidden-door": "Photorealistic cinematic Vietnamese folk horror, historical rural Vietnam, an elderly Vietnamese woman in a faded brown ao ba ba beside a terrified eighteen-year-old Vietnamese girl with a long black braid and indigo blouse, the girl's grieving mother gripping her wrist before a closed wooden back door, dim oil lamp, intimate tense composition, no text, 16:9.",
+    "river-body": "Photorealistic cinematic Vietnamese folk horror, a deceased young Vietnamese woman in a faded dark brown blouse lying respectfully covered to her shoulders with a woven reed mat on a bamboo stretcher, wet black hair and one muddy hand visible, cracked silver bracelet on her left wrist, riverbank villagers holding oil lanterns at dusk, non-graphic, no text, 16:9.",
+    "mourning-room": "Photorealistic cinematic Vietnamese folk horror, interior of a poor historical Vietnamese rural home, a covered bamboo funeral stretcher behind a reed screen, an untouched bowl of rice porridge on a low table, incense and an oil lamp, an elderly woman in brown and a grieving mother sitting nearby, restrained natural colors, no text, 16:9.",
+    "muddy-threshold": "Photorealistic cinematic Vietnamese folk horror, low close-up of a dry earthen kitchen floor beneath an old back door, a thin stream of muddy river water crossing the threshold toward a cold clay stove, no footprints, overturned bamboo basket, weak amber lamplight, historical rural Vietnam, no text, 16:9.",
+    "silver-bracelet": "Photorealistic cinematic Vietnamese folk horror, macro detail of a cracked silver bracelet with a small crescent-shaped notch on a muddy motionless young Vietnamese woman's left wrist, edge of a woven funeral mat, soft dawn light, non-graphic, historical rural Vietnam, no text, 16:9.",
+    "village-rumor": "Photorealistic cinematic Vietnamese folk horror, historical Vietnamese village courtyard in early morning, uneasy villagers whispering around a bamboo fence, a stern middle-aged man in a dark traditional tunic speaking while an elderly woman in brown watches, a young woman in an indigo blouse standing apart, realistic faces, no text, 16:9.",
+    "mud-trail": "Photorealistic cinematic Vietnamese folk horror, an elderly Vietnamese woman in a faded brown ao ba ba and an eighteen-year-old girl with a long black braid and indigo blouse following isolated wet river mud marks along a dry narrow footpath behind bamboo hedges, clear morning daylight, abandoned brick well ahead, no text, 16:9.",
+    "dry-well": "Photorealistic cinematic Vietnamese folk horror, an abandoned old brick well in historical rural Vietnam, viewed over the shoulders of an elderly Vietnamese woman in brown and a young braided woman in an indigo blouse, clearly dry cracked clay at the bottom, broken earthenware and exposed roots, unsettling daylight, no text, 16:9.",
+    "well-apparition": "Photorealistic cinematic Vietnamese folk horror, steep downward view inside an abandoned dry brick well, a thin impossible reflection of a drowned young Vietnamese woman in a dark brown blouse appearing across cracked dry clay, wet black hair obscuring part of her face, left wrist raised with a cracked silver bracelet, eerie reflected light, non-graphic, no text, 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "wet-bolt",
+      "caption": "Bàn tay lần tới then cửa",
+      "text": "Bàn tay trắng bệch luồn qua khe cửa, lần tới chiếc then gỗ. Tôi giật Thủy lùi lại, nước lạnh bắn đầy mu bàn tay. Mẹ con nhỏ bịt miệng nó, mắt dán vào những ngón tay trương trắng. Tiếng gõ thứ ba vừa dứt, chiếc then đã nhích khỏi lỗ chốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "forbidden-door",
+      "caption": "Xác nằm kia, ai đứng ngoài?",
+      "text": "Xác chị Nguyệt nằm sau tấm liếp, vậy ai đang đứng ngoài cửa? Mẹ nó vừa cấm Thủy mở cửa sau tiếng gõ thứ ba. Tôi ghì chặt chiếc then, nghe móng tay cào ngay phía bên kia. Con nhỏ vẫn vươn tay tới, bảo chị đang gọi mình ngoài ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "river-body",
+      "caption": "Chiều ấy, Nguyệt dạt về",
+      "text": "Chiều ấy, người làng Vạn Lau khiêng Nguyệt từ bãi sông về nhà. Tôi nhận ra chiếc vòng bạc sứt mép trên cổ tay trái nó. Thủy chạy theo chiếc cáng tre, ôm đôi guốc chị bỏ bên bếp. Lúc phủ chiếu, tôi thấy bùn đen mắc đầy dưới móng tay Nguyệt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mourning-room",
+      "caption": "Bát cháo chờ người không về",
+      "text": "Tôi ở sát vách, tụi nhỏ vẫn gọi bằng bà Tư, nên đêm ấy qua ngồi đỡ cho mẹ con nó. Trên chõng còn bát cháo đậu xanh bà mẹ để phần Nguyệt từ bữa trước, mặt cháo đã se lại quanh chiếc muỗng tre. Thủy cứ lấy vạt áo lau đôi guốc, nhất quyết không chịu đem cất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mourning-room",
+      "caption": "Chị hẹn sáng mai về",
+      "text": "Tôi hỏi nhỏ lần cuối chị đi đâu, Thủy bảo Nguyệt chỉ dặn giữ lửa cho mẹ rồi xách chiếc giỏ cói ra ngõ. Con nhỏ còn nhớ chị hẹn sáng mai sẽ về ăn khoai, vậy mà chẳng ai thấy chị suốt hai ngày. Nó nói tới đó thì cúi mặt, bàn tay vẫn chà mãi một vết bùn trên quai guốc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "forbidden-door",
+      "caption": "Tiếng gõ từ cửa sau",
+      "text": "Gần nửa đêm, cửa sau bật lên một tiếng cộc, đúng chỗ Nguyệt thường gõ mỗi lần đi chợ sớm về. Tôi vừa đặt chén nước xuống thì tiếng thứ hai vang tới, kèm tiếng nước nhỏ từng giọt ngoài thềm. Mẹ nó chồm dậy nắm tay Thủy, dặn nghe hết ba tiếng cũng không được mở."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet-bolt",
+      "caption": "Then cửa lạnh như ngâm nước",
+      "text": "Đến tiếng thứ ba, Thủy bỗng đứng thẳng lên, miệng mấp máy như đang đáp một người rất gần. Tôi kéo nó về đúng lúc mấy đầu ngón tay trắng luồn qua khe ván, quờ trúng chiếc then vốn nằm sâu trong nhà. Chỗ gỗ tôi đang giữ lạnh buốt, nước rịn qua kẽ tay rồi chảy xuống khuỷu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy-threshold",
+      "caption": "Nước bò qua nền đất",
+      "text": "Tôi lấy cây chày giã tiêu chèn ngang then, còn mẹ nó ôm ghì Thủy xuống mép chõng. Bên ngoài im bặt, nhưng một dòng nước đục vẫn lách dưới cửa, bò qua nền đất tới tận chân bếp. Tôi đưa đèn soi, thấy trong nước có thứ bùn đen dẻo quánh, tanh như đám bùn bám trên tay Nguyệt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mourning-room",
+      "caption": "Đừng cho em ra ngoài",
+      "text": "Thủy tỉnh lại khi mẹ vỗ nước lên trán, hỏi sao tôi không để nó đón chị vào cho đỡ lạnh. Nó bảo nghe Nguyệt gọi từ ngoài cửa, nhưng tôi ngồi sát đó chỉ nghe tiếng gõ và tiếng nước rơi. Mẹ nó kéo con vào lòng, lẩm bẩm với tấm liếp rằng thương em thì đừng dẫn em đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet",
+      "caption": "Chiếc vòng vẫn trên tay xác",
+      "text": "Trời vừa hửng, tôi nhờ người coi cửa rồi cùng mẹ nó kiểm lại tấm chiếu trước khi khâm liệm. Chiếc vòng bạc vẫn ôm cổ tay trái Nguyệt, chỗ sứt hình trăng khuyết quay ra ngoài, rõ mồn một. Tôi nhớ chính tay mình từng mài nhẵn chỗ ấy, sau lần nó mắc vòng vào lưỡi hái."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-rumor",
+      "caption": "Cả làng bảo nó tự trầm",
+      "text": "Ngoài sân, người tới viếng đều nói Nguyệt nghĩ quẩn nên tự gieo mình xuống sông, cứ như ai cũng tận mắt trông thấy. Tôi hỏi người nào gặp nó ở bến, mấy cái miệng đang rì rầm bỗng ngừng lại. Một người chỉ đáp nhà ấy vốn lắm điều tủi nhục, rồi giục lo chôn sớm cho yên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy-threshold",
+      "caption": "Vệt bùn dẫn khỏi cửa sau",
+      "text": "Tôi chưa kịp hỏi thêm thì Thủy kéo vạt áo, chỉ về ngạch cửa sau vừa được tháo chày. Trên thềm có mấy vệt bùn ướt cách nhau từng quãng, kéo dài ra ngõ, trong khi đất quanh đó khô rang. Tôi lấy nón che đầu cho nó rồi lần theo, bụng chỉ mong gặp chiếc áo hay cái giỏ chị nó đánh rơi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud-trail",
+      "caption": "Bùn sông tới giếng hoang",
+      "text": "Vệt bùn đưa hai bà cháu vòng qua bụi tre, tới chiếc giếng bỏ hoang sau nền đình cũ. Giếng ấy cạn đã mấy mùa, dân làng lấp dở rồi thôi vì thành gạch cứ sụt xuống mỗi khi đổ đất. Tôi giữ Thủy cách miệng giếng một cánh tay, cúi nhìn chỗ bùn còn ướt trên viên gạch ngoài cùng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry-well",
+      "caption": "Đáy khô mà có bóng người",
+      "text": "Dưới đáy chỉ có đất nứt, mảnh chum vỡ và mấy rễ cây khô, tôi nhìn rõ từng thứ trong nắng sớm. Vậy mà lúc Thủy nghiêng đầu, một khuôn mặt bỗng hiện lên giữa khoảng đất ấy, tóc xõa như đang ngâm trong nước. Tôi ngẩng phắt lên tìm người đứng cạnh, nhưng sau lưng chỉ có hàng tre."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-apparition",
+      "caption": "Chiếc vòng dưới đáy giếng",
+      "text": "Tôi nhìn xuống lần nữa, thấy người dưới đáy giếng từ từ đưa cổ tay trái lên ngang mặt. Chiếc vòng bạc bắt nắng, lộ đúng vết sứt hình trăng khuyết mà ban sáng tôi vừa thấy trên tay xác Nguyệt. Thủy nghẹn một tiếng gọi chị, còn bàn tay ấy chậm rãi xoay lại, hướng về thành gạch ngay dưới chân tôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-apparition",
+      "caption": "Tiếng gõ nằm trong thành giếng",
+      "text": "Tôi ôm Thủy lùi khỏi miệng giếng, dặn nó về gọi thầy giáo Bảy, người biết rõ từng nhà trong xóm. Con nhỏ vừa quay đi thì ba tiếng cộc vang lên trong thành gạch, sát chỗ bàn tay kia vừa chỉ. Một viên gạch rịn bùn đen, rồi từ khe tối bật ra giọng Nguyệt, nhỏ mà rõ: Bà Tư, đừng để họ lấp giếng."
+    }
+  ]
+}

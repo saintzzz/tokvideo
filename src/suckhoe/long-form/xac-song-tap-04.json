@@ -1,0 +1,133 @@
+{
+  "id": "xac-song-tap-04",
+  "arc": "xac-song",
+  "arcTitle": "XÁC SÔNG",
+  "episode": 4,
+  "slug": "xac-song-tap-04",
+  "title": "Bàn Tay Ướt Gõ Dưới Ván Đò",
+  "description": "Tiếng gõ dưới ván đò buộc lão Tấn kể lại đêm giúp ông Nghị phi tang xác Nguyệt và bí mật cuốn sổ gốc. Khi những cánh cửa trong làng cùng rịn nước, người sống mới hiểu món nợ nào khiến người chết chưa thể yên. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "xac-song"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A pale swollen woman's hand knocking upward through a cracked wooden ferry floor",
+    "An elderly Vietnamese ferryman vomiting black river mud beside a cold oil lamp",
+    "A muddy human handprint covering the red thumbprint on an old land deed"
+  ],
+  "thumbTitle": "AI DƯỚI VÁN ĐÒ",
+  "scenePrompts": {
+    "ferry_hand": "Photorealistic cinematic Vietnamese folk horror, rural Vietnam in the early twentieth century, extreme close-up of a pale waterlogged woman's hand pushing upward through cracked wooden ferry floorboards, droplets clinging to blue fingertips, elderly ferryman's bare feet recoiling nearby, dim amber oil lantern against deep black river water, realistic wet wood texture, restrained supernatural dread, no text, no watermark, 16:9.",
+    "tan_lantern": "Photorealistic cinematic Vietnamese folk horror, an elderly gaunt Vietnamese ferryman named Tan wearing a faded dark brown collarless shirt and black trousers, crouching beside a cold oil lantern inside a moored wooden ferry, black river mud at his lips, terrified eyes fixed downward, an older Vietnamese village woman in a brown cotton blouse watching from the edge, natural skin texture, low light, no text, no watermark, 16:9.",
+    "landing_witnesses": "Photorealistic cinematic historical rural Vietnam, a small ferry landing in Lang village, an older Vietnamese woman in a brown cotton blouse standing beside Thuy, a young Vietnamese woman in an indigo blouse, and teacher Bay, a thin middle-aged Vietnamese man in a faded ivory tunic, all facing a trembling elderly ferryman, bamboo torches and an untouched bowl of rice porridge, intimate tense composition, no modern objects, no text, no watermark, 16:9.",
+    "ledger_memory": "Photorealistic cinematic historical Vietnamese folk horror flashback, Nguyet, a young Vietnamese woman with long black hair and a faded pale brown blouse, holding a worn clothbound debt ledger against her chest inside a granary, spilled rice grains and heavy wooden bins around her, a wealthy middle-aged Vietnamese landlord in a black silk tunic blocking the doorway, dramatic lamplight, no readable writing, no text, no watermark, 16:9.",
+    "granary_crime": "Photorealistic cinematic historical Vietnamese folk horror flashback, viewed through a narrow gap in a wooden granary wall, a wealthy Vietnamese landlord in a black silk tunic restraining a young Vietnamese woman's rope-marked wrists, a fallen oil lamp illuminating scattered rice, her clothbound ledger lying behind a grain basket, threatening shadows, non-graphic depiction, no text, no watermark, 16:9.",
+    "wrapped_body": "Photorealistic cinematic Vietnamese folk horror flashback, an elderly ferryman and a wealthy landlord carrying a motionless young woman's reed-mat-wrapped body toward a wooden ferry at night, one pale wrist with a simple bronze bracelet visible outside the mat, a small muddy ledger corner concealed beneath the ferryman's shirt, realistic torchlight and river mist, non-graphic, no text, no watermark, 16:9.",
+    "village_doors": "Photorealistic cinematic Vietnamese folk horror, narrow rural village lane lined with old timber doors, several doors dripping river water despite dry earth between the houses, wet human handprints appearing at chest height, frightened Vietnamese villagers holding oil lamps behind partially opened shutters, oppressive darkness, historically authentic clothing and architecture, no text, no watermark, 16:9.",
+    "deed_handprint": "Photorealistic cinematic Vietnamese folk horror, macro close-up of an old land deed laid on a low wooden table, an indistinct red thumbprint covered by a fresh muddy human handprint, water spreading toward a bowl of cold rice and salted sesame, elderly Vietnamese hands trembling at the table edge, warm oil lamp lighting, no legible writing, no text, no watermark, 16:9.",
+    "altar_hiding": "Photorealistic cinematic historical Vietnamese folk horror, an elderly Vietnamese ferryman opening a concealed compartment behind a small household altar, revealing a dry weathered clothbound ledger wrapped in old sailcloth, Thuy in an indigo blouse reaching toward it while teacher Bay holds an oil lamp, incense ash and a chipped ceramic cup in foreground, tense realistic detail, no readable writing, no text, no watermark, 16:9.",
+    "dry_well_summons": "Photorealistic cinematic Vietnamese folk horror, an abandoned stone well at the edge of a rural village before dawn, Thuy in an indigo blouse holding a clothbound ledger, an older woman in a brown cotton blouse beside her, villagers approaching with torches and folded papers, distant wealthy landlord in a black silk tunic standing rigid at his gate, a single wet handprint on the dry well rim, ominous unresolved atmosphere, no text, no watermark, 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "ferry_hand",
+      "caption": "Bàn tay gõ dưới ván đò",
+      "text": "Bàn tay trắng bệch thò lên giữa hai tấm ván đò khép chặt. Tôi thấy từng móng tay bật ngược, cào sát gót chân lão Tấn. Lão giẫm xuống, tiếng gõ lại chuyển ngay dưới bàn chân còn lại. Chiếc vòng đồng trên cổ tay ấy va vào đinh, ngân lạnh buốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tan_lantern",
+      "caption": "Ai đang đòi lão trả xác?",
+      "text": "Ai nằm dưới ván đò, khi lòng thuyền vừa được tát cạn nước? Tôi kéo lão Tấn lên, nhưng vạt áo lão bỗng nặng trĩu xuống. Lão há miệng, nhổ ra một ngụm bùn đen lẫn vỏ trấu mục. Rồi lão chắp tay trước khoảng tối: Nguyệt ơi, tao chỉ chở thôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "landing_witnesses",
+      "caption": "Lão chỉ chịu nói trước người sống",
+      "text": "Tôi gọi Thủy và thầy Bảy xuống bến đò làng Lau ngay đêm ấy. Thủy đặt trang sổ lấy dưới giếng cạnh bát cháo đậu còn nóng. Lão Tấn nhìn những dòng nợ, rồi úp mặt xuống hai bàn tay. Tôi giữ vai lão: Có chúng tôi đây, ông nói cho hết đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tan_lantern",
+      "caption": "Chuyến đò không được thắp đèn",
+      "text": "Lão bảo đêm Nguyệt mất, ông Nghị gọi đò bằng ba tiếng huýt sáo, đúng hiệu vẫn dùng mỗi khi chuyển thóc lậu qua bến. Tôi nghe tới đó thì nhớ ngọn đèn thuyền tắt suốt canh hai, dẫu hôm ấy lão còn sang nhà tôi xin dầu. Lão cứ miết ngón cái lên đầu gối, nói ông Nghị đã dặn chuyến ấy tuyệt đối không được soi mặt người nằm trong chiếu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger_memory",
+      "caption": "Nguyệt đã lấy được sổ gốc",
+      "text": "Tôi hỏi vì cớ gì Nguyệt lại có mặt trong kho thóc, lão đáp chính lão đã chở cô sang từ chập tối. Cô bảo tìm được chỗ ông Nghị giấu cuốn sổ gốc, chỉ cần đem về đối chiếu giấy trả thóc là cha được sạch oan. Khi quay lại đón, lão thấy cô đứng trong cửa kho, ôm cuốn sổ bọc vải nâu, nhất quyết không chịu trao cho ông Nghị."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "granary_crime",
+      "caption": "Lời thú nhận sau vách kho",
+      "text": "Lão Tấn kể qua khe vách, lão nghe Nguyệt đọc tên những nhà đã trả đủ thóc mà vẫn bị lấy ruộng, có cả nhà cha cô. Tôi thấy thầy Bảy ngừng hẳn tay ghi khi lão nhắc lời ông Nghị: Tao phải ghi cha mày lấy trộm, bằng không cả làng sẽ hỏi thóc cứu lũ đi đâu. Nguyệt đáp sáng mai sẽ mang sổ ra đình, cho từng nhà nhận lại khoản mình đã trả."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "granary_crime",
+      "caption": "Dấu dây ấy từ đâu mà có",
+      "text": "Tôi hỏi thẳng ai giết con Nguyệt, lão Tấn cắn chặt môi rồi chỉ về phía nhà ông Nghị. Lão thấy ông ta trói cổ tay cô, ghì xuống cạnh chum nước trong kho; lúc lão chạy vào, chân cô đã nằm im giữa đám thóc đổ. Lão kể xong thì co cả hai tay vào ngực, còn tôi chỉ nhìn vết hằn trên cổ tay Thủy, chỗ nó đang tự bóp mình đến trắng bệch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wrapped_body",
+      "caption": "Người sống khiêng người chết",
+      "text": "Ông Nghị bắt lão phụ cuốn chiếu, dọa sẽ đổ cả tội giết người lên đầu kẻ lái đò nếu hé miệng. Tôi nghe lão nhận chính tay mình đã đỡ đầu Nguyệt xuống thuyền, chiếc vòng đồng mắc vào mép chiếu khiến cổ tay cô lộ ra ngoài. Ông Nghị theo đò tới khúc nước sâu, cùng lão đẩy cái xác xuống, rồi sai lão rêu rao cô buồn chuyện cha nên tự trầm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wrapped_body",
+      "caption": "Cuốn sổ chưa chìm theo xác",
+      "text": "Tôi hỏi cuốn sổ nằm đâu, lão bỗng liếc lên bờ như sợ có người nghe trộm. Lão thú lúc ông Nghị lấy chiếu, lão đã nhặt cuốn sổ rơi sau thúng thóc, giấu trong áo để phòng thân nếu bị trở mặt. Ông Nghị lục người Nguyệt chẳng thấy sổ, tưởng cô đã gửi đi trước, nên mấy hôm nay cứ cho người rình quanh nhà mẹ cô."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_doors",
+      "caption": "Tiếng gõ lan khắp xóm",
+      "text": "Lão vừa nói đến mẹ Nguyệt thì tiếng gõ bật lên từ cửa nhà sát bến, rồi nối sang căn bên cạnh, mỗi nơi đúng ba tiếng. Tôi chạy lên bờ, thấy nước sông rịn qua từng thớ cửa, dù lối đất giữa những căn nhà vẫn khô nguyên. Dân làng ôm đèn đứng nép sau phên, gọi nhau khe khẽ, chẳng ai dám đưa tay nhấc then."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "deed_handprint",
+      "caption": "Bàn tay phủ lên giấy lấy ruộng",
+      "text": "Nhà ông Hương mở cửa trước, ông ôm ra tờ giấy từng làm chứng cho ông Nghị lấy ruộng nhà Nguyệt. Tôi nhìn dấu tay bùn in đè lên điểm chỉ đỏ, nước từ đó thấm ướt cả vạt áo ông; ông bảo vừa nghe giọng cô hỏi có nhớ cha cô đã trả đủ chưa. Ông khuỵu xuống thềm, thú năm ấy đã nhận hai đấu gạo để ký làm chứng cho khoản nợ còn thiếu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_doors",
+      "caption": "Những người từng quay mặt",
+      "text": "Tôi sang nhà bà Mến thì gặp bà đang ôm túi giấy trả thóc, thứ bà từng bảo đã mất trong lũ. Bà khóc, nhận có thấy Nguyệt bị gọi vào kho, nhưng sợ mất phần ruộng đang cấy thuê nên đã làm thinh khi người ta hỏi. Tiếng gõ còn vang ở nhà người cân thóc, nhà người giữ sổ, tới cả cửa những người đã hùa nhau gọi cha Nguyệt là quân ăn cắp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "landing_witnesses",
+      "caption": "Món nợ không nằm trong sổ",
+      "text": "Tôi bảo bà Mến đem giấy theo, rồi dẫn từng người trở xuống bến, nơi thầy Bảy đang ghi lời lão Tấn. Có người cầm nắm muối định rắc trừ tà, nhưng nghe tới tên cha Nguyệt thì bàn tay cứ nắm nguyên, muối chảy qua kẽ ngón. Bấy giờ họ mới hiểu vì sao tiếng gõ tìm đúng cửa mình: Nguyệt đang gọi những người biết chuyện mà chưa chịu nói."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_hiding",
+      "caption": "Sổ gốc sau bát nhang",
+      "text": "Tôi cùng Thủy theo lão Tấn về chòi, nhìn lão dỡ miếng ván sau bàn thờ vợ để lấy gói buồm cũ. Bên trong là cuốn sổ còn khô, mép bìa dính trấu, những khoản thóc đã nhận nằm ngay cạnh hàng chữ ghi nợ được chèn thêm. Thầy Bảy đối trang giấy lấy từ giếng với chỗ rách trong sổ, hai mép khít nhau; Thủy ôm lấy cuốn sổ mà không nói nổi lời nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry_well_summons",
+      "caption": "Đưa sự thật ra trước cả làng",
+      "text": "Tôi lấy khăn gói sổ cho Thủy, dặn nó ra giếng chờ, còn thầy Bảy đi gọi những nhà giữ giấy trả thóc. Lão Tấn níu áo tôi xin đợi trời sáng, nhưng ngoài cửa, ba tiếng gõ lại nổi lên ngay sau lưng lão. Tôi gỡ tay lão, bảo muốn xin Nguyệt tha thì phải đứng trước cả làng, kể đúng những điều vừa kể bên đò, rồi cùng chúng tôi gọi ông Nghị tới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry_well_summons",
+      "caption": "Cửa nhà ông Nghị tự mở",
+      "text": "Tới giếng, tôi thấy Thủy đặt cuốn sổ lên viên gạch, bên cạnh những tờ giấy người làng lần lượt mang ra. Phía nhà ông Nghị, tiếng gõ dồn đến nỗi con chó giữ cổng chui rúc dưới gầm phản, rồi hai cánh cửa từ từ hé mở. Ông ta đứng trong ngưỡng, áo lụa ướt từ bụng trở xuống; trước chân ông, những dấu tay bùn đang in từng cái một về phía chúng tôi."
+    }
+  ]
+}

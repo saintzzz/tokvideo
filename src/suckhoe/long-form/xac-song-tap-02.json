@@ -1,0 +1,133 @@
+{
+  "id": "xac-song-tap-02",
+  "arc": "xac-song",
+  "arcTitle": "XÁC SÔNG",
+  "episode": 2,
+  "slug": "xac-song-tap-02",
+  "title": "Dấu Bùn Bò Ngược - Tiếng Gõ Đòi Món Nợ Cũ",
+  "description": "Dấu bùn ướt dẫn Thủy cùng thầy giáo Bảy đến chiếc giếng bỏ hoang, nơi Nguyệt từng tìm cuốn sổ nợ để minh oan cho cha. Đêm xuống, những căn nhà từng mất ruộng lần lượt nghe tiếng gõ cửa, nhưng người sống vẫn khóa chặt chuyện năm xưa. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "xac-song"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A muddy wet handprint seeping through the inside of a locked wooden door",
+    "An upside-down drowned woman's face reflected inside a rusty bucket",
+    "A waterlogged cloth pouch containing a handwritten plea for her father's innocence"
+  ],
+  "thumbTitle": "BÙN GÕ ĐÒI NỢ",
+  "scenePrompts": {
+    "mud-trail": "Photorealistic cinematic Vietnamese folk horror, extreme close-up of fresh river mud forming five wet finger trails across an old wooden doorstep toward a dusty inland path, an elderly Vietnamese woman's bare feet frozen nearby, dawn light, rural southern Vietnam in the early twentieth century, restrained earthy colors, unsettling practical detail, vertical composition, no text, no watermark.",
+    "schoolroom": "Photorealistic cinematic period scene inside a modest rural Vietnamese schoolroom, Thuy a young Vietnamese woman in a faded brown ao ba ba shows a mud-stained cloth to teacher Bay, a lean middle-aged Vietnamese man in an ivory cotton tunic beside a slate board, an elderly Vietnamese woman in a dark brown blouse watches from the doorway, morning window light, vertical composition, no text, no watermark.",
+    "abandoned-well": "Photorealistic cinematic Vietnamese folk horror, Thuy in a faded brown ao ba ba and teacher Bay in an ivory cotton tunic cautiously approach a crumbling abandoned brick well behind a disused rice granary, an elderly Vietnamese woman in a dark brown blouse follows, fresh black mud marks on sunlit dry bricks, rural southern Vietnam in the early twentieth century, vertical composition, no text, no watermark.",
+    "rusty-bucket": "Photorealistic cinematic horror close-up of a rusty iron bucket lowered inside a mostly dry old brick well, a thin puddle in the bucket reflects the upside-down pale face of a drowned young Vietnamese woman with submerged black hair, the real well floor visible around it contains only dry leaves, dim natural light, non-graphic, vertical composition, no text, no watermark.",
+    "hidden-pouch": "Photorealistic cinematic macro shot of a waterlogged indigo cloth pouch wedged beneath an exposed root inside an old Vietnamese brick well, a young woman's trembling hand unfolds a damp handwritten note beside a brass hairpin, authentic period materials, soft reflected daylight, writing indistinct and unreadable, vertical composition, no watermark.",
+    "teacher-note": "Photorealistic cinematic emotional period scene, teacher Bay a lean middle-aged Vietnamese man in an ivory cotton tunic studies a damp handwritten note on a woven bamboo tray, Thuy a young Vietnamese woman in a faded brown ao ba ba sits rigidly beside him, an elderly Vietnamese woman watches, simple rural kitchen with sweet potato and rice bowls, afternoon light, writing unreadable, vertical composition, no watermark.",
+    "rice-receipt": "Photorealistic cinematic Vietnamese folk mystery, elderly Vietnamese widow in a faded black blouse grips a bamboo betel tray against her chest while a yellowed rice receipt briefly shows beneath it, Thuy and an elderly Vietnamese woman sit across a low wooden table, tense faces, poor rural home, late afternoon light, writing unreadable, vertical composition, no watermark.",
+    "locked-door": "Photorealistic cinematic Vietnamese folk horror, close-up from inside a rural wooden house at night, river water seeps through a locked door and spreads into a distinct five-finger muddy handprint on its inner surface, terrified elderly woman's hand holds a tiny oil lamp nearby, warm flame and deep darkness, non-graphic, vertical composition, no text, no watermark.",
+    "silent-hamlet": "Photorealistic cinematic period Vietnamese folk horror, viewed from a dark doorway, three inhabited rural homes have tightly shuttered doors, tiny oil lamps disappearing behind slats, wet barefoot prints stop at each threshold, an elderly Vietnamese woman and Thuy hold a dim lantern in the foreground, oppressive night silence, vertical composition, no text, no watermark.",
+    "well-brick": "Photorealistic cinematic Vietnamese folk horror close-up inside an abandoned brick well at night, a loosened brick in the inner wall slowly pushed outward by unseen pressure, a narrow corner of old paper caught underneath, Thuy's trembling hand and a small oil lantern illuminate wet clay around an otherwise dry masonry wall, intense suspended dread, vertical composition, no readable text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "mud-trail",
+      "caption": "Dấu bùn bò ngược khỏi cửa",
+      "text": "Năm vệt ngón tay ướt kéo dài từ ngạch cửa ra sân. Tôi nhìn bùn đen rịn qua từng kẽ gạch khô trắng. Thủy chụp lấy cổ tay tôi khi vệt cuối bỗng ngoặt ngược. Dấu bùn đang bò khỏi nhà, hướng thẳng về giếng bỏ hoang."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud-trail",
+      "caption": "Ai đang dẫn Thủy ra giếng?",
+      "text": "Ai kéo những vệt tay ấy đi khi sân chẳng có người? Thủy vừa bước theo, bùn lập tức trườn qua bàn chân nó. Tôi níu áo con nhỏ, nghe tiếng móng cào dưới lòng đất. Từ phía giếng, một tiếng gọi nghẹn nước nhắc đúng tên Thủy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "schoolroom",
+      "caption": "Bùn sông mắc trong dấu tay",
+      "text": "Tôi đưa Thủy tới lớp thầy Bảy, cạnh đình làng Bình Hạ. Trong khăn gói, bùn còn giãy những con trùn đỏ bé xíu. Thầy nhận ra thứ bùn dưới bãi bồi vừa vớt xác Nguyệt. Thủy đặt khăn xuống, xin thầy cùng ra chiếc giếng bị gọi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "abandoned-well",
+      "caption": "Giếng nằm sau kho thóc cũ",
+      "text": "Tôi xách theo cây sào tre, đi sau Thủy với thầy Bảy qua kho thóc bỏ không từ trận lũ lớn. Dọc đường, bùn chỉ bám những hòn đá kê chân, qua bãi cỏ thì mất, tới chân giếng lại hiện đủ năm ngón. Miệng giếng đã cạn mấy mùa, vậy mà mùi tóc ngâm nước xộc lên khiến tôi phải lấy khăn bịt mũi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rusty-bucket",
+      "caption": "Gương mặt trong chiếc gàu",
+      "text": "Thầy Bảy mượn chiếc gàu sắt ở chòi giữ vịt, buộc dây thả xuống dò đáy trước khi cho Thủy lại gần. Tôi cúi nhìn theo, thấy đáy giếng toàn lá mục, riêng trong gàu lại sóng sánh một vũng nước đen. Một gương mặt đàn bà hiện ngược giữa vũng nước, hai mắt mở trừng trừng ngay dưới bàn tay đang giữ dây của thầy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hidden-pouch",
+      "caption": "Bọc vải dưới rễ cây",
+      "text": "Thủy vừa gọi tên Nguyệt thì chiếc gàu đập mạnh vào thành, mắc đúng một búi rễ nhô ra dưới miệng giếng. Tôi giữ ngang cây sào cho nó vịn, còn thầy Bảy kéo dây sát bên, tới khi con nhỏ với được bọc vải chàm kẹt trong rễ. Bọc vải buộc bằng sợi chỉ đỏ, bên trong có cây trâm đồng cùng một mảnh giấy đã nhòe mất góc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "teacher-note",
+      "caption": "Nguyệt gửi lời nhờ thầy Bảy",
+      "text": "Tôi đem cái nia hong giấy cạnh bếp, chẳng dám hơ gần lửa vì mép giấy đã bở như bánh tráng nhúng nước. Thầy Bảy nhận ngay nét chữ Nguyệt, đứa học trò từng nhờ thầy sửa từng dấu hỏi, dấu ngã trước mùa gặt. Trong thư, nó xin thầy tìm giúp cuốn sổ nợ cứu lũ, bởi cha nó chết rồi mà tiếng ăn cắp thóc làng vẫn đè lên bàn thờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "teacher-note",
+      "caption": "Cuốn sổ bị giấu từ năm lũ",
+      "text": "Thầy Bảy đặt chén khoai luộc tôi mời xuống, bảo mấy hôm trước Nguyệt có tới hỏi cách đọc những con số viết bằng chữ Nho. Nó nói cuốn sổ ấy từng được đem qua kho thóc, sau đó chẳng ai nhận còn giữ, nên muốn tìm lại dấu vết quanh kho. Tôi nhìn xuống thư, thấy hàng cuối chỉ còn đọc được mấy chữ nhắc bà Sáu và một tờ giấy nhận thóc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice-receipt",
+      "caption": "Bà Sáu giấu tờ giấy cũ",
+      "text": "Tôi cùng Thủy qua nhà bà Sáu lúc bà đang têm trầu, còn thầy Bảy mang thư về lớp ép cho ráo. Vừa nghe tên Nguyệt, bà úp sấp khay trầu, nhưng tôi đã thấy góc giấy vàng có dấu son nằm dưới đáy khay. Thủy hỏi đó có phải giấy nhận thóc năm lũ không, bà liền ôm cả khay vào ngực, miệng nhai trầu mà hai hàm răng cứ va lập cập."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice-receipt",
+      "caption": "Ruộng mất, giấy vẫn còn",
+      "text": "Bà Sáu chẳng trả lời, chỉ nhìn qua hàng rào rồi giục tôi đưa Thủy về trước lúc nhóm đèn. Tôi nhớ sau trận lũ ấy, nhà bà phải giao đám ruộng sau đình để trừ nợ thóc, đến mùa giỗ chồng cũng phải vay gạo nấu cháo. Tôi hỏi giữ giấy làm chi mà sợ dữ vậy, bà bấu tay tôi, van đừng để người ta thấy con Thủy bước vào nhà lần nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked-door",
+      "caption": "Tiếng gõ tới nhà bà Sáu",
+      "text": "Tối đó tôi đang ngồi với Thủy thì phía nhà bà Sáu vang lên ba tiếng gõ, chậm rãi như ai lấy khớp tay thử từng tấm ván. Tôi hé cửa nhìn qua, thấy dưới ngạch nhà bà có nước chảy thành dòng, còn sân trước khô rang. Bên trong, bà Sáu gọi tên chồng đã chết rồi tự bịt miệng, tiếng khóc nghẹn lại sau cánh cửa đóng kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked-door",
+      "caption": "Dấu tay thấm qua ván cửa",
+      "text": "Tôi với Thủy men theo hàng rào tới cửa sổ nhà bà Sáu, thấy bà ngồi bệt dưới đất, đèn dầu đặt sát đầu gối. Một dấu bàn tay bùn từ từ thấm qua mặt trong tấm cửa, từng ngón dài ra ngay trước mắt tôi. Bà Sáu lạy dấu tay ấy, bảo mình còn con cháu, rồi cắn chặt vạt áo khi Thủy hỏi Nguyệt đã tìm đến bà vì chuyện gì."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silent-hamlet",
+      "caption": "Những cửa nhà từng mất ruộng",
+      "text": "Dấu tay vừa nhạt đi thì tiếng gõ nổi lên ở nhà chú Năm vá lưới, rồi chuyển sang nhà vợ chồng anh Lựu tận cuối xóm. Tôi thuộc từng bờ ruộng ở Bình Hạ, nghe đến căn thứ ba thì nhận ra cả ba nhà đều từng giao đất trả thóc sau lũ. Những nhà xen giữa vẫn im, chó nằm dưới gầm chõng cũng chỉ rên, chẳng con nào dám sủa theo tiếng bước chân lép nhép."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silent-hamlet",
+      "caption": "Người sống khóa kín lời khai",
+      "text": "Thầy Bảy cầm đèn chạy tới khi tôi đang gõ cửa nhà chú Năm, xin chú nói điều biết được về cha con Nguyệt. Chú đứng sau khe ván rất lâu, bàn tay giữ then run đến nỗi tôi nghe cả tiếng gỗ lạch cạch, nhưng cuối cùng chỉ thổi tắt đèn. Thầy bảo hồi chiều cũng có người chặn thầy bên đình, dặn cứ lo dạy chữ nếu còn muốn lớp học được yên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "abandoned-well",
+      "caption": "Bùn mới dẫn về giếng cạn",
+      "text": "Tôi kéo Thủy về, định đợi sáng mới tính, nhưng con nhỏ chợt chỉ những vệt bùn đang nối từ ba ngạch cửa ra đường. Chúng nhập lại thành một lối về phía kho thóc, kéo theo mùi nước tù tôi đã ngửi ở miệng giếng ban trưa. Thầy Bảy nhờ tôi cầm đèn, còn thầy giữ chặt vai Thủy, cả ba lần theo dấu tới nơi thì nghe tiếng giấy sột soạt dưới thành gạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-brick",
+      "caption": "Có giấy dưới viên gạch lỏng",
+      "text": "Tôi hạ ngọn đèn, thấy viên gạch ngay dưới chỗ lấy bọc vải đang nhích ra, để lộ một góc giấy nâu mỏng dính. Thủy quỳ xuống vừa đưa tay chạm thì từ đáy giếng khô vang lên tiếng đàn bà ho sặc nước, sát đến nỗi tôi tưởng có người đứng dưới chân mình. Thầy Bảy giữ tay nó lại, còn viên gạch bật thêm một chút, để lộ nét mực đầu tiên trên tờ giấy."
+    }
+  ]
+}
