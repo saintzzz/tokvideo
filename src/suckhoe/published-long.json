@@ -1583,5 +1583,11 @@
     "privacyStatus": "public",
     "globalEp": 105,
     "thumbnailPending": false
+  },
+  "tieng-khan-phat-tap-03-teaser": {
+    "videoId": "Qp6W-cuugLc",
+    "publishedAt": "2026-12-06T12:21:36.553Z",
+    "locale": "vi",
+    "privacyStatus": "public"
   }
 }
