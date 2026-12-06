@@ -1521,13 +1521,15 @@
     "videoId": "B2Unu3gKnPI",
     "publishedAt": "2026-12-05T12:23:25.418Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugwykd10c0aLkHYVRzl4AaABAg"
   },
   "hom-go-so-tap-05-teaser": {
     "videoId": "1RL9kHXRVuk",
     "publishedAt": "2026-12-05T22:30:53.587Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgzQYsO_fLB95urFAMx4AaABAg"
   },
   "hom-go-so-tap-01": {
     "videoId": "-k99zODU16E",
@@ -1568,7 +1570,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 104,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgwMVXMDKBRWHuJWS1t4AaABAg"
   },
   "tieng-khan-phat-tap-02-teaser": {
     "videoId": "dBCO-9i_kL8",
@@ -1582,7 +1585,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 105,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgznUuslun9CNnH9QAB4AaABAg"
   },
   "tieng-khan-phat-tap-03-teaser": {
     "videoId": "Qp6W-cuugLc",
