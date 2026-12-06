@@ -60,10 +60,19 @@ const ARC_SUBJECT = {
     "a bronze Buddha statue head twisted backwards on its shoulders inside a dark foundry, a woman's rotting ghost face pushing through the molten bronze surface, hollow black eyes, molten metal dripping like blood, ember-orange glow",
   "buc-vai-do":
     "a strip of blood-red funeral cloth twisted around a massive old kapok tree at night, a drowned ghost woman's swollen face pressed out through the bark under the cloth, hollow black eyes, dead white chicken feet dangling from the aerial roots, thin fog",
+  "can-nha-rong":
+    "a drowned Vietnamese ghost mother crouched under an old wooden bed in a pitch-dark empty house, pale rotting face turned to the camera, hollow black eyes, floor-length wet hair spreading across the brick floor, fresh wet footprints leading to the bed, a frayed straw broom fallen across the doorway",
+  "dan-oc-den":
+    "a Vietnamese ghost woman rising from an ancient stone well at night with black snails crawling over her rotting face and wet hair, hollow black eyes, red slime trails down her cheeks, pale hand gripping the well rim covered in snail shells",
+  "hom-go-so":
+    "a waterlogged oak chest overflowing with severed black braids at the rim of a dark village well, a pale ghost woman's rotting face rising out of the well water behind it, hollow black eyes, loose wet braids crawling over the chest edge toward the camera",
 };
 
+// 2026-12-06: reach data shows two thumbs shipped with model-hallucinated
+// text (a fake caption line, a fake UI bar) — "YouTube thumbnail" in the
+// prompt makes the model draw YouTube's interface. Explicit no-text guard.
 const THUMB_STYLE =
-  "YouTube horror movie thumbnail, extreme close-up filling the frame, blood-red rim lighting, thin fog, pitch black background, hyper-detailed skin texture, cinematic horror film poster, high contrast, terrifying, unsettling";
+  "horror movie thumbnail art, extreme close-up filling the frame, blood-red rim lighting, thin fog, pitch black background, hyper-detailed skin texture, cinematic horror film poster, high contrast, terrifying, unsettling, no text, no letters, no subtitles, no watermark, no user interface elements";
 
 const MODEL_CHAIN = (process.env.POLLINATIONS_MODELS ?? "flux,zimage,klein").split(",");
 const pollinationsUrl = (prompt, seed, model, w, h) =>

@@ -204,3 +204,71 @@ first beats, so this fixes both surfaces at once.
   videos.list - adding it here is out of scope and redundant with channel-report.
 - In-flight queue (23 unpublished episodes): prompt changes only affect NEW arcs;
   normalization/ledger untouched, fully backward-compatible.
+
+## 2026-12-06 (fifth run)
+
+**Data seen:**
+- channel-report-vi (28d): 13720 views (was 12351), 2628 watch-min (was
+  2730), +48 net subs (was +52), 316 subs. Fifth consecutive week up;
+  watch-min flat is expected while longs still pull 0-12 views each.
+- channel-review.md stale again (last regenerated 2026-11-29; today's
+  13:00 UTC cron had not fired by run time - same GitHub cron lag as
+  last week, not a job failure). Decisions rest on the fresh report.
+- Retention: only 2 longs measured, 1 under 15% (dan-oc-den-tap-01 at
+  3.1% on 1 view - noise). No hook action.
+- Reach (last week's report change now paying off - catalog videos with
+  >=20 imp are visible): the figure-vs-scenery split held, and a second
+  pattern emerged: saturated red/high-contrast thumbs run 2.4-3.2%
+  (buc-vai-do-tap-02 1998 imp @3.20, chuong-chua-tap-04 3468 @2.62,
+  ong-tho-duc-tap-03 188 @2.66, dan-oc-den-tap-03 249 @2.41) while
+  murky desaturated thumbs sit at 0.55-0.97% regardless of figure:
+  chuong-chua-tap-01 7835 imp @0.75 (channel's top impression source),
+  buc-vai-do-tap-05 1130 @0.71, ghe-mua-lu-tap-03 1127 @0.89,
+  ong-tho-duc-tap-01 927 @0.97, can-nha-rong-tap-05 182 @0.55.
+- Visual audit found a new defect class: model-hallucinated text baked
+  into thumbs - buc-vai-do-tap-05 carries a fake caption line
+  ("tay dat vao tay Lua"), ghe-mua-lu-tap-03 a fake UI bar fragment
+  top-left. The style prompt saying "YouTube ... thumbnail" makes the
+  image model draw YouTube's interface.
+- Last week's 3 re-rolls: chuong-chua-tap-05 0.54->0.96% (better, still
+  <1%), ghe-mua-lu-tap-01 ~flat at 1.04%, quan-tai-troi-tap-01 fell out
+  of the reach table (<20 imp this window - unmeasurable).
+- Recurring root cause: the 3 newest arcs (can-nha-rong, dan-oc-den,
+  hom-go-so) again have no ARC_SUBJECT entry - third week running the
+  writer outpaces the anchor table. hom-go-so thumbs came out strong
+  anyway (bloody-eyed ghost faces); dan-oc-den shipped murky snail-prop
+  thumbs (tap-01 123 imp @0.81, tap-05 57 @0.00).
+
+**Decision:** one theme - thumbnail CTR, round 2. Kill the
+hallucinated-text failure mode, restore anchors for the 3 newest arcs,
+re-roll the confirmed weak thumbs sitting on the most impressions.
+
+**Changes:**
+- `scripts/gen-thumb-visuals.mjs`: THUMB_STYLE now says "horror movie
+  thumbnail art" (dropped "YouTube" - the literal cause of fake-UI
+  renders) and adds an explicit "no text, no letters, no subtitles, no
+  watermark, no user interface elements" guard. Added ARC_SUBJECT for
+  can-nha-rong (ghost mother under the bed), dan-oc-den (snail-covered
+  ghost at the well), hom-go-so (braid chest + ghost at the well).
+- Re-rolled thumb.jpg + thumb-composed.jpg (FORCE, SEED_OFFSET 41/57,
+  all visually verified): chuong-chua-tap-01 (murky girl face -> hooded
+  ghost monk in fog), buc-vai-do-tap-05 (fake-caption scenery ->
+  saturated red cloth on kapok), ghe-mua-lu-tap-03 (fake-UI eye ->
+  drowned woman surfacing), can-nha-rong-tap-05 (murky feet -> ghost
+  girl crouched in the house), dan-oc-den-tap-01 (murky snail -> ghost
+  face rising from the well). Watchdog fix-thumbnails md5-diff pushes
+  them next ticks (5 < 6-push cap).
+
+**Not changed, and why:**
+- Hooks/queue-refill: 1/2 under 15% on a 1-view sample - noise, no
+  evidence.
+- Titles: CTR spread still explained by thumbnail content; title-order
+  test remains premature.
+- Cadence/render.yml: teasers spiky, subs +48, no upload-limit errors.
+- dan-oc-den taps 02-05 + ong-tho-duc-tap-01 thumbs: small impression
+  samples (57-927); new ARC_SUBJECT covers any future re-roll - watch
+  next week's reach data before churning more pushes.
+- channel-review cron lag: CI-side GitHub scheduling delay, the report
+  already covers funnel+reach; noting it twice is enough unless it
+  misses a full week.
+- Ledgers, quarantine, thumb-sync.json: untouched (watchdog owns sync).
