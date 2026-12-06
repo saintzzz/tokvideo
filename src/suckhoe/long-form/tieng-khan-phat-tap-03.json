@@ -129,5 +129,17 @@
       "caption": "Trong nhà vẫn có người khấn tiếp",
       "text": "Tôi vừa nhắc tới bồ thóc thì từ sau lưng xác ông Phúc, tiếng bà Hạnh lại rì rầm vọng ra, đọc tên những người còn sống trong đám đông. Khi tới tên người nhận tiền tiếp theo, tiếng ấy bỗng tắt, chỉ còn một tiếng đàn ông khàn đặc xin đừng lấy cuốn sổ. Tôi níu áo Lâm, bởi đôi môi ông Phúc vẫn ngậm chặt trước mắt tôi, còn giọng vừa xin lại giống ông như đúc."
     }
-  ]
+  ],
+  "sceneImages": {
+    "under-bed": "images/suckhoe-long/tieng-khan-phat-tap-03/under-bed.jpg",
+    "mother-son-night": "images/suckhoe-long/tieng-khan-phat-tap-03/mother-son-night.jpg",
+    "well-ashes": "images/suckhoe-long/tieng-khan-phat-tap-03/well-ashes.jpg",
+    "donation-paper": "images/suckhoe-long/tieng-khan-phat-tap-03/donation-paper.jpg",
+    "signers-room": "images/suckhoe-long/tieng-khan-phat-tap-03/signers-room.jpg",
+    "meal-table": "images/suckhoe-long/tieng-khan-phat-tap-03/meal-table.jpg",
+    "confession": "images/suckhoe-long/tieng-khan-phat-tap-03/confession.jpg",
+    "false-witness": "images/suckhoe-long/tieng-khan-phat-tap-03/false-witness.jpg",
+    "sealed-door": "images/suckhoe-long/tieng-khan-phat-tap-03/sealed-door.jpg",
+    "rice-clue": "images/suckhoe-long/tieng-khan-phat-tap-03/rice-clue.jpg"
+  }
 }

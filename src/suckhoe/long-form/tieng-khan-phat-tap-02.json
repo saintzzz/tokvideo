@@ -129,5 +129,17 @@
       "caption": "Dấu chân đã tới giường tôi",
       "text": "Khuya đó, người ta căng dây giữ nguyên miệng giếng, còn Lâm đưa tôi về mà chẳng nói một lời. Tôi vừa ngồi xuống mép giường thì con gà mái ngoài sân lại rướn cổ gáy, nghe khàn như bị bóp họng. Dưới gầm giường tôi, một dấu chân ướt chậm rãi hiện ra, rồi tiếng đàn bà khấn Phật cất lên sát tấm phản."
     }
-  ]
+  ],
+  "sceneImages": {
+    "hen-at-midnight": "images/suckhoe-long/tieng-khan-phat-tap-02/hen-at-midnight.jpg",
+    "wet-footprints": "images/suckhoe-long/tieng-khan-phat-tap-02/wet-footprints.jpg",
+    "vinh-door": "images/suckhoe-long/tieng-khan-phat-tap-02/vinh-door.jpg",
+    "communal-register": "images/suckhoe-long/tieng-khan-phat-tap-02/communal-register.jpg",
+    "second-hen": "images/suckhoe-long/tieng-khan-phat-tap-02/second-hen.jpg",
+    "kitchen-apparition": "images/suckhoe-long/tieng-khan-phat-tap-02/kitchen-apparition.jpg",
+    "sealed-well": "images/suckhoe-long/tieng-khan-phat-tap-02/sealed-well.jpg",
+    "well-discovery": "images/suckhoe-long/tieng-khan-phat-tap-02/well-discovery.jpg",
+    "silver-bracelet": "images/suckhoe-long/tieng-khan-phat-tap-02/silver-bracelet.jpg",
+    "under-bed": "images/suckhoe-long/tieng-khan-phat-tap-02/under-bed.jpg"
+  }
 }

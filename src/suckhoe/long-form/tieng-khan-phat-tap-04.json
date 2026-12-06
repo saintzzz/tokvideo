@@ -129,5 +129,17 @@
       "caption": "Mẹ còn quỳ đợi bên giếng",
       "text": "Lâm rút tay khỏi tay tôi, ôm chiếc áo rất lâu rồi mới quay về phía giếng sau bếp, nơi bóng bà Hạnh vẫn quỳ qua màn khói. Nó xin bác trưởng xóm giữ kỹ cuốn sổ, sáng cùng nó tới gặp Cường trước mặt những người đã ký giấy, rồi giao cả chứng cứ lên công an. Tôi vừa gật đầu thì tiếng khấn lại nghẹn, và trên nền tro trước chân Lâm hiện thêm một dấu bàn tay ướt."
     }
-  ]
+  ],
+  "sceneImages": {
+    "rice_bin": "images/suckhoe-long/tieng-khan-phat-tap-04/rice_bin.jpg",
+    "ledger_table": "images/suckhoe-long/tieng-khan-phat-tap-04/ledger_table.jpg",
+    "brick_receipts": "images/suckhoe-long/tieng-khan-phat-tap-04/brick_receipts.jpg",
+    "well_memory": "images/suckhoe-long/tieng-khan-phat-tap-04/well_memory.jpg",
+    "forced_signatures": "images/suckhoe-long/tieng-khan-phat-tap-04/forced_signatures.jpg",
+    "wet_footprints": "images/suckhoe-long/tieng-khan-phat-tap-04/wet_footprints.jpg",
+    "cuong_gate": "images/suckhoe-long/tieng-khan-phat-tap-04/cuong_gate.jpg",
+    "house_fire": "images/suckhoe-long/tieng-khan-phat-tap-04/house_fire.jpg",
+    "praying_mother": "images/suckhoe-long/tieng-khan-phat-tap-04/praying_mother.jpg",
+    "confession_embers": "images/suckhoe-long/tieng-khan-phat-tap-04/confession_embers.jpg"
+  }
 }

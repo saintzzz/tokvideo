@@ -128,5 +128,16 @@
       "caption": "Dấu chân đi qua cửa vừa mở",
       "text": "Tôi lôi được con ra sân thì dì Năm chỉ xuống nền, hai bàn tay bà chụm trước ngực mà cứ run bần bật. Từ chân bàn thờ, một hàng dấu chân ướt đang hiện dần qua ngạch cửa, bước nào cũng đủ năm ngón, tới đâu bụi đất sẫm lại tới đó. Dấu chân cuối cùng dừng ngay mảnh giấy niêm phong, còn bên kia hàng rào, một con gà mái khác vừa cất tiếng gáy."
     }
-  ]
+  ],
+  "sceneImages": {
+    "sealed-door": "images/suckhoe-long/tieng-khan-phat-tap-01/sealed-door.jpg",
+    "two-voices": "images/suckhoe-long/tieng-khan-phat-tap-01/two-voices.jpg",
+    "hen-crows": "images/suckhoe-long/tieng-khan-phat-tap-01/hen-crows.jpg",
+    "old-seal": "images/suckhoe-long/tieng-khan-phat-tap-01/old-seal.jpg",
+    "altar-room": "images/suckhoe-long/tieng-khan-phat-tap-01/altar-room.jpg",
+    "kneeling-shadow": "images/suckhoe-long/tieng-khan-phat-tap-01/kneeling-shadow.jpg",
+    "hanh-memory": "images/suckhoe-long/tieng-khan-phat-tap-01/hanh-memory.jpg",
+    "well-water": "images/suckhoe-long/tieng-khan-phat-tap-01/well-water.jpg",
+    "wet-threshold": "images/suckhoe-long/tieng-khan-phat-tap-01/wet-threshold.jpg"
+  }
 }
