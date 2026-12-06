@@ -129,5 +129,17 @@
       "caption": "Sáng ra, gà lại cục tác",
       "text": "Sáng hôm sau, con gà mái được hàng xóm mang trả đứng cạnh thềm, cục tác đòi nắm thóc đầu ngày. Tôi đang nhóm bếp thì Lâm bưng ra hai bát cháo khoai, đặt một bát cạnh chỗ tôi ngồi như mọi bữa. Trên bàn thờ, nó đã kê ngay ngắn di ảnh mẹ Hạnh; tôi xới thêm một chén cơm nhỏ, còn ngoài sân con gà thong thả bới rơm."
     }
-  ]
+  ],
+  "sceneImages": {
+    "kneeling_blockade": "images/suckhoe-long/tieng-khan-phat-tap-05/kneeling_blockade.jpg",
+    "lighter_and_ledger": "images/suckhoe-long/tieng-khan-phat-tap-05/lighter_and_ledger.jpg",
+    "open_well": "images/suckhoe-long/tieng-khan-phat-tap-05/open_well.jpg",
+    "ledger_witnesses": "images/suckhoe-long/tieng-khan-phat-tap-05/ledger_witnesses.jpg",
+    "ba_tu_confession": "images/suckhoe-long/tieng-khan-phat-tap-05/ba_tu_confession.jpg",
+    "cuong_confession": "images/suckhoe-long/tieng-khan-phat-tap-05/cuong_confession.jpg",
+    "evidence_handover": "images/suckhoe-long/tieng-khan-phat-tap-05/evidence_handover.jpg",
+    "village_restitution": "images/suckhoe-long/tieng-khan-phat-tap-05/village_restitution.jpg",
+    "named_grave": "images/suckhoe-long/tieng-khan-phat-tap-05/named_grave.jpg",
+    "hen_at_dawn": "images/suckhoe-long/tieng-khan-phat-tap-05/hen_at_dawn.jpg"
+  }
 }
