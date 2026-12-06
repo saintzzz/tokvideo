@@ -1,0 +1,133 @@
+{
+  "id": "tieng-khan-phat-tap-05",
+  "arc": "tieng-khan-phat",
+  "arcTitle": "TIẾNG KHẤN PHẬT",
+  "episode": 5,
+  "slug": "tieng-khan-phat-tap-05",
+  "title": "Bóng Mẹ Quỳ Chặn Lối Kẻ Sát Nhân",
+  "description": "Bên miệng giếng đã khai quật, Lâm cùng mẹ nuôi mang cuốn sổ ra đối chất, còn bóng bà Hạnh quỳ chắn đường ông Cường tháo chạy. Khi tội ác được thú nhận và người khuất được trả lại tên, tiếng khấn dang dở suốt mười năm mới vang trọn câu. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "tieng-khan-phat"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Eyeless Vietnamese mother kneeling with water dripping from her clasped hands",
+    "Terrified brick kiln owner clutching a lighter beside ghostly wet knees",
+    "Scorched donation ledger beneath a dripping spectral hand"
+  ],
+  "thumbTitle": "MẸ QUỲ CHẶN LỐI",
+  "scenePrompts": {
+    "kneeling_blockade": "Photorealistic cinematic Vietnamese folk horror, the spectral figure of Hanh, a Vietnamese mother in a soaked faded brown ao ba ba, kneeling directly across a narrow escape path beside an excavated brick well, her knees disappearing into wet earth, hollow shadowed eyes, clasped hands dripping water, terrified middle-aged brick kiln owner Cuong recoiling, charred house remains behind them, grounded rural Vietnam, natural muted light, 35mm film, no text.",
+    "lighter_and_ledger": "Photorealistic cinematic close-up, elderly Vietnamese woman Ba Tu in a worn indigo blouse gripping the wrist of middle-aged Cuong as he reaches for a metal lighter, adult Vietnamese construction worker Lam holding an old scorched handwritten ledger wrapped in cloth, tense villagers blurred behind them, excavated well courtyard, realistic skin and soot, no legible text.",
+    "open_well": "Photorealistic cinematic rural Vietnamese courtyard after a house fire, excavated old brick well with displaced stones and a respectful woven mat covering recovered remains, adult Vietnamese man Lam standing beside elderly Ba Tu, villagers gathered at a safe distance, quiet dread, overcast natural daylight, no exposed bones, no text.",
+    "ledger_witnesses": "Photorealistic cinematic medium shot, adult Vietnamese worker Lam opening a scorched donation ledger on a salvaged wooden table, elderly rural villagers recognizing their handwritten marks, elderly Ba Tu beside him with trembling hands, burned timber and a brick well in the background, documentary realism, no readable lettering.",
+    "ba_tu_confession": "Photorealistic cinematic intimate portrait of elderly Vietnamese woman Ba Tu in a faded indigo blouse confessing before her neighbors, tearful weathered face and trembling empty hands, adult adopted son Lam listening with restrained grief, rural courtyard, soft natural side light, emotionally grounded folk horror, no text.",
+    "cuong_confession": "Photorealistic cinematic Vietnamese folk horror, middle-aged brick kiln owner Cuong collapsed onto damp ground beside an excavated well, ash-stained shirt and terrified face, wet fingerprints visible along his sleeves, elderly Ba Tu and adult Lam watching among silent villagers, pale kneeling silhouette behind him, no gore, no text.",
+    "evidence_handover": "Photorealistic cinematic scene in rural Vietnam, adult Lam handing a cloth-wrapped scorched ledger to Vietnamese police officers at a temporary courtyard table, elderly Ba Tu providing her statement, recovered sealing document protected in a transparent sleeve, restrained Cuong seated in the background, daylight, sober documentary atmosphere, no readable text.",
+    "village_restitution": "Photorealistic cinematic Vietnamese village communal house interior, ashamed elderly villagers returning envelopes of money and signing a record before neighbors, adult Lam holding a framed portrait of the deceased Hanh, elderly Ba Tu standing among those confessing, wooden pillars and simple ceramic tea cups, realistic daylight, no readable text.",
+    "named_grave": "Photorealistic cinematic Vietnamese rural burial ceremony, adult Lam kneeling beside a newly named grave for his biological mother Hanh, elderly adopted mother Ba Tu placing a bowl of plain rice and a boiled egg on a small offering tray, white mourning headbands, chrysanthemums and incense, quiet dignity, early morning natural light, no readable inscriptions.",
+    "hen_at_dawn": "Photorealistic cinematic intimate Vietnamese rural home at dawn, ordinary brown hen softly clucking beside a shallow rice bowl on a brick courtyard, elderly Ba Tu on a low doorstep, adult Lam carrying two bowls of steaming sweet potato porridge, warm kitchen light, peaceful domestic realism, no supernatural elements, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "kneeling_blockade",
+      "caption": "Bóng mẹ quỳ chặn đường trốn",
+      "text": "Bóng người đàn bà quỳ chắn ngang lối ông Cường vừa định chạy trốn. Hai đầu gối xuyên xuống đất, vạt áo vẫn nhỏ nước đen ngòm xuống. Tôi nhận ra bàn tay từng bấu miệng giếng cầu cứu đêm ấy. Ông Cường giật lùi, miệng há cứng trước khuôn mặt không có mắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lighter_and_ledger",
+      "caption": "Ông giấu gì trong ngực áo?",
+      "text": "Ai đang khấn sát tai ông Cường giữa vòng người đứng kín mít? Ông bịt chặt cả hai tai, tiếng đàn bà vẫn đọc tên tôi. Dưới chân tôi, nước giếng bò thẳng về phía cuốn sổ cháy sém. Lâm ôm chặt bọc giấy, còn ông Cường thò bàn tay run vào ngực áo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "open_well",
+      "caption": "Lần này tôi chặn bàn tay ấy",
+      "text": "Tôi chặn cánh tay ấy trước khi ông rút chiếc bật lửa bạc. Lâm giơ cuốn sổ cháy sém lên ngang mặt những người đứng trước. Bà con làng Đông kéo tới bên giếng sau trận cháy dữ tối qua. Dưới đáy hố, chiếc chiếu cói phủ hài cốt vẫn còn ướt sũng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger_witnesses",
+      "caption": "Từng khoản tiền có người nhận",
+      "text": "Lâm đặt sổ lên cánh cửa cháy được kê làm bàn, lấy hòn gạch chặn góc giấy quăn. Nó đọc từng khoản ông Phúc ghi, từ tiền rút khỏi hòm công đức đến khoản ông Cường chia cho những người ký giấy niêm phong. Mỗi lần nghe tên mình, một người trong đám đông lại cúi mặt, chỉ còn tiếng dép cọ trên nền gạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_confession",
+      "caption": "Tôi tự nhận lời khai gian",
+      "text": "Tới tên tôi, Lâm ngừng đọc, ngón tay nó giữ nguyên trên dòng tiền chữa bệnh. Tôi bước ra, nhận mình đã lấy khoản ấy để chạy thuốc cho nó, rồi đứng trước làng nói dối rằng tận mắt thấy bà Hạnh bỏ đi. Nói xong, tôi đưa hai bàn tay ra trước mặt bà con, chẳng còn dám níu vạt áo con mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger_witnesses",
+      "caption": "Người cầm đèn cũng lên tiếng",
+      "text": "Ông Bảy, người từng cầm đèn cho tốp thợ lấp giếng, bỗng bước khỏi hàng người đứng nép bên bếp. Ông nhận đêm ấy có nghe tiếng đàn bà dưới đáy, nhưng ông Cường bảo ai hé miệng thì phải trả ngay món nợ lò gạch. Tôi nhớ rõ ngọn đèn dầu trong tay ông Bảy cứ chao qua chao lại, còn miệng tôi khi đó vẫn ngậm kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cuong_confession",
+      "caption": "Tiếng khấn đọc tới đồng cuối",
+      "text": "Ông Cường quát chúng tôi thông đồng, rồi giẫm lên vũng nước để chen ra ngõ. Từ sát hai đầu gối đang quỳ, tiếng bà Hạnh đọc đúng khoản tiền ông Phúc ghi ở trang cuối, cả phần ông đã sửa thành tiền mua gạch. Tôi thấy hai ống tay áo ông Cường lõm xuống từng vệt, như có những ngón tay ướt vừa nắm chặt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kneeling_blockade",
+      "caption": "Bà chỉ quỳ trước lối ra",
+      "text": "Ông chạy sang mé trái, bóng bà Hạnh đã quỳ ở đó; ông ngoặt về bếp, đôi bàn tay chắp lại cũng chờ ngay cửa. Bà chẳng giơ tay đánh, chỉ cúi đầu, miệng khấn đứt quãng tới chữ con rồi nghẹn. Tôi nghe Lâm gọi một tiếng mẹ về phía bóng ấy, giọng nó khàn đến mức mấy người đứng gần cũng bật khóc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cuong_confession",
+      "caption": "Lời nhận tội bên miệng giếng",
+      "text": "Ông Cường khuỵu xuống, hai bàn tay cào đất, nói bà Hạnh đã giữ sổ để đem chuyện biển thủ ra trước làng. Chính ông giết bà, giấu xác dưới giếng rồi bắt những người mắc nợ ký giấy đóng nhà; vụ cháy tối qua cũng do ông gây ra. Tôi nghe từng lời mà lạnh sống lưng, bởi năm ấy tôi đã nhận tiền để che cho chính chuyện này."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "evidence_handover",
+      "caption": "Cuốn sổ được giao tận tay",
+      "text": "Khi công an xã cùng cán bộ huyện tới, Lâm trao tận tay họ cuốn sổ và tờ giấy niêm phong tìm được trước vụ cháy. Tôi, ông Bảy cùng những người nhận tiền lần lượt ngồi xuống khai lại, lời ông Cường cũng được ghi trước mặt bà con. Đến lúc người ta đưa ông đi, tôi nhìn ra ngõ, chỗ bóng bà quỳ chỉ còn hai vệt nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_restitution",
+      "caption": "Tiền phải trả đủ từng khoản",
+      "text": "Những ngày sau, chúng tôi đem trả số tiền đã nhận, đối lại từng khoản trong sổ trước ban quản lý công đức mới. Tôi bán đôi heo đang nuôi để nộp phần mình, người chưa đủ phải ghi rõ số còn thiếu và ngày trả, chẳng ai được gạch tên cho qua. Lâm ngồi bên bàn, nhắc ghi cả khoản tiền đã khiến mẹ ruột nó mang tiếng ăn cắp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_restitution",
+      "caption": "Trả lại tên sạch cho bà Hạnh",
+      "text": "Buổi họp ở đình làng, chính những người từng ký giấy đứng lên nói rõ bà Hạnh bị vu oan, bị giết để bịt chuyện mất tiền công đức. Tên bà được ghi lại trong biên bản, lời cải chính được đọc cho cả những nhà vắng mặt nghe qua loa xóm. Tôi đứng cạnh tấm ảnh bà, nói lời xin lỗi cho hết, dù đầu gối cứ muốn khuỵu xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_confession",
+      "caption": "Con không bắt tôi quên tội",
+      "text": "Tối ấy, tôi múc bát cháo khoai đặt trước Lâm, mà nó ngồi mãi chưa cầm thìa. Nó nói vẫn gọi tôi là mẹ, nhưng từ nay tôi phải kể đúng chuyện bà Hạnh cho bất cứ ai còn hỏi, và có giấy gọi thì phải đi khai đủ. Tôi gật đầu, chấp nhận phần mình, rồi lấy chiếc khăn sạch gói lại di ảnh người đã sinh ra nó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "named_grave",
+      "caption": "Mẹ được về dưới tên thật",
+      "text": "Sau khi việc khám nghiệm hoàn tất và gia đình được nhận lại hài cốt, Lâm đưa mẹ ra nghĩa địa trên gò Cau. Nó tự lau mặt bia mang tên thật của bà Hạnh, nắn từng bông cúc trắng quanh chân mộ; tôi đặt xuống mâm cơm một bát cơm úp với quả trứng luộc. Lúc quỳ thắp nhang, nó thưa rằng chuyện của mẹ đã được nói rõ trước làng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "named_grave",
+      "caption": "Tiếng khấn lần đầu trọn câu",
+      "text": "Khói nhang vừa đứng thẳng thì tiếng khấn quen thuộc cất lên, gần như có người ngồi giữa hai mẹ con tôi. Lần này bà nói trọn: Nam mô A Di Đà Phật, xin cho con tôi được sống bình an. Lâm cúi đầu sát đất, còn tôi nín thở chờ chữ kế tiếp, nhưng chỉ nghe lá cúc khô chạm nhẹ vào thành bát, tiếng khấn đã lặng hẳn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hen_at_dawn",
+      "caption": "Sáng ra, gà lại cục tác",
+      "text": "Sáng hôm sau, con gà mái được hàng xóm mang trả đứng cạnh thềm, cục tác đòi nắm thóc đầu ngày. Tôi đang nhóm bếp thì Lâm bưng ra hai bát cháo khoai, đặt một bát cạnh chỗ tôi ngồi như mọi bữa. Trên bàn thờ, nó đã kê ngay ngắn di ảnh mẹ Hạnh; tôi xới thêm một chén cơm nhỏ, còn ngoài sân con gà thong thả bới rơm."
+    }
+  ]
+}

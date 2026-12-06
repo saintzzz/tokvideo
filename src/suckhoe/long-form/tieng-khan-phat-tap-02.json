@@ -1,0 +1,133 @@
+{
+  "id": "tieng-khan-phat-tap-02",
+  "arc": "tieng-khan-phat",
+  "arcTitle": "TIẾNG KHẤN PHẬT",
+  "episode": 2,
+  "slug": "tieng-khan-phat-tap-02",
+  "title": "Gà Mái Gáy Nửa Đêm - Chiếc Vòng Trong Giếng Lấp",
+  "description": "Gà mái trong xóm lần lượt gáy giữa đêm, để lại những dấu chân ướt tìm đến người từng ký giấy niêm phong nhà bà Hạnh. Theo bóng người đàn bà ra giếng lấp sau bếp, Lâm phát hiện hài cốt cùng chiếc vòng bạc chạm vào món nợ mà mẹ mình giấu kín suốt mười năm. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "tieng-khan-phat"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A Vietnamese hen with its beak stretched open, black well water dripping from its throat",
+    "A tarnished silver bracelet with a repaired clasp encircling skeletal wrist bones in wet rubble",
+    "Small wet female footprints appearing beneath a locked wooden door"
+  ],
+  "thumbTitle": "VÒNG BẠC ÔM XƯƠNG",
+  "scenePrompts": {
+    "hen-at-midnight": "Photorealistic cinematic Vietnamese folk horror, a brown hen stretching its neck unnaturally beneath a wooden ancestor altar, black water dripping from its open beak, an elderly Vietnamese woman in a faded brown blouse holding an oil lamp behind it, rural southern Vietnam, deep shadows, restrained supernatural dread, vertical composition, no text.",
+    "wet-footprints": "Photorealistic cinematic close-up of small barefoot female footprints filled with dark water appearing across completely dry red terracotta floor tiles, the trail passing beneath a locked wooden door, warm oil lamp reflection, rural Vietnamese home, ominous practical lighting, vertical composition, no text.",
+    "vinh-door": "Photorealistic cinematic Vietnamese folk horror, a frightened elderly Vietnamese man clutching a door bolt inside his rural house, wet female footprints ending against the closed threshold, an elderly woman in a brown blouse and her adult son holding a flashlight outside, oppressive midnight darkness, vertical composition, no text.",
+    "communal-register": "Photorealistic cinematic daytime interior of a modest Vietnamese communal meeting room, an old handwritten sealing record spread on a wooden table, an elderly Vietnamese woman in a faded brown blouse hiding one trembling hand beneath the table, her adult mason son studying the paper, dusty natural light, writing indistinct and unreadable, vertical composition.",
+    "second-hen": "Photorealistic cinematic rural Vietnamese kitchen at midnight, a mottled hen crowing on a bamboo grain basket, a bowl of rice porridge left untouched nearby, wet barefoot tracks crossing the dry earthen threshold, cold darkness beyond a small oil lamp, intimate folk horror, vertical composition, no text.",
+    "kitchen-apparition": "Photorealistic cinematic Vietnamese ghost story, a faint barefoot Vietnamese woman in a weathered indigo blouse seen from behind at an abandoned kitchen doorway, damp hem and one lowered hand pointing toward the backyard, an adult Vietnamese mason carrying a flashlight follows at a distance, no visible monster face, vertical composition, no text.",
+    "sealed-well": "Photorealistic cinematic abandoned Vietnamese kitchen backyard, an old circular brick well concealed beneath a cracked stone grinding slab and packed rubble, fresh water seeping upward through dust, an adult Vietnamese mason kneeling nearby with a flashlight, elderly woman behind him holding a lamp, tense realistic atmosphere, vertical composition, no text.",
+    "well-discovery": "Photorealistic cinematic respectful non-graphic discovery inside a partially cleared old brick well, pale human skeletal remains beneath loose stones and remnants of indigo cloth, flashlight beam from above, wet mineral stains and muddy rubble, no fresh blood, solemn Vietnamese folk horror, vertical composition, no text.",
+    "silver-bracelet": "Photorealistic cinematic macro close-up of an old tarnished silver bracelet resting around skeletal wrist bones among damp stones, a distinctive chrysanthemum engraving and a repaired clasp joined with copper wire, narrow flashlight beam, non-graphic forensic detail, vertical composition, no text.",
+    "under-bed": "Photorealistic cinematic low-angle view beneath a traditional wooden bed in a rural Vietnamese bedroom, a single small wet female footprint forming on dry floor tiles under the bed, elderly Vietnamese woman's bare feet frozen beside it, wavering oil lamp light, oppressive unseen presence, vertical composition, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "hen-at-midnight",
+      "caption": "Gà mái trào nước đen",
+      "text": "Con gà mái ngửa cổ, gáy khàn ngay dưới bàn thờ nhà tôi. Mười hai tiếng chuông vừa dứt, mỏ nó trào nước đen nhầy nhụa. Dấu chân đàn bà bỗng in từng chiếc trên thềm gạch khô rang. Tôi chụp ngọn đèn, thấy chúng bò ngược qua ngưỡng cửa đang khóa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet-footprints",
+      "caption": "Dấu chân tìm người nào?",
+      "text": "Ai vừa bước qua cánh cửa vẫn còn nguyên then cài bên trong? Lâm kéo tôi lùi lại, ngón tay nó chỉ xuống nền gạch lạnh. Một dấu chân mới đang hiện ngay giữa hai bàn chân của tôi. Ngoài cửa, tiếng móng cào chậm rãi dừng đúng chỗ đặt then ngang."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vinh-door",
+      "caption": "Chúng dừng trước nhà ông Vinh",
+      "text": "Lâm mở cửa, vệt nước ngoằn ngoèo kéo thẳng sang nhà ông Vinh. Tiếng gà tắt ngấm khi dấu chân cuối chạm bậc cửa nhà ổng. Từ bữa phá niêm phong, xóm Bến Dừa mới có chuyện quái này. Tôi nhận ra vết lõm ngón chân từng thấy bên giếng bà Hạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vinh-door",
+      "caption": "Then cài rung từ phía trong",
+      "text": "Ông Vinh hé cửa vừa đủ một con mắt, miệng hỏi chúng tôi đem nước gì tới đổ trước nhà. Lâm còn chưa đáp, cái then sau lưng ổng đã rung lên cộc cộc, y như có người đang thử kéo. Tôi nhìn xuống bậc cửa, thấy dấu chân ướt đã in sang phía trong, còn ổng cứ lấy gót giày chà lên mãi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "second-hen",
+      "caption": "Đêm sau đến lượt nhà khác",
+      "text": "Đêm kế, con mái mơ nhà dì Năm bán bánh ít lại gáy đúng lúc đồng hồ điểm mười hai. Tôi đang bưng chén cháo đậu xanh cho Lâm thì nghe dì la thất thanh ngoài hàng rào. Vệt chân lần này đi qua sân nhà ông Bảy, người từng giữ chìa khóa căn nhà bỏ kín, rồi mất hút dưới cánh cửa buồng ổng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "communal-register",
+      "caption": "Hai cái tên trên tờ giấy cũ",
+      "text": "Sáng ra, Lâm xin ông giữ đình cho coi bản giấy niêm phong còn kẹp trong tập việc làng. Nó đặt ngón tay lên tên ông Vinh, rồi tên ông Bảy, hỏi sao dấu chân cứ tìm đúng hai người này. Tôi giữ mép giấy cho khỏi cuộn, nhưng vừa thấy hàng tên phía dưới, bàn tay tôi đã tự rụt vào lòng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "communal-register",
+      "caption": "Mẹ đã thấy bà Hạnh đi chưa?",
+      "text": "Lâm hỏi tôi hồi đó có tận mắt thấy bà Hạnh ôm tiền công đức bỏ đi hay không. Tôi cúi nhặt cái nón dưới chân ghế, nói chuyện mười năm rồi, trí nhớ người già đâu còn nguyên vẹn. Nó không hỏi nữa, chỉ vuốt phẳng nếp gấp tờ giấy, ngay chỗ ngón tay tôi vừa che kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen-apparition",
+      "caption": "Người đàn bà đứng sau bếp",
+      "text": "Đến đêm thứ ba, Lâm sang căn nhà ấy, bảo phải tìm coi nước ở chân bàn thờ từ đâu rỉ lên. Tôi xách đèn đi theo, chưa qua khỏi bếp đã thấy một người đàn bà quay lưng đứng cạnh cửa hậu. Vạt áo chàm của bả ướt sũng, còn bàn tay cứ đưa xuống thấp, ra dấu gọi thằng Lâm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen-apparition",
+      "caption": "Bóng đứng yên, chân vẫn bước",
+      "text": "Tôi nắm áo con kéo lại, nhưng nó đã bước theo người đàn bà qua ngạch bếp đầy tro nguội. Bóng bả còn nguyên trên vách, trong khi dấu chân ngoài sân vẫn lần lượt hiện về phía sau nhà. Tới đó, Lâm quay đầu hỏi sao cái bóng đang chắp tay, mà người trước mặt nó lại buông cả hai tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-well",
+      "caption": "Miệng giếng dưới cối đá",
+      "text": "Sau bếp có tấm cối đá úp giữa bụi môn, chung quanh bị chèn kín bằng gạch vụn và đất nện. Người đàn bà dừng ngay đó rồi khuất đi, để lại một khoảnh nước đen trên mặt đá khô. Lâm cạo lớp rêu, lộ vòng gạch xây miệng giếng mà tôi vẫn nhớ bà Hạnh từng buộc gàu bằng sợi dây dừa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-well",
+      "caption": "Nước dâng qua lớp đá lấp",
+      "text": "Lâm gọi ông hàng xóm sát vách sang phụ nhấc tấm cối, còn tôi đứng giữ đèn mà hai đầu gối cứ chực khuỵu. Dưới đó toàn đá hộc xếp chặt, nước rịn lên từng khe dù giếng đã bị lấp ngang miệng. Khi hòn trên cùng được nhấc khỏi chỗ, tiếng khấn Phật bỗng vọng lên từ ngay dưới chân chúng tôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-discovery",
+      "caption": "Mảnh áo chàm mắc trong đá",
+      "text": "Mấy người nghe động kéo tới, chuyền tay dỡ được một lớp đá thì Lâm bảo tất cả đứng yên. Trong luồng đèn pin có mảnh vải chàm mắc vào khe gạch, bên cạnh là những đốt xương trắng đục. Tôi nhận ra đường vá bằng chỉ nâu nơi cổ áo, đường vá chính tay tôi từng khâu giúp bà Hạnh trước bữa bả mất tích."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-discovery",
+      "caption": "Bà Hạnh chưa từng bỏ đi",
+      "text": "Tôi buột miệng gọi tên Hạnh, tiếng nhỏ đến nỗi chỉ thằng Lâm đứng cạnh nghe được. Nó rọi đèn sâu thêm, thấy phần hài cốt còn khuất dưới những hòn đá lèn sát, rồi gọi người báo công an xã. Suốt mười năm, tôi vẫn đi ngang cái bếp này, vẫn để mặc người ta bảo bả đã trốn khỏi làng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet",
+      "caption": "Chiếc vòng có mối nối đồng",
+      "text": "Lúc chờ người tới, ánh đèn Lâm dừng ở một vòng bạc còn ôm lấy những đốt xương cổ tay. Trên mặt vòng có bông cúc sáu cánh, chỗ khóa gãy được nối bằng một sợi đồng đỏ đã xỉn màu. Nó không đụng vào, chỉ kéo tay tôi lại gần rồi hỏi vì sao chiếc vòng của mẹ nằm dưới giếng bà Hạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet",
+      "caption": "Món nợ mẹ không chịu nhắc",
+      "text": "Tôi nhớ năm ấy đã đem chiếc vòng sang tiệm cầm đồ đầu chợ để trả một món nợ. Hồi Lâm hỏi chủ nợ là ai, tôi gắt nó đến phát khóc, từ đó trong nhà chẳng đứa nào dám nhắc nữa. Giờ nhìn mối nối do chính tay cha tôi sửa thuở còn sống, tôi không thể nói mình đã nhận lầm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "under-bed",
+      "caption": "Dấu chân đã tới giường tôi",
+      "text": "Khuya đó, người ta căng dây giữ nguyên miệng giếng, còn Lâm đưa tôi về mà chẳng nói một lời. Tôi vừa ngồi xuống mép giường thì con gà mái ngoài sân lại rướn cổ gáy, nghe khàn như bị bóp họng. Dưới gầm giường tôi, một dấu chân ướt chậm rãi hiện ra, rồi tiếng đàn bà khấn Phật cất lên sát tấm phản."
+    }
+  ]
+}

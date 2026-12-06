@@ -1,0 +1,132 @@
+{
+  "id": "tieng-khan-phat-tap-01",
+  "arc": "tieng-khan-phat",
+  "arcTitle": "TIẾNG KHẤN PHẬT",
+  "episode": 1,
+  "slug": "tieng-khan-phat-tap-01",
+  "title": "Cạy Ván Nhà Niêm Phong - Tiếng Mẹ Khấn Từ Bên Trong",
+  "description": "Lâm vừa cạy tấm ván niêm phong mười năm thì nghe tiếng mẹ khấn Phật trong nhà, dù bà đang đứng ngoài ngõ. Giữa tiếng gà mái gáy và bóng đàn bà quỳ trên vách, Bà Tư nhận ra giọng người từng bị cả làng vu lấy tiền công đức rồi bỏ trốn. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "tieng-khan-phat"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Disembodied shadow of a kneeling Vietnamese woman with clasped hands on a stained wall",
+    "Yellow hen crowing with its beak unnaturally wide inside a bamboo basket",
+    "Rusty crowbar lifting a rotten plank across a door with a torn red official seal"
+  ],
+  "thumbTitle": "AI KHẤN TRONG NHÀ?",
+  "scenePrompts": {
+    "sealed-door": "Photorealistic cinematic Vietnamese folk horror, extreme close-up of a rusty crowbar wrenching a rotten wooden plank from a sealed rural door, torn faded official sealing paper with a red stamp, bent nails and falling wood dust, a Vietnamese mason in his early thirties recoiling, worn gray work shirt, dim interior beyond the crack, natural afternoon light, grounded realism, 16:9, no readable text, no watermark.",
+    "two-voices": "Photorealistic cinematic Vietnamese folk horror, elderly Vietnamese woman Ba Tu wearing a faded brown blouse and black trousers gripping a hibiscus fence, lips tightly pressed together, her adult mason son Lam staring between her and a sealed wooden doorway, fear and confusion in their faces, rural Mekong Delta lane, muted natural light, 16:9, no text, no watermark.",
+    "hen-crows": "Photorealistic cinematic Vietnamese folk horror, yellow domestic hen stretching its neck and crowing inside a loosely covered woven bamboo basket, trembling bamboo lid, elderly Vietnamese neighbor behind a half-open gate dropping a basket of water spinach, unsettling realistic animal behavior, shallow depth of field, 16:9, no text, no watermark.",
+    "old-seal": "Photorealistic cinematic Vietnamese folk horror, elderly Vietnamese woman's trembling hands holding a fragment of weathered official sealing paper, faded red stamp and indistinct ink marks, broken plank and rusty nails on a dusty rural threshold, mason's worn sandals nearby, intimate close-up, 16:9, no legible lettering, no watermark.",
+    "altar-room": "Photorealistic cinematic Vietnamese folk horror, neglected ancestral altar inside a shuttered Mekong Delta house, chipped porcelain cup, dusty incense bowl with a fresh fingertip depression in the ash, cobwebs and dry rice husks, Vietnamese mason Lam searching with a flashlight while elderly Ba Tu holds his shirt, desaturated colors, 16:9, no text, no watermark.",
+    "kneeling-shadow": "Photorealistic cinematic Vietnamese folk horror, shadow of a kneeling woman with palms pressed together visible on an old plaster wall, empty floor beneath the shadow, its bowed head angled toward a frightened Vietnamese mason holding a flashlight pointed away from the wall, elderly woman clutching his sleeve, restrained supernatural dread, 16:9, no text, no watermark.",
+    "hanh-memory": "Photorealistic cinematic memory scene in a rural Vietnamese pagoda kitchen ten years earlier, middle-aged Vietnamese woman Hanh wearing a faded indigo blouse quietly sorting beans beside Ba Tu, green mung beans in a bamboo tray, iron cooking pot and simple wooden bench, Hanh with clasped hands and tearful eyes, warm subdued daylight, period-consistent rural clothing, 16:9, no text, no watermark.",
+    "well-water": "Photorealistic cinematic Vietnamese folk horror, cold dark well water seeping upward through brick joints directly beneath a dusty ancestral altar, small rings of floating incense ash and one blackened dried areca nut, elderly woman's bare toes at the spreading edge, dry roof and dusty furniture in background, low camera angle, 16:9, no text, no watermark.",
+    "wet-threshold": "Photorealistic cinematic Vietnamese folk horror, fresh wet barefoot prints appearing across a dusty brick threshold from an empty dark room, each print showing five distinct toes, last footprint beside a torn official sealing paper, elderly Ba Tu pulling her mason son into the courtyard while a neighbor points in terror, dusk natural lighting, 16:9, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "sealed-door",
+      "caption": "Tiếng mẹ sau tấm ván",
+      "text": "Lưỡi xà beng bật tung tấm ván niêm phong mục nát suốt mười năm. Tiếng khấn Phật rỉ qua khe cửa lạnh ngắt sát mặt thằng Lâm. Thằng nhỏ nhận ra giọng mẹ, cả tiếng hụt hơi khàn đục cuối câu. Tôi đứng ngoài ngõ, nhìn con mình lùi khỏi cánh cửa đóng kín mít."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "two-voices",
+      "caption": "Ai đang khấn bằng giọng tôi?",
+      "text": "Lâm ngoái lại, hỏi sao miệng tôi im bặt mà trong nhà vẫn khấn. Tôi bấu chặt hàng rào, nghe tiếng mình vọng qua tấm cửa mục nát. Ai đang ngồi trong đó, đọc cả lời nguyện thầm kín của tôi? Bên chân nó, chiếc thúng đậy gà bỗng rung lên lập cập từng chặp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hen-crows",
+      "caption": "Con gà mái cất tiếng gáy",
+      "text": "Con gà mái vàng thò cổ khỏi thúng, cất tiếng gáy dài rợn người. Thằng Lâm ôm nó sang gửi tận dì Năm, hàng xóm làng Vàm Dừa. Bà chủ vừa hé cổng đã buông rơi rổ rau muống xuống khoảnh đất. Trong nhà kín, tiếng khấn ngừng bặt đúng lúc con gà vừa dứt gáy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old-seal",
+      "caption": "Mười năm không ai mở cửa",
+      "text": "Hôm ấy, thằng Lâm được thuê tháo mái hiên mục để khỏi sập xuống lối đi chung, còn cửa nhà phải mở mới chống được cây đòn tay bên trong. Tôi mang cơm nắm với cá bống kho sang cho nó, tới nơi thì lưỡi xà beng đã luồn dưới tấm ván có mảnh giấy đóng dấu đỏ cũ. Tôi chưa kịp gọi con dừng tay thì hai cây đinh cuối cùng bật khỏi gỗ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "two-voices",
+      "caption": "Tôi cắn môi để khỏi lên tiếng",
+      "text": "Tôi kéo Lâm ra sát bụi dâm bụt, bảo nó nhìn miệng tôi cho kỹ rồi cắn chặt môi, chẳng dám thở mạnh. Sau cánh cửa, người đàn bà lại khấn, đến chỗ xin tai qua nạn khỏi thì hụt một hơi, giống hệt tôi những đêm trái gió. Lâm đưa bàn tay đầy bụi vữa chạm vào cổ tôi, như muốn biết tiếng ấy có thật từ đây mà ra hay không."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hen-crows",
+      "caption": "Cái thúng quay về phía nhà kín",
+      "text": "Dì Năm không chịu nhận con gà, cứ đứng giữ hai cánh cổng, hỏi tôi có nghe người ta gọi trong căn nhà ấy không. Lâm đặt thúng xuống đất để kéo lại dây buộc, con mái vàng liền quay đầu về phía cửa kín mà gáy thêm một tiếng khàn đặc. Nó vốn là con gà tôi nuôi lấy trứng, sáng ấy còn cục tác đòi ăn dưới chạn bếp, chưa từng gáy lần nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar-room",
+      "caption": "Bát nhang còn một vệt lõm",
+      "text": "Lâm lấy vai đẩy cửa, tôi nắm vạt áo nó mà bước theo, trong bụng chỉ mong có kẻ nào trốn vào bày trò trêu chọc. Gian trước trống trơn, trên bàn thờ còn chiếc chén sứ sứt miệng với bát nhang phủ bụi, ngay giữa mặt tro có một vệt lõm như đầu ngón tay vừa ấn xuống. Tiếng khấn vẫn đều đều, nghe sát bên tai mà chẳng biết phát ra từ chỗ nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kneeling-shadow",
+      "caption": "Bóng quỳ không có người",
+      "text": "Tôi vừa né sang bên cho Lâm rọi đèn thì thấy trên vách có bóng một người đàn bà đang quỳ, hai bàn tay chắp ngang mặt. Nó lia luồng sáng qua gian giữa, tìm sau cột rồi cúi xuống dưới bàn thờ, chỗ nào cũng chỉ có mạng nhện và vỏ trấu khô. Lúc đèn quay hẳn ra cửa, cái bóng vẫn nằm nguyên trên vách, đầu cúi thấp hơn lúc nãy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kneeling-shadow",
+      "caption": "Cái bóng quay sang phía con tôi",
+      "text": "Lâm bước sang trái, bóng quỳ vẫn yên, đến khi nó nhấc chân qua ngạch cửa buồng thì cái đầu trên vách mới chậm rãi quay theo. Tôi giật áo kéo nó lại, móng tay mắc vào đường chỉ rách mà không tài nào buông ra được. Tiếng khấn bỗng hụt giữa câu, rồi một tiếng nấc bật lên, nhỏ thôi, như người mẹ cố nín khóc bên giường con bệnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hanh-memory",
+      "caption": "Tôi nhận ra tiếng nấc ấy",
+      "text": "Nghe tiếng nấc đó, tôi biết mình đã nhận lầm cái giọng giống tôi, người đang khấn là bà Hạnh ở căn nhà này. Hồi bà còn lui tới chùa làng, tôi từng ngồi nhặt đậu bên bà để nấu chè cúng rằm, cứ khấn đến câu cầu cho con là bà nghẹn ngay một chỗ. Mười năm qua tôi không nghe lại tiếng ấy, vậy mà bữa đó từng chữ vẫn rõ mồn một."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hanh-memory",
+      "caption": "Người bị gọi là kẻ lấy tiền",
+      "text": "Lâm hỏi bà Hạnh đi đâu, tôi nhìn chén sứ trên bàn thờ rồi kể chuyện bà từng phụ đếm tiền công đức sửa mái chùa. Ngày số tiền bị hụt, người trong làng kéo tới sân này, ai cũng nói bà lấy của Phật rồi bỏ trốn, sau đó cửa nhà bị đóng ván. Tôi còn nhớ nồi cháo đậu xanh bà nấu dở hôm ấy, lớp cháo khô đóng quanh chiếc vá dựng bên thành nồi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old-seal",
+      "caption": "Tờ giấy khiến tôi run tay",
+      "text": "Nó hỏi tôi có tận mắt thấy bà Hạnh bỏ đi không, tôi chỉ cúi xuống nhặt mảnh giấy niêm phong vừa rơi cạnh chân. Chữ trên giấy đã nhòe gần hết, nhưng mấy dòng tên phía dưới còn hằn nét mực, nhìn tới đó bàn tay tôi run đến nỗi không giữ nổi. Tôi bảo con để chuyện cũ sau hãy hỏi, mình ra ngoài trước, trong này ngột ngạt quá rồi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-water",
+      "caption": "Nước rỉ từ chân bàn thờ",
+      "text": "Lâm chưa kịp quay người thì một giọt nước rơi trúng mu bàn chân tôi, lạnh buốt như vừa múc từ lòng giếng lên. Tôi ngước nhìn mái ngói còn khô, rồi thấy nước đang rịn qua khe gạch ngay dưới chân bàn thờ, đùn theo từng đợt nhỏ làm bụi tro nổi thành vòng. Gian nhà đóng kín mười năm bỗng có mùi bùn non, lẫn mùi dây gàu mục ngâm lâu dưới nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-water",
+      "caption": "Mùi nước giếng sau bếp",
+      "text": "Tôi đã từng gánh nước giúp bà Hạnh, cái mùi ngai ngái ấy chỉ có ở giếng sau bếp nhà bà, nơi thành giếng xây bằng gạch sẫm màu. Tôi nhớ người ta đã lấp giếng sau ngày đóng cửa, còn bảo để khỏi có trẻ con trèo vào ngã xuống. Vậy mà lúc ấy nước cứ rỉ ra dưới bàn thờ, luồn qua kẽ ngón chân tôi, mang theo một hạt cau khô đã thâm đen."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar-room",
+      "caption": "Tiếng khấn giữ con tôi lại",
+      "text": "Tôi kéo Lâm lùi qua ngạch, nó vẫn ngoái nhìn cái bóng quỳ đang chắp tay trên vách, miệng hỏi có nên gọi thêm người đến xem không. Tiếng khấn bỗng lớn lên, người đàn bà van xin cho con được bình an, rồi nghẹn lại giữa chừng như có bàn tay bóp lấy cổ. Lâm đứng sững, còn tôi nghe từ phía bếp vọng tới tiếng dây gàu kéo trên miệng giếng, chậm từng nhịp một."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet-threshold",
+      "caption": "Dấu chân đi qua cửa vừa mở",
+      "text": "Tôi lôi được con ra sân thì dì Năm chỉ xuống nền, hai bàn tay bà chụm trước ngực mà cứ run bần bật. Từ chân bàn thờ, một hàng dấu chân ướt đang hiện dần qua ngạch cửa, bước nào cũng đủ năm ngón, tới đâu bụi đất sẫm lại tới đó. Dấu chân cuối cùng dừng ngay mảnh giấy niêm phong, còn bên kia hàng rào, một con gà mái khác vừa cất tiếng gáy."
+    }
+  ]
+}

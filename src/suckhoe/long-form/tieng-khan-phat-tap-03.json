@@ -1,0 +1,133 @@
+{
+  "id": "tieng-khan-phat-tap-03",
+  "arc": "tieng-khan-phat",
+  "arcTitle": "TIẾNG KHẤN PHẬT",
+  "episode": 3,
+  "slug": "tieng-khan-phat-tap-03",
+  "title": "Tiếng Khấn Dưới Gầm Giường Đọc Từng Khoản Tiền",
+  "description": "Tiếng khấn dưới gầm giường lần lượt đọc những khoản tiền người ký giấy niêm phong đã nhận, trong khi giếng làng nổi đầy tro giấy ghi tiền công đức. Tôi phải thú nhận với Lâm lời chứng gian năm ấy, nhưng người giữ sổ thu chi đã quỳ chết trước căn nhà bỏ kín. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "tieng-khan-phat"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A soaking pale female hand emerging beneath a wooden bed beside an elderly woman's bare feet",
+    "Charred temple donation receipts floating inside a well bucket",
+    "A dead elderly Vietnamese man kneeling upright with open eyes and clasped hands"
+  ],
+  "thumbTitle": "GẦM GIƯỜNG ĐỌC NỢ",
+  "scenePrompts": {
+    "under-bed": "Photorealistic cinematic Vietnamese folk horror, floor-level close-up beneath an old wooden platform bed, a soaking pale female hand emerging from darkness, elderly Vietnamese woman's bare feet frozen beside the bed, damp woven mat overhead, kerosene lamp illumination, restrained supernatural dread, rural northern Vietnam, no text, no gore, 16:9.",
+    "mother-son-night": "Photorealistic cinematic rural Vietnamese bedroom at night, elderly Vietnamese woman Tu in a faded brown blouse gripping the wrist of her adult son Lam, a Vietnamese mason with short black hair and a faded gray work shirt, black moisture between her fingers, wooden bed and mosquito net, intimate kerosene lighting, no text, 16:9.",
+    "well-ashes": "Photorealistic cinematic close-up of an iron well bucket filled with water and floating charred handwritten temple donation receipts, elderly Vietnamese woman's trembling hands holding the rope, village women recoiling behind her at a communal brick well, gray morning light, illegible paper markings, no readable text, 16:9.",
+    "donation-paper": "Photorealistic cinematic macro shot of wet burned donation receipt fragments spread on a chipped white enamel tray, remnants of red ink stamps and illegible handwriting, ash staining elderly fingers, Vietnamese rural kitchen table, natural side lighting, unsettling forensic detail, no readable text, 16:9.",
+    "signers-room": "Photorealistic cinematic rural Vietnamese bedroom, frightened elderly Vietnamese man sitting on a wooden bed with both feet raised, water tracks beneath the bed, two villagers listening at the doorway, warm oil lamp against cold shadows, claustrophobic realistic folk horror, no text, 16:9.",
+    "meal-table": "Photorealistic cinematic Vietnamese rural kitchen, untouched bowl of rice with boiled sweet potato greens and fermented eggplant on a low wooden table, adult Vietnamese mason Lam looking toward his elderly mother Tu, faded gray work shirt and brown blouse, tense family silence, afternoon window light, no text, 16:9.",
+    "confession": "Photorealistic cinematic intimate portrait of elderly Vietnamese woman Tu in a faded brown blouse confessing to her adult son Lam across a low wooden table, old medical papers tied with cotton thread between them, tears caught in wrinkled cheeks, restrained acting, lamplight, rural Vietnam, no readable text, 16:9.",
+    "false-witness": "Photorealistic cinematic flashback in a rural Vietnamese house ten years earlier, middle-aged Vietnamese woman Tu in brown clothing pressing an ink-stained thumb onto a document, folded banknotes beside an old medical prescription, several seated villagers visible only as indistinct figures, oppressive midday light, illegible writing, no readable text, 16:9.",
+    "sealed-door": "Photorealistic cinematic Vietnamese folk horror at dusk, elderly Vietnamese man Phuc kneeling upright and motionless before the broken seal of an abandoned house, hands clasped tightly, eyes open, no visible injuries, elderly woman Tu and adult mason Lam stopping several steps away, villagers behind them, no text, no gore, 16:9.",
+    "rice-clue": "Photorealistic cinematic extreme close-up of a dead elderly Vietnamese man's clasped hands, damp rice husks trapped between his fingers and embedded under his nails, brown sleeve cuffs wet with well water, clay threshold softly blurred behind, investigative folk horror, no text, no gore, 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "under-bed",
+      "caption": "Tiếng khấn đọc đúng tiền tôi nhận",
+      "text": "Từ dưới gầm giường, tiếng khấn đọc đúng khoản tiền tôi từng nhận. Chiếc chiếu lạnh ngắt dưới lưng phồng lên như có người đang quỳ. Một bàn tay ướt thò ra, lần từng ngón dọc theo mép phản. Tôi cắn chặt góc chăn, nghe giọng bà Hạnh gọi tên mình năm ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-son-night",
+      "caption": "Sao tiếng khấn biết tên con tôi?",
+      "text": "Ai đã đem chuyện tiền chữa bệnh giấu giếm xuống gầm giường tôi? Tiếng khấn bên dưới bỗng đọc cả tên thằng Lâm ngủ say sưa. Tôi chụp cứng cổ tay con, thấy nước đen rịn giữa những ngón mình. Ngoài hàng rào, con gà mái nhà người ký giấy chợt gáy rùng rợn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-ashes",
+      "caption": "Tro giấy nổi kín gàu nước",
+      "text": "Sáng ấy, tôi gánh đôi thùng gỗ ra giếng chung làng Đông Trạch. Gàu vừa chạm thành giếng, tro giấy đen nhánh nổi kín mặt nước. Một mảnh vẫn còn nguyên dòng chữ ghi tiền góp sửa tượng Phật. Tôi vội úp bàn tay che lại, nhưng chị hàng xóm đã thấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "donation-paper",
+      "caption": "Giấy công đức cháy từ năm nào?",
+      "text": "Chị ấy lấy cái mẹt hứng những mảnh tro, bảo giấy vàng mã đâu có dấu son của ban công đức. Tôi nhận ra nét móc ở chữ cuối, cái lối ghi của ông Phúc hồi còn thu tiền sửa chùa, từng nhà góp bằng cả tiền bán lứa lợn. Thùng nước vừa được kéo lên tiếp theo cũng đầy giấy cháy, dù dưới giếng chẳng có lấy một đốm lửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "signers-room",
+      "caption": "Dưới mỗi giường là một khoản tiền",
+      "text": "Chưa kịp gánh nước về, tôi đã bị ông Bảy giữ lại, mặt ông xám như người vừa trải cơn sốt rét. Ông bảo dưới giường nhà mình có tiếng đàn bà đọc một triệu hai trăm nghìn, rồi sang nhà bà Nhàn đọc tám trăm nghìn, đúng từng khoản họ nhận hồi ký giấy niêm phong. Tôi nghe xong phải ngồi xuống bậc giếng, vì đêm qua giọng ấy cũng vừa đọc ba triệu đồng dưới lưng tôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "signers-room",
+      "caption": "Lật giường lên vẫn không thoát",
+      "text": "Tôi theo ông Bảy về, thấy con cháu đã khiêng chiếc giường ra giữa sân, lấy vôi rắc kín bốn chân. Ông vừa đặt lưng xuống tấm chõng trong bếp, tiếng khấn lại rì rầm ngay bên dưới, khiến người đang nhóm lửa đánh rơi cả bó rơm. Tôi đứng ngoài cửa nghe rõ giọng bà Hạnh ngừng một nhịp lấy hơi, rồi đọc ngày ông nhận tiền."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "meal-table",
+      "caption": "Lâm chờ tôi bên mâm cơm nguội",
+      "text": "Đến trưa, thằng Lâm dọn cơm với rau lang luộc, cà muối, những món ngày nhỏ nó vẫn đòi tôi ăn cùng. Nó đặt bên mâm chiếc vòng bạc tìm được cạnh hài cốt dưới giếng sau bếp nhà bà Hạnh, rồi hỏi vì sao tôi cứ tránh nhìn. Tôi cúi xuống xới cơm, nhưng cái muôi chạm miệng bát mãi, nghe cạch cạch như tiếng gõ vào răng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Ba triệu đồng chữa bệnh cho Lâm",
+      "text": "Tôi mở rương, lấy ra xấp giấy viện phí đã vàng cạnh, buộc bằng sợi chỉ vá áo từ mười năm trước. Hồi ấy Lâm sốt li bì, người gầy đến mức tôi bế nó mà sợ chạm mạnh cũng làm đau, tiền cầm vòng chẳng đủ nằm viện. Tôi đẩy xấp giấy về phía con, thú thật ba triệu đồng tiếng khấn vừa đọc chính là tiền tôi nhận để nói bà Hạnh đã bỏ trốn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "false-witness",
+      "caption": "Tôi đã thấy gì mà dám làm chứng?",
+      "text": "Tôi kể hôm ấy mình được đưa tới ký giấy, bên cạnh có người đặt sẵn món tiền đủ đóng viện phí cho Lâm. Tôi chưa từng thấy bà Hạnh mang tiền công đức đi đâu, vậy mà vẫn điểm chỉ xác nhận bà ôm túi bỏ làng trong đêm. Tới lúc tấm ván đóng ngang cửa nhà bà, tôi còn đứng chen trong đám đông, nghe người ta chửi mà chẳng dám mở miệng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Một lời gian giữ suốt mười năm",
+      "text": "Lâm hỏi tôi có biết dưới lớp đá sau bếp là một người chết hay không, giọng nó nhỏ tới mức tôi chỉ muốn nó mắng mình cho rồi. Tôi lắc đầu, nói hồi ấy chỉ nghe bảo lấp giếng để khỏi có người ngã, nhưng về sau mỗi lần nhớ bà Hạnh là tôi lại tránh đi ngang căn nhà. Nó rút tay khỏi tay tôi, để mặc xấp giấy viện phí nằm giữa hai mẹ con."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "under-bed",
+      "caption": "Tiếng khấn chuyển sang đọc tên",
+      "text": "Chiều chưa tắt, tiếng bà Hạnh đã cất lên dưới chiếc phản trống, chậm rãi đọc tên tôi rồi tới khoản ba triệu đồng. Tôi quỳ xuống, nhận mình đã nói gian trước mặt con, nhưng câu khấn vẫn ngắt ở đúng chỗ cũ, không sao trọn lời. Lâm cầm ngọn đèn cúi soi gầm phản, thấy một vệt nước kéo tới chân tôi rồi dừng, lạnh buốt cả nền đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "meal-table",
+      "caption": "Ai còn giữ sổ thu chi?",
+      "text": "Lâm kéo ghế ngồi lại, hỏi ai ghi những khoản tiền ấy, vì lời tôi thú nhận chưa đủ trả lại tiếng ngay cho bà Hạnh. Tôi nói ông Phúc, trưởng ban công đức cũ, giữ cả sổ thu lẫn sổ chi, hồi ấy ông còn bắt từng người đếm đủ tiền mới được ra về. Thằng nhỏ gói giấy viện phí vào khăn, bảo tôi đi cùng nó tìm ông trước khi trời tối."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "donation-paper",
+      "caption": "Tên Phúc còn trên mảnh giấy cháy",
+      "text": "Ra đến đầu ngõ, tôi gặp chị hàng xóm đang bưng khay men đựng mấy mảnh giấy vớt ở giếng, mép tro cứ rã dần trong nước. Chị giữ được một mẩu có tên Phúc cạnh dòng người giữ sổ, liền dúi cả khay cho Lâm mang theo. Tôi vừa định chỉ đường thì thằng cháu ông Bảy chạy tới, nói người ta đang gọi ông Phúc trước cửa căn nhà mà ông chẳng chịu thưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-door",
+      "caption": "Ông Phúc quỳ trước cửa nhà",
+      "text": "Tôi tới nơi, thấy ông Phúc quỳ ngay chỗ tấm ván niêm phong từng đóng ngang, lưng thẳng, hai bàn tay chắp sát dưới cằm. Tôi gọi ông mấy tiếng rồi bước gần thêm, mới thấy ruồi đậu ở khóe mắt mà ông không chớp, vạt áo bên gối đã ướt sẫm. Người hàng xóm vừa kiểm tra hơi thở lùi lại, bảo đừng ai đụng vào nữa, ông Phúc chết rồi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice-clue",
+      "caption": "Trấu ướt kẹt giữa hai bàn tay",
+      "text": "Lâm ngăn mọi người xúm lại, nhờ bác hàng xóm đi báo công an, còn tôi đứng cạnh mà chân cứ muốn khuỵu xuống. Dưới ánh đèn nó cầm, tôi thấy trấu ướt mắc giữa những ngón tay ông Phúc, móng tay cũng nhét đầy thứ vụn vàng ấy. Tôi nhớ nhà ông có cái bồ thóc lớn sát buồng ngủ, lần nào tới thu tiền góp giỗ làng, ông cũng ngồi chắn trước bồ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-door",
+      "caption": "Trong nhà vẫn có người khấn tiếp",
+      "text": "Tôi vừa nhắc tới bồ thóc thì từ sau lưng xác ông Phúc, tiếng bà Hạnh lại rì rầm vọng ra, đọc tên những người còn sống trong đám đông. Khi tới tên người nhận tiền tiếp theo, tiếng ấy bỗng tắt, chỉ còn một tiếng đàn ông khàn đặc xin đừng lấy cuốn sổ. Tôi níu áo Lâm, bởi đôi môi ông Phúc vẫn ngậm chặt trước mắt tôi, còn giọng vừa xin lại giống ông như đúc."
+    }
+  ]
+}
