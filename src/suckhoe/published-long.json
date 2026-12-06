@@ -1569,5 +1569,11 @@
     "privacyStatus": "public",
     "globalEp": 104,
     "thumbnailPending": false
+  },
+  "tieng-khan-phat-tap-02-teaser": {
+    "videoId": "dBCO-9i_kL8",
+    "publishedAt": "2026-12-06T08:01:18.232Z",
+    "locale": "vi",
+    "privacyStatus": "public"
   }
 }
