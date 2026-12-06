@@ -1,98 +1,98 @@
-# Channel report — 2026-12-05
+# Channel report — 2026-12-06
 
 Channel: Truyện Ma Dài Kỳ
-Subscribers: 314
-Total views: 17191
-Total videos: 233
+Subscribers: 316
+Total views: 17837
+Total videos: 242
 
 ## Last 28 days (channel-wide)
 
-Views: 14299
-Watch time (minutes): 2686
-Subscribers gained: 58
-Subscribers lost: 7
-Net subscriber change: 51
+Views: 13720
+Watch time (minutes): 2628
+Subscribers gained: 54
+Subscribers lost: 6
+Net subscriber change: 48
 
 ## YPP monetization tracker
 
-Subscribers: 314/1000 — ~377 ngày (net 1.82/ngày)
-Watch hours 365d: 112/4000 — ~2433 ngày (1.6 giờ/ngày)
+Subscribers: 316/1000 — ~399 ngày (net 1.71/ngày)
+Watch hours 365d: 112/4000 — ~2486 ngày (1.6 giờ/ngày)
 
 ## Funnel per video (last 28 days)
 
 | videoId | Views | WatchMin | AvgView(s) | AvgView% | Subs+ |
 |---|---|---|---|---|---|
-| UN678qCoxMM | 49 | 1.0 | 8 | 16.3 | 0 |
-| 5wD0_3w2OKk | 15 | 0.0 | 6 | 11.9 | 0 |
-| 2GWp-1c8cQU | 13 | 3.0 | 14 | 4.8 | 0 |
-| WUmWafLN5Eg | 5 | 1.0 | 15 | 4.8 | 0 |
-| -XHRLvgBUo4 | 1 | 0.0 | 13 | 4.0 | 0 |
-| idpjRIzPTMo | 1 | 0.0 | 0 | 0.0 | 0 |
-| tSq-MSfesVQ | 1 | 0.0 | 0 | 0.0 | 0 |
-| UBFEHcY1N-M | 0 | 0.0 | 0 | 0.0 | 0 |
+| Ig2qV_eaWGU | 3 | 2.0 | 62 | 21.0 | 0 |
+| mywwV4DH3Sw | 1 | 0.0 | 8 | 3.1 | 0 |
 
-Videos under 15% avg retention: 7/8 — low % means viewers abandon early (hook problem), not a click problem.
+Videos under 15% avg retention: 1/2 — low % means viewers abandon early (hook problem), not a click problem.
 
 ## Shorts -> Long funnel (last 28 days)
 
 | videoId | Total views | From Shorts | Funnel % | Top sources |
 |---|---|---|---|---|
-| -XHRLvgBUo4 | 1 | 0 | 0.0% | RELATED_VIDEO 100%, NO_LINK_OTHER 0% |
-| WUmWafLN5Eg | 4 | 0 | 0.0% | RELATED_VIDEO 75%, NO_LINK_OTHER 25% |
-| UBFEHcY1N-M | 0 | 0 | 0.0% | NO_LINK_OTHER 0% |
-| 2GWp-1c8cQU | 13 | 0 | 0.0% | RELATED_VIDEO 100%, NO_LINK_OTHER 0% |
+| mywwV4DH3Sw | 1 | 0 | 0.0% | RELATED_VIDEO 100% |
+| Ig2qV_eaWGU | 3 | 0 | 0.0% | RELATED_VIDEO 100%, NO_LINK_OTHER 0% |
 
-Funnel total: 0/18 (0.0%) of long-video views arrived via the Shorts feed. Pinned-comment and description-link taps land under other source types, so watch the Top sources column - not this number - to see whether the teaser bridge pulls anyone across.
+Funnel total: 0/4 (0.0%) of long-video views arrived via the Shorts feed. Pinned-comment and description-link taps land under other source types, so watch the Top sources column - not this number - to see whether the teaser bridge pulls anyone across.
 
 ## Reach per video (impressions/CTR)
 
 | videoId | Impressions | CTR% |
 |---|---|---|
-| LzFoMrVOd6k * | 9114 | 0.76 |
-| wqwe5Dz9CGY * | 3730 | 2.60 |
-| NPVRZbsTons * | 1779 | 3.09 |
+| LzFoMrVOd6k * | 7835 | 0.75 |
+| wqwe5Dz9CGY * | 3468 | 2.62 |
+| NPVRZbsTons * | 1998 | 3.20 |
+| 2GWp-1c8cQU * | 1482 | 1.21 |
 | Q_nbGzigmKY * | 1130 | 0.71 |
 | OBig6J8QvkE * | 1127 | 0.89 |
-| H0kePGXlcEA * | 983 | 0.81 |
-| 0LOBk8hTB5g * | 926 | 0.97 |
-| 2GWp-1c8cQU | 780 | 1.03 |
-| LFpbwXT1waU * | 554 | 1.44 |
-| jy1tQ46BS2o * | 553 | 1.81 |
+| 0LOBk8hTB5g * | 927 | 0.97 |
+| H0kePGXlcEA * | 625 | 0.96 |
+| jy1tQ46BS2o * | 558 | 1.79 |
 | g-Zn1kR8vfc * | 449 | 0.89 |
 | HooSNpn5u-8 * | 380 | 2.11 |
-| T9QK8aXsDBw * | 223 | 0.00 |
-| WUmWafLN5Eg | 219 | 1.83 |
-| gXlMzktqI3w * | 194 | 1.03 |
+| WUmWafLN5Eg * | 329 | 1.52 |
+| LFpbwXT1waU * | 315 | 2.22 |
+| imgqiIQwR7A | 249 | 2.41 |
 | utyerwpHIPw * | 193 | 1.04 |
+| 4jT4Ox2VtBo | 188 | 2.66 |
 | Ig2qV_eaWGU | 182 | 0.55 |
-| 8w2pZ2hC9CY * | 181 | 0.00 |
-| mywwV4DH3Sw | 108 | 0.93 |
-| -XHRLvgBUo4 | 89 | 1.12 |
-| UN678qCoxMM | 11 | 0.00 |
-| CF6at1CQxrE | 9 | 11.11 |
-| 5wD0_3w2OKk | 8 | 0.00 |
-| g-sqaxvmId8 | 8 | 0.00 |
-| idpjRIzPTMo | 5 | 0.00 |
-| tSq-MSfesVQ | 5 | 0.00 |
-| UBFEHcY1N-M | 1 | 0.00 |
+| xK7A4O14jYY * | 169 | 0.00 |
+| mywwV4DH3Sw | 123 | 0.81 |
+| tdjq1Maof_8 | 109 | 1.83 |
+| V1KyCU7W4I8 | 57 | 0.00 |
+| F-jA_K0xFGY | 50 | 0.00 |
+| g-sqaxvmId8 | 32 | 0.00 |
+| mnt1C5qkJNY | 23 | 0.00 |
+| xRf8wx2m5wE | 5 | 0.00 |
+| K4txGoozEtY | 1 | 0.00 |
 
 \* older catalog video still getting >=20 impressions (outside the recent-25 list).
 
-Videos with zero impressions: 0/12 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
+Videos with zero impressions: 0/11 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
 
 ## Most recent 25 videos
 
 | Title | Views | Likes | Comments | Published |
 |---|---|---|---|---|
-| Bím Tóc Siết Cổ Tay - Những Cái Tên Bị Cạo Khỏi Sổ Nợ | Hòm Gỗ Sồi #2 (xem trước) #Shorts | 0 | 0 | 0 | 2026-12-05 |
-| Hàm Răng Người Chết Gõ Trước Miếu - Kẻ Giết Người Quỳ Xuống | Ông Thợ Đúc #5 (xem trước) #Shorts | 0 | 0 | 0 | 2026-12-05 |
-| Truyện Ma Có Thật Tập 100 | Ông Thợ Đúc #5: Hàm Răng Người Chết Gõ Trước Miếu - Kẻ Giết Người Quỳ X… | 0 | 0 | 0 | 2026-12-05 |
-| Hòm Đầy Bím Tóc Ướt - Tiếng Giếng Gọi Tên Mẹ | Hòm Gỗ Sồi #1 (xem trước) #Shorts | 0 | 0 | 0 | 2026-12-05 |
-| Truyện Ma Có Thật Tập 99 | Ông Thợ Đúc #4: Chiếc Tráp Dưới Bia Mộ - Đầu Tượng Quay Theo Kẻ Đốt Lò | 0 | 0 | 1 | 2026-12-05 |
-| Truyện Ma Có Thật Tập 98 | Ông Thợ Đúc #3: Tiếng Gà Trong Bụng Tượng - Thửa Ruộng Đổi Bằng Xác Người | 8 | 0 | 1 | 2026-12-05 |
+| Gà Mái Gáy Nửa Đêm - Chiếc Vòng Trong Giếng Lấp #Shorts | 0 | 0 | 0 | 2026-12-06 |
+| Truyện Ma Có Thật Tập 104 | Hòm Gỗ Sồi #4: Cuốn Sổ Cháy Bò Ra Tóc - Mẹ Phúc Chỉ Mặt Kẻ Giết Người | 0 | 0 | 0 | 2026-12-06 |
+| Cạy Ván Nhà Niêm Phong - Tiếng Mẹ Khấn Từ Bên Trong #Shorts | 0 | 0 | 0 | 2026-12-06 |
+| Truyện Ma Có Thật Tập 103 | Hòm Gỗ Sồi #3: Hài Cốt Dưới Giếng Cạn - Chiếc Trâm Của Mẹ | 3 | 0 | 1 | 2026-12-06 |
+| Truyện Ma Có Thật Tập 102 | Hòm Gỗ Sồi #2: Bím Tóc Siết Cổ Tay - Những Cái Tên Bị Cạo Khỏi Sổ Nợ | 12 | 0 | 1 | 2026-12-06 |
+| Truyện Ma Có Thật Tập 101 | Hòm Gỗ Sồi #1: Hòm Đầy Bím Tóc Ướt - Tiếng Giếng Gọi Tên Mẹ | 6 | 0 | 1 | 2026-12-06 |
+| Bím Tóc Bò Vào Mâm Giỗ - Người Dưới Giếng Đòi Lại Tên | Hòm Gỗ Sồi #5 (xem trước) #Shorts | 15 | 0 | 0 | 2026-12-05 |
+| Cuốn Sổ Cháy Bò Ra Tóc - Mẹ Phúc Chỉ Mặt Kẻ Giết Người | Hòm Gỗ Sồi #4 (xem trước) #Shorts | 33 | 0 | 0 | 2026-12-05 |
+| Hài Cốt Dưới Giếng Cạn - Chiếc Trâm Của Mẹ | Hòm Gỗ Sồi #3 (xem trước) #Shorts | 232 | 6 | 1 | 2026-12-05 |
+| Bím Tóc Siết Cổ Tay - Những Cái Tên Bị Cạo Khỏi Sổ Nợ | Hòm Gỗ Sồi #2 (xem trước) #Shorts | 21 | 1 | 1 | 2026-12-05 |
+| Hàm Răng Người Chết Gõ Trước Miếu - Kẻ Giết Người Quỳ Xuống | Ông Thợ Đúc #5 (xem trước) #Shorts | 4 | 0 | 1 | 2026-12-05 |
+| Truyện Ma Có Thật Tập 100 | Ông Thợ Đúc #5: Hàm Răng Người Chết Gõ Trước Miếu - Kẻ Giết Người Quỳ X… | 12 | 0 | 1 | 2026-12-05 |
+| Hòm Đầy Bím Tóc Ướt - Tiếng Giếng Gọi Tên Mẹ | Hòm Gỗ Sồi #1 (xem trước) #Shorts | 1 | 0 | 1 | 2026-12-05 |
+| Truyện Ma Có Thật Tập 99 | Ông Thợ Đúc #4: Chiếc Tráp Dưới Bia Mộ - Đầu Tượng Quay Theo Kẻ Đốt Lò | 8 | 0 | 1 | 2026-12-05 |
+| Truyện Ma Có Thật Tập 98 | Ông Thợ Đúc #3: Tiếng Gà Trong Bụng Tượng - Thửa Ruộng Đổi Bằng Xác Người | 9 | 0 | 1 | 2026-12-05 |
 | Truyện Ma Có Thật Tập 96 | Đàn Ốc Đen #5: Đốt Xương Kẹp Trong Sổ Ruộng - Đọc Tên Người Mắc Nợ | 0 | 0 | 1 | 2026-12-04 |
-| Đốt Xương Kẹp Trong Sổ Ruộng - Đọc Tên Người Mắc Nợ | Đàn Ốc Đen #5 (xem trước) #Shorts | 5 | 1 | 1 | 2026-12-04 |
-| Cuốn Sổ Tự Viết Tên Người Chết | Đàn Ốc Đen #4 (xem trước) #Shorts | 6 | 2 | 1 | 2026-12-04 |
+| Đốt Xương Kẹp Trong Sổ Ruộng - Đọc Tên Người Mắc Nợ | Đàn Ốc Đen #5 (xem trước) #Shorts | 26 | 1 | 1 | 2026-12-04 |
+| Cuốn Sổ Tự Viết Tên Người Chết | Đàn Ốc Đen #4 (xem trước) #Shorts | 306 | 9 | 1 | 2026-12-04 |
 | Truyện Ma Có Thật Tập 95 | Đàn Ốc Đen #4: Cuốn Sổ Tự Viết Tên Người Chết | 3 | 0 | 1 | 2026-12-04 |
 | Truyện Ma Có Thật Tập 94 | Đàn Ốc Đen #3: Tiếng Đếm Thóc Dưới Giếng Cạn | 11 | 0 | 1 | 2026-12-04 |
 | Truyện Ma Có Thật Tập 93 | Đàn Ốc Đen #2: Bộ Xương Trong Chiếu Mục - Ai Lén Đem Chôn Lại? | 0 | 0 | 1 | 2026-12-04 |
@@ -100,13 +100,4 @@ Videos with zero impressions: 0/12 recent uploads — 0 means YouTube never surf
 | Bộ Xương Trong Chiếu Mục - Ai Lén Đem Chôn Lại? | Đàn Ốc Đen #2 (xem trước) #Shorts | 9 | 2 | 1 | 2026-12-04 |
 | Truyện Ma Có Thật Tập 92 | Đàn Ốc Đen #1: Bầy Ốc Bò Thẳng Vào Gian Thờ | 1 | 0 | 1 | 2026-12-04 |
 | Truyện Ma Có Thật Tập 91 | Căn Nhà Rỗng #5: Vòng Bụi Khóa Chân - Lời Thú Tội Bên Miệng Giếng | 3 | 0 | 1 | 2026-12-03 |
-| Bầy Ốc Bò Thẳng Vào Gian Thờ | Đàn Ốc Đen #1 (xem trước) #Shorts | 11 | 0 | 1 | 2026-12-03 |
-| Truyện Ma Có Thật Tập 90 | Căn Nhà Rỗng #4: Đốt Sổ Nợ, Tro Hiện Tên Người - Tiếng Chổi Khép Quanh G… | 1 | 0 | 1 | 2026-12-02 |
-| Chiếc Tráp Dưới Bia Mộ - Đầu Tượng Quay Theo Kẻ Đốt Lò | Ông Thợ Đúc #4 (xem trước) #Shorts | 6 | 0 | 1 | 2026-12-02 |
-| Truyện Ma Có Thật Tập 89 | Căn Nhà Rỗng #3: Đồng Tiền Đen - Nhặt Lên Là Có Người Quét Trước Cửa | 4 | 0 | 1 | 2026-12-02 |
-| Đốt Sổ Nợ, Tro Hiện Tên Người - Tiếng Chổi Khép Quanh Giường | Căn Nhà Rỗng #4 (xem trước) #Shorts | 49 | 0 | 1 | 2026-12-02 |
-| Đồng Tiền Đen - Nhặt Lên Là Có Người Quét Trước Cửa | Căn Nhà Rỗng #3 (xem trước) #Shorts | 19 | 2 | 1 | 2026-12-02 |
-| Truyện Ma Có Thật Tập 88 | Căn Nhà Rỗng #2: Bàn Tay Xương Níu Áo - Chiếc Vòng Dưới Giếng Lấp | 0 | 0 | 1 | 2026-12-01 |
-| Truyện Ma Có Thật Tập 87 | Căn Nhà Rỗng #1: Tiếng Chổi Dưới Gầm Giường - Dấu Chân Ướt Qua Ngưỡng Cửa | 13 | 0 | 1 | 2026-12-01 |
-| Bàn Tay Xương Níu Áo - Chiếc Vòng Dưới Giếng Lấp | Căn Nhà Rỗng #2 (xem trước) #Shorts | 1 | 0 | 1 | 2026-12-01 |
 
