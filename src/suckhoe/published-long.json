@@ -1533,5 +1533,13 @@
     "privacyStatus": "public",
     "globalEp": 101,
     "thumbnailPending": false
+  },
+  "hom-go-so-tap-02": {
+    "videoId": "Ya8BdCS4HRo",
+    "publishedAt": "2026-12-06T03:45:14.572Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 102,
+    "thumbnailPending": false
   }
 }
