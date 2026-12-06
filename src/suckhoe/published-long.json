@@ -1575,5 +1575,13 @@
     "publishedAt": "2026-12-06T08:01:18.232Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "hom-go-so-tap-05": {
+    "videoId": "Qv6V3dGD6Zo",
+    "publishedAt": "2026-12-06T11:02:53.645Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 105,
+    "thumbnailPending": false
   }
 }
