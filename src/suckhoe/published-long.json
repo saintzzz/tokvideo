@@ -1486,7 +1486,8 @@
     "videoId": "95GvEwFjp9k",
     "publishedAt": "2026-12-05T07:50:17.743Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxOm0VrqGz78qc07YV4AaABAg"
   },
   "ong-tho-duc-tap-05-teaser": {
     "videoId": "rxefikcj6HY",
@@ -1499,13 +1500,15 @@
     "videoId": "U150_1XBCCk",
     "publishedAt": "2026-12-05T08:13:50.992Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgzybXxaIfuvc8nwtWd4AaABAg"
   },
   "hom-go-so-tap-03-teaser": {
     "videoId": "u4JUqDDnf-E",
     "publishedAt": "2026-12-05T11:10:31.850Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxQGBbA4yKtyaTOfZx4AaABAg"
   },
   "ong-tho-duc-tap-05": {
     "videoId": "5-6zNKWJoV8",
@@ -1532,7 +1535,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 101,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgyJ1UKuwZtTgcbIds54AaABAg"
   },
   "hom-go-so-tap-02": {
     "videoId": "Ya8BdCS4HRo",
@@ -1540,7 +1544,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 102,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgwcSA5P9j224JGM5MB4AaABAg"
   },
   "hom-go-so-tap-03": {
     "videoId": "H448XPywet4",
@@ -1548,6 +1553,7 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 103,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgzzTP65fjdABmrQE4J4AaABAg"
   }
 }
