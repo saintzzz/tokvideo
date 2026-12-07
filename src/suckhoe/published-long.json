@@ -1562,7 +1562,8 @@
     "videoId": "I3HeWvxdSnY",
     "publishedAt": "2026-12-06T07:40:03.762Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugz9x7kv43E4B--ujTh4AaABAg"
   },
   "hom-go-so-tap-04": {
     "videoId": "cNP8NyUaD8M",
@@ -1577,7 +1578,8 @@
     "videoId": "dBCO-9i_kL8",
     "publishedAt": "2026-12-06T08:01:18.232Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgwUOZQYGCp52ruLiJV4AaABAg"
   },
   "hom-go-so-tap-05": {
     "videoId": "Qv6V3dGD6Zo",
@@ -1592,7 +1594,8 @@
     "videoId": "Qp6W-cuugLc",
     "publishedAt": "2026-12-06T12:21:36.553Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyuvXFKYtCNF8-vFc14AaABAg"
   },
   "tieng-khan-phat-tap-04-teaser": {
     "videoId": "5SkSA1XvlXw",
@@ -1606,7 +1609,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 106,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgyxMURZfZIeD_5zEKR4AaABAg"
   },
   "tieng-khan-phat-tap-02": {
     "videoId": "mq36ooxFs8o",
@@ -1614,7 +1618,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 107,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgySuVq29pCdZ5iAgih4AaABAg"
   },
   "tieng-khan-phat-tap-03": {
     "videoId": "kUpSkEhtk6w",
@@ -1622,6 +1627,7 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 108,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugyu8f_MvUusGIsV5dB4AaABAg"
   }
 }
