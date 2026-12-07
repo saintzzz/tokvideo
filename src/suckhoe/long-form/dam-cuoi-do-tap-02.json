@@ -129,5 +129,17 @@
       "caption": "Bà Mận, chỗ bà còn trống",
       "text": "Tôi mới đọc được tên mẹ thì ngoài ngõ vang ba tiếng gõ, chậm rãi như người xin vào ăn cỗ. Qua khe cửa, tôi thấy một gương mặt trắng bệch cúi sát tờ giấy hồng giống hệt tờ trong tay mình. Người ấy gọi: 'Bà Mận, chỗ bà còn trống', còn Lành trên cáng khép hai bàn tay trước bụng, ngoan ngoãn nhích người chừa ra một chỗ."
     }
-  ]
+  ],
+  "sceneImages": {
+    "buried-hand": "images/suckhoe-long/dam-cuoi-do-tap-02/buried-hand.jpg",
+    "mother-at-well": "images/suckhoe-long/dam-cuoi-do-tap-02/mother-at-well.jpg",
+    "well-descent": "images/suckhoe-long/dam-cuoi-do-tap-02/well-descent.jpg",
+    "wedding-bones": "images/suckhoe-long/dam-cuoi-do-tap-02/wedding-bones.jpg",
+    "warm-body": "images/suckhoe-long/dam-cuoi-do-tap-02/warm-body.jpg",
+    "braided-hair": "images/suckhoe-long/dam-cuoi-do-tap-02/braided-hair.jpg",
+    "bride-awakens": "images/suckhoe-long/dam-cuoi-do-tap-02/bride-awakens.jpg",
+    "sen-bracelet": "images/suckhoe-long/dam-cuoi-do-tap-02/sen-bracelet.jpg",
+    "kitchen-confession": "images/suckhoe-long/dam-cuoi-do-tap-02/kitchen-confession.jpg",
+    "guest-at-door": "images/suckhoe-long/dam-cuoi-do-tap-02/guest-at-door.jpg"
+  }
 }

@@ -128,5 +128,16 @@
       "caption": "Ông Phúc đứng chặn cửa miếu",
       "text": "Hòa ép cuốn sổ vào ngực, bảo tôi về coi Lành để anh mang nó đi hỏi cho ra lẽ. Tôi vừa quay lại đã thấy ông Phúc đứng chắn cửa miếu, mắt dừng ở viên gạch bị rút, một tay nắm chiếc can sắt thường đựng dầu thắp. Sau lưng ông ta, giữa khoảng sân còn tối, những chiếc ghế trống lần lượt xoay về phía cửa, như đang chừa sẵn một chỗ cho người vừa tới."
     }
-  ]
+  ],
+  "sceneImages": {
+    "lanh-mirror": "images/suckhoe-long/dam-cuoi-do-tap-03/lanh-mirror.jpg",
+    "guest-door": "images/suckhoe-long/dam-cuoi-do-tap-03/guest-door.jpg",
+    "seating-list": "images/suckhoe-long/dam-cuoi-do-tap-03/seating-list.jpg",
+    "empty-chair": "images/suckhoe-long/dam-cuoi-do-tap-03/empty-chair.jpg",
+    "village-doors": "images/suckhoe-long/dam-cuoi-do-tap-03/village-doors.jpg",
+    "man-confession": "images/suckhoe-long/dam-cuoi-do-tap-03/man-confession.jpg",
+    "bracelets-memory": "images/suckhoe-long/dam-cuoi-do-tap-03/bracelets-memory.jpg",
+    "shrine-recess": "images/suckhoe-long/dam-cuoi-do-tap-03/shrine-recess.jpg",
+    "debt-ledger": "images/suckhoe-long/dam-cuoi-do-tap-03/debt-ledger.jpg"
+  }
 }
