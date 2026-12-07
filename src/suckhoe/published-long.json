@@ -1635,5 +1635,13 @@
     "publishedAt": "2026-12-07T13:32:28.981Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "tieng-khan-phat-tap-04": {
+    "videoId": "DyshnpgLwVg",
+    "publishedAt": "2026-12-07T13:46:40.626Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 109,
+    "thumbnailPending": false
   }
 }
