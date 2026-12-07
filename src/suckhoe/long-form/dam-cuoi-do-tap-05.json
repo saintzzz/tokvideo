@@ -131,5 +131,19 @@
       "caption": "Lành ấm lại trong tay tôi",
       "text": "Tôi ôm Lành khi đoàn cưới đi qua chỗ sợi chỉ đỏ từng chắn ngang, lần này chẳng ai dừng lại. Hơi ấm từ ngực con nhỏ thấm qua cánh tay tôi, rồi nó bật khóc, gọi anh Hòa bằng giọng của chính mình. Sáng hôm sau, tôi đem mâm trả lại đình, hai chén rượu đã cạn, đôi đũa đầu mâm nằm ngay ngắn bên nhau."
     }
-  ]
+  ],
+  "sceneImages": {
+    "groom-chair": "images/suckhoe-long/dam-cuoi-do-tap-05/groom-chair.jpg",
+    "lanh-cold": "images/suckhoe-long/dam-cuoi-do-tap-05/lanh-cold.jpg",
+    "wedding-rings": "images/suckhoe-long/dam-cuoi-do-tap-05/wedding-rings.jpg",
+    "guests-confrontation": "images/suckhoe-long/dam-cuoi-do-tap-05/guests-confrontation.jpg",
+    "man-confession": "images/suckhoe-long/dam-cuoi-do-tap-05/man-confession.jpg",
+    "phuc-confession": "images/suckhoe-long/dam-cuoi-do-tap-05/phuc-confession.jpg",
+    "buried-groom": "images/suckhoe-long/dam-cuoi-do-tap-05/buried-groom.jpg",
+    "police-handover": "images/suckhoe-long/dam-cuoi-do-tap-05/police-handover.jpg",
+    "land-restored": "images/suckhoe-long/dam-cuoi-do-tap-05/land-restored.jpg",
+    "reburial": "images/suckhoe-long/dam-cuoi-do-tap-05/reburial.jpg",
+    "sen-gravestone": "images/suckhoe-long/dam-cuoi-do-tap-05/sen-gravestone.jpg",
+    "procession-release": "images/suckhoe-long/dam-cuoi-do-tap-05/procession-release.jpg"
+  }
 }

@@ -129,5 +129,17 @@
       "caption": "Một tiếng gõ dưới chân Phúc",
       "text": "Hòa nhờ hai bác giữ Phúc tại chỗ, chờ người về đình gọi công an, còn tôi đỡ Lành đang lạnh trở lại dưới tấm áo. Bà Mận nắm tay con trai, bảo sáng ra sẽ dẫn đi chuộc đôi vòng, rồi xin bày lại mâm cưới để gọi đúng tên người oan. Phúc nghe tới chú rể thì nhìn trân trân xuống đất, và ngay dưới chân ông, có tiếng gõ đáp lên ba cái."
     }
-  ]
+  ],
+  "sceneImages": {
+    "burning-altar": "images/suckhoe-long/dam-cuoi-do-tap-04/burning-altar.jpg",
+    "ledger-confrontation": "images/suckhoe-long/dam-cuoi-do-tap-04/ledger-confrontation.jpg",
+    "empty-bridal-room": "images/suckhoe-long/dam-cuoi-do-tap-04/empty-bridal-room.jpg",
+    "bound-bride": "images/suckhoe-long/dam-cuoi-do-tap-04/bound-bride.jpg",
+    "well-cover": "images/suckhoe-long/dam-cuoi-do-tap-04/well-cover.jpg",
+    "white-guests": "images/suckhoe-long/dam-cuoi-do-tap-04/white-guests.jpg",
+    "mother-rescue": "images/suckhoe-long/dam-cuoi-do-tap-04/mother-rescue.jpg",
+    "public-confession": "images/suckhoe-long/dam-cuoi-do-tap-04/public-confession.jpg",
+    "poisoned-wine-memory": "images/suckhoe-long/dam-cuoi-do-tap-04/poisoned-wine-memory.jpg",
+    "sen-at-well-memory": "images/suckhoe-long/dam-cuoi-do-tap-04/sen-at-well-memory.jpg"
+  }
 }
