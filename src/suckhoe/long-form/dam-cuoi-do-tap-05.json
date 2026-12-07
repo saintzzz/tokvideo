@@ -1,0 +1,135 @@
+{
+  "id": "dam-cuoi-do-tap-05",
+  "arc": "dam-cuoi-do",
+  "arcTitle": "ĐÁM CƯỚI ĐỎ",
+  "episode": 5,
+  "slug": "dam-cuoi-do-tap-05",
+  "title": "Ghế Chú Rể In Dấu Tay Bùn - Đọc Tên Người Dưới Mộ",
+  "description": "Hòa bày lại mâm cưới trên con đường chỉ đỏ, buộc Phúc khai nơi chôn chú rể trước thân nhân những người chết oan. Nhưng chỉ khi Sen được trả lại tên mình, đoàn rước dâu mới có thể đi hết đường làng và trả hơi ấm cho Lành. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dam-cuoi-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Empty Vietnamese groom's wooden chair bearing two wet muddy handprints, ghostly fingers curling around the seat",
+    "Terrified elderly Vietnamese man's throat marked by black muddy fingerprints",
+    "A tarnished wedding tunic button emerging beside a buried groom's skeletal hand"
+  ],
+  "thumbTitle": "AI NGỒI GHẾ TRỐNG",
+  "scenePrompts": {
+    "groom-chair": "Photorealistic cinematic Vietnamese folk horror, rural southern Vietnam circa 1995, midnight wedding offering table on a dirt village lane, an empty weathered wooden groom's chair bearing two fresh wet muddy handprints, subtle finger impressions curling inward, betel leaves and an open singed ledger on the table, oil lamp illumination, intimate low angle, muted crimson accents, realistic textures, 16:9, no text, no watermark.",
+    "lanh-cold": "Photorealistic cinematic close-up, rural southern Vietnam circa 1995, an elderly Vietnamese woman with gray hair in a low bun and a faded brown ao ba ba supporting Lanh, a young Vietnamese woman with unnaturally pale skin and damp black hair wearing a faded red wedding tunic, terrified watchful eyes, blurred chalk-white wedding guests facing an elderly man beyond oil lamps, restrained supernatural dread, 16:9, no text, no watermark.",
+    "wedding-rings": "Photorealistic cinematic Vietnamese folk horror detail, two matching tarnished silver wedding bangles beside a singed handwritten debt ledger, folded yellowed pawn receipt, white salt bowl and red gac sticky rice on a rustic wedding tray, an elderly Vietnamese mother's scratched trembling hands resting nearby, warm oil lamp light against deep darkness, rural Vietnam circa 1995, 16:9, no legible text, no watermark.",
+    "guests-confrontation": "Photorealistic cinematic wide shot, rural southern Vietnamese village lane circa 1995, living relatives gathered around a reconstructed midnight wedding feast, chalk-white deceased guests seated rigidly in wooden chairs among them, Hoa a lean young Vietnamese man in a worn indigo shirt reading a singed ledger, Phuc an elderly Vietnamese man in a dark silk tunic recoiling, oil lamps and red ceremonial fabric, grounded historical detail, 16:9, no text, no watermark.",
+    "man-confession": "Photorealistic cinematic emotional scene, Man an elderly Vietnamese mother with a gaunt face and graying hair wearing a patched dark brown ao ba ba kneeling beside a village wedding table, forehead lowered and scratched hands pressed to earth, grieving villagers watching, ghostly pale seated guests behind her, gray-haired elderly female storyteller holding a young woman in the background, oil lamp chiaroscuro, rural Vietnam circa 1995, 16:9, no text, no watermark.",
+    "phuc-confession": "Photorealistic cinematic Vietnamese folk horror, elderly Vietnamese landowner Phuc in a dark silk tunic collapsed on a muddy village lane, black muddy finger marks around his throat, dirty water seeping from his trouser cuffs, an empty groom's wooden chair dragged toward him, semicircle of pale wedding guests watching silently, Hoa standing firmly beside the offering table, rural Vietnam circa 1995, non-graphic, 16:9, no text, no watermark.",
+    "buried-groom": "Photorealistic cinematic investigation scene, abandoned timber rice store in rural southern Vietnam circa 1995, displaced foundation stone beside the central wooden post, carefully excavated soil revealing a tarnished wedding tunic button beside partial skeletal remains, Vietnamese investigators documenting the discovery, Phuc indicating the burial spot under supervision, lantern and early morning light, respectful non-graphic composition, 16:9, no text, no watermark.",
+    "police-handover": "Photorealistic cinematic rural Vietnamese drama circa 1995, elderly Phuc being escorted by Vietnamese police toward a period-appropriate official vehicle outside a timber rice store, elderly mother Man voluntarily stepping forward with bowed head, her adult son Hoa releasing the hem of her sleeve, grieving villagers watching from the dirt roadside, subdued dawn light, realistic human emotion, 16:9, no text, no watermark.",
+    "land-restored": "Photorealistic cinematic rural southern Vietnam circa 1995, modest communal meeting room, elderly villagers receiving returned land documents across a wooden desk, singed debt ledger preserved beside old property papers, rice paddies visible through an open doorway, Hoa watching quietly, restrained hopeful atmosphere, natural daylight and realistic period clothing, 16:9, no legible text, no watermark.",
+    "reburial": "Photorealistic cinematic respectful reburial ceremony in rural southern Vietnam circa 1995, villagers arranging small closed wooden ossuary coffins wrapped with clean white cloth near an excavated old well, elderly mother Man helping fold a ceremonial cloth while supervised discreetly, gray-haired elderly female storyteller washing white cloth in a basin, incense and clay bowls, solemn daylight, no exposed bodies, 16:9, no text, no watermark.",
+    "sen-gravestone": "Photorealistic cinematic Vietnamese village cemetery circa 1995, two newly raised adjacent graves for a bride and groom, simple upright stone memorial with indistinct engraved lines, matching silver wedding bangles placed in the offering tray between the graves, red gac sticky rice and phoenix-wing folded betel leaves, Hoa reading from a family genealogy beside pale Lanh and an elderly female storyteller, grieving families offering incense at dusk, 16:9, no legible text, no watermark.",
+    "procession-release": "Photorealistic cinematic supernatural resolution, rural southern Vietnamese village lane circa 1995, ghost bride Sen gently lifting her red veil and extending a silver-bangled hand to her groom in a traditional wedding tunic, once chalk-white wedding guests turning peacefully toward the end of the lane, oil lamps glowing softly, foreground elderly Vietnamese woman embracing Lanh as warmth returns to her face, tender solemn atmosphere, 16:9, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "groom-chair",
+      "caption": "Ghế trống in hai bàn tay bùn",
+      "text": "Chiếc ghế trống đầu mâm cưới bỗng in hai vết bàn tay bùn ướt. Tôi vừa đặt đĩa trầu xuống, những ngón tay ấy chậm rãi khép lại. Dưới gầm ghế, tiếng gà mái cục tác bật lên nghèn nghẹn kéo dài. Hòa kéo chiếc khăn phủ mâm, để lộ cuốn sổ cháy sém bên cạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lanh-cold",
+      "caption": "Ai đưa cô dâu về?",
+      "text": "Lành bỗng nghiêng đầu, chiếc cổ lạnh ngắt tựa vào vai tôi đang run. Con nhỏ thì thào, chỗ chú rể vẫn chưa có người ngồi đêm nay. Ngoài vòng đèn, những khuôn mặt trắng đồng loạt hướng về ông Phúc. Nếu người chồng chưa được tìm thấy, ai sẽ đưa cô dâu về?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wedding-rings",
+      "caption": "Đôi vòng trở lại mâm cưới",
+      "text": "Tôi giữ chặt Lành giữa con đường lầy lội trước đình làng Vàm Dâu. Hòa đặt đôi vòng cưới xuống, cạnh chén muối và đĩa đầy xôi gấc. Bà Mận quỳ bên mâm, hai bàn tay trầy xước, run rẩy không ngừng. Bà vừa chuộc chiếc vòng thứ hai từ nhà người chuyên cầm của."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wedding-rings",
+      "caption": "Bán nốt ghe để chuộc vòng",
+      "text": "Tôi thấy bà Mận tháo mảnh khăn bọc vòng, đổ ra cả tờ biên nhận đã ố vàng. Bà nói nhà ấy còn giữ vật cầm của ba mươi năm trước, sáng nay bà bán nốt chiếc ghe mà chuộc lại. Một chiếc từng đeo trên xương tay Sen, một chiếc lưu lạc, bữa nay mới nằm sát nhau trên mâm cưới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "guests-confrontation",
+      "caption": "Đọc tên ai, người ấy ngồi xuống",
+      "text": "Hòa mở cuốn sổ trước mặt những người có cha mẹ chết trong tiệc cưới năm ấy, còn tôi ghì vai Lành mỗi lúc nó chực đứng lên. Từng tên người, từng món nợ, từng thửa ruộng được anh đọc chậm rãi dưới ngọn đèn dầu. Tới tên ai, ngoài đường lại có một bóng trắng nhích vào, ngồi đúng chiếc ghế dành cho người đó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "guests-confrontation",
+      "caption": "Chén rượu đặt trước người cha",
+      "text": "Tôi nhận ra dì Năm bán bánh bò đang nhìn trân trân chiếc ghế bên cạnh, nơi một người đàn ông trắng bệch vuốt phẳng vạt áo nâu. Dì đặt xuống đó chén rượu, gọi một tiếng cha rồi khóc nghẹn. Phúc quát rằng sổ giả, nhưng người con của ông hương quản đã mang tới tờ giấy bán ruộng mang cùng nét chữ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "man-confession",
+      "caption": "Bà Mận nhận phần tội mình",
+      "text": "Bà Mận cúi đầu sát đất, giọng bà lọt qua những tiếng chén đũa khua không thấy tay người. Bà nhận đã lấy vòng của Sen mua gạo cứu con, thấy Phúc bỏ thuốc vào chum rượu mà vẫn nín thinh. Tôi nghe bà nói tiếp, chính bà đã giúp hắn đẩy Sen còn sống xuống giếng, rồi để cả làng tin cô bỏ trốn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc-confession",
+      "caption": "Ghế chú rể kéo tới chân Phúc",
+      "text": "Phúc vùng dậy định giật cuốn sổ, chiếc ghế đầu mâm lập tức kéo lê về phía hắn. Tôi ôm Lành lùi lại, thấy dưới gấu quần hắn rỉ ra thứ nước đen hôi bùn giếng. Hòa chặn ngang đường, hỏi chú rể chết ở đâu, còn hàng khách trắng bệch cùng xoay những chiếc ghế trống vào trong."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc-confession",
+      "caption": "Chú rể nằm dưới nền kho lúa",
+      "text": "Tôi thấy Phúc sụp xuống, hai ngón tay cào mãi một vết bùn trên cổ. Hắn thú nhận chú rể bắt gặp hắn đổi giấy nợ trước tiệc cưới, dọa đưa chuyện ra đình nên bị hắn giết, chôn dưới nền kho lúa cũ. Sau đó hắn đầu độc khách để chiếm ruộng, rồi đổ tội cho Sen nhằm bịt đầu mối."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "buried-groom",
+      "caption": "Chiếc khuy áo dưới phiến đá",
+      "text": "Hòa bắt Phúc chỉ đúng kho lúa sau nhà, còn tôi theo tới cửa cùng mấy người thân của cô dâu. Hắn chỉ xuống chân cột giữa, nơi có một phiến đá kê lệch; công an được dân làng báo từ chiều đã ghi lời khai và giữ hắn lại. Khi nền đất được mở để khám nghiệm, một chiếc khuy áo cưới hiện ra cạnh bộ hài cốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "police-handover",
+      "caption": "Hòa buông vạt áo mẹ",
+      "text": "Tôi đứng ngoài kho, nghe Phúc xác nhận chiếc khuy ấy của chú rể, rồi hắn bị dẫn lên xe trước mặt những người có tên cha mẹ trong sổ. Bà Mận tự bước tới, xin khai đủ phần mình đã làm, không vin chuyện cứu con mà chạy tội. Hòa đứng nép bên đường, bàn tay nắm áo mẹ rồi từ từ buông xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "land-restored",
+      "caption": "Ruộng trả về, Lành vẫn lạnh",
+      "text": "Những tháng sau, tôi vẫn qua nhà trông Lành, thấy nó lạnh như vừa bước khỏi nước giếng. Cuốn sổ, giấy ruộng cũ và lời khai được đối chiếu; sau khi vụ án được xử, những thửa đất Phúc chiếm đoạt lần lượt trả về các gia đình. Bà Mận nhận phần tội đồng lõa, còn Hòa thay mẹ gánh việc hương khói cho người chết."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "reburial",
+      "caption": "Đưa người dưới giếng lên",
+      "text": "Trước ngày đi chấp hành án, bà Mận được đưa về chỉ nơi chôn lấp và cùng dân làng làm lễ cải táng. Tôi phụ giặt những tấm vải trắng, thấy từng bộ hài cốt dưới giếng được đưa lên, ghi tên cẩn thận theo hồ sơ và lời thân nhân. Sen được nằm cạnh chồng, đôi vòng cưới đặt giữa hai nấm mộ vừa vun."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sen-gravestone",
+      "caption": "Đọc lại đúng tên Sen",
+      "text": "Tôi bưng mâm xôi gấc tới nghĩa địa chiều dựng bia, sau lưng là Hòa dìu Lành đi từng bước. Trên bia ghi rõ Sen bị sát hại, lời kết tội cô đầu độc khách cưới là vu oan; thân nhân từng nhà lần lượt thắp hương xin lỗi. Hòa đứng trước mộ, đọc đủ họ tên cô theo gia phả, không gọi bằng cái tiếng dâu độc nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "procession-release",
+      "caption": "Chỗ chú rể đã có người",
+      "text": "Tiếng cục tác nghẹn dưới đất bỗng im khi tôi đặt hai miếng trầu têm cánh phượng trước bia. Ngoài đường làng, đoàn rước dâu hiện ra, chiếc ghế trống đầu mâm giờ có người mặc áo dài cưới ngồi đợi. Tôi thấy Sen vén khăn, đưa bàn tay đeo vòng cho chồng, rồi những khuôn mặt trắng chậm rãi quay về cuối đường."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "procession-release",
+      "caption": "Lành ấm lại trong tay tôi",
+      "text": "Tôi ôm Lành khi đoàn cưới đi qua chỗ sợi chỉ đỏ từng chắn ngang, lần này chẳng ai dừng lại. Hơi ấm từ ngực con nhỏ thấm qua cánh tay tôi, rồi nó bật khóc, gọi anh Hòa bằng giọng của chính mình. Sáng hôm sau, tôi đem mâm trả lại đình, hai chén rượu đã cạn, đôi đũa đầu mâm nằm ngay ngắn bên nhau."
+    }
+  ]
+}

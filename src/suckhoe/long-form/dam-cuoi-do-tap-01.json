@@ -1,0 +1,133 @@
+{
+  "id": "dam-cuoi-do-tap-01",
+  "arc": "dam-cuoi-do",
+  "arcTitle": "ĐÁM CƯỚI ĐỎ",
+  "episode": 1,
+  "slug": "dam-cuoi-do-tap-01",
+  "title": "Giật Sợi Chỉ Đỏ - Cô Dâu Cất Tiếng Gà",
+  "description": "Hòa giật đứt sợi chỉ đỏ chắn đường, khiến đoàn rước dâu nửa đêm đồng loạt quay những khuôn mặt trắng bệch về phía mình. Sáng ra, em gái anh biến mất sau cánh cửa còn buộc kín, để lại chiếc áo cưới ướt sũng cùng dấu chân bùn dẫn tới giếng lấp. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dam-cuoi-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Faceless Vietnamese bride beneath a damp crimson veil, wrinkled white hand lifting the fabric",
+    "Snapped red thread tightly cutting into a young Vietnamese man's finger",
+    "Waterlogged red bridal tunic folded like a human torso on an empty pillow"
+  ],
+  "thumbTitle": "GÀ KÊU DƯỚI VOAN",
+  "scenePrompts": {
+    "red-thread": "Photorealistic cinematic Vietnamese folk horror, rural southern Vietnam in the late 1990s, midnight on a narrow dry village lane. Hoa, a lean Vietnamese man aged 26 with short black hair and a faded brown shirt, has just snapped a taut red thread across the path. His mother Man, aged 55 with gray-streaked hair in a low bun and a black ba ba blouse, desperately grips the back of his shirt. Close view of red thread wrapped around his finger, blurred crimson wedding lanterns behind them, practical oil lantern lighting, restrained colors, realistic anatomy, 16:9, no text.",
+    "white-guests": "Photorealistic cinematic Vietnamese folk horror, midnight rural wedding procession halted on a dry village lane. Vietnamese wedding guests in old-fashioned dark ceremonial clothes all turn their chalk-white faces toward the camera, motionless eyes and rigid expressions, covered red offering trays held at chest height. Wet mud drips from their trouser hems onto dusty ground. Hoa in a faded brown shirt and his mother Man in black stand in the foreground, red lantern light, oppressive stillness, 16:9, no text.",
+    "abandoned-shrine": "Photorealistic cinematic Vietnamese folk horror, small abandoned village shrine with weathered brick walls and a broken clay incense bowl, midnight. Man, a Vietnamese mother aged 55 wearing a black ba ba blouse, buckles at the knees beside an overturned bamboo basket of banana-leaf cakes. Her adult son Hoa in a faded brown shirt supports her, snapped red thread wound around his finger, distant red wedding lanterns, intimate low-angle framing, realistic rural details, 16:9, no text.",
+    "veiled-bride": "Photorealistic cinematic Vietnamese folk horror, close portrait of a Vietnamese bride standing in a silent midnight wedding procession, face fully concealed beneath a damp opaque crimson veil, old red silk bridal tunic, one unnaturally pale water-wrinkled hand extending from a loose sleeve and pointing toward the viewer. The veil subtly bulges near the hidden mouth, no visible chicken, white-faced guests blurred behind her, red oil lantern glow, realistic fabric texture, 16:9, no text.",
+    "family-kitchen": "Photorealistic cinematic Vietnamese rural family interior, late 1990s, modest timber house with an earthen floor, low wooden table, two bowls of mung bean rice porridge, bamboo food cupboard and a small oil lamp. Hoa in a faded brown shirt sits beside his frightened mother Man in a black ba ba blouse. His younger sister Lanh, a Vietnamese woman aged 20 with long black hair and a faded indigo ba ba blouse patched at one shoulder, touches her hair behind one ear. A blackened jasmine bud rests in Hoa's fingers, intimate folk horror atmosphere, 16:9, no text.",
+    "sealed-bedroom": "Photorealistic cinematic Vietnamese folk horror, narrow wooden bedroom doorway in a modest rural house, rough hemp cord tied across the two closed door leaves with an intact knot. Hoa, a young Vietnamese man in a faded brown shirt, keeps watch on a low stool beside a nearly exhausted oil lamp. Through the upper slatted partition, a simple bamboo bed and white mosquito net are barely visible, deep predawn shadows, realistic materials, 16:9, no text.",
+    "night-knocking": "Photorealistic cinematic Vietnamese folk horror, inside a closed rural timber house before dawn. Man in a black ba ba blouse restrains her adult son Hoa against her chest, both staring toward the heavy wooden front door. Through a narrow door crack, fresh depressions appear in pale cooking ash across the brick courtyard, arranged in two neat rows like occupied wedding seats. A faint red glow filters beneath the door, tense close framing, 16:9, no text.",
+    "wet-wedding-dress": "Photorealistic cinematic Vietnamese folk horror, morning light inside an empty rural bedroom with an earthen floor and bamboo bed. A saturated crimson silk bridal tunic is carefully folded on a pillow, sleeves laid along its sides like an absent body, dark embroidered flowers around the collar. Hoa in a faded brown shirt lifts its edge as cold water streams onto the floor. White mosquito net pushed aside, abandoned indigo clothing nearby, realistic wet fabric, 16:9, no text.",
+    "mud-footprints": "Photorealistic cinematic Vietnamese folk horror, early morning in a rural courtyard. Small bare footprints made of thick dark mud, each showing five toes, lead from a wooden bedroom doorway across a dry earthen threshold and brick yard toward a banana hedge. Hoa in a faded brown shirt follows while carrying a dripping crimson bridal tunic. His mother Man in black recoils against a timber pillar behind him, muted natural daylight, low tracking perspective, 16:9, no text.",
+    "buried-well": "Photorealistic cinematic Vietnamese folk horror, early morning behind an abandoned brick village shrine, circular patch of hard earth marking a long-filled well amid weeds and banana plants. Small muddy bare footprints end at a fresh wet depression in the center. Hoa, a lean young Vietnamese man in a faded brown shirt, kneels with his ear pressed to the ground while his mother Man in a black ba ba blouse reaches for his shoulder. A wet crimson bridal tunic lies beside him, soil surface intact, unsettling realistic detail, 16:9, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "red-thread",
+      "caption": "Tôi giật đứt sợi chỉ đỏ",
+      "text": "Tôi giật phăng sợi chỉ đỏ căng ngang lối rước dâu lúc nửa đêm. Mẹ níu chặt vạt áo tôi, móng tay bấm xuyên lớp vải bạc màu. Cả đoàn khách cưới lập tức đứng sững, khuôn mặt trắng bệch quay lại. Dưới khăn voan đỏ kín mặt cô dâu, tiếng gà mái bỗng cục tác."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "veiled-bride",
+      "caption": "Đừng để họ nghe tên Lành",
+      "text": "Sao cô dâu cứ nghiêng đầu về phía căn buồng em gái tôi ngủ? Tôi lùi một bước, cả đoàn khách trắng mặt liền nhích tới một bước. Mẹ bịt miệng tôi, những ngón tay tái nhợt run hơn tàu lá chuối. Bà ghé sát tai dặn nhỏ, tuyệt đối đừng để họ nghe tên Lành."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "abandoned-shrine",
+      "caption": "Mẹ khuỵu xuống trước miếu",
+      "text": "Chân mẹ khuỵu xuống chỗ đầu làng Vĩnh Hạ có ngôi miếu bỏ hoang. Tôi đỡ bà, sợi chỉ đứt vẫn quấn cứng quanh đốt ngón tay trỏ. Mẹ tên Mận, thường mang bánh ít ra chợ huyện bán từ tinh mơ. Chưa lần nào tôi thấy bà hoảng đến mức quên thúng bánh bên đường."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "white-guests",
+      "caption": "Hạt thóc mọc giữa hàm răng",
+      "text": "Tôi định kéo mẹ né vào miếu, nhường lối cho người ta đi, nhưng bà ghì lấy cổ tay tôi mà lắc đầu. Đám cưới quê tôi bao giờ cũng có người bưng trầu, có bà cô đi trước gọi cửa nhà gái; đoàn này chỉ ôm những chiếc mâm phủ vải đỏ, chẳng ai hé một lời. Một ông già đứng gần nhất cười với tôi, giữa hai hàm răng dính nguyên một hạt thóc đã nảy mầm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "veiled-bride",
+      "caption": "Bàn tay trắng chỉ vào tôi",
+      "text": "Cô dâu nhấc cánh tay lên, ống áo đỏ rũ xuống để lộ bàn tay trắng nhăn như ngâm nước lâu ngày. Tôi tưởng người ấy chỉ đường, tới khi ngón tay chậm rãi dừng đúng chỗ sợi chỉ đang siết trên tay mình. Tiếng cục tác lại bật ra dưới lớp voan, lần này gấp gáp như con gà mái bị nhốt trong thúng kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "white-guests",
+      "caption": "Bùn nhỏ xuống con đường khô",
+      "text": "Mẹ cúi rạp, hai tay chắp trước ngực, cứ lẩm nhẩm xin cho thằng con dại được về. Tôi nghe bà nói một câu rất rõ: của ai người nấy giữ, xin đừng bắt sang nhà tôi. Cô dâu hạ tay xuống, những người bưng mâm đồng loạt xoay lưng; khi họ bước tiếp, tôi mới thấy gấu quần ai cũng nhỏ bùn xuống mặt đường khô."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "family-kitchen",
+      "caption": "Lành nhìn sau vai tôi",
+      "text": "Tôi dìu mẹ về tới ngõ thì Lành đang cầm đèn dầu đứng sau hàng rào dâm bụt. Nó mới hâm lại nồi cháo đậu xanh, còn để dành hai chén cho mẹ con tôi, vậy mà mẹ vừa thấy nó đã òa khóc. Tôi giấu bàn tay bị chỉ cứa vào túi, bảo mẹ trúng gió, còn Lành cứ nhìn vai áo tôi như có ai đứng sát đằng sau."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-bedroom",
+      "caption": "Mẹ buộc kín cửa buồng em",
+      "text": "Mẹ bắt tôi cài then cửa, rồi tự tay buộc một sợi dây gai quanh hai cánh cửa buồng Lành. Tôi hỏi bà đã gặp đoàn rước ấy bao giờ chưa, bà chỉ cúi xuống nhặt từng hạt gạo rơi cạnh chân chạn. Đến lúc tôi nhắc tiếng gà dưới khăn voan, cái bát trên tay mẹ rơi vỡ, bà cũng chẳng buồn nhặt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "family-kitchen",
+      "caption": "Nụ hoa lài bết bùn sau tai",
+      "text": "Lành ngồi bên mâm cháo, tự dưng đưa tay sờ tóc rồi hỏi tôi có cài hoa lên đầu nó không. Tôi gỡ được một nụ hoa lài thâm đen mắc sau vành tai em, cuống hoa bết thứ bùn tanh hệt mùi ao tù. Nhà tôi chẳng trồng lài, mà từ lúc mẹ con tôi đi chợ về, Lành bảo nó chưa hề bước chân ra khỏi cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night-knocking",
+      "caption": "Ai kéo ghế ngoài sân?",
+      "text": "Tôi ngồi canh bên cửa buồng em, đặt cây đèn dầu xuống chiếc ghế con vẫn dùng têm trầu cho mẹ. Gần sáng, ngoài sân có tiếng người kéo ghế, từng chân ghế nghiến trên nền gạch nghe gai cả răng. Tôi ghé mắt qua khe cửa, thấy những dấu lõm mới hiện giữa lớp tro bếp mẹ vừa rắc, xếp thành hai hàng ngay ngắn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night-knocking",
+      "caption": "Nhà trai sẽ trả áo về",
+      "text": "Rồi có người gõ cửa, ba tiếng thong thả, sau đó hỏi nhà đã sửa soạn cho con gái chưa. Tôi định quát thì mẹ từ trong tối chồm ra, ôm chặt lấy ngực tôi đến nghẹt thở. Bên kia cánh cửa, một giọng đàn bà cười khe khẽ, bảo cứ để cô ấy ngủ, trời sáng nhà trai sẽ trả áo về."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-bedroom",
+      "caption": "Dây còn buộc, Lành đã mất",
+      "text": "Tôi thức tới lúc bấc đèn cháy hết, lưng tựa cửa buồng Lành, tai vẫn nghe em trở mình sau vách. Vậy mà chỉ chợp mắt một thoáng, tôi đã bị tiếng mẹ gọi giật dậy giữa ánh sáng ban mai. Sợi dây gai còn nguyên nút buộc ngoài cửa, còn bên trong buồng, chiếc giường tre trống trơn, tấm mùng vén lên như có người vừa chui ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet-wedding-dress",
+      "caption": "Áo cưới đỏ ướt trên gối",
+      "text": "Tôi giật đứt dây buộc, lao vào thì chân dẫm ngay vũng nước lạnh dưới giường. Một chiếc áo cưới đỏ nằm gọn trên gối của Lành, hai tay áo xếp xuôi như có người vừa được thay đồ; tôi nhấc lên, nước từ gấu áo chảy thành dòng xuống nền đất. Tối qua em còn mặc bộ bà ba vá vai, nhà tôi nào có ai may áo cưới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud-footprints",
+      "caption": "Dấu chân bùn đi khỏi buồng",
+      "text": "Tôi ôm chiếc áo chạy ra hiên, gọi khản giọng khắp xóm mà chẳng nghe em đáp. Mẹ vừa trông thấy đường thêu hoa nơi cổ áo đã lùi tới tận cột nhà, miệng mấp máy như muốn gọi tên ai rồi thôi. Dưới chân bà, những dấu bàn chân bùn nhỏ bằng chân Lành nối từ cửa buồng ra sân, mỗi bước đều in đủ năm ngón."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "buried-well",
+      "caption": "Dấu chân dừng giữa giếng lấp",
+      "text": "Tôi lần theo dấu bùn qua giậu chuối, vòng sau ngôi miếu rồi dừng ở khoảnh đất tròn phủ đầy rau dại. Đó là chiếc giếng cũ của làng, đã lấp từ hồi tôi chưa sinh, mặt đất lâu nay cứng đến cuốc cũng bật lửa. Sáng ấy, ngay giữa chỗ lấp giếng lại có một vệt lõm còn ướt, và dấu chân em tôi đi thẳng vào đó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "buried-well",
+      "caption": "Anh Hòa, kéo em lên",
+      "text": "Tôi quỳ xuống, áp tai lên đất, gọi Lành đến lần thứ ba thì bên dưới có tiếng gà mái cục tác. Mẹ chạy tới túm vai tôi, nhưng từ sâu dưới chỗ giếng lấp, tiếng móng tay đã cào từng nhịp vào thành gạch. Tôi nhận ra ba tiếng gõ quen thuộc em vẫn dùng gọi cửa mỗi khi đi chợ về, rồi nghe nó thều thào: anh Hòa, kéo em lên."
+    }
+  ]
+}

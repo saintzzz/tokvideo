@@ -1,0 +1,133 @@
+{
+  "id": "dam-cuoi-do-tap-02",
+  "arc": "dam-cuoi-do",
+  "arcTitle": "ĐÁM CƯỚI ĐỎ",
+  "episode": 2,
+  "slug": "dam-cuoi-do-tap-02",
+  "title": "Em Gái Mở Mắt Giữa Hài Cốt - Đêm Sau Phải Trở Lại Làm Dâu",
+  "description": "Lần theo tiếng gà dưới chiếc giếng đã lấp, Hòa tìm thấy Lành nằm giữa những bộ hài cốt đeo hoa cưới, thân thể vẫn còn ấm. Khi em mở mắt đòi trở lại làm dâu, bà Mận nhận ra chiếc vòng của cô gái bị kết tội đầu độc tiệc cưới ba mươi năm trước. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dam-cuoi-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Pale Vietnamese young woman lying motionless among skeletal wedding guests, eyes suddenly open",
+    "Skeletal wrist wearing an aged bronze bracelet embossed with a lotus and a chipped solder seam",
+    "Wet skeletal hand resting across a young woman's throat beside faded paper wedding garlands"
+  ],
+  "thumbTitle": "XÁC EM CÒN ẤM",
+  "scenePrompts": {
+    "buried-hand": "Photorealistic cinematic Vietnamese folk horror, close-up of Hoa, a lean Vietnamese man aged 28 in a faded brown cotton shirt, digging through a sealed village well, a wet human hand emerging beside exposed skeletal finger bones, red thread around his wrist, cold natural daylight, damp soil, restrained non-graphic horror, rural northern Vietnam thirty years ago, no text, no watermark.",
+    "mother-at-well": "Photorealistic cinematic Vietnamese folk horror, Man, a Vietnamese mother aged 55 with gray-streaked hair in a low bun and a worn black rural blouse, kneeling beside a broken well cover, biting her sleeve with a small bloodstain, holding a soaked red bridal dress, Hoa beside her, muddy sandals, tense intimate composition, muted daylight, no text, no watermark.",
+    "well-descent": "Photorealistic cinematic Vietnamese folk horror, Hoa in a faded brown cotton shirt descending a bamboo ladder into an old brick well, thick hemp rope secured above, elderly Vietnamese gravedigger holding a flashlight at the opening, rotten wooden planks beneath an earthen cap, wet brick textures, narrow beam of light, no text, no watermark.",
+    "wedding-bones": "Photorealistic cinematic Vietnamese folk horror, underground chamber at the bottom of an old village well, intertwined human skeletal remains in deep mud, faded handmade paper wedding garlands around their necks, small dried betel offerings, Hoa's flashlight illuminating individual details, respectful non-graphic depiction, claustrophobic framing, no text, no watermark.",
+    "warm-body": "Photorealistic cinematic Vietnamese folk horror, Lanh, a Vietnamese woman aged 20 with long black hair and a plain cream cotton blouse with black trousers, lying motionless on an old wooden door raised above well mud, head on a folded red cloth, tiny sweat droplets behind her ear, Hoa checking her breathing, skeletal wedding garlands at frame edges, no gore, no text, no watermark.",
+    "braided-hair": "Photorealistic cinematic Vietnamese folk horror, close-up of Hoa's trembling hands untangling Lanh's long black hair from a faded red fabric strip tied to a skeletal wrist, a paper wedding garland and a dried piece of betel nut nearby, flashlight illumination, highly detailed damp textures, no gore, no text, no watermark.",
+    "bride-awakens": "Photorealistic cinematic Vietnamese folk horror, Lanh suddenly opening dark unblinking eyes while Hoa lifts her from a wooden door inside the well, her pale fingers gripping his shoulders, a folded red cloth behind her bearing an unexplained head-shaped depression, faded paper garlands hanging in darkness, no gore, no text, no watermark.",
+    "sen-bracelet": "Photorealistic cinematic macro shot, an old bronze bracelet on a skeletal wrist emerging from wet mud inside a Vietnamese village well, raised lotus ornament, solder seam missing a tiny rice-grain-shaped fragment, Hoa's brown shirt sleeve caught nearby, dramatic flashlight glint, no gore, no text, no watermark.",
+    "kitchen-confession": "Photorealistic cinematic Vietnamese folk horror, humble rural kitchen with a wood-burning stove, Man in a worn black blouse crouching beside spilled rice, trembling hands and averted eyes, Hoa watching her, Lanh lying under a cotton quilt on a wooden platform bed in the background, ginger porridge steaming, uneasy warm firelight, no text, no watermark.",
+    "guest-at-door": "Photorealistic cinematic Vietnamese folk horror, narrow view through a timber doorway, a wedding guest with an unnaturally chalk-white face holding a damp pink paper seating list, no legible writing, indoors Hoa holds a matching paper while pale Lanh lies on a medical stretcher with folded hands, Man recoils behind him, dusk lantern light, no gore, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "buried-hand",
+      "caption": "Bàn tay ấm dưới đất lấp",
+      "text": "Tiếng gà cục tác bỗng bật lên văng vẳng dưới đất lấp miệng giếng. Tôi vừa moi đất, một bàn tay ấm sũng nước chợt chạm ngón mình. Móng tay ấy còn dính vệt nhựa mít tôi nhận ra ngay tức khắc. Nhưng bên dưới cổ tay chỉ có những đốt xương trắng hếu lạnh ngắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-at-well",
+      "caption": "Ai đang giữ tay tôi?",
+      "text": "Ai vừa nắm tay tôi giữa cái giếng bị lấp kín đặc như vậy? Tiếng Lành gọi anh vọng lên liên tiếp dưới những đốt xương trắng hếu. Tôi kéo thử, sợi chỉ đỏ liền siết quanh cổ tay tôi đau nhói. Mẹ quỳ phía sau, cắn chặt vạt áo đến bật máu môi không ngừng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "warm-body",
+      "caption": "Lành nằm giữa những vòng hoa cưới",
+      "text": "Tôi chặt sợi chỉ bằng lưỡi liềm sắc ngọt vẫn giắt bên hông quần. Mẹ lặng lẽ níu chặt thắt lưng, ghì tôi khỏi trượt xuống hốc đất. Dưới giếng làng Đông, Lành nằm trắng bệch giữa những vòng hoa cưới. Bàn tay xương khẳng khiu ban nãy vẫn đặt trên cổ em tôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-descent",
+      "caption": "Giếng chỉ bị bịt phía trên",
+      "text": "Tôi gọi thêm bác Được, người vẫn đào huyệt ngoài bãi, mang thang tre và cuộn thừng tới giúp. Bác rọi đèn xuống rồi lùi liền ba bước, bởi chiếc giếng tưởng đã lấp đầy chỉ bị bịt bằng đất và những tấm ván mục phía trên. Mẹ tôi cứ ôm cái áo cưới đỏ vớt trong buồng Lành, nước từ gấu áo nhỏ xuống mãi, thấm đen cả đôi dép bà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wedding-bones",
+      "caption": "Hài cốt vẫn đeo hoa cưới",
+      "text": "Đợi bác Được buộc chắc thừng vào gốc sung, tôi mới lần từng bậc xuống khoảng trống vừa mở. Gạch thành giếng rịn thứ nước nồng mùi trầu úng, bàn chân chạm đâu cũng nghe những tiếng lách cách khô khốc. Đèn quét ngang, tôi thấy xương người nằm chồng trên nền bùn, cổ nào cũng mắc một vòng hoa giấy đã bạc màu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "warm-body",
+      "caption": "Ngực im mà gáy vẫn còn ấm",
+      "text": "Lành nằm trên cánh cửa gỗ kê ngang đáy giếng, đầu gối lên chiếc khăn đỏ gấp vuông vức như có người vừa sửa lại. Tôi áp tai vào ngực em, chờ mãi chẳng nghe tim đập, đưa ngón tay dưới mũi cũng không thấy hơi. Vậy mà gáy em còn ấm, giọt mồ hôi sau vành tai còn đọng nguyên, khiến tôi chẳng dám gọi thành lời cái điều mình đang sợ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "braided-hair",
+      "caption": "Tóc em buộc vào tay người chết",
+      "text": "Tôi luồn tay dưới lưng Lành, chợt thấy mái tóc em bị tết chung với một dải vải buộc vào bộ xương bên cạnh. Trên cổ bộ xương ấy còn vòng hoa cưới, nơi ngón tay trơ đốt mắc một mẩu cau khô có dấu răng. Tôi gỡ từng lọn tóc, miệng xin người nằm đó cho tôi đem em về, còn chuyện hương khói tôi sẽ thưa lại với cả làng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bride-awakens",
+      "caption": "Em mở mắt, hoa giấy cùng rung",
+      "text": "Vừa nhấc được đầu Lành khỏi chiếc khăn, tôi nghe tiếng gà cục tác ngay sát mang tai. Những vòng hoa giấy quanh chân đồng loạt rung lên, mặc dưới này chẳng có lấy một luồng gió. Rồi mi mắt em bật mở, con ngươi đen đứng yên nhìn thẳng mặt tôi, còn hai bàn tay thì bấu vào vai anh đến đau thấu xương."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bride-awakens",
+      "caption": "Đêm sau em phải trở lại làm dâu",
+      "text": "Em nói rành rọt: 'Anh đưa em lên cũng được, đêm sau em phải trở lại làm dâu'. Tôi hỏi làm dâu cho ai, Lành chỉ nghiêng đầu về khoảng tối sau lưng tôi, nơi chiếc khăn đỏ vừa tự lõm xuống như có người gối. Miệng em ngậm lại, cổ họng lại phát ra tiếng cục tác, đều đều như con gà mái đang gọi đàn về ổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sen-bracelet",
+      "caption": "Chiếc vòng có mối hàn sứt",
+      "text": "Tôi quấn thừng quanh người em rồi gọi bác Được kéo lên, còn mình đỡ chân cho khỏi vướng xương người. Tới lượt leo, vạt áo tôi mắc vào một cánh tay khẳng khiu, làm bàn tay xương nhô lên khỏi bùn. Một chiếc vòng bằng đồng còn nguyên trên cổ tay, mặt vòng nổi bông sen nhỏ, đường hàn sứt mất một miếng hình hạt gạo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-at-well",
+      "caption": "Mẹ nhìn chiếc vòng, gọi tên Sen",
+      "text": "Mẹ đang đỡ Lành bỗng buông chiếc áo cưới, nhào xuống nắm lấy bậc thang dưới chân tôi. Bà nhìn chiếc vòng rồi gọi khẽ: 'Sen ơi', giọng nhỏ đến mức tôi tưởng tiếng thừng cọ gạch. Khi tôi hỏi sao mẹ biết người dưới đó, bà giấu hai bàn tay vào nách, cứ nhìn chỗ hàn sứt mà lắc đầu, mặt xám như tro bếp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen-confession",
+      "caption": "Nồi cháo gừng bên người im tiếng",
+      "text": "Đưa được Lành về nhà, tôi đặt em lên bộ phản cạnh bếp rồi đắp chiếc chăn bông mẹ vẫn cất trong rương. Bác Được chạy mời người trạm xá, mẹ nhóm lửa nấu nồi cháo gừng, nhưng tay run đến nỗi làm đổ cả rá gạo. Tôi ngồi giữ tay em, nghe mẹ kể chuyện chiếc vòng trong lúc ngọn lửa cứ táp nghiêng về phía cửa buồng đóng kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen-confession",
+      "caption": "Tiệc cưới chết người ba mươi năm trước",
+      "text": "Ba mươi năm trước, chị Sen lấy chồng, mẹ từng sang phụ têm trầu và đồ xôi gấc cho tiệc cưới. Chưa hết tuần rượu, khách đã ôm bụng gục quanh mâm, người làng khiêng nhau đi suốt một đêm mà vẫn có bao nhiêu người chết. Rồi cả làng kết tội cô dâu bỏ thuốc vào rượu, bảo chị trốn mất sau bữa cưới, chẳng ai tìm thấy xác."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen-confession",
+      "caption": "Chiếc còn lại trong đôi vòng đâu?",
+      "text": "Tôi hỏi mẹ vì sao người bị bảo đã bỏ trốn lại nằm dưới giếng cùng những người đeo hoa cưới. Bà đưa tay che miệng, mãi mới nói chiếc vòng ấy do bà cầm đèn cho thợ hàn sửa trước ngày Sen lấy chồng. Tôi hỏi còn chiếc kia trong đôi vòng đâu, bà cúi nhặt từng hạt gạo dưới đất, nhặt cả những hạt đã rơi vào tro."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "guest-at-door",
+      "caption": "Dưới lưng em có danh sách chỗ ngồi",
+      "text": "Người trạm xá vừa bước qua ngạch cửa thì Lành co người, môi trắng bợt, bàn tay tôi đang giữ lạnh dần đi. Đến khi em được đưa lên cáng, dưới lưng bỗng lộ ra một miếng giấy hồng ướt, dính chặt vào mặt phản dù áo em khô nguyên. Trên giấy là những hàng tên viết bằng mực tím, mỗi hàng kẻ một ô trống như chừa sẵn chỗ ngồi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "guest-at-door",
+      "caption": "Bà Mận, chỗ bà còn trống",
+      "text": "Tôi mới đọc được tên mẹ thì ngoài ngõ vang ba tiếng gõ, chậm rãi như người xin vào ăn cỗ. Qua khe cửa, tôi thấy một gương mặt trắng bệch cúi sát tờ giấy hồng giống hệt tờ trong tay mình. Người ấy gọi: 'Bà Mận, chỗ bà còn trống', còn Lành trên cáng khép hai bàn tay trước bụng, ngoan ngoãn nhích người chừa ra một chỗ."
+    }
+  ]
+}

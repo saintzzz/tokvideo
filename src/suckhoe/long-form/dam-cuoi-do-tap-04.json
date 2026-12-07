@@ -1,0 +1,133 @@
+{
+  "id": "dam-cuoi-do-tap-04",
+  "arc": "dam-cuoi-do",
+  "arcTitle": "ĐÁM CƯỚI ĐỎ",
+  "episode": 4,
+  "slug": "dam-cuoi-do-tap-04",
+  "title": "Chôn Cô Dâu Còn Thở - Lời Thú Tội Bên Giếng",
+  "description": "Ông Phúc phóng hỏa ngôi miếu sau khi Hòa mang cuốn sổ thu nợ đến hỏi, rồi kéo Lành ra giếng để chôn sống. Giữa vòng vây khách cưới mặt trắng, bà Mận cứu con và thú nhận điều bà đã tận mắt chứng kiến trong đám cưới ba mươi năm trước. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dam-cuoi-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A living Vietnamese bride with bound wrists and wet red wedding sleeves beneath a falling wooden well cover",
+    "An elderly Vietnamese woman's muddy hands gripping a bride's red sash above a dark well",
+    "A soot-stained old man surrounded by chalk-white wedding guests with motionless open eyes"
+  ],
+  "thumbTitle": "CÔ DÂU CÒN THỞ",
+  "scenePrompts": {
+    "burning-altar": "Photorealistic cinematic Vietnamese folk horror, interior of a small rural ancestral shrine at night, burning wooden altar, a chalk-white human hand emerging beneath the altar and gripping the shirt of Hoa, a young Vietnamese man in a faded brown shirt clutching an old ledger, elderly Vietnamese woman in a black ao ba ba witnessing nearby, orange flames and dense smoke, grounded practical lighting, no text, no watermark.",
+    "ledger-confrontation": "Photorealistic cinematic rural Vietnam, close view of an aged handwritten debt ledger held open by a young Vietnamese man in a faded brown shirt, elderly Vietnamese man Phuc in a charcoal tunic staring at the pages with a clenched jaw, elderly woman in black standing beside them, shrine doorway at dusk, tense restrained expressions, shallow depth of field, no legible text, no watermark.",
+    "empty-bridal-room": "Photorealistic cinematic Vietnamese folk horror, modest rural bedroom with an empty bamboo bed, overturned bowl of rice porridge, a broken hair comb and fresh muddy drag marks across brick flooring, elderly Vietnamese mother Man in a faded indigo ao ba ba holding a small oil lamp, intimate unsettling detail, no text, no watermark.",
+    "bound-bride": "Photorealistic cinematic Vietnamese folk horror, elderly Vietnamese man Phuc in a charcoal tunic dragging Lanh, a pale young Vietnamese woman in a soaked red traditional wedding tunic with bound wrists, along a narrow brick path toward an old reopened well, her bare heels leaving muddy tracks, midnight lantern light, no gore, no text, no watermark.",
+    "well-cover": "Photorealistic cinematic Vietnamese folk horror, reopened rural brick well with a temporary heavy wooden cover tilted above its opening, a living young bride in wet red wedding clothing struggling on a narrow inner ledge, mud falling around her, elderly man holding the cover at the rim, frightening claustrophobic perspective, no gore, no text, no watermark.",
+    "white-guests": "Photorealistic cinematic Vietnamese folk horror, motionless wedding guests in faded traditional Vietnamese ceremonial clothes blocking every exit of a narrow village lane, chalk-white faces with open unblinking eyes, red paper wedding flowers pinned to their chests, frightened elderly man Phuc trapped in the foreground, distant shrine fire illuminating smoke, no text, no watermark.",
+    "mother-rescue": "Photorealistic cinematic rural Vietnam horror drama, elderly Vietnamese mother Man in a faded indigo ao ba ba lying across a muddy brick well rim and gripping her daughter's red wedding sash with both hands, young man Hoa bracing her waist while helping lift the living bride, villagers approaching with lanterns, realistic physical effort, no gore, no text, no watermark.",
+    "public-confession": "Photorealistic cinematic Vietnamese village at midnight, elderly mother Man in a mud-streaked indigo ao ba ba confessing before villagers holding oil lamps and buckets, her rescued daughter wrapped in a brown blanket beside an elderly storyteller in black, Hoa holding a scorched ledger, Phuc standing rigid nearby, pale wedding guests beyond the lantern circle, no text, no watermark.",
+    "poisoned-wine-memory": "Photorealistic cinematic flashback to a Vietnamese village wedding thirty years earlier, middle-aged Phuc in a dark traditional tunic secretly emptying a small folded packet into an earthen rice wine jar, young Man watching through a bamboo kitchen partition, trays of sticky rice and boiled chicken nearby, ominous amber oil lamp light, no instructional detail, no text, no watermark.",
+    "sen-at-well-memory": "Photorealistic cinematic Vietnamese folk horror flashback, young bride Sen in a red traditional wedding tunic alive and reaching upward from inside a brick well, young Man and middle-aged Phuc at the rim beneath a heavy wooden lid, one red bridal flower floating in black water, faces marked by terror and guilt, no gore, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "burning-altar",
+      "caption": "Bàn tay dưới bàn thờ cháy",
+      "text": "Bàn tay trắng bệch thò khỏi bàn thờ đang cháy, níu vạt áo Hòa. Những ngón tay đeo hoa cưới cháy đen, nhưng chẳng chịu buông thằng nhỏ. Tôi chụp cuốn sổ trước khi tàn lửa rơi kín những trang giấy nợ. Phía ngoài cửa miếu, ông Phúc vẫn ghì chặt then tre vừa cài."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burning-altar",
+      "caption": "Vạt áo Lành trong tay Phúc",
+      "text": "Sao đầu khăn cưới của Lành lại mắc trên cổ tay ông Phúc? Tôi nhận ra miếng vá hình vuông, chính tay mẹ nó vừa khâu. Hòa đạp cửa bật tung, những ngón tay dưới bàn thờ bỗng buông áo. Ông Phúc đã mất hút, chỉ còn vệt vải đỏ kéo qua ngõ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "empty-bridal-room",
+      "caption": "Lành đã bị kéo khỏi giường",
+      "text": "Tôi chạy về tới nhà bà Mận, phía cuối xóm Đồng Sậy. Bát cháo gạo rang đổ úp, dấu gót chân kéo dài khỏi giường tre. Bà Mận ôm chiếc lược gãy, hai đầu gối run bần bật trên gạch. Ngoài hàng rào, tiếng Phúc vọng lại: Muốn con sống thì ra giếng!"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger-confrontation",
+      "caption": "Ông nhận ra từng trang sổ",
+      "text": "Chiều đó, tôi đã theo Hòa mang cuốn sổ tới hỏi Phúc về những thửa ruộng sang tên sau đám cưới. Ông ta lật đúng một trang rồi bảo phải ra miếu xem lại giấy cũ mới biết, giọng vẫn ngọt như mời chén nước chè. Tới nơi, ông đòi cầm sổ, Hòa không đưa, thế là ngọn đèn dầu bị hất thẳng vào tấm rèm bàn thờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bound-bride",
+      "caption": "Đêm nay phải lấp giếng",
+      "text": "Ra khỏi ngõ, tôi thấy Phúc đang kéo Lành bằng dải thắt lưng áo cưới, hai cổ tay con nhỏ bị buộc trước bụng. Ông vừa đi vừa lẩm bẩm rằng phải trả đủ cô dâu, lấp kín miệng giếng thì đám rước mới chịu tan. Lành ngoái đầu nhìn mẹ, môi mấp máy, nhưng tiếng bật ra lại là tiếng gà mái cục tác."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-cover",
+      "caption": "Đừng để nó lên bờ",
+      "text": "Chiếc giếng được dỡ ra từ hôm tìm thấy Lành vẫn chỉ đậy tạm bằng mấy tấm ván, chung quanh còn nguyên đống đất ướt. Phúc xô con nhỏ tụt xuống bậc gạch bên trong rồi giật tấm ván lớn dựng lên. Tôi nghe Lành gọi mẹ rất khẽ, còn ông nghiến răng bảo bà Mận xúc đất xuống, đừng để nó lên bờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "white-guests",
+      "caption": "Khách cưới đứng kín lối",
+      "text": "Bà Mận chưa nhúc nhích thì ngoài lũy rào vang lên tiếng ghế gỗ kéo trên gạch, ken két từng hồi. Tôi quay lại, thấy khách cưới mặt trắng đã đứng kín cả lối ra bến lẫn con đường về đình, ngực ai cũng cài một bông hoa giấy cũ. Phúc lùi một bước, cả đoàn cùng tiến một bước, bàn chân chẳng làm cỏ cú lay động."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-cover",
+      "caption": "Tấm ván sắp úp xuống",
+      "text": "Phúc hoảng quá, buông đầu ván rồi chộp chiếc cuốc cạnh chân, miệng quát bà Mận rằng bà cũng đã nhúng tay. Tấm ván nghiêng xuống, ép dải áo đỏ vào thành giếng, bên dưới Lành đang cào móng tay lên gạch. Tôi vừa kêu cứu thì bà Mận lao tới, lấy cả vai mình hứng cạnh ván, tiếng va nghe khô đến lạnh người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-rescue",
+      "caption": "Mẹ níu được vạt áo đỏ",
+      "text": "Bà nằm rạp trên miệng giếng, thò hai tay níu dải thắt lưng của con, cứ gọi Lành ơi, bám lấy mẹ. Hòa ôm ngang bụng bà giữ lại, còn tôi chèn đòn gánh dưới tấm ván cho nó khỏi sập xuống. Lúc kéo được Lành lên, tôi thấy dưới bậc gạch có một bàn tay đàn bà đang đỡ gót chân con nhỏ, rồi chậm rãi rút vào tối."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "public-confession",
+      "caption": "Lần này tôi phải nói",
+      "text": "Dân làng nghe mõ báo cháy, người xách thùng, người vác câu liêm chạy tới, rồi đứng sững trước vòng khách cưới. Tôi quấn áo cho Lành, nhường chỗ để bà Mận ngồi xuống, nhưng bà cứ chống gối đứng lên nhìn từng người. Bà nói lớn rằng đừng nghe Phúc gọi đây là lễ trả dâu, vì ba mươi năm trước, chính bà đã giúp ông ta giấu một người còn sống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "poisoned-wine-memory",
+      "caption": "Thuốc trong chum rượu cưới",
+      "text": "Tôi đứng cạnh nên nghe rõ từng tiếng bà kể: hôm ấy bà phụ bếp, đang xới đậu cho mâm xôi cưới thì thấy Phúc cúi bên chum rượu. Qua phên nứa, bà nhìn ông trút một gói thuốc vào chum rồi lấy gáo khuấy, sau đó mới mang rượu lên nhà trên. Bà đã định gọi chủ nhà, nhưng Phúc quay lại nhìn thẳng chỗ bà đứng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "public-confession",
+      "caption": "Giấy nợ lấy từ người chết",
+      "text": "Bà Mận bảo khi khách cưới gục xuống, Phúc lục tay nải của người giữ giấy nợ, lấy cả bọc giấy có dấu tay của những nhà đang cầm ruộng. Tôi mở cuốn sổ cho bà chỉ, ngón tay bà dừng đúng hàng ghi ngày đám cưới, cạnh những thửa đất đã sang tên. Bà nói Phúc giữ giấy để sửa nợ, rồi ép người sống giao ruộng thay cho người chết."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sen-at-well-memory",
+      "caption": "Sen vẫn còn gọi cứu",
+      "text": "Đến tên Sen, bà Mận phải vịn vai tôi mới nói tiếp được: cô ấy thấy bọc giấy trong áo Phúc nên đòi chạy đi gọi người. Phúc bịt miệng kéo Sen ra giếng, còn bà giữ hai chân cô vì sợ chuyện lấy đôi vòng cưới bị lộ. Tôi nghe bà nhận chính hai người đã đẩy Sen xuống, lúc ấy cô còn níu thành gạch và gọi cứu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "public-confession",
+      "caption": "Tôi đã cùng hắn nói dối",
+      "text": "Bà Mận khóc mà giọng vẫn rõ: đôi vòng bán mua gạo cứu con là do bà lấy, còn cái tội giết khách lại trút lên đầu Sen. Tôi nhìn những người quanh mình cúi mặt khi bà thú nhận đã cùng Phúc rêu rao cô dâu bỏ thuốc rồi bỏ trốn, để mặc chuyện tìm xác khép lại. Bà bảo ai muốn bắt thì bắt bà, nhưng phải cứu Lành khỏi món nợ bà gây ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "white-guests",
+      "caption": "Vẫn còn thiếu chú rể",
+      "text": "Phúc bật lên bảo bà nói nhảm rồi định lách qua đám đông, nhưng một người khách mặt trắng đã đứng ngay trước mũi chân ông. Tôi thấy bông hoa giấy trên ngực người ấy nhỏ từng giọt nước bùn xuống cuốn sổ Hòa đang ôm. Sau lưng tôi, Lành ngồi dậy, giọng con nhỏ bỗng thành giọng một đàn bà khác: Khách đủ rồi, chú rể đâu?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "public-confession",
+      "caption": "Một tiếng gõ dưới chân Phúc",
+      "text": "Hòa nhờ hai bác giữ Phúc tại chỗ, chờ người về đình gọi công an, còn tôi đỡ Lành đang lạnh trở lại dưới tấm áo. Bà Mận nắm tay con trai, bảo sáng ra sẽ dẫn đi chuộc đôi vòng, rồi xin bày lại mâm cưới để gọi đúng tên người oan. Phúc nghe tới chú rể thì nhìn trân trân xuống đất, và ngay dưới chân ông, có tiếng gõ đáp lên ba cái."
+    }
+  ]
+}

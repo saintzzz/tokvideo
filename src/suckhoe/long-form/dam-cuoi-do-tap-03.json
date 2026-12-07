@@ -1,0 +1,132 @@
+{
+  "id": "dam-cuoi-do-tap-03",
+  "arc": "dam-cuoi-do",
+  "arcTitle": "ĐÁM CƯỚI ĐỎ",
+  "episode": 3,
+  "slug": "dam-cuoi-do-tap-03",
+  "title": "Khách Chết Đòi Ghế - Cuốn Sổ Giấu Trong Miếu",
+  "description": "Đoàn khách mặt trắng lần lượt gõ cửa, đòi đủ chỗ ngồi trong bữa cưới ba mươi năm trước, còn Lành mỗi đêm một nhợt nhạt. Lời thú nhận của bà Mận và cuốn sổ trong hốc miếu dẫn Hòa tới những mảnh ruộng đã đổi chủ sau ngày cả làng phát tang. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "dam-cuoi-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "An empty wooden wedding stool depressed by an invisible sitter, two wet muddy footprints beneath it",
+    "A chalk-white wedding guest with clouded eyes holding a dripping handwritten seating list",
+    "A young Vietnamese woman's bloodless wrists reflected beside a red bridal sleeve with no visible wearer"
+  ],
+  "thumbTitle": "AI NGỒI GHẾ TRỐNG",
+  "scenePrompts": {
+    "lanh-mirror": "Photorealistic cinematic Vietnamese folk horror, rural Vietnam in the late 1990s, oil-lit wooden bedroom, Lanh a young Vietnamese woman with tied black hair and a faded cream blouse sitting rigidly on a wooden sleeping platform, unnaturally pale face, an old mirror reflecting a red-veiled bride immediately behind her while the actual space is empty, damp wood, intimate framing, realistic skin texture, restrained supernatural dread, no text, no watermark.",
+    "guest-door": "Photorealistic cinematic Vietnamese folk horror, close view of a bamboo door at midnight, a chalk-white human hand pushing a dripping yellowed paper beneath the door, muddy water spreading across old floor tiles, Hoa a lean young Vietnamese man in a faded indigo shirt bracing the door, oil lamp illumination, deep natural shadows, no readable text, no watermark.",
+    "seating-list": "Photorealistic cinematic Vietnamese folk horror, three deathly pale wedding guests in weathered traditional dark tunics standing around an overturned bamboo tray in a rural courtyard, one guest holding a soaked handwritten seating list, an elderly Vietnamese farmer watching from behind a bamboo screen, muted red wedding accents, midnight oil lamp lighting, no readable text, no watermark.",
+    "empty-chair": "Photorealistic cinematic Vietnamese folk horror, four low wooden stools around a bamboo wedding tray in a dirt courtyard, one apparently empty stool visibly depressed under an unseen weight, fresh damp marks on the seat and two muddy footprints directly beneath it, three pale wedding guests watching silently, low camera angle, dim oil lamp, realistic materials, no text, no watermark.",
+    "village-doors": "Photorealistic cinematic Vietnamese folk horror, narrow inhabited village lane at night, pale wedding guests stopping at successive closed household doors, families visible hiding behind bamboo slats, wooden stools arranged outside each entrance, cold muddy footprints and small warm oil lamps, documentary realism, ominous human figures central to composition, no text, no watermark.",
+    "man-confession": "Photorealistic cinematic Vietnamese folk horror, Man a Vietnamese mother in her late fifties wearing a faded brown ba ba blouse kneeling beside her daughter's wooden sleeping platform, shattered ginger-water cup on the floor, Hoa standing rigidly beside a wooden pillar, an elderly Vietnamese woman in a dark blouse holding an oil lamp, grief and shame, natural faces, no text, no watermark.",
+    "bracelets-memory": "Photorealistic cinematic rural Vietnamese flashback thirty years earlier, close view of a desperate young mother's rough hands surrendering two plain gold wedding bangles wrapped in cloth to a market trader, a small sack of rice and folded herbal medicine packets nearby, threadbare brown clothing, subdued daylight, realistic poverty without caricature, no text, no watermark.",
+    "shrine-recess": "Photorealistic cinematic Vietnamese folk horror, interior of a small ancestral village shrine before sunrise, Hoa in a faded indigo shirt pulling a loose soot-darkened brick from beneath the altar, an elderly Vietnamese woman holding a storm lantern beside him, an oilcloth bundle concealed in the wall recess, incense residue, tactile aged masonry, claustrophobic framing, no text, no watermark.",
+    "debt-ledger": "Photorealistic cinematic Vietnamese folk horror, close-up of an old debt ledger resting on a shrine altar, handwritten Vietnamese columns and field diagrams rendered as indistinct authentic ink marks, a faded thumbprint on a folded debt slip between the pages, Hoa's tense hands turning brittle paper, storm lantern light revealing damp stains, no legible typography, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "lanh-mirror",
+      "caption": "Trong gương có thêm một người",
+      "text": "Trong gương, Lành trắng bệch, còn bóng cô dâu đứng sát sau lưng. Tôi ngoảnh lại, chỉ thấy chiếc ghế trống rịn từng giọt nước đục. Lành cào móng tay xuống phản, miệng phát tiếng gà mái cục tác. Ngoài cửa, một bàn tay trắng luồn vào, đặt xuống tờ giấy ướt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "guest-door",
+      "caption": "Ai phải ngồi vào chỗ cô dâu?",
+      "text": "Tờ giấy ướt ghi nhòe tên Lành dưới hàng chữ cô dâu đỏ quạch. Ai đã điền tên em gái Hòa vào chỗ người chết đêm hôm ấy? Hòa chặn cửa buồng, nhưng chiếc then tre tự trượt khỏi hai khoen sắt. Một giọng khàn đục xướng tên bà Mận, đòi hoàn trả chỗ ngồi cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "seating-list",
+      "caption": "Khách chết gọi đúng từng tên",
+      "text": "Tôi ở lại trông chừng Lành, Hòa chạy sang nhà bác Năm Được. Xóm Bến Dâu vừa nghe tiếng gọi đã tắt hết những ngọn đèn dầu. Ngoài sân bác Năm, ba khách mặt trắng đứng quanh chiếc nia úp ngược. Họ đọc tên người cha chết trong tiệc cưới đúng ba mươi năm trước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "seating-list",
+      "caption": "Thiếu một ghế, thêm một người",
+      "text": "Bác Năm run rẩy mang ba chiếc ghế đẩu ra sân, đặt cạnh nia trầu têm cánh phượng còn dang dở của vợ. Người khách đứng giữa vuốt tờ giấy nhòe nước, bảo bàn này vốn có bốn người, thiếu một chỗ thì phải lấy một người trong nhà bù vào. Hòa nhìn qua khe giậu, thấy bàn tay trắng đã chỉ thẳng vào đứa cháu đang ngủ sau tấm mành."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "empty-chair",
+      "caption": "Chiếc ghế thứ tư tự lún xuống",
+      "text": "Hòa vơ chiếc ghế bên cối xay, đẩy vào khoảng trống trước khi bác Năm kịp kêu lên. Mặt ghế lập tức lõm xuống như có người vừa ngồi, rồi in ra hai vệt bùn song song, đúng chỗ hai bàn chân buông thõng. Ba người khách thôi nhìn đứa nhỏ, cúi đầu chờ ăn giữa mùi rượu chua bốc lên từ chiếc nia trống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-doors",
+      "caption": "Nhà nào cũng bị đòi chỗ",
+      "text": "Từ đó tới gần sáng, tiếng đòi ghế lần lượt dừng trước năm căn nhà, chẳng sót một nhà nào có người chết trong tiệc cưới cũ. Tôi nghe Hòa kể lại mà nhớ buổi phát tang năm ấy, nhà nào cũng bỏ nồi bánh, chạy đi gọi người thân. Nay tên họ được đọc đúng cả thứ bậc, còn con cháu phải ngồi trong buồng nghe ghế ngoài sân kéo ken két."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lanh-mirror",
+      "caption": "Mỗi đêm mất thêm một chút máu",
+      "text": "Qua đêm thứ hai, vành tai Lành trắng đến mức tôi soi đèn cũng chẳng thấy chút hồng, bát cháo hành đưa vào vẫn còn nguyên váng. Con nhỏ nhìn hai cổ tay trần, cứ chà chúng vào nhau như đang mang thứ gì chật lắm. Tới khi bà Mận bưng nước gừng bước tới, Lành bất thần giấu tay sau lưng rồi hỏi bằng giọng người lạ rằng đôi vòng đâu rồi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "man-confession",
+      "caption": "Mẹ quỳ trước đôi tay trống",
+      "text": "Bà Mận đánh rơi chén nước, quỳ ngay dưới chân phản, hai bàn tay ôm lấy đầu gối con mà chẳng dám ngẩng lên. Tôi kéo Hòa lùi khỏi ngọn đèn vừa đổ, nghe chị ấy khóc rằng Sen đã tháo đôi vòng cưới, gói trong khăn cho chị giữ trước lúc vào thay áo. Đến khi nhà gái gọi lấy lại, cái gói trong tay chị chỉ còn một nắm vải vụn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bracelets-memory",
+      "caption": "Đôi vòng đổi lấy gạo cứu con",
+      "text": "Hồi ấy Hòa còn nhỏ, sốt li bì trong căn chòi trống cả hũ gạo, còn bà Mận đã nhịn ăn tới lả người. Chị đem đôi vòng của Sen bán cho người thu mua ngoài chợ huyện, lấy tiền mua gạo với thuốc, rồi giấu chuyện ấy như giấu một cục than trong áo. Tôi nhìn Hòa đứng cứng bên cột, bàn tay anh đang nắm vai mẹ từ từ buông xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "man-confession",
+      "caption": "Im lặng khi Sen bị vu oan",
+      "text": "Bà Mận kể rằng sau tiệc cưới, người ta vừa khóc vừa chỉ mặt Sen, bảo cô bỏ thuốc vì oán nhà trai. Chị biết chuyện đôi vòng mất chẳng phải do Sen mang đi, nhưng vẫn nín thinh khi có người vin vào đó mà bảo cô đã tính đường trốn sẵn. Hòa hỏi mẹ còn giấu điều gì, chị chỉ cúi xuống lau hai cổ tay Lành, lau mãi chỗ da chẳng hề dính bẩn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "guest-door",
+      "caption": "Ngoài cửa có người nhắc tên Phúc",
+      "text": "Đúng lúc ấy, tiếng kéo ghế dừng sát bậc cửa nhà bà Mận, rồi giọng khàn ban nãy gọi đến bàn của ông Phúc. Tôi nhớ ông ta chính là người lo mâm cỗ, ghi tên khách và thu xếp mọi việc sau đám tang năm ấy. Hòa nhặt tờ giấy ướt dưới chân cửa, thấy sau những tên người đã chết có một dòng mực nhỏ ghi số ruộng, chẳng giống giấy mời cưới chút nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "seating-list",
+      "caption": "Danh sách khách có cả số ruộng",
+      "text": "Anh đem tờ giấy sang hỏi bác Năm, người còn giữ mảnh bằng khoán cũ của cha trong ống tre trên gác bếp. Hai con số trùng nhau, cả tên xứ đồng Lưỡi Liềm cũng đúng, chỉ khác mảnh ruộng ấy bây giờ do nhà ông Phúc cày cấy. Bác Năm bảo sau tang cha, ông Phúc chìa giấy nợ đến, nhận ruộng trừ tiền vay cùng tiền lo ma chay, lúc ấy chẳng ai đủ tỉnh táo để hỏi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine-recess",
+      "caption": "Tiếng gõ từ hốc miếu",
+      "text": "Hòa trở về lúc trời vừa nhá sáng, cầm tờ giấy tới trước mặt Lành thì con nhỏ đưa ngón tay chỉ ra ngôi miếu cuối xóm. Tôi đi cùng anh, mang theo cây đèn bão, còn bà Mận ở lại giữ con trong buồng. Bên chân bàn thờ miếu có tiếng gõ lộc cộc, mỗi lần ba tiếng, vọng ra từ phía sau viên gạch ám khói mà tôi vẫn tưởng đã xây kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "debt-ledger",
+      "caption": "Cuốn sổ mang tên người lo cưới",
+      "text": "Hòa rút viên gạch lỏng, moi ra một bọc vải dầu phủ bụi, bên trong là cuốn sổ thu nợ có tên ông Phúc trên bìa. Ở trang đầu, nét chữ ghi ngày lo đám cưới Sen, số mâm và tên từng người ngồi, khớp với tờ giấy ướt anh mang theo. Giữa các trang kẹp một mẩu giấy xin khất nợ của cha bác Năm, góc còn dấu tay mực tím."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "debt-ledger",
+      "caption": "Người chết, ruộng về một chủ",
+      "text": "Tôi giữ đèn cho Hòa lật tiếp, thấy cạnh tên mỗi người chết đều có một dòng nhận ruộng trừ nợ, ngày ghi chỉ cách bữa cưới vài hôm. Năm nhà bị khách trắng mặt tìm tới đều nằm trong sổ, người nhận ruộng lần nào cũng là ông Phúc, còn khoản tiền lo đám cứ cộng chồng lên món vay cũ. Hòa lấy ngón tay dò từng hàng, rồi hỏi vì sao người lo cưới lại giữ cả danh sách chỗ ngồi trong sổ đòi nợ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine-recess",
+      "caption": "Ông Phúc đứng chặn cửa miếu",
+      "text": "Hòa ép cuốn sổ vào ngực, bảo tôi về coi Lành để anh mang nó đi hỏi cho ra lẽ. Tôi vừa quay lại đã thấy ông Phúc đứng chắn cửa miếu, mắt dừng ở viên gạch bị rút, một tay nắm chiếc can sắt thường đựng dầu thắp. Sau lưng ông ta, giữa khoảng sân còn tối, những chiếc ghế trống lần lượt xoay về phía cửa, như đang chừa sẵn một chỗ cho người vừa tới."
+    }
+  ]
+}
