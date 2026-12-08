@@ -1601,7 +1601,8 @@
     "videoId": "5SkSA1XvlXw",
     "publishedAt": "2026-12-06T22:29:40.445Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyN41RI2edZ4XC2EE14AaABAg"
   },
   "tieng-khan-phat-tap-01": {
     "videoId": "gs0hx8Gs3GY",
@@ -1642,7 +1643,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 109,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugxw82CLA-URW-Fknkx4AaABAg"
   },
   "dam-cuoi-do-tap-02-teaser": {
     "videoId": "RdaAWyqN8Vs",
