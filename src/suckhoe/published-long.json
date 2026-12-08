@@ -1656,7 +1656,8 @@
     "videoId": "fMGQ8xkPxZg",
     "publishedAt": "2026-12-07T20:28:25.479Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyVp7y3fpnSHP4KdCN4AaABAg"
   },
   "dam-cuoi-do-tap-03-teaser": {
     "videoId": "9weQ7AlBmm8",
@@ -1668,6 +1669,7 @@
     "videoId": "nHl3TjJ8-8A",
     "publishedAt": "2026-12-07T20:28:12Z",
     "locale": "vi",
-    "globalEp": 110
+    "globalEp": 110,
+    "pinnedCommentId": "Ugz29niu065qTHHRRdd4AaABAg"
   }
 }
