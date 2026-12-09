@@ -58,9 +58,58 @@ const seeded = (n: number) => {
   return x - Math.floor(x);
 };
 
+
+// ---------- CR-007 per-arc visual identity ----------
+// One fixed cinematic look across ~20 mass-published Shorts is itself a
+// fingerprint: distribution peaks decayed 232 -> 101 -> 63 -> ~0 across
+// 4 arcs with constant render quality. Every arc now gets a deterministic
+// visual identity derived from its slug — consistent WITHIN an arc
+// (series recognition), distinct ACROSS arcs (fingerprint breaks).
+const hashStr = (s: string) => {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return h;
+};
+const arcOf = (slug: string) => slug.replace(/-tap-\d+$/, "");
+
+export type ArcIdentity = {
+  highlight: string; // karaoke current-word color
+  captionBottom: number; // px from frame bottom
+  grade: string; // css filter for scene images
+  vignette: number; // vignette darkness 0..1
+  grain: number; // grain opacity
+};
+
+const HIGHLIGHTS = ["#ffd9a0", "#ff6b5e", "#dfe8ff", "#b8e6c9", "#f2e6c9", "#e8b4d9"];
+const GRADES = [
+  "saturate(0.72) brightness(0.88) contrast(1.06)", // cold noir (original)
+  "saturate(0.62) brightness(0.9) contrast(1.1) sepia(0.28) hue-rotate(-12deg)", // sepia dread
+  "saturate(0.8) brightness(0.86) contrast(1.08) hue-rotate(24deg)", // green-tinged rot
+  "saturate(0.5) brightness(0.84) contrast(1.2)", // hard noir
+  "saturate(0.9) brightness(0.92) contrast(1.02) hue-rotate(-30deg)", // bruised violet
+  "saturate(0.55) brightness(0.9) contrast(1.12) sepia(0.15) hue-rotate(160deg)", // drowned blue
+];
+export const arcIdentity = (slug: string): ArcIdentity => {
+  // Independent mixing per dimension — a single sequential hash collapses
+  // arcs onto identical identities (hom-go-so and tieng-khan-phat collided).
+  const h0 = hashStr(arcOf(slug));
+  const mix = (n: number) => {
+    let x = (h0 ^ (n * 0x9e3779b9)) >>> 0;
+    x = Math.imul(x ^ (x >>> 16), 0x45d9f3b) >>> 0;
+    return (x ^ (x >>> 16)) >>> 0;
+  };
+  return {
+    highlight: HIGHLIGHTS[mix(1) % HIGHLIGHTS.length],
+    captionBottom: 250 + (mix(2) % 6) * 27, // 250..385px band
+    grade: GRADES[mix(3) % GRADES.length],
+    vignette: 0.48 + (mix(4) % 3) * 0.07, // 0.48..0.62
+    grain: 0.045 + (mix(5) % 3) * 0.015, // 0.045..0.075
+  };
+};
+
 // ---------- atmosphere layers ----------
 
-const Grain: React.FC = () => {
+const Grain: React.FC<{ opacity?: number }> = ({ opacity = 0.055 }) => {
   const frame = useCurrentFrame();
   // Tile-shift a turbulence SVG by a seeded offset per frame — reads as
   // film grain without any video noise asset. Keep opacity low: grain
@@ -74,18 +123,17 @@ const Grain: React.FC = () => {
       style={{
         backgroundImage: `url("${url}")`,
         backgroundPosition: `${ox}px ${oy}px`,
-        opacity: 0.055,
+        opacity,
         mixBlendMode: "overlay",
       }}
     />
   );
 };
 
-const Vignette: React.FC = () => (
+const Vignette: React.FC<{ strength?: number }> = ({ strength = 0.55 }) => (
   <AbsoluteFill
     style={{
-      background:
-        "radial-gradient(ellipse 72% 62% at 50% 44%, transparent 52%, rgba(0,0,0,0.55) 100%)",
+      background: `radial-gradient(ellipse 72% 62% at 50% 44%, transparent 52%, rgba(0,0,0,${strength}) 100%)`,
     }}
   />
 );
@@ -105,9 +153,10 @@ const Flicker: React.FC = () => {
 
 // ---------- scene span with parallax + punch ----------
 
-const SceneSpan: React.FC<{ span: TeaserSpan; punchLocalFrame: number | null }> = ({
+const SceneSpan: React.FC<{ span: TeaserSpan; punchLocalFrame: number | null; grade: string }> = ({
   span,
   punchLocalFrame,
+  grade,
 }) => {
   // useCurrentFrame() inside the parent <Sequence> is already
   // span-local — do NOT subtract startFrame again.
@@ -164,7 +213,7 @@ const SceneSpan: React.FC<{ span: TeaserSpan; punchLocalFrame: number | null }> 
           height: "100%",
           objectFit: "cover",
           transform: `scale(${scale + punchScale}) translate(${x}px, ${y}px)`,
-          filter: "saturate(0.72) brightness(0.88) contrast(1.06)",
+          filter: grade,
         }}
       />
     </AbsoluteFill>
@@ -192,7 +241,7 @@ function linesFromWords(words: TeaserWord[], maxChars = 24) {
   return lines;
 }
 
-const BeatCaptions: React.FC<{ beat: TeaserBeatSpec }> = ({ beat }) => {
+const BeatCaptions: React.FC<{ beat: TeaserBeatSpec; highlight: string; bottom: number }> = ({ beat, highlight, bottom }) => {
   // Frame inside the parent <Sequence> is already beat-local.
   const frame = useCurrentFrame();
   const t = frame / FPS; // beat-relative seconds
@@ -216,7 +265,7 @@ const BeatCaptions: React.FC<{ beat: TeaserBeatSpec }> = ({ beat }) => {
         position: "absolute",
         left: 60,
         right: 60,
-        bottom: 300,
+        bottom,
         display: "flex",
         flexWrap: "wrap",
         justifyContent: "center",
@@ -235,7 +284,7 @@ const BeatCaptions: React.FC<{ beat: TeaserBeatSpec }> = ({ beat }) => {
               fontFamily: fonts.sans,
               fontWeight: 800,
               fontSize: 54,
-              color: current ? "#ffd9a0" : "#f2ede4",
+              color: current ? highlight : "#f2ede4",
               opacity: spoken ? 1 : 0.28,
               textShadow:
                 "0 2px 14px rgba(0,0,0,0.9), 0 0 2px rgba(0,0,0,0.9)",
@@ -254,12 +303,14 @@ const BeatCaptions: React.FC<{ beat: TeaserBeatSpec }> = ({ beat }) => {
 // ---------- main composition ----------
 
 export const CinematicTeaser: React.FC<CinematicTeaserProps> = ({
+  slug,
   spans,
   beats,
   audioPath,
   totalFrames,
 }) => {
   const frame = useCurrentFrame();
+  const identity = arcIdentity(slug);
 
   const punchBeat = beats.find((b) => b.punch);
   const punchFrame = punchBeat ? punchBeat.startFrame + 2 : null;
@@ -296,6 +347,7 @@ export const CinematicTeaser: React.FC<CinematicTeaserProps> = ({
           >
             <SceneSpan
               span={span}
+              grade={identity.grade}
               punchLocalFrame={
                 punchFrame != null && punchFrame >= span.startFrame && punchFrame < span.endFrame
                   ? punchFrame - span.startFrame
@@ -304,7 +356,7 @@ export const CinematicTeaser: React.FC<CinematicTeaserProps> = ({
             />
           </Sequence>
         ))}
-        <Vignette />
+        <Vignette strength={identity.vignette} />
         <Flicker />
         {beats.map((beat) => (
           <Sequence
@@ -312,11 +364,11 @@ export const CinematicTeaser: React.FC<CinematicTeaserProps> = ({
             from={beat.startFrame}
             durationInFrames={beat.durationFrames}
           >
-            <BeatCaptions beat={beat} />
+            <BeatCaptions beat={beat} highlight={identity.highlight} bottom={identity.captionBottom} />
           </Sequence>
         ))}
       </AbsoluteFill>
-      <Grain />
+      <Grain opacity={identity.grain} />
       <AbsoluteFill style={{ backgroundColor: "black", opacity: endDarken }} />
       <Audio src={staticFile(audioPath)} />
       <Audio loop src={staticFile("audio/bgm/horror-drone.mp3")} volume={0.09} />

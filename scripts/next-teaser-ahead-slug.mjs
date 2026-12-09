@@ -52,6 +52,26 @@ const epInfo = (slug) => {
   return { slug, ep, mp3s, priority: ep.queuePriority ?? 999 };
 };
 
+
+// CR-007 cadence cap: at most ONE teaser per 20h. Mass-publishing 3-5
+// near-identical Shorts a day is itself the farm signal — distribution
+// peaks decayed 232 -> 101 -> 63 -> ~0 across 4 arcs despite constant
+// render quality. Config-gated: teaserCadenceHours absent = no cap
+// (rollback to lever<=5 behavior).
+const expCfg0 = JSON.parse(readFileSync(path.join(ROOT, "experiment-config.json"), "utf8"));
+const cadenceH = expCfg0.teaserCadenceHours ?? 0;
+if (cadenceH > 0) {
+  const cutoff = Date.now() - cadenceH * 3600e3;
+  const recentTeaser = Object.keys(ledger).some(
+    (k) => k.endsWith("-teaser") && new Date(ledger[k]?.publishedAt ?? 0).getTime() > cutoff,
+  );
+  if (recentTeaser) {
+    console.log(`cadence cap: a teaser went out within ${cadenceH}h — hold (CR-007)`);
+    console.log("slug= variant=");
+    process.exit(0);
+  }
+}
+
 const candidates = [];
 for (const slug of slugs) {
   if (isBlocked(quarantine, slug, path.join(LONG_DIR, `${slug}.json`))) continue;
@@ -104,9 +124,14 @@ for (const slug of slugs) {
   }
 }
 
+// CR-007: arc-start teasers (tap-01) outrank continuation episodes —
+// discovery surface is new stories, and a new arc is the freshest
+// audience hook the channel has.
+const arcStart = (s) => (/-tap-01$/.test(s) ? 0 : 1);
 candidates.sort(
   (a, b) =>
     a.variant - b.variant ||
+    arcStart(a.slug) - arcStart(b.slug) ||
     Number(b.published) - Number(a.published) ||
     a.priority - b.priority ||
     a.slug.localeCompare(b.slug),

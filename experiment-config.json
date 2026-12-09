@@ -1,6 +1,6 @@
 {
   "_comment": "CR-004 closed-loop distribution experiment. Flipped automatically by scripts/local/experiment-watch.mjs - never wait for a human. Levers are cumulative: each rung keeps previous rungs applied.",
-  "currentLever": 5,
+  "currentLever": 6,
   "teaserVariant2": false,
   "titleMode": "standalone",
   "openingVisual": "punch",
@@ -8,10 +8,11 @@
     "cold-open-off",
     "variant3-off",
     "variant2-off",
-    "cinematic-renderer"
+    "cinematic-renderer",
+    "cadence-diversity"
   ],
   "experimentStartedAt": "2026-12-05T05:30:00.000Z",
-  "currentLeverAppliedAt": "2026-12-05T11:05:24.296Z",
+  "currentLeverAppliedAt": "2026-12-09T18:20:31.197Z",
   "leverHistory": [
     {
       "lever": 2,
@@ -22,7 +23,13 @@
       "lever": 5,
       "reason": "po-fast-forward: zero distribution means cosmetic rungs 3-4 have no information value worth 24-48h more of zero growth — deploy the quality leap now, measure everything after",
       "at": "2026-12-05T11:05:24.296Z"
+    },
+    {
+      "lever": 6,
+      "reason": "po-decision: cross-arc peak decay 232->101->63->~0 with constant render quality = structural farm signal (cadence+fingerprint). 1 teaser/20h + per-arc visual identity. ao-sen cohort cannot reverse a cross-arc trend - acting now per owner directive",
+      "at": "2026-12-09T18:20:31.197Z"
     }
   ],
-  "teaserRenderer": "cinematic"
+  "teaserRenderer": "cinematic",
+  "teaserCadenceHours": 20
 }
