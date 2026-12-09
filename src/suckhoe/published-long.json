@@ -1731,5 +1731,13 @@
     "publishedAt": "2026-12-09T17:10:14.167Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "dam-cuoi-do-tap-04": {
+    "videoId": "sSJCOvyOlyQ",
+    "publishedAt": "2026-12-09T21:17:47.961Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 114,
+    "thumbnailPending": false
   }
 }
