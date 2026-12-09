@@ -129,5 +129,17 @@
       "caption": "Nút vừa tuột, dưới bếp có tiếng đáp",
       "text": "Tôi nghe sợi dây sột một tiếng, tai nút ngắn đã tuột khỏi vòng, mảnh vải đỏ xẹp xuống để lộ khoảng tối trong lòng hũ. Mẹ Lâm bấu lấy mép chõng, nói hồi cha nó còn sống, đêm nào ông từ ao về cũng rửa chân ngoài ngõ, chưa từng dám bước thẳng vào bếp. Lâm vừa hé miệng gọi cha thì dưới nền đất, ngay chỗ vành nước đen, có tiếng gõ ba lần đáp lại."
     }
-  ]
+  ],
+  "sceneImages": {
+    "broken_stake": "images/suckhoe-long/ao-sen-tap-01/broken_stake.jpg",
+    "mud_cry": "images/suckhoe-long/ao-sen-tap-01/mud_cry.jpg",
+    "firefly_ring": "images/suckhoe-long/ao-sen-tap-01/firefly_ring.jpg",
+    "bank_witness": "images/suckhoe-long/ao-sen-tap-01/bank_witness.jpg",
+    "jar_reveal": "images/suckhoe-long/ao-sen-tap-01/jar_reveal.jpg",
+    "shore_return": "images/suckhoe-long/ao-sen-tap-01/shore_return.jpg",
+    "grave_stake": "images/suckhoe-long/ao-sen-tap-01/grave_stake.jpg",
+    "kitchen_jar": "images/suckhoe-long/ao-sen-tap-01/kitchen_jar.jpg",
+    "father_knot": "images/suckhoe-long/ao-sen-tap-01/father_knot.jpg",
+    "opened_jar": "images/suckhoe-long/ao-sen-tap-01/opened_jar.jpg"
+  }
 }

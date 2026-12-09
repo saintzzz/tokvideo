@@ -130,5 +130,18 @@
       "caption": "Ông Phúc báo ngày mai lấp ao",
       "text": "Tôi vừa hé cửa thì ánh đèn quét trúng đôi chân người đứng sát phên, trên dép còn bám đất bờ ao. Người ấy dúi vào tay tôi mảnh giấy, bảo ông Phúc cho người báo mai lấp ao, ai biết chuyện nên giữ mồm để yên làng. Sau lưng tôi, bà Nụ đánh rơi cơi trầu, còn Lâm bước tới giật lấy tờ giấy trước khi bàn tay tôi kịp khép."
     }
-  ]
+  ],
+  "sceneImages": {
+    "vong-bac": "images/suckhoe-long/ao-sen-tap-03/vong-bac.jpg",
+    "cua-phen": "images/suckhoe-long/ao-sen-tap-03/cua-phen.jpg",
+    "ba-nu": "images/suckhoe-long/ao-sen-tap-03/ba-nu.jpg",
+    "tham-sinh-con": "images/suckhoe-long/ao-sen-tap-03/tham-sinh-con.jpg",
+    "nen-dat": "images/suckhoe-long/ao-sen-tap-03/nen-dat.jpg",
+    "nhan-tien": "images/suckhoe-long/ao-sen-tap-03/nhan-tien.jpg",
+    "bao-tai": "images/suckhoe-long/ao-sen-tap-03/bao-tai.jpg",
+    "mo-gia": "images/suckhoe-long/ao-sen-tap-03/mo-gia.jpg",
+    "hu-vai-do": "images/suckhoe-long/ao-sen-tap-03/hu-vai-do.jpg",
+    "loi-hua": "images/suckhoe-long/ao-sen-tap-03/loi-hua.jpg",
+    "nguoi-dua-tin": "images/suckhoe-long/ao-sen-tap-03/nguoi-dua-tin.jpg"
+  }
 }

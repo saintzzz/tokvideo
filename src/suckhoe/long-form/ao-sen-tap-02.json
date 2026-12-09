@@ -129,5 +129,17 @@
       "caption": "Bà Nụ biết chiếc vòng ấy",
       "text": "Gần sáng, tôi sang gọi bà Nụ, người từng đỡ đẻ cho bao đàn bà trong làng. Bà theo ra ao, còn mang chiếc khăn sạch để che chỗ hài cốt vừa lộ. Nhưng nhìn thấy chiếc vòng bạc, bà đứng khựng, chiếc khăn tuột khỏi tay. Tôi chưa kịp hỏi, bà đã níu áo tôi, thì thào rằng chủ chiếc vòng đâu có bỏ làng đi."
     }
-  ]
+  ],
+  "sceneImages": {
+    "chickens-earth": "images/suckhoe-long/ao-sen-tap-02/chickens-earth.jpg",
+    "locked-kitchen": "images/suckhoe-long/ao-sen-tap-02/locked-kitchen.jpg",
+    "red-cloth-jar": "images/suckhoe-long/ao-sen-tap-02/red-cloth-jar.jpg",
+    "mud-trail": "images/suckhoe-long/ao-sen-tap-02/mud-trail.jpg",
+    "nameless-grave": "images/suckhoe-long/ao-sen-tap-02/nameless-grave.jpg",
+    "hau-fisherman": "images/suckhoe-long/ao-sen-tap-02/hau-fisherman.jpg",
+    "firefly-circle": "images/suckhoe-long/ao-sen-tap-02/firefly-circle.jpg",
+    "digging-bank": "images/suckhoe-long/ao-sen-tap-02/digging-bank.jpg",
+    "bound-wrists": "images/suckhoe-long/ao-sen-tap-02/bound-wrists.jpg",
+    "silver-bracelet": "images/suckhoe-long/ao-sen-tap-02/silver-bracelet.jpg"
+  }
 }
