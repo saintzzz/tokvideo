@@ -128,5 +128,17 @@
       "caption": "Mặt ao lần đầu gợn sóng",
       "text": "Đêm hè ấy, tôi ngồi bên ao với con chị Thắm, nghe từ chuồng nhà Lâm vọng sang tiếng gà con tìm mẹ. Đom đóm tản ra từng đốm, thôi quây thành vòng trên mặt nước đứng, còn quanh những cuống sen bỗng lan những gợn sóng đầu tiên. Cô khẽ gọi mẹ rồi tựa vào vai tôi, chiếc vòng trên cổ tay đã khô, chẳng còn vương mùi bùn."
     }
-  ]
+  ],
+  "sceneImages": {
+    "mud_confession": "images/suckhoe-long/ao-sen-tap-05/mud_confession.jpg",
+    "ledger_handprint": "images/suckhoe-long/ao-sen-tap-05/ledger_handprint.jpg",
+    "pond_assembly": "images/suckhoe-long/ao-sen-tap-05/pond_assembly.jpg",
+    "nu_testimony": "images/suckhoe-long/ao-sen-tap-05/nu_testimony.jpg",
+    "firefly_verdict": "images/suckhoe-long/ao-sen-tap-05/firefly_verdict.jpg",
+    "police_departure": "images/suckhoe-long/ao-sen-tap-05/police_departure.jpg",
+    "daughter_return": "images/suckhoe-long/ao-sen-tap-05/daughter_return.jpg",
+    "land_restitution": "images/suckhoe-long/ao-sen-tap-05/land_restitution.jpg",
+    "named_reburial": "images/suckhoe-long/ao-sen-tap-05/named_reburial.jpg",
+    "lotus_release": "images/suckhoe-long/ao-sen-tap-05/lotus_release.jpg"
+  }
 }

@@ -129,5 +129,17 @@
       "caption": "Sáng mai phải mang sổ ra ao",
       "text": "Tôi lấy khăn khô bọc cuốn sổ, dặn Hậu giữ sát người rồi cùng Lâm đưa bà Nụ sang nhà bên nghỉ. Lâm bảo sáng mai sẽ mời dân làng ra ao, xin bà kể hết những điều tận mắt chứng kiến và đem sổ trình công an. Vừa gỡ then cửa, tôi thấy một dấu chân bùn in ngoài ngạch, mũi chân quay về phía ao, nơi vòng đom đóm đang chờ."
     }
-  ]
+  ],
+  "sceneImages": {
+    "bed-ring": "images/suckhoe-long/ao-sen-tap-04/bed-ring.jpg",
+    "silver-bracelet": "images/suckhoe-long/ao-sen-tap-04/silver-bracelet.jpg",
+    "village-gate": "images/suckhoe-long/ao-sen-tap-04/village-gate.jpg",
+    "nu-kitchen": "images/suckhoe-long/ao-sen-tap-04/nu-kitchen.jpg",
+    "pond-filling": "images/suckhoe-long/ao-sen-tap-04/pond-filling.jpg",
+    "phuc-threat": "images/suckhoe-long/ao-sen-tap-04/phuc-threat.jpg",
+    "hau-attic": "images/suckhoe-long/ao-sen-tap-04/hau-attic.jpg",
+    "black-water": "images/suckhoe-long/ao-sen-tap-04/black-water.jpg",
+    "ledger": "images/suckhoe-long/ao-sen-tap-04/ledger.jpg",
+    "dawn-door": "images/suckhoe-long/ao-sen-tap-04/dawn-door.jpg"
+  }
 }
