@@ -1635,7 +1635,8 @@
     "videoId": "xglgCy9fK0Q",
     "publishedAt": "2026-12-07T13:32:28.981Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxD5SlvmfjltmEFElh4AaABAg"
   },
   "tieng-khan-phat-tap-04": {
     "videoId": "DyshnpgLwVg",
@@ -1690,6 +1691,7 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 111,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgwKVMYj557RO9jSsS94AaABAg"
   }
 }
