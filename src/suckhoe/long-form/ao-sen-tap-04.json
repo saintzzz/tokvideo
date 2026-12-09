@@ -1,0 +1,133 @@
+{
+  "id": "ao-sen-tap-04",
+  "arc": "ao-sen",
+  "arcTitle": "AO SEN",
+  "episode": 4,
+  "slug": "ao-sen-tap-04",
+  "title": "Nước Đen Rỉ Dưới Chiếu - Vòng Đom Đóm Khép Quanh Giường",
+  "description": "Lâm vừa tìm con chị Thắm để trả lại chiếc vòng thì ông Phúc sai người lấp ao, ép bà Nụ phải im miệng. Đêm ấy, nước đen rỉ dưới chiếu ông nằm, còn Hậu tìm thấy cuốn sổ cũ ghi món tiền miếu bị lấy mất cùng cuộc hẹn cuối cùng của chị Thắm. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ao-sen"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A terrified elderly Vietnamese man clutching a reed sleeping mat with a human-shaped depression beside his pillow",
+    "Black pond water seeping upward through a woven sleeping mat, tiny fireflies forming a closed ring around the bed",
+    "A mud-stained female handprint emerging on the underside of a lifted sleeping mat"
+  ],
+  "thumbTitle": "DƯỚI CHIẾU CÓ NGƯỜI",
+  "scenePrompts": {
+    "bed-ring": "Photorealistic cinematic Vietnamese folk horror, rural southern Vietnam in the late 1990s, elderly Vietnamese man Phuc with a square face and thinning gray hair recoiling on a bamboo bed, black water seeping through a woven reed sleeping mat, fireflies forming an unnaturally precise closed ring around the bed, elderly Vietnamese woman Tu holding an oil lamp at the doorway, deep shadows, realistic textures, no text, no watermark.",
+    "silver-bracelet": "Photorealistic cinematic close-up, tarnished silver bracelet resting in the wrinkled palm of an elderly Vietnamese woman wearing a brown ao ba ba, young Vietnamese man Lam in a faded indigo shirt beside her, rural kitchen table with a cup of leaf tea, late afternoon light, restrained supernatural dread, no text, no watermark.",
+    "village-gate": "Photorealistic cinematic rural Vietnam in the late 1990s, two stern Vietnamese men blocking a narrow wooden courtyard gate, elderly woman Tu in a brown ao ba ba and young man Lam in a faded indigo shirt watching from inside, betel tray and ceramic tea bowls in foreground, tense afternoon atmosphere, no text, no watermark.",
+    "nu-kitchen": "Photorealistic cinematic Vietnamese folk horror, elderly midwife Nu with a thin face and white hair tied in a low bun seated beside a cold clay stove, crumpled banknotes and a folded white mourning cloth on a wooden table, elderly woman Tu standing protectively beside her, dim rural kitchen, realistic emotional expressions, no text, no watermark.",
+    "pond-filling": "Photorealistic cinematic rural Vietnamese lotus pond beside old burial mounds, laborers shoveling red earth from handcarts into completely still dark water, crushed lotus stalks caught beneath fresh soil, young Vietnamese man Lam in a faded indigo shirt confronting the workers, fireflies gathering low over the water at dusk, no text, no watermark.",
+    "phuc-threat": "Photorealistic cinematic rural Vietnam, elderly Vietnamese man Phuc with a square face and thinning gray hair in a cream shirt standing close to elderly midwife Nu outside her wooden house, his hand gripping a bamboo gate while she holds a white cloth tightly, elderly woman Tu watching from the courtyard, threatening quiet body language, dusk, no text, no watermark.",
+    "hau-attic": "Photorealistic cinematic rural Vietnamese attic, young fisherman Hau with a lean sun-darkened face and faded olive shirt opening an old wooden tool chest, rusty masonry trowel and plumb bob beside a cloth-wrapped notebook, warm oil lamp illuminating dust and rough rafters, suspenseful intimate framing, no text, no watermark.",
+    "black-water": "Photorealistic cinematic extreme close-up beneath a bamboo bed in a rural Vietnamese bedroom, thick black pond water beading upward through dry bamboo slats, wet female palm impression on the underside of a lifted reed mat, tangled lotus fibers hanging from the weave, oil lamp side lighting, unsettling realism, no text, no watermark.",
+    "ledger": "Photorealistic cinematic macro shot of an old Vietnamese mason's handwritten account notebook on a wooden table, yellowed pages with faded ink columns and a small folded appointment note tucked between them, young men's hands and an elderly woman's finger examining the records under an oil lamp, handwriting indistinct, no readable text, no watermark.",
+    "dawn-door": "Photorealistic cinematic Vietnamese folk horror, elderly woman Tu and two young Vietnamese men Lam and Hau inside a rural house before dawn, cloth-wrapped notebook held against Hau's chest, a muddy barefoot impression just beyond the wooden threshold, distant lotus pond and burial mounds visible through the open doorway, faint remaining fireflies, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "bed-ring",
+      "caption": "Nước đen rỉ dưới chiếu",
+      "text": "Nước đen rỉ qua chiếu, thấm ướt hai bàn chân ông Phúc đang ngủ. Tôi nâng ngọn đèn dầu, thấy đom đóm khép vòng quanh chiếc giường tre. Ông co chân lên, dưới chiếu bỗng vang tiếng gà con kêu nghẹt thở. Một vết lõm dài vừa hằn xuống, sát ngay bên chiếc gối ông nằm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black-water",
+      "caption": "Ai nằm sát bên ông?",
+      "text": "Ai mang bùn dưới ao vào căn buồng đã cài then kín từ chiều? Tôi nhìn theo nước, thấy nó rỉ từ giữa những nan giường khô khốc. Ông Phúc chắp tay lại, miệng van đừng kéo chiếu khỏi tấm lưng mình. Ngoài sân tối, tiếng xẻng lấp ao vẫn nện đều suốt từng hồi dài."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet",
+      "caption": "Lâm tìm đứa con bị bỏ lại",
+      "text": "Chiều ấy, Lâm đặt chiếc vòng của chị Thắm vào tay tôi lạnh buốt. Nó muốn tìm đứa con từng bị bảo rằng mẹ bỏ đi biền biệt. Tôi dẫn nó qua xóm Đìa, hỏi những người già còn nhớ chuyện ấy. Chưa uống hết bát nước vối, người nhà ông Phúc đã tới trước cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-gate",
+      "caption": "Vừa hỏi con, đã có người ngăn",
+      "text": "Hai người đứng chắn cổng, bảo Lâm đừng đem chuyện người chết quấy xóm làng. Tôi hỏi ai sai tới, họ chỉ nhìn chiếc vòng rồi nhắc tên ông Phúc, người giữ tiền sửa miếu năm trước. Lâm cất vòng vào túi áo, nói nó chỉ muốn trả đồ cho con chị Thắm, nhưng một người đã quay đi ngay khi nghe tới tên chị."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nu-kitchen",
+      "caption": "Tiền đặt cạnh khăn liệm",
+      "text": "Tôi với Lâm sang nhà bà Nụ thì thấy mấy tờ bạc nằm cạnh tấm khăn trắng bà dành phủ hài cốt chị Thắm. Bà đẩy tiền ra xa, kể người nhà ông Phúc vừa mang tới, bảo bà già rồi nên nhớ chuyện cho kỹ. Nồi cháo đậu xanh trên bếp đã nguội đóng váng, mà hai bàn tay bà vẫn ôm chặt cái vá như tìm chỗ bấu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc-threat",
+      "caption": "Bà Nụ bị ép im miệng",
+      "text": "Ông Phúc tới lúc tôi đang nhóm lại bếp, chẳng buồn bước qua ngạch cửa. Ông bảo bà Nụ muốn con cháu yên ổn thì đừng nhận vòng, đừng nhắc chuyện bao tải năm xưa nữa. Tôi bước ra đứng cạnh bà, nghe ông hạ giọng dặn thêm rằng người chết đã nằm yên thì người sống chớ đào lên, rồi ông kéo mạnh cánh cổng đến bật cả chốt tre."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond-filling",
+      "caption": "Đất đỏ đổ xuống chỗ hài cốt",
+      "text": "Chưa tới bữa cơm chiều, mấy xe đất đã nối nhau ra ao sen làng An Hòa. Tôi chạy theo Lâm, thấy đất đỏ đổ đúng chỗ nó với Hậu từng vớt hài cốt chị Thắm, còn ông Phúc đứng trên bờ bảo lấp cho khỏi muỗi. Lâm chặn đầu xe, nhắc rằng phải giữ chỗ ấy để trình báo, nhưng người đẩy xe cứ cúi mặt thúc tới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond-filling",
+      "caption": "Đất chìm, mặt ao không động",
+      "text": "Tôi níu Lâm lùi lại khi một mảng bờ mới đắp chợt sụt xuống. Đất chìm từng ụ mà mặt ao vẫn đứng im, chỉ có những cuống sen gãy từ từ dựng thẳng lên giữa bùn. Một anh làm thuê buông xẻng, bảo dưới chân vừa nghe tiếng gà con; ông Phúc liền quát tăng tiền công, bắt họ thắp đèn làm tiếp tới khuya."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hau-attic",
+      "caption": "Hậu nhớ chiếc rương của cha",
+      "text": "Hậu kéo tôi ra khỏi bờ ao, hỏi hồi sửa miếu có phải cha nó làm thợ xây không. Tôi nhớ ông ấy hay tới nhà xin nước chè, lần nào cũng kẹp cuốn sổ trong nách để tính gạch với tiền công. Hậu bảo trước lúc mất, cha từng dặn giữ chiếc rương đồ nghề, có chuyện liên quan tới miếu thì phải mở đáy rương mà coi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bed-ring",
+      "caption": "Vòng sáng đã vào buồng kín",
+      "text": "Tối đó, vợ ông Phúc chạy sang nhờ tôi qua trông chồng để bà đi gọi người giúp. Tôi vừa tới đã gặp cảnh nước đen thấm chiếu, đom đóm vây giường như hồi nãy kể với các con. Ông Phúc nằm cứng người, mắt cứ dán xuống khoảng lõm cạnh gối, miệng lắp bắp rằng đất đã đổ xuống rồi, sao vẫn còn đường mà lên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black-water",
+      "caption": "Dấu tay in phía dưới chiếu",
+      "text": "Tôi đặt đèn xuống, khẽ nhấc góc chiếu nơi chân giường vì sợ ông nằm lâu ngấm lạnh. Mặt dưới hiện nguyên dấu bàn tay đàn bà, năm ngón bùn bấu ngược vào sợi cói, lẫn mấy xơ sen đen nhánh. Ông Phúc giật chiếu lại, kêu đừng cho người ấy thấy mặt, rồi cắn chặt môi khi tôi hỏi người ấy là ai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bed-ring",
+      "caption": "Ông chỉ gọi tên người đã chết",
+      "text": "Vợ ông trở về cùng Lâm, vừa mở cửa thì những con đom đóm đồng loạt hạ sát mặt chiếu. Tôi nghe ông Phúc gọi tên Thắm rất nhỏ, như người sợ đánh thức ai đang nằm cạnh mình. Lâm đứng sững ở cửa; dưới gầm giường, dòng nước đen bò tới đôi dép nó rồi dừng lại, để lộ một sợi dây mục thắt hai vòng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hau-attic",
+      "caption": "Cuốn sổ giấu dưới đồ nghề",
+      "text": "Tôi đưa Lâm ra sân thì Hậu chạy tới, áo dính đầy bụi mái nhà, ôm một bọc vải cũ trước ngực. Nó đã tháo tấm ván đáy rương và tìm thấy cuốn sổ cha giấu dưới cái bay xây miếu. Chúng tôi về nhà tôi thắp đèn xem, còn tiếng ông Phúc gọi người dừng lấp ao cứ vọng theo qua mấy hàng rào dâm bụt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Tiền miếu thiếu ba triệu đồng",
+      "text": "Tôi lật từng trang cho Hậu đối chiếu những dòng cha nó ghi về gạch, ngói và tiền công thợ. Tổng tiền dân góp nhiều hơn tiền thực chi ba triệu đồng, bên cạnh là dòng ghi ông Phúc đã rút khoản ấy nhưng không giao cho thợ, cũng chẳng mua vật liệu. Phía dưới còn có những lần chị Thắm tới hỏi vì số tiền ông công bố trước dân không khớp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Cuộc hẹn đúng ngày mất tích",
+      "text": "Giữa hai trang cuối kẹp một mảnh giấy, cha Hậu ghi lời chị Thắm nhắn sẽ mang tờ kê tiền góp tới miếu đối chứng với ông Phúc sau buổi cúng chiều. Tôi đọc ngày ghi trên ấy rồi gọi bà Nụ sang; bà vừa nghe đã vịn bàn ngồi sụp xuống. Đó chính là ngày chị mất tích, cũng là đêm cha Lâm nhận tiền chở bao tải ra ao."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dawn-door",
+      "caption": "Sáng mai phải mang sổ ra ao",
+      "text": "Tôi lấy khăn khô bọc cuốn sổ, dặn Hậu giữ sát người rồi cùng Lâm đưa bà Nụ sang nhà bên nghỉ. Lâm bảo sáng mai sẽ mời dân làng ra ao, xin bà kể hết những điều tận mắt chứng kiến và đem sổ trình công an. Vừa gỡ then cửa, tôi thấy một dấu chân bùn in ngoài ngạch, mũi chân quay về phía ao, nơi vòng đom đóm đang chờ."
+    }
+  ]
+}

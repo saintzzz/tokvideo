@@ -1,0 +1,133 @@
+{
+  "id": "ao-sen-tap-02",
+  "arc": "ao-sen",
+  "arcTitle": "AO SEN",
+  "episode": 2,
+  "slug": "ao-sen-tap-02",
+  "title": "Đàn Gà Rúc Đầu Xuống Đất - Hai Cổ Tay Dưới Bùn",
+  "description": "Từ đêm Lâm mở chiếc hũ bịt vải đỏ, đàn gà trong sân cứ chúi đầu xuống đất, còn những dấu chân bùn xuất hiện giữa căn bếp khóa kín. Lần theo vòng đom đóm bên ao sen, Lâm và Hậu đào thấy một người đàn bà đã bị giấu dưới bùn cùng đôi cổ tay còn quấn dây trói. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ao-sen"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A mud-covered pair of female skeletal wrists still tightly bound with old rope",
+    "A terrified rooster with its head forced into packed earth by an unseen presence",
+    "Small wet muddy footprints emerging from beneath a cold kitchen stove"
+  ],
+  "thumbTitle": "CỔ TAY CÒN TRÓI",
+  "scenePrompts": {
+    "chickens-earth": "Photorealistic cinematic folk horror in a rural northern Vietnamese courtyard, several village chickens unnaturally pressing their heads into packed earth, an elderly Vietnamese woman reaching toward a rooster, scattered rice grains, dim oil lantern illumination, restrained supernatural tension, realistic anatomy, no gore, no text, vertical composition",
+    "locked-kitchen": "Photorealistic cinematic interior of a traditional Vietnamese village kitchen at night, small wet muddy human footprints emerging beneath a cold clay stove and crossing a dry brick floor, bamboo door visibly bolted from inside, an elderly Vietnamese woman holding an oil lamp, deep shadows, no visible ghost, no text",
+    "red-cloth-jar": "Photorealistic cinematic close-up of an old brown earthenware jar on a rural Vietnamese kitchen shelf, removed faded red cloth and a distinctive knotted cord beside its mouth, damp black residue inside, a frightened elderly Vietnamese mother standing behind her adult son, oil lamp light, no text",
+    "mud-trail": "Photorealistic cinematic rural Vietnamese alley before dawn, a narrow sequence of small muddy human footprints crossing a dry threshold toward a lotus pond, an elderly woman and a young Vietnamese man following with a lantern, authentic bamboo fences and earthen paths, eerie realism, no text",
+    "nameless-grave": "Photorealistic cinematic folk horror beside a Vietnamese lotus pond, a low anonymous earthen grave without a marker, muddy footprints ending at its foot, a young Vietnamese man crouching beside an elderly woman holding a lantern, motionless pond water behind them, no text",
+    "hau-fisherman": "Photorealistic cinematic portrait of a lean Vietnamese village fisherman in his early thirties wearing a faded indigo shirt, holding a bamboo sounding pole beside a small wooden fishing boat, concerned expression, lotus stems and still water behind him, muted natural light, no text",
+    "firefly-circle": "Photorealistic cinematic summer night at a rural Vietnamese lotus pond, a distinct ring of yellow-green fireflies hovering over perfectly still dark water beside a shallow muddy bank, a fisherman and a young man watching from a small wooden boat, elderly woman with lantern on shore, supernatural yet realistic, no text",
+    "digging-bank": "Photorealistic cinematic rural Vietnamese folk horror, two adult Vietnamese men carefully digging a wet muddy shelf along a lotus pond at night, bamboo basket and wooden spades, elderly woman holding a shielded oil lamp nearby, fireflies gathering over one precise spot, intense anticipation, no gore, no text",
+    "bound-wrists": "Photorealistic cinematic archaeological discovery in wet pond clay, partially uncovered weathered human skeletal forearms with both wrists still wrapped together in old dark rope, fragments of plain decayed fabric, muddy wooden spade resting aside, respectful non-graphic presentation, warm lantern light against cold mud, no blood, no text",
+    "silver-bracelet": "Photorealistic cinematic macro close-up of a tarnished thin silver bracelet still around a weathered skeletal wrist above old rope bindings in wet clay, faint engraved flower detail, an elderly Vietnamese woman's trembling hand holding an oil lantern nearby, respectful non-graphic folk horror, shallow depth of field, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "chickens-earth",
+      "caption": "Đàn gà cắm đầu xuống đất",
+      "text": "Con gà trống cắm cả mỏ xuống nền sân ngay trước chân tôi. Hai chân nó cào ngược, hất đất lên tận chiếc chõng ngoài hiên. Tôi vừa kéo nó lên, ba con mái lại đồng loạt chúi xuống. Dưới lớp đất khô, tiếng gà con vẫn kêu dù chuồng chẳng có."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked-kitchen",
+      "caption": "Ai vừa bò khỏi bếp?",
+      "text": "Lâm ôm con gà, hỏi ai đang ghì cổ nó dưới nền sân. Tôi chưa đáp thì trong bếp vang lên tiếng chân trần quệt đất. Cửa bếp vẫn cài, nhưng một hàng chân bùn đã in ngang ngưỡng. Những ngón chân nhỏ quay ra sân, còn gót hướng vào tro nguội."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "red-cloth-jar",
+      "caption": "Chiếc hũ vẫn há miệng",
+      "text": "Trên chạn, chiếc hũ Lâm vớt từ ao vẫn há miệng đen ngòm. Mảnh vải đỏ nằm bên cạnh, nút dây chưa được tháo rời hẳn. Mẹ nó nhận đúng nút buộc của người chồng đã chết năm trước. Tôi lấy rổ úp đàn gà, rồi bảo Lâm giữ nguyên chiếc hũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chickens-earth",
+      "caption": "Dưới mỏ gà có bùn đen",
+      "text": "Tôi ở xóm Đình, làng Vạn Liên, sát nhà mẹ con thằng Lâm. Chiều ấy bà mang sang bát canh rau đay, nhờ tôi qua coi đàn gà bỏ ăn. Tôi tưởng chúng mắc bệnh, cho tới lúc lau mỏ con trống bằng vạt áo. Trong kẽ mỏ nó đầy bùn đen, thứ bùn lạnh ngắt chỉ có dưới ao sen."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked-kitchen",
+      "caption": "Bùn mọc giữa nền khô",
+      "text": "Lâm lấy gáo dội sạch hàng chân bùn rồi cài cửa trước mặt tôi. Chúng tôi ngồi bên bếp chưa hết tuần trầu thì nghe tiếng quệt chân trở lại. Ngay dưới gầm kiềng, một vệt nước đen rịn ra, lần lượt thành hình những ngón chân. Tro quanh đó vẫn khô, chẳng có lấy một đường nước nối vào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud-trail",
+      "caption": "Dấu chân đi về phía ao",
+      "text": "Tôi chụp lấy cổ tay Lâm khi nó định đưa bàn chân mình ướm thử. Dấu ấy nhỏ hơn chân nó nhiều, ngón cái xoạc ra như người quen đi đất. Ra khỏi bếp, hàng dấu men theo hàng rào dâm bụt rồi rẽ xuống ao sen. Chỗ qua nền gạch khô vẫn còn nguyên một giọt bùn đọng ở mỗi gót."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nameless-grave",
+      "caption": "Hàng chân dừng trước mộ",
+      "text": "Đến ngôi mộ không tên cạnh ao, hàng dấu chân bỗng dừng lại. Tôi giơ đèn nhìn quanh, chỉ thấy đất trên mộ nứt trắng, không một chỗ sụt. Lâm bảo hồi cha còn sống, năm nào ông cũng bắt nó phát cỏ nơi này. Nhưng hễ nó hỏi người nằm dưới là ai, ông lại gắt rồi đuổi về."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hau-fisherman",
+      "caption": "Hậu nhận ra chỗ nước cạn",
+      "text": "Sáng sau, tôi bảo Lâm gọi thằng Hậu, bạn nó từ thuở đi thả câu. Hậu sống bằng nghề đánh cá, thuộc từng vũng sâu quanh ao sen này. Nghe chuyện, nó đem cây sào tới dò mé nước trước ngôi mộ. Sào chưa ngập nửa cánh tay đã chạm một doi đất, dù ngoài đó nước đen như vực."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "firefly-circle",
+      "caption": "Vòng sáng tụ xuống một chỗ",
+      "text": "Chúng tôi đợi tới chập tối mới trở lại, mang theo cuốc và chiếc thúng tre. Đom đóm từ đám lá sen bay ra, khép thành vòng sát mạn thuyền Hậu. Rồi cả vòng chậm rãi dạt về doi đất vừa dò được ban sáng. Tôi nhìn rõ chúng hạ thấp xuống một chỗ, sáng tắt đều như có ai thở dưới bùn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "digging-bank",
+      "caption": "Tiếng gà nằm dưới lưỡi cuốc",
+      "text": "Hậu kéo thuyền áp vào bờ, lấy thúng vét nước khỏi hõm đất cạn. Lâm bổ nhát cuốc đầu tiên thì tiếng gà con bật lên ngay dưới lưỡi sắt. Nó buông cán, mặt tái đi, còn tôi đứng trên bờ nghe rõ từng tiếng chiêm chiếp. Hậu cúi xuống bới bằng tay, bảo từ đây phải nhẹ, dưới ấy có thứ gì vướng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "digging-bank",
+      "caption": "Một mảnh vải mắc trong bùn",
+      "text": "Qua lớp rễ sen chằng chịt, Hậu kéo lên một mảnh vải sẫm đã mục. Nó vừa nhấc tay, mảnh vải rách ra, để lộ vật trắng cong nằm sát bên dưới. Lâm đưa đèn xuống thấp rồi lùi hẳn một bước. Tôi nhận ra đoạn xương, vội bảo cả hai ngừng cuốc, chỉ gạt bùn quanh mép."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bound-wrists",
+      "caption": "Hai cổ tay còn nguyên dây trói",
+      "text": "Hậu gạt thêm một vốc bùn thì hai cẳng tay hiện ra, nằm ép sát nhau. Quanh chỗ cổ tay vẫn quấn mấy vòng dây đen, nút buộc lún giữa hai đầu xương. Lâm ghé đèn, giọng vỡ đi khi hỏi sao người chết lại bị trói. Tôi không trả lời được, chỉ kéo vạt áo che miệng trước mùi bùn tù vừa xộc lên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet",
+      "caption": "Chiếc vòng trên cổ tay người chết",
+      "text": "Bên trên vòng dây, một chiếc vòng bạc mảnh còn ôm lấy cổ tay. Mảnh áo mục quanh hài cốt cùng chiếc vòng khiến tôi nghĩ đó là một người đàn bà, nhưng chưa dám chắc. Tôi dặn hai đứa giữ nguyên mọi thứ, sáng phải trình xã. Lâm vẫn nhìn chằm chằm nút dây, môi mấp máy mà không thành tiếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nameless-grave",
+      "caption": "Ngôi mộ trên bờ chôn ai?",
+      "text": "Từ hõm bùn ấy nhìn lên chỉ vài bước là tới ngôi mộ cha Lâm từng chăm sóc. Nó quay sang hỏi tôi, nếu người nằm đây thì trên bờ kia chôn ai. Hậu lấy cành tre đánh dấu quanh chỗ đào, không cho Lâm bước thêm. Ngoài mặt ao, vòng đom đóm đã giãn ra, nhưng nước vẫn đứng im quanh những thân sen."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked-kitchen",
+      "caption": "Đàn gà ngẩng đầu lúc nửa đêm",
+      "text": "Tôi đưa Lâm về lấy thêm đèn, để Hậu ở lại canh bên ao cùng người hàng xóm. Vừa mở rổ, tôi thấy đàn gà đã chịu ngẩng đầu, đứng nép vào nhau dưới chõng. Hàng chân bùn trong bếp cũng khô lại thành những vảy mỏng. Riêng dưới chiếc hũ, một vệt nước mới đang bò tới nút dây trên mảnh vải đỏ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet",
+      "caption": "Bà Nụ biết chiếc vòng ấy",
+      "text": "Gần sáng, tôi sang gọi bà Nụ, người từng đỡ đẻ cho bao đàn bà trong làng. Bà theo ra ao, còn mang chiếc khăn sạch để che chỗ hài cốt vừa lộ. Nhưng nhìn thấy chiếc vòng bạc, bà đứng khựng, chiếc khăn tuột khỏi tay. Tôi chưa kịp hỏi, bà đã níu áo tôi, thì thào rằng chủ chiếc vòng đâu có bỏ làng đi."
+    }
+  ]
+}

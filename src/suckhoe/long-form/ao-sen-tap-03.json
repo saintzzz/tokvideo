@@ -1,0 +1,134 @@
+{
+  "id": "ao-sen-tap-03",
+  "arc": "ao-sen",
+  "arcTitle": "AO SEN",
+  "episode": 3,
+  "slug": "ao-sen-tap-03",
+  "title": "Chiếc Vòng Của Người Mất Tích - Nấm Mộ Không Có Xác",
+  "description": "Bà Nụ nhận ra chiếc vòng trên hài cốt là của chị Thắm, người từng mang tiếng lấy tiền sửa miếu rồi bỏ con trốn làng. Lời thú nhận về chuyến thuyền của cha Lâm hé lộ nấm mộ giả và chiếc hũ giữ hồn người chết dưới ao. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ao-sen"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Mud-blackened silver bracelet suspended around an elderly Vietnamese midwife's trembling finger",
+    "Open false grave containing rotten bamboo instead of human remains",
+    "Bulging wet burlap sack with a bound human silhouette on a wooden fishing boat"
+  ],
+  "thumbTitle": "MỘ KHÔNG CÓ XÁC",
+  "scenePrompts": {
+    "vong-bac": "Photorealistic cinematic Vietnamese folk horror, extreme close-up of a tarnished silver bracelet engraved with a worn rice stalk and an uneven solder seam, suspended around the trembling finger of an elderly Vietnamese midwife, black muddy water creeping upward along her wrinkled wrist, brass tray below, oil lamp lighting, rural southern Vietnam in the late 1990s, restrained supernatural realism, no text, no gore, 16:9.",
+    "cua-phen": "Photorealistic cinematic Vietnamese folk horror, interior of an old rural house at night, elderly Vietnamese woman in a faded brown blouse sliding a wooden bolt across a woven bamboo door, faint human fingernail shadows on the outer panel, another elderly midwife watching fearfully, warm oil lamp and deep shadows, late 1990s southern Vietnam, no text, 16:9.",
+    "ba-nu": "Photorealistic cinematic medium shot of an elderly Vietnamese midwife with a lined face and gray hair tied low, faded brown ao ba ba, sitting beside a brass tray holding a muddy silver bracelet, young fisherman Lam in a worn charcoal shirt and his friend Hau in a faded blue shirt standing nearby, elderly female storyteller in foreground, oil lamp, rural Vietnamese wooden house, no text, 16:9.",
+    "tham-sinh-con": "Photorealistic cinematic memory scene in a modest rural Vietnamese maternity room, young Vietnamese mother Tham resting on a bamboo cot beside her sleeping newborn, silver rice-stalk bracelet on her wrist, middle-aged midwife tending folded cloth, bowl of mung bean porridge on a low stool, warm kerosene lamplight, intimate and humane, late twentieth century southern Vietnam, no text, 16:9.",
+    "nen-dat": "Photorealistic cinematic Vietnamese supernatural horror, two narrow parallel wet impressions resembling dragged bound wrists emerging across a dry cracked earthen floor beneath a brass tray, silver bracelet rotating slowly on the tray, elderly midwife kneeling in fear, young fisherman recoiling beside a wooden pillar, low oil lamp lighting, no gore, no text, 16:9.",
+    "nhan-tien": "Photorealistic cinematic flashback, middle-aged Vietnamese boatman under a dark thatched lean-to receiving a small paper-wrapped bundle of cash from an unidentified hand behind a woven bamboo screen, swollen burlap sack on the ground, elderly midwife partially concealed at the doorway holding an unlit hurricane lantern, faces of the payer completely hidden, rural Vietnam, no readable text, 16:9.",
+    "bao-tai": "Photorealistic cinematic Vietnamese folk horror flashback, wooden fishing boat stopped on unnaturally still lotus pond water, middle-aged boatman crouching beside a heavy wet burlap sack suggesting a bound human figure, a tight ring of fireflies hovering over the water, frayed rope caught on the gunwale, distant shore barely visible, no graphic injury, no text, 16:9.",
+    "mo-gia": "Photorealistic cinematic close view into a freshly dug shallow grave beside a Vietnamese lotus pond, only loose earth and rotten bamboo segments inside, no coffin and no human remains, middle-aged boatman holding a mud-covered shovel beside the pit, frightened midwife watching from behind tall grass, pale dawn light, no text, 16:9.",
+    "hu-vai-do": "Photorealistic cinematic Vietnamese folk horror flashback, sealed earthenware spirit jar with faded red cloth tied over its mouth on a wooden table beside a betel tray, distressed middle-aged Vietnamese boatman clasping the jar, elderly midwife facing him, oppressive oil lamp lighting, muddy footprints near the threshold, ritual atmosphere without instructional symbols, no text, 16:9.",
+    "loi-hua": "Photorealistic cinematic intimate scene, young Vietnamese fisherman Lam with scraped fingertips carefully wrapping a tarnished silver bracelet in clean white cloth, elderly female storyteller and gray-haired midwife seated beside him, friend Hau quietly watching, restrained grief and determination, old wooden rural house, warm oil lamp, no text, 16:9.",
+    "nguoi-dua-tin": "Photorealistic cinematic Vietnamese suspense, view from inside a barely opened bamboo door at night, anonymous messenger's lower legs and muddy sandals on the threshold, hand extending a folded paper toward an elderly Vietnamese woman, young fisherman reaching for the paper, elderly midwife behind them dropping a betel tray, dark village lane, no readable writing, 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "vong-bac",
+      "caption": "Chiếc vòng siết ngón tay bà Nụ",
+      "text": "Chiếc vòng dính bùn bỗng siết chặt ngón tay khẳng khiu của bà Nụ. Tôi thấy vệt nước đen bò ngược lên tận khuỷu tay bà đỡ. Bà giật tay khỏi mâm, chiếc vòng vẫn treo lủng lẳng giữa không trung. Ngoài cửa, có tiếng móng tay cào chậm trên phên tre vừa cài kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cua-phen",
+      "caption": "Ai còn níu chiếc vòng?",
+      "text": "Ai đang giữ chiếc vòng, khi những ngón bà Nụ đã buông từ nãy? Tôi lấy đũa khều xuống, đầu đũa gãy ngay trên miệng chiếc mâm đồng. Bà chụp cổ tay Lâm, móng bấm sâu qua lớp da còn dính bùn. Bà bảo đóng cửa, đừng để người ngoài nghe tên người đàn bà ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba-nu",
+      "caption": "Bà nhận ra vòng của chị Thắm",
+      "text": "Tôi khóa then cửa, Hậu chuyển đèn dầu cạnh chiếc vòng vừa rơi xuống. Bà Nụ nhận ra đường hàn lệch dưới hình bông lúa đã mòn nhẵn. Thuở đỡ đẻ ở làng Cồn Sen, bà từng cởi nó giúp chị Thắm. Lâm đứng chết trân, hai tay còn hằn vết dây khiêng hài cốt lên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tham-sinh-con",
+      "caption": "Đứa nhỏ từng nắm vòng mẹ ngủ",
+      "text": "Tôi nhớ chị Thắm hay gánh bánh ít ngang ngõ, chiếc khăn rằn lúc nào cũng đẫm mồ hôi sau gáy. Bữa chị sinh con, chính tôi bưng qua tô cháo đậu xanh, còn bà Nụ ngồi suốt đêm bên chõng tre. Bà nhắc đứa nhỏ từng nắm chiếc vòng ấy ngủ ngon, rồi lấy vạt áo chùi chỗ bạc đen như chùi bàn tay một người quen."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba-nu",
+      "caption": "Nồi cháo cho con còn trên bếp",
+      "text": "Lâm hỏi vì sao người ta bảo chị lấy tiền góp sửa miếu rồi bỏ con trốn biệt, trong khi xương lại nằm dưới ao với hai cổ tay bị trói. Tôi thấy bà Nụ cúi xuống, môi móm mém run trên miếng trầu chưa kịp nhai. Bà nói hôm Thắm mất tích, nồi cháo cho con vẫn còn trên bếp, đôi dép chị vẫn nằm ngay chân võng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cua-phen",
+      "caption": "Bà Nụ từng bị ép ngậm miệng",
+      "text": "Tôi kéo chiếc ghế thấp ngồi sát bà, hỏi bấy nhiêu năm sao bà cứ để làng tin chuyện ấy. Bà nhìn ra cửa, bảo hồi đó có người đứng ngoài buồng đẻ dặn bà muốn còn đỡ được con cháu trong làng thì ngậm miệng. Bà chẳng trông rõ mặt kẻ ấy, chỉ nhớ từ hôm đó, hễ nghe tiếng chân ngoài ngõ là bà giấu đứa cháu vào gầm giường."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nen-dat",
+      "caption": "Tiếng gà con dưới chiếc mâm",
+      "text": "Hậu vừa châm thêm dầu thì tiếng gà con nổi lên ngay dưới mâm, lích rích như cả ổ đang tranh nhau chui khỏi vỏ. Tôi cúi xuống, nền đất khô nẻ bỗng thẫm thành hai vệt nhỏ, nằm song song như dấu cổ tay bị kéo lê. Bà Nụ quỳ sụp, vừa lạy vừa gọi tên Thắm, còn chiếc vòng trên mâm từ từ xoay về phía Lâm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba-nu",
+      "caption": "Cha Lâm đã nhận tiền chở bao",
+      "text": "Lâm lùi đến sát cột, hỏi cha mình có can dự chuyện ấy hay không, bởi mẹ nhận ra nút buộc trên chiếc hũ vớt dưới ao. Tôi nghe bà Nụ thở khò khè, bàn tay cứ lần mãi mép áo nâu đã sờn. Rồi bà ngẩng lên nhìn thẳng nó, nói cha nó đã nhận tiền để chở một bao tải ra giữa ao trong đêm Thắm mất tích."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nhan-tien",
+      "caption": "Bao tải động dưới mái chái",
+      "text": "Theo lời bà Nụ, đêm đó bà sang tìm cha Lâm mượn chiếc đèn bão cho một ca đẻ khó. Tôi nghe bà kể đã trông thấy ông đứng dưới mái chái, nhận một gói tiền từ người khuất sau tấm liếp, rồi cùng người ấy khiêng bao tải xuống thuyền. Bà định gọi thì đầu bao khẽ động, tiếng ú ớ bật ra rồi bị tiếng mái chèo lấp mất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bao-tai",
+      "caption": "Một tiếng nước giữa vòng sáng",
+      "text": "Tôi hỏi sao bà biết bao ấy được đem ra ao, bà đưa ngón tay chỉ con đường sau vườn chạy thẳng tới bến sen. Bà đã men theo tới đó, nhìn chiếc thuyền dừng đúng chỗ đom đóm đang tụ thành vòng, rồi nghe một tiếng nước nặng trịch. Cha Lâm trở vào một mình, vạt quần dính bùn tới gối, trên mạn thuyền mắc một sợi dây bố ướt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mo-gia",
+      "caption": "Trong mộ chỉ có đất và tre",
+      "text": "Lâm bấu cột đến bật máu đầu ngón tay, nhưng tôi giữ nó ngồi xuống để nghe cho hết. Bà Nụ nói sáng sau, cha nó đắp một nấm mộ sát bờ ao, bảo là mộ người chết đường, dặn trẻ chăn trâu đừng tới phá. Bà đã thấy hố ấy trước khi lấp, trong lòng chỉ có đất cùng mấy đoạn tre mục, chẳng hề có quan tài hay thi thể."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hu-vai-do",
+      "caption": "Chiếc hũ giữ hồn dưới nước",
+      "text": "Vài hôm sau, cha Lâm tự tìm tới nhà bà Nụ, đặt chiếc hũ bịt vải đỏ ngay cạnh cơi trầu. Tôi nghe bà nhắc lại lời ông thú nhận, rằng có người trả thêm tiền để ông dựng mộ giả rồi chôn hũ ở mép nước. Ông gọi đó là hũ gọi hồn, thứ giữ người chết quanh quẩn dưới ao, để dẫu có tìm đường về cũng chẳng bước nổi qua bờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hu-vai-do",
+      "caption": "Tiếng gà theo người nhận tiền",
+      "text": "Bà bảo hồi ấy chính ông đã khóc, nói từ lúc nhận tiền thì đêm nào cũng nghe gà con kêu trong chum gạo. Tôi nhìn Lâm cúi gằm, nhớ con gà nhà nó rúc đầu xuống đất sau đêm mở hũ, lòng lạnh đi từng chút. Bà Nụ đã khuyên ông ra đình khai hết, nhưng ông ôm hũ về, hôm sau cắm thêm chiếc cọc cấm hái sen sát nấm mộ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba-nu",
+      "caption": "Kẻ đưa tiền vẫn chưa lộ mặt",
+      "text": "Tôi hỏi người đưa tiền là ai, bà Nụ lắc đầu, nói cha Lâm quyết không hé tên, còn bà chỉ thấy một bàn tay qua khe liếp. Hậu vội ngăn Lâm khi nó định lao về hỏi mẹ, bởi lời bà chưa thể thay cho chứng cứ. Chúng tôi lấy tấm vải sạch bọc chiếc vòng, thống nhất sáng ra trình chuyện hài cốt với người có trách nhiệm trong làng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "loi-hua",
+      "caption": "Lâm xin tìm con chị Thắm",
+      "text": "Khi tôi đặt chiếc vòng lên vải, bà Nụ giữ lại, nói con Thắm hồi nhỏ vẫn chờ mẹ bên thềm miếu mỗi bữa cúng rằm. Sau đó, một người họ hàng đưa đứa nhỏ đi nơi khác, bà chỉ còn nhớ tên người từng đứng ra gửi nó. Lâm xin bà lần tìm giúp, bảo ít nhất phải có người ruột thịt nhận lại chiếc vòng và gọi đúng tên mẹ mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nguoi-dua-tin",
+      "caption": "Ông Phúc báo ngày mai lấp ao",
+      "text": "Tôi vừa hé cửa thì ánh đèn quét trúng đôi chân người đứng sát phên, trên dép còn bám đất bờ ao. Người ấy dúi vào tay tôi mảnh giấy, bảo ông Phúc cho người báo mai lấp ao, ai biết chuyện nên giữ mồm để yên làng. Sau lưng tôi, bà Nụ đánh rơi cơi trầu, còn Lâm bước tới giật lấy tờ giấy trước khi bàn tay tôi kịp khép."
+    }
+  ]
+}

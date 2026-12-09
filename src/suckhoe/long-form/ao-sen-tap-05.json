@@ -1,0 +1,132 @@
+{
+  "id": "ao-sen-tap-05",
+  "arc": "ao-sen",
+  "arcTitle": "AO SEN",
+  "episode": 5,
+  "slug": "ao-sen-tap-05",
+  "title": "Bùn Trào Khỏi Miệng Kẻ Giết Người",
+  "description": "Giữa cuộc đối chất bên ao, bùn đen bất ngờ trào khỏi miệng ông Phúc khi cuốn sổ cũ được mở ra. Lời thú tội trả lại tên cho chị Thắm, nhưng người sống còn phải tự tay trả những món nợ đã vùi dưới bùn. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ao-sen"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Terrified elderly Vietnamese man with black pond mud spilling from his mouth",
+    "Wet muddy handprint emerging across an open handwritten ledger"
+  ],
+  "thumbTitle": "MIỆNG TRÀO BÙN ĐEN",
+  "scenePrompts": {
+    "mud_confession": "Photorealistic cinematic close-up of an elderly Vietnamese man in a brown traditional shirt, black pond mud spilling from his mouth onto his chest, terrified eyes, villagers blurred behind him, rural southern Vietnam in the late twentieth century, dusk, natural skin texture, restrained supernatural folk horror, no text, no watermark.",
+    "ledger_handprint": "Photorealistic cinematic macro shot of an old handwritten construction ledger lying open on a rough wooden table, a fresh wet muddy handprint spreading across the paper beside faded accounting entries, an oil lamp illuminating trembling hands, rural Vietnamese folk horror, shallow depth of field, no readable generated text, no watermark.",
+    "pond_assembly": "Photorealistic cinematic wide shot of Vietnamese villagers gathered beside a lotus pond and a small abandoned grave, a young man holding an old ledger at a rough wooden table, an elderly woman narrator standing among the witnesses, two local police officers observing, wheelbarrows of earth stopped nearby, dusk, humid rural atmosphere, no text, no watermark.",
+    "nu_testimony": "Photorealistic cinematic portrait of an elderly Vietnamese midwife with silver hair tied in a bun, faded black blouse, trembling hands holding a white cotton handkerchief, speaking before silent villagers beside a lotus pond, grief and fear in her face, soft oil lamp light, no text, no watermark.",
+    "firefly_verdict": "Photorealistic cinematic rural Vietnamese folk horror scene, a tight ring of fireflies hovering above perfectly still black lotus pond water, an elderly man's reflection showing bound wrists while his real hands remain free, villagers watching from the bank, twilight, subtle uncanny realism, no text, no watermark.",
+    "police_departure": "Photorealistic cinematic scene of an elderly Vietnamese man voluntarily walking with two local police officers along an earthen village path, a young fisherman handing over an old cloth-wrapped ledger, villagers standing quietly behind, fading evening light, sober documentary realism, no text, no watermark.",
+    "daughter_return": "Photorealistic cinematic intimate scene inside a modest Vietnamese rural home, an adult Vietnamese woman receiving her deceased mother's tarnished bracelet wrapped in a white handkerchief, an elderly woman narrator beside her, a bowl of sweet mung bean porridge on the wooden table, daylight through bamboo walls, no text, no watermark.",
+    "land_restitution": "Photorealistic cinematic scene inside a modest Vietnamese village house, a young Vietnamese farmer and his elderly mother sitting beside land sale documents and a cloth bundle of money, his calloused hands resting on his knees, rice fields visible through the doorway, quiet grief and resolve, natural daylight, no readable text, no watermark.",
+    "named_reburial": "Photorealistic cinematic respectful Vietnamese rural reburial ceremony, a small covered wooden ossuary beside a newly carved stone grave marker, an adult daughter kneeling with incense, villagers in plain mourning clothes, white chrysanthemums and a simple offering tray, morning light, inscriptions out of focus, no graphic remains, no watermark.",
+    "lotus_release": "Photorealistic cinematic summer night at a Vietnamese lotus pond, gentle ripples spreading around cut lotus stems, scattered fireflies flying freely in different directions, an elderly Vietnamese woman and an adult daughter sitting quietly on the bank with a small oil lamp, peaceful resolution after folk horror, realistic water reflections, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "mud_confession",
+      "caption": "Bùn trào khỏi miệng ông Phúc",
+      "text": "Bùn đen trào khỏi miệng ông Phúc, rớt đầy vạt áo nâu. Tôi thấy một sợi rễ sen mắc ngang hàm răng ông. Ông quỳ trước bàn gỗ, hai tay cào mãi vào cổ. Lâm vừa mở cuốn sổ, tiếng gà con bỗng ré lên dưới ghế."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger_handprint",
+      "caption": "Bàn tay ướt nằm trên trang sổ",
+      "text": "Ai vừa đặt bàn tay ướt lên trang sổ trước mặt tôi? Dấu bùn có đủ năm ngón, nhỏ như tay đàn bà. Ông Phúc giật cuốn sổ, nhưng những ngón tay bỗng co quắp. Ngoài mép nước, vòng đom đóm khép lại quanh bóng ông đang quỳ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond_assembly",
+      "caption": "Cả làng đứng chặn bờ ao",
+      "text": "Tôi kéo bà Nụ đứng sát đám người làng Vàm Sen. Hai anh công an xã đã tới theo lời Hậu nhắn. Mấy xe đất lấp ao nằm chỏng chơ sau hàng người. Lâm đặt tay lên cuốn sổ, xin mọi người nghe hết chuyện chị Thắm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger_handprint",
+      "caption": "Khoản tiền miếu bị rút ruột",
+      "text": "Tôi đứng cạnh ngọn đèn, nghe Hậu đọc từng khoản cha anh ghi khi xây miếu, từ tiền gạch đến tiền công thợ. Có khoản dân góp đủ mà ông Phúc chỉ giao một nửa, phần còn thiếu đều có ngày tháng đối chiếu. Lâm lật đến dòng hẹn chị Thắm mang giấy góp tiền ra miếu, đúng hôm chị mất tích."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nu_testimony",
+      "caption": "Bà Nụ nói điều đã giấu",
+      "text": "Bà Nụ níu cánh tay tôi đến đau, rồi bước lên nhận mình đã chỉ chỗ chị Thắm ở nhờ cho ông Phúc tìm đến. Bà nghe chị đòi đem chuyện tiền nong ra trước làng, sau đó thấy ông Phúc gọi cha Lâm chở một bao tải xuống ao. Bấy lâu bà im vì sợ, để đứa con chị lớn lên giữa tiếng chê mẹ bỏ làng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond_assembly",
+      "caption": "Lâm nhận phần tội của cha",
+      "text": "Lâm lấy miếng vải đỏ bịt hũ đặt cạnh cuốn sổ, cái nút cha anh thắt vẫn còn nguyên một đầu. Tôi nghe anh nói mẹ đã nhận ra nút ấy, anh xin giao cả hũ lẫn lời mẹ kể để công an làm rõ. Nhắc tới ngôi mộ giả cha dựng trên bờ, giọng anh nghẹn lại, nhưng bàn tay vẫn giữ miếng vải trước mặt mọi người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "firefly_verdict",
+      "caption": "Bóng dưới ao bị trói hai tay",
+      "text": "Ông Phúc quệt miệng, gào rằng mấy trang giấy cũ với lời bà già thì buộc tội được ai. Tôi vừa nhìn xuống ao đã lạnh cả lưng, bởi bóng ông dưới nước đang chắp hai cổ tay bị trói, trong khi tay trên bờ còn chỉ vào bà Nụ. Vòng đom đóm hạ thấp, soi rõ sợi dây hằn quanh cái bóng chẳng chịu cử động theo người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud_confession",
+      "caption": "Lời thú nhận bên mặt nước",
+      "text": "Ông Phúc bỗng úp mặt xuống đất, khạc ra một ngụm nước đen rồi kêu tên chị Thắm. Tôi nghe rõ ông nhận đã giết chị để giấu khoản tiền miếu lấy riêng, sau đó thuê cha Lâm đưa xác xuống ao. Ông còn thú nhận đã dọa bắt tội người chở xác, ép cha Lâm lập mộ giả và chôn hũ giữ hồn theo lời một thầy cúng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "police_departure",
+      "caption": "Ông Phúc tự bước ra giao mình",
+      "text": "Tôi thấy anh công an ngăn đám người đang xô tới, yêu cầu ai chứng kiến thì ở lại ghi lời. Ông Phúc tự chìa hai bàn tay, xin được đưa đi và khai hết, mắt chẳng dám liếc xuống nước lần nào nữa. Hậu giao cuốn sổ, Lâm giao chiếc hũ, còn bà Nụ ngồi bên tôi chờ tới lượt trình bày, khăn trắng vò ướt cả lòng tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "daughter_return",
+      "caption": "Con chị Thắm trở về nhận mẹ",
+      "text": "Mấy hôm sau, tôi theo bà Nụ đón con gái chị Thắm từ xóm ngoại trở về, người đàn bà ấy đã có con riêng. Cô cầm chiếc vòng của mẹ, hỏi sao hồi nhỏ ai cũng bảo mẹ lấy tiền rồi bỏ mình đi. Tôi chỉ biết kéo ghế cho cô ngồi, bát chè đậu xanh trước mặt nguội dần mà cô vẫn ôm kỷ vật trong hai bàn tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "land_restitution",
+      "caption": "Bán ruộng cha để lại",
+      "text": "Lâm sang nhà tôi nhờ làm chứng chuyện bán phần ruộng cha để lại, mẹ anh cũng thuận lòng. Anh bảo món tiền ấy xin bồi thường cho con chị Thắm, còn phần mình thì đi làm thuê, mẹ con rau cháo cũng qua ngày. Tôi nhìn đôi chân anh còn đóng phèn, nhớ miếng ruộng vừa đủ lúa ăn, nên chẳng hỏi thêm một lời nào nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "daughter_return",
+      "caption": "Một món nợ được đặt xuống",
+      "text": "Tôi đi cùng Lâm lúc anh đem tiền bán ruộng sang, đặt trước con chị Thắm rồi cúi đầu nhận lỗi phần cha. Cô ngồi lặng rất lâu mới nhận khoản bồi thường, nói sẽ dành một phần lo mộ mẹ, phần còn lại giữ cho con ăn học. Khi Lâm đứng dậy, cô rót cho anh chén nước, bàn tay đeo chiếc vòng cũ run đến chạm vào thành ấm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond_assembly",
+      "caption": "Tiền miếu phải trả đủ",
+      "text": "Những tháng sau, tôi còn được gọi lên kể lại buổi đối chất, còn cuốn sổ được đối chiếu với giấy góp tiền từng nhà. Đến khi vụ án được xét xử, ông Phúc phải chịu án và hoàn trả khoản đã biển thủ. Buổi làng công khai số tiền thu hồi trước sân miếu, người ta cũng nói rõ chị Thắm bị vu oan, chẳng còn né tên chị như trước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "named_reburial",
+      "caption": "Trả lại tên chị Thắm",
+      "text": "Sau khi công an hoàn tất việc khám nghiệm và bàn giao hài cốt, tôi cùng bà con lo ngày cải táng cho chị. Con gái chị tự chọn chỗ đất cao, đặt mẹ gần người thân, rồi nhờ khắc đủ họ tên trên bia mới. Mâm cúng chỉ có cơm trắng, trứng luộc với chén muối, mà lúc cô gọi mẹ, cả hàng người đứng sau đều cúi mặt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "named_reburial",
+      "caption": "Ngôi mộ giả được dỡ bỏ",
+      "text": "Tôi trở lại ao lúc Lâm dỡ ngôi mộ giả, nhặt từng viên gạch xếp ngay ngắn lên xe, chẳng quẳng xuống nước. Chiếc hũ cùng đoạn dây được giao lại sau vụ án đều đem chôn trong phần đất mộ chị, theo ý người con. Bà Nụ thắp nén nhang cuối, nhận lỗi vì đã im miệng, rồi đứng chờ đến khi nhang tàn mới chịu theo tôi về."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lotus_release",
+      "caption": "Mặt ao lần đầu gợn sóng",
+      "text": "Đêm hè ấy, tôi ngồi bên ao với con chị Thắm, nghe từ chuồng nhà Lâm vọng sang tiếng gà con tìm mẹ. Đom đóm tản ra từng đốm, thôi quây thành vòng trên mặt nước đứng, còn quanh những cuống sen bỗng lan những gợn sóng đầu tiên. Cô khẽ gọi mẹ rồi tựa vào vai tôi, chiếc vòng trên cổ tay đã khô, chẳng còn vương mùi bùn."
+    }
+  ]
+}

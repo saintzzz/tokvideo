@@ -1,0 +1,133 @@
+{
+  "id": "ao-sen-tap-01",
+  "arc": "ao-sen",
+  "arcTitle": "AO SEN",
+  "episode": 1,
+  "slug": "ao-sen-tap-01",
+  "title": "Chém Cọc Cấm Hái Sen - Tiếng Gà Con Kêu Dưới Bùn",
+  "description": "Lâm vừa chém đứt cọc cấm hái sen sát mộ phần thì vòng đom đóm khép quanh thuyền, tiếng gà con vọng lên từ bùn lạnh. Chiếc hũ bịt vải đỏ anh vớt mang về khiến mẹ tái mặt khi nhận ra nút dây do người chồng đã mất thắt. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ao-sen"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Mud-covered ceramic jar sealed with swollen dark red cloth and a distinctive knotted cord",
+    "Freshly severed forbidden bamboo stake with a torn warning cloth caught on a machete",
+    "Terrified Vietnamese man's bare feet above wet boat planks with black mud seeping through"
+  ],
+  "thumbTitle": "HŨ KÊU DƯỚI BÙN",
+  "scenePrompts": {
+    "broken_stake": "Photorealistic cinematic Vietnamese folk horror, rural northern Vietnam in the late 1990s, a lean Vietnamese man named Lam, age 28, short black hair, faded brown cotton shirt and rolled black trousers, crouching in an old bamboo fishing boat immediately after severing a bamboo warning stake beside a low unmarked earthen grave, fresh pale bamboo splinters, torn brown warning cloth caught on his machete, green fireflies closing into a ring over perfectly still lotus pond water, summer night, kerosene lantern light, grounded realism, no readable text, no watermark, 16:9.",
+    "mud_cry": "Photorealistic cinematic horror close-up inside an old Vietnamese bamboo fishing boat, Lam's bare feet braced beside a narrow crack between wet floorboards, black pond mud pressing upward through the crack, his trembling hand gripping a bamboo pole, dim amber kerosene light and faint green firefly reflections, submerged lotus stems visible beside the hull, unseen presence suggested through physical details, no visible animal, no text, no watermark, 16:9.",
+    "firefly_ring": "Photorealistic cinematic Vietnamese folk horror, overhead oblique view of Lam in a weathered bamboo boat surrounded by a tight circular formation of green fireflies hovering inches above a lotus pond, his wooden paddle driven against water that remains unnaturally smooth, a coarse rope floating just beyond the luminous ring, elderly Vietnamese woman on the bank holding a kerosene lantern, low unmarked grave nearby, realistic insects and lighting, no text, no watermark, 16:9.",
+    "bank_witness": "Photorealistic cinematic rural Vietnamese night scene, elderly Vietnamese woman Ba Tu, gray hair in a low bun, dark indigo cotton blouse and black trousers, standing on a grassy pond bank beside a guava tree, holding a kerosene lantern and gripping a coarse basket rope, woven food parcel and rubber sandals near her feet, Lam's bamboo boat close to lotus stems in the background, modest tiled village houses beyond the bank, tense intimate composition, no text, no watermark, 16:9.",
+    "jar_reveal": "Photorealistic cinematic horror close-up, Lam in a faded brown shirt lifting a heavy round brown ceramic jar from a black lotus pond into a bamboo boat, thick mud and tangled roots sliding down the jar, its mouth tightly sealed with dark red cloth bulging slightly beneath a brown cord, an asymmetric knot with a short loop on the left, machete handle tangled in the cord, green fireflies reflected in wet ceramic, realistic anatomy, no text, no watermark, 16:9.",
+    "shore_return": "Photorealistic cinematic rural Vietnamese horror, elderly Ba Tu braced beside a guava tree pulling a coarse rope attached to a bamboo boat grounded in wet grass, exhausted Lam climbing onto the bank while holding a round ceramic jar wrapped in an old sedge sack, a corner of dark red sealing cloth visible, deep black mud in the boat, amber lantern illuminating strained faces, lotus pond behind them, no text, no watermark, 16:9.",
+    "grave_stake": "Photorealistic cinematic close-up of a freshly severed bamboo warning stake at the foot of a small unmarked earthen grave beside a Vietnamese lotus pond, pale diagonal cut contrasting with black algae, foreground hand holding a machete with a torn muddy brown warning cloth snagged on its spine, low kerosene lantern illumination, dense summer darkness, authentic rural textures, no legible lettering, no watermark, 16:9.",
+    "kitchen_jar": "Photorealistic cinematic Vietnamese folk horror inside a modest late-1990s rural kitchen, a mud-covered ceramic jar sealed with dark red cloth on an opened sedge sack upon the packed-earth floor, thin black water spreading into a circular rim around its base, elderly Ba Tu holding a lantern, Lam crouching nearby, his mother age 58 with graying tied-back hair and a faded gray blouse recoiling against the wall, mung bean porridge pot on a wood stove, bamboo cot and earthenware food plate, no text, no watermark, 16:9.",
+    "father_knot": "Photorealistic cinematic macro shot in a Vietnamese farmhouse kitchen, two matching asymmetric brown cord knots side by side in kerosene light, each with two small loops pressed against a larger loop and one short left loop, one fastening dark red cloth over a muddy ceramic jar, the other binding a folded old brown cotton shirt, an older Vietnamese mother's trembling fingers hovering above them, shallow depth of field, no text, no watermark, 16:9.",
+    "opened_jar": "Photorealistic cinematic Vietnamese folk horror, low floor-level view inside a dim rural kitchen, loosened brown cord beside a ceramic jar whose dark red cloth has collapsed inward exposing a narrow black opening, thin ring of black water on the packed-earth floor, Lam crouching with his hand withdrawn from the knot, his mother clutching the edge of a bamboo cot, elderly Ba Tu beside a flickering kerosene lantern, oppressive silence and restrained supernatural dread, no visible creature, no text, no watermark, 16:9."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "broken_stake",
+      "caption": "Cọc cấm vừa đứt, vòng sáng khép",
+      "text": "Lâm chém đứt cọc tre cấm hái sen cạnh ngôi mộ không tên. Những đốm sáng xanh lập tức khép vòng quanh chiếc thuyền nan mục. Tôi đứng trên bờ, thấy lưỡi dao vẫn còn mắc nguyên miếng vải cấm. Dưới chân thằng nhỏ, tiếng gà con bỗng ré lên từ bùn lạnh buốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud_cry",
+      "caption": "Gà con kêu dưới đáy ao",
+      "text": "Tiếng chiêm chiếp chui qua đáy thuyền, nghe rõ từng tiếng nghẹn nước. Tôi rọi đèn xuống, chẳng thấy con gà nào giữa những cuống sen. Lâm chống sào, đầu sào bật ngược như chạm phải một bàn tay. Ai đang giữ thuyền nó ngay trên chỗ bùn vừa cất tiếng kêu?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "firefly_ring",
+      "caption": "Mái chèo không khuấy nổi mặt ao",
+      "text": "Lâm quạt mái chèo thật mạnh, mặt ao vẫn phẳng như chiếc nong. Vòng đom đóm dạt theo mạn thuyền, chẳng con nào chịu bay lên. Tôi quăng sợi thừng buộc giỏ, đầu dây nằm ngoài quầng sáng xanh. Thằng nhỏ cúi xuống chụp, chiếc thuyền bỗng nghiêng hẳn về phía mộ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bank_witness",
+      "caption": "Tôi đứng chờ bên bờ ao",
+      "text": "Ao ấy nằm cuối làng Đông Trạch, cách bếp nhà tôi chừng một quãng sân phơi, bên bờ có ngôi mộ đất không bia mà người làng vẫn tránh giẫm lên. Chập tối, Lâm ghé gửi đôi dép, bảo cắt ít sen bán buổi chợ mai, tôi còn dúi cho nó gói cơm nắm muối vừng. Tôi dặn tránh đám sen sau cọc cấm, vậy mà lúc với bông sát bờ mộ, nó chém luôn cây cọc vướng mái chèo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "firefly_ring",
+      "caption": "Trong vòng sáng chẳng có bóng Lâm",
+      "text": "Tôi ghì sợi thừng quanh gốc ổi, kêu Lâm nằm thấp xuống mà bò tới mũi thuyền, đừng bước thêm kẻo lật. Ánh đèn bão soi rõ cái bóng tôi dài trên bãi cỏ, nhưng dưới thuyền, giữa quầng đom đóm, chẳng có bóng thằng nhỏ hay mái chèo. Lâm bấu hai tay vào be, miệng mấp máy gọi tôi là bà Tư, còn mắt nó cứ nhìn mãi xuống một khe ván ngay giữa hai bàn chân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud_cry",
+      "caption": "Có tiếng mổ dưới ván thuyền",
+      "text": "Tiếng gà con lúc ấy ngừng bặt, thay vào đó là ba tiếng cộc cộc dưới ván, nhẹ như đầu mỏ mổ vào cái nia úp. Tôi từng nuôi cả đàn gà choi, nghe tiếng con non mắc mưa thì biết, nhưng chưa bao giờ nghe chúng kêu xong lại có tiếng ai thở dài. Lâm bảo dưới đáy có thứ gì đang cọ tới cọ lui, chỗ nào nó dời chân tránh thì thứ ấy lại lần theo tới đó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "jar_reveal",
+      "caption": "Miệng hũ đỏ nhô khỏi bùn",
+      "text": "Ngay sát mạn thuyền, một cuống sen gãy dựng đứng lên rồi từ từ tụt xuống, kéo theo sợi dây nâu đóng đầy rong nhớt. Lâm quờ cán dao móc thử, sợi dây căng lên, lôi khỏi bùn một chiếc hũ sành bằng cái đấu đong gạo. Miệng hũ bịt vải đỏ sẫm, có nút buộc nổi cộm ở một bên, còn tiếng chiêm chiếp lại bật ra mỗi lần lớp bùn trên thân hũ rơi xuống nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "jar_reveal",
+      "caption": "Chiếc hũ níu theo sợi dây",
+      "text": "Tôi kêu nó buông ra, nhưng sợi dây từ cổ hũ đã quấn vào cán dao, mà dao lại đang mắc ngang khe be thuyền. Lâm phải cúi rạp người, ôm cả chiếc hũ kéo lên mới gỡ được, hai cánh tay nó run đến nỗi vành sành gõ lạch cạch vào ván. Vừa khi đáy hũ rời mặt nước, vòng đom đóm hở một khoảng bằng lối chiếc thuyền đi, để lộ đầu dây thừng tôi quăng ban nãy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shore_return",
+      "caption": "Bùn trong thuyền lạnh buốt",
+      "text": "Lâm chụp được dây, tôi kéo từng chút một, đến lúc mũi thuyền cắm vào cỏ mới dám thả tay khỏi gốc ổi. Chân nó bước lên bãi vẫn khô, vậy mà hai bàn chân tôi đứng trên đất lại lạnh ngắt, như vừa ngâm dưới giếng cả buổi. Tôi lấy bao cói bọc chiếc hũ, tính sáng nhờ người đem trả, nhưng Lâm ôm chặt lấy, bảo bên trong biết đâu có con vật còn sống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grave_stake",
+      "caption": "Miếng vải cấm mắc trên lưỡi dao",
+      "text": "Trước khi rời ao, tôi soi về chỗ cây cọc bị chém, thấy nửa gốc còn chĩa lên sát chân ngôi mộ thấp, vết dao mới trắng hếu giữa rong đen. Miếng vải nâu cấm hái sen vẫn mắc ở sống dao Lâm cầm, trên đó còn mấy chữ đã nhòe mà hồi chiều tôi vừa chỉ cho nó. Tôi bảo mai phải dựng lại cọc, thằng nhỏ gật đầu, rồi lặng lẽ giấu lưỡi dao xuống dưới bao cói."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen_jar",
+      "caption": "Mùi bùn át cả nồi cháo đậu",
+      "text": "Nhà mẹ con Lâm ở đầu ngõ, bữa ấy bà đang quạt nồi cháo đậu xanh, trên chõng tre còn đĩa cà dầm chưa ai đụng đũa. Tôi vừa đặt chiếc đèn bão xuống bếp, mùi bùn từ bao cói đã xông lên, tanh đến nỗi bà phải kéo vạt áo che miệng. Lâm nói nhặt được hũ dưới ao, mẹ nó đang cầm cái vá bỗng khựng lại, hỏi có phải cái ao sát mộ cuối làng không."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen_jar",
+      "caption": "Chiếc hũ tự để lại vòng nước",
+      "text": "Tôi chưa kịp kể chuyện cây cọc thì một vòng nước đen đã thấm qua bao cói, bò tới chân kiềng rồi đứng lại thành một vành tròn mỏng. Mẹ Lâm nhấc cái mẹt định kê xuống dưới, nhưng khi bao cói được mở ra, bà lại lùi sát vào vách, để rơi cả mẹt. Mảnh vải đỏ trên miệng hũ vẫn căng phồng, dù từ lúc lên bờ tới giờ chẳng ai nghe thêm tiếng gà nào nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "father_knot",
+      "caption": "Mẹ Lâm nhận ra nút buộc",
+      "text": "Bà cúi sát ngọn đèn, chẳng nhìn thân hũ mà chỉ nhìn cái nút dây nằm lệch dưới mép vải đỏ, chỗ hai vòng nhỏ ép vào một vòng lớn. Tôi thấy bà đưa ngón tay chạm tới rồi rụt về, môi run đến nỗi phải vịn vai con mới đứng vững. Bà nói người thắt nút này là cha Lâm, cái kiểu chừa một tai ngắn bên trái ấy, chính bà từng ngồi gỡ cho ông không biết bao nhiêu lần."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "father_knot",
+      "caption": "Người thắt nút đã mất bảy năm",
+      "text": "Lâm lắc đầu, bảo cha mất bảy năm rồi, ngoài ruộng với căn nhà này có để lại thứ gì đâu mà mẹ nhận. Bà lặng lẽ kéo chiếc thúng dưới chõng, lấy ra gói áo nâu của chồng vẫn cất từ bữa mãn tang, sợi dây buộc ngoài cũng có một tai ngắn y hệt. Tôi đặt hai nút cạnh ngọn đèn, nhìn cả vết xoắn nằm cùng một phía, còn Lâm ngồi thụp xuống nền bếp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen_jar",
+      "caption": "Tiếng gà vọng từ chuồng trống",
+      "text": "Mẹ nó ôm gói áo, hỏi nhỏ có phải Lâm đã động tới cây cọc bên mộ, nghe con nhận rồi thì bà quay mặt đi. Tôi vừa định gạn xem bà biết chuyện gì, từ chuồng sau hè bỗng vọng vào tiếng gà con, dù nhà chỉ nuôi mấy con mái già. Lâm ghé tai sát hũ, bàn tay đặt lên nút buộc của cha, còn mẹ nó hốt hoảng chồm tới giữ cổ tay con nhưng hụt mất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "opened_jar",
+      "caption": "Nút vừa tuột, dưới bếp có tiếng đáp",
+      "text": "Tôi nghe sợi dây sột một tiếng, tai nút ngắn đã tuột khỏi vòng, mảnh vải đỏ xẹp xuống để lộ khoảng tối trong lòng hũ. Mẹ Lâm bấu lấy mép chõng, nói hồi cha nó còn sống, đêm nào ông từ ao về cũng rửa chân ngoài ngõ, chưa từng dám bước thẳng vào bếp. Lâm vừa hé miệng gọi cha thì dưới nền đất, ngay chỗ vành nước đen, có tiếng gõ ba lần đáp lại."
+    }
+  ]
+}
