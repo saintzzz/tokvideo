@@ -1679,13 +1679,15 @@
     "videoId": "5Dj1KJYkOdU",
     "publishedAt": "2026-12-08T18:32:20.124Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxDJq-HHeBOLYwwgFN4AaABAg"
   },
   "dam-cuoi-do-tap-05-teaser": {
     "videoId": "8UqQbUXR7KE",
     "publishedAt": "2026-12-08T21:32:38.416Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgzPUX21gEHE6gEKPHt4AaABAg"
   },
   "dam-cuoi-do-tap-01": {
     "videoId": "cOnTGYshIIc",
@@ -1738,7 +1740,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 114,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgwKn1zNr6xt_5yA21d4AaABAg"
   },
   "dam-cuoi-do-tap-05": {
     "videoId": "Pw960E2rqlE",
@@ -1746,6 +1749,7 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 115,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugz8sZt_SPgKk9vg1Sl4AaABAg"
   }
 }
