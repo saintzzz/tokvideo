@@ -1759,5 +1759,11 @@
     "privacyStatus": "public",
     "globalEp": 116,
     "thumbnailPending": true
+  },
+  "ao-sen-tap-02-teaser": {
+    "videoId": "OKPAGbPMCp0",
+    "publishedAt": "2026-12-10T11:04:42.574Z",
+    "locale": "vi",
+    "privacyStatus": "public"
   }
 }
