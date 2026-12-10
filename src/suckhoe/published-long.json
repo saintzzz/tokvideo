@@ -1751,5 +1751,13 @@
     "globalEp": 115,
     "thumbnailPending": false,
     "pinnedCommentId": "Ugz8sZt_SPgKk9vg1Sl4AaABAg"
+  },
+  "ao-sen-tap-01": {
+    "videoId": "2HQ_Gk2al9E",
+    "publishedAt": "2026-12-10T10:01:29.416Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 116,
+    "thumbnailPending": true
   }
 }
