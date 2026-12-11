@@ -1732,7 +1732,8 @@
     "videoId": "uLnL40lIZhk",
     "publishedAt": "2026-12-09T17:10:14.167Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugw1wU16jonlA9lfKbp4AaABAg"
   },
   "dam-cuoi-do-tap-04": {
     "videoId": "sSJCOvyOlyQ",
@@ -1758,18 +1759,20 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 116,
-    "thumbnailPending": true
+    "pinnedCommentId": "Ugwb9erjKNX6qKkLQMp4AaABAg"
   },
   "ao-sen-tap-02-teaser": {
     "videoId": "OKPAGbPMCp0",
     "publishedAt": "2026-12-10T11:04:42.574Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgwxrLDpg4L9ShjVEu14AaABAg"
   },
   "ao-sen-tap-02": {
     "videoId": "TLpJ44r-2LE",
     "publishedAt": "2026-12-10T11:04:23Z",
     "locale": "vi",
-    "globalEp": 117
+    "globalEp": 117,
+    "pinnedCommentId": "UgyudghSor4IJhG1F_p4AaABAg"
   }
 }
