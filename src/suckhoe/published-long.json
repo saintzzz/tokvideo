@@ -1779,13 +1779,15 @@
     "videoId": "zbVPcDkFVWo",
     "publishedAt": "2026-12-11T06:16:22.056Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgwomnOdcCIzLIhxEsN4AaABAg"
   },
   "ao-sen-tap-03": {
     "videoId": "VbJWAjhvUK0",
     "publishedAt": "2026-12-11T06:16:06Z",
     "locale": "vi",
-    "globalEp": 118
+    "globalEp": 118,
+    "pinnedCommentId": "Ugz0jCObSzpznIL-Z7d4AaABAg"
   },
   "ao-sen-tap-04-teaser": {
     "videoId": "_kP5QSIF_Ps",
