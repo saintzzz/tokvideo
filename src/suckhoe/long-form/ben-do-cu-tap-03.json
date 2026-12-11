@@ -1,0 +1,134 @@
+{
+  "id": "ben-do-cu-tap-03",
+  "arc": "ben-do-cu",
+  "arcTitle": "BẾN ĐÒ CŨ",
+  "episode": 3,
+  "slug": "ben-do-cu-tap-03",
+  "title": "Bao Thóc Dưới Giếng Lấp - Sợi Dây Neo Kéo Người Khỏi Giường",
+  "description": "Bà Duyên gọi tên hai mẹ con dưới bến, hé lộ nỗi oan mất thóc cứu đói từ ba năm trước. Tiếng mái chèo dẫn Hòa tới giếng lấp sau miếu, nhưng ngay đêm tìm thấy những bao thóc mang dấu vựa Khải, một sợi dây neo ướt bò vào giường bác Lợi. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ben-do-cu"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Wet black mooring rope tightening around an elderly carpenter's ankle",
+    "Rotten rice sack bearing a faded red three-stalk circular warehouse seal",
+    "Five muddy child-sized finger marks gripping a carpenter's wrist"
+  ],
+  "thumbTitle": "DÂY NEO KÉO NGƯỜI",
+  "scenePrompts": {
+    "loi-thu": "Photorealistic cinematic rural Vietnamese folk horror, elderly Vietnamese woman Duyen kneeling beside two respectfully shrouded skeletal remains on a woven mat, muddy water dripping from her lips onto a torn brown blouse, young Vietnamese man Hoa holding her sleeve, elderly female witness nearby, dim oil lamp, intimate close framing, muted earth tones, no text, no watermark.",
+    "dau-tay": "Photorealistic cinematic Vietnamese folk horror close-up, five small purple finger-shaped bruises appearing around an elderly Vietnamese woman's throat, her terrified son reaching toward her hands, cramped traditional wooden room, trembling oil lamp illumination, realistic skin texture, restrained supernatural horror, no text, no watermark.",
+    "ganh-banh": "Photorealistic cinematic flashback in a rural Vietnamese village communal courtyard, impoverished Vietnamese rice-cake seller Tham kneeling protectively beside her small son, overturned bamboo carrying baskets and banana-leaf rice cakes scattered in mud, accusing villagers surrounding them, flood-season austerity, subdued daylight, no text, no watermark.",
+    "mai-cheo": "Photorealistic cinematic Vietnamese folk horror, young Vietnamese man Hoa carrying an oil lantern along a dry narrow path behind a small village shrine, elderly Vietnamese woman following him, both turning toward an unseen rhythmic sound, disturbed grass beside their feet, deep dusk, no boat visible, no text, no watermark.",
+    "gieng-lap": "Photorealistic cinematic rural Vietnamese horror, abandoned filled-in brick well behind a weathered village shrine, chipped circular millstone covering packed earth, fresh child-sized muddy handprints around its base, elderly carpenter Loi dropping a shovel while young man Hoa raises a lantern, tactile damp brick and soil, no text, no watermark.",
+    "bao-thoc": "Photorealistic cinematic close view into a shallow brick storage recess inside a filled village well, rotten bamboo supports, several aged burlap rice sacks packed together, moldy grains spilling from a torn corner, lantern light revealing one protected inner sack, young Vietnamese man's muddy hands lifting fabric, no text, no watermark.",
+    "dau-vua": "Photorealistic cinematic macro detail, elderly Vietnamese carpenter's trembling fingers wiping mud off burlap to reveal a faded red circular emblem containing three rice stalks, rotten grains caught in seams, warm lantern light against deep black recess, evidence-focused folk horror atmosphere, no lettering, no watermark.",
+    "vua-khai": "Photorealistic cinematic rural Vietnamese period setting, prosperous rice merchant Khai standing at a newly tiled warehouse doorway, full grain sacks stacked behind him, impoverished villagers holding thin porridge bowls across the lane, elderly female observer in foreground, restrained social tension, natural weathered textures, no text, no watermark.",
+    "giuong-loi": "Photorealistic cinematic Vietnamese folk horror interior, frightened elderly carpenter Loi curled on a bamboo bed against a timber wall, elderly woman setting down mung-bean porridge, young man Hoa writing at a small table, wet black mooring rope entering through a door crack and trailing muddy river water with fish scales, oil lamp lighting, no text, no watermark.",
+    "day-neo": "Photorealistic cinematic Vietnamese supernatural horror, thick wet mooring rope knotted around an elderly carpenter's ankle dragging him from a splintering bamboo bed toward a wooden threshold, young Vietnamese man Hoa desperately holding his chest, elderly woman gripping his shoulder, muddy water streaks and tense motion, no visible attacker, no text, no watermark.",
+    "bac-do": "Photorealistic cinematic Vietnamese folk horror at an abandoned ferry landing, elderly carpenter being dragged feet first down weathered wooden steps by a taut wet black rope disappearing into darkness, young man Hoa running toward him, elderly woman's lantern illuminating crushed reeds and wet heel marks, river unseen below frame, no visible ghost, no text, no watermark."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "loi-thu",
+      "caption": "Bà gọi tên người dưới ván",
+      "text": "Miệng bà Duyên há ra, nước đục trào xuống mảnh áo rách tả tơi. Bà chỉ bộ xương đàn bà, thều thào gọi chị Thắm bán bánh ít. Tôi thấy Hòa quỳ xuống, bàn tay vẫn níu chặt vạt áo mẹ mình. Dưới tấm chiếu đậy xương, tiếng trẻ khóc bật thành từng hơi nghẹn ngào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dau-tay",
+      "caption": "Ai đang giữ miệng bà Duyên?",
+      "text": "Năm vết ngón tay tím ngắt bỗng hằn quanh cổ nhăn nheo bà Duyên. Ai đang bóp cổ bà giữa căn buồng chỉ có những người còn sống? Hòa gỡ tay mẹ, nhưng những vết bầm vẫn chậm rãi khép lại mãi. Bà ngoảnh về bến, van người khuất đừng bắt đứa con mình thế mạng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "loi-thu",
+      "caption": "Hai mẹ con chưa từng bỏ làng",
+      "text": "Tôi nghiêng chén nước gừng nóng sát đôi môi run rẩy tím tái ấy. Bà Duyên nhận ra chiếc răng khểnh sót trên hàm đứa nhỏ tội nghiệp. Đó là thằng Cò, con chị Thắm bán bánh ít nghèo ở làng Vạn. Họ bị vu trộm thóc cứu đói, rồi mang tiếng trốn trong trận lụt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ganh-banh",
+      "caption": "Gánh bánh bị hất xuống bùn",
+      "text": "Tôi nhớ chị Thắm hay gánh bánh ít qua ngõ, chiếc khăn nâu lúc nào cũng dành một góc gói bánh vụn cho con. Hôm mất thóc cứu đói, người ta lôi mẹ con chị ra sân đình, hất cả gánh bánh xuống bùn rồi bắt quỳ nhận tội. Tôi cũng đứng trong đám đông ấy, đã nghe chị xin được đối lại sổ chia thóc mà chẳng dám mở miệng bênh một lời."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "loi-thu",
+      "caption": "Bà Duyên giấu nửa lời khai",
+      "text": "Bà Duyên nói tối nước lụt dâng, chị Thắm bế con chạy tới tìm bà, xin làm chứng rằng mình chưa hề nhận phần thóc nào. Hòa hỏi vì sao mảnh áo mẹ lại buộc trên cổ tay người chết, bà lập tức giấu hai bàn tay vào nách. Bà chỉ lặp đi lặp lại rằng chị Thắm không bỏ trốn, rồi cắn chặt môi đến bật máu, nhất quyết chẳng kể thêm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mai-cheo",
+      "caption": "Tiếng chèo khua sau lưng miếu",
+      "text": "Chúng tôi vừa đặt bát cơm úp quả trứng trước hai bộ hài cốt thì tiếng mái chèo vọng lên ngoài ngõ, đều ba nhịp một. Hòa cầm đèn chạy ra bến, nhưng tiếng ấy lại lùi về phía sau miếu, nơi chỉ có đám cỏ gà mọc trên đất cao. Tôi theo sau anh, nghe từng nhịp khua nước như đang đi vòng quanh mình, dẫu dưới chân dép vẫn khô nguyên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gieng-lap",
+      "caption": "Nước khua dưới giếng đã lấp",
+      "text": "Sau miếu có cái giếng làng đã lấp từ trận lụt, miệng giếng đè một phiến đá cối sứt mất góc. Đèn Hòa vừa rọi tới, đất quanh chân đá phồng lên rồi xẹp xuống, để lộ hàng dấu tay nhỏ còn đủ năm ngón. Tiếng chèo ngừng đúng lúc anh cúi xuống, nhường cho tiếng bao bố bị kéo sột soạt ngay dưới lớp đất nện."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gieng-lap",
+      "caption": "Có người chặn lối sau miếu",
+      "text": "Bác Lợi đến sau, tay cầm chiếc xẻng vẫn còn dính mùn cưa từ buổi tháo sàn bến, nhưng nhìn phiến đá thì đứng khựng. Bác bảo giếng ấy lấp sâu, đụng vào dễ sụt cả nền miếu, rồi cứ chắn trước mặt Hòa không cho bước tới. Tôi chưa kịp khuyên thì từ dưới chân bác vang lên tiếng đứa nhỏ hỏi xin bánh, khiến chiếc xẻng tuột khỏi tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bao-thoc",
+      "caption": "Bao thóc nằm trong hốc giếng",
+      "text": "Chúng tôi bẩy phiến đá, chỉ gạt được lớp đất mặt đã chạm mấy thanh tre mục bắc ngang một hốc gạch sát thành giếng. Bên dưới là những bao thóc ép vào nhau, vỏ bao ngoài đen nhũn nhưng chiếc nằm sâu vẫn còn nguyên mảng dấu mực đỏ. Hòa kéo một góc lên, thóc mục rơi lả tả xuống chân, còn tiếng chèo bỗng khua gấp ngay trong cái hốc tối om ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dau-vua",
+      "caption": "Bác Lợi nhận dấu vựa Khải",
+      "text": "Bác Lợi chụp lấy góc bao, dùng vạt áo lau lớp bùn rồi nói cái dấu ba bông lúa khoanh tròn này thuộc vựa ông Khải. Bác biết rõ vì từng sửa cửa kho, nhìn đám phu đóng dấu ấy lên từng bao trước ngày phát cứu đói. Tôi nhìn ngón tay bác dò mãi theo vết mực, vừa tới chỗ đường khâu buộc miệng bao thì cả bàn tay run lên không giữ nổi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vua-khai",
+      "caption": "Lúa mục dưới giếng, vựa đầy trên bờ",
+      "text": "Sau trận đói, ông Khải mua thêm ruộng, dựng vựa mới lợp ngói trong khi nhiều nhà làng Vạn vẫn ăn cháo rau dền. Hòa hỏi vì sao thóc có dấu vựa lại nằm trong giếng lấp, bác Lợi chỉ bảo phải giữ nguyên bao để trình người có trách nhiệm. Tôi lấy khăn lót một mảnh bao đã rời sẵn, thấy bác cứ ngoái ra lối bến như sợ ai nghe được lời mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bao-thoc",
+      "caption": "Dấu tay bám vào cổ tay thợ mộc",
+      "text": "Hòa buộc miệng bao bằng lạt mới, định nhờ người trông rồi sáng báo xã tới xem, bác Lợi bỗng níu chặt cổ tay anh. Bác dặn đừng nhắc chuyện này trước mặt ông Khải khi chưa có người làm chứng, giọng thấp đến mức tôi phải ghé sát mới nghe. Lúc bác buông tay, trên cổ tay bác hiện một vệt bùn nhỏ, năm ngón in rõ như vừa có đứa trẻ nắm vào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "giuong-loi",
+      "caption": "Sợi dây bò qua chân giường",
+      "text": "Tối ấy, tôi mang sang cho bác Lợi bát cháo đậu xanh, còn Hòa ngồi bên bàn ghi lại những điều vừa nghe ngoài giếng. Bác nằm trên chiếc giường tre kê sát vách, hai chân co lên tận bụng, mắt cứ nhìn khoảng tối dưới gầm. Tôi vừa đặt bát xuống thì một sợi dây neo ướt thò qua khe cửa, kéo theo vệt nước sông tanh lợn cợn vảy cá."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "day-neo",
+      "caption": "Nút dây tự siết quanh chân",
+      "text": "Sợi dây trườn qua chân giường, vòng quanh mắt cá bác Lợi rồi tự thắt thành một nút đen sì, chặt đến bật tiếng tre gãy. Hòa chồm tới nắm lấy dây, nhưng cả người anh bị giật chúi xuống trong khi đầu dây ngoài cửa vẫn mất hút giữa sân vắng. Tôi ghì vai bác, nghe bác khóc rằng mình chỉ cầm búa, tiếng cuối nghẹn lại khi thân người trượt khỏi giường."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "day-neo",
+      "caption": "Người bị kéo qua ngưỡng cửa",
+      "text": "Bác Lợi bấu hai tay vào ngưỡng cửa, móng tay bật lên để lại những vệt đỏ trên gỗ, còn sợi dây cứ kéo từng nhịp như có người thu neo. Hòa ôm ngang ngực bác, bị lôi theo tới tận sân rồi tuột tay khi bác bất ngờ bật khỏi bậc thềm. Tôi xách đèn chạy đuổi, thấy vệt nước dẫn thẳng ra bến và nghe tiếng mái chèo khua trùng từng lần dây giật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bac-do",
+      "caption": "Ai đang đợi dưới bậc đò?",
+      "text": "Tới đầu lối bến, tôi thấy bác Lợi bị kéo khuất sau đám cỏ lác, chỉ còn tiếng gót chân nện xuống từng bậc gỗ. Hòa lao theo, gọi bác bám lấy cọc, còn dưới chân bến vang lên tiếng đứa nhỏ đếm chậm rãi những nhát búa. Tôi rọi đèn xuống đúng lúc bác ngẩng đầu, nhìn khoảng trống trước mặt rồi van: Chị Thắm ơi, để tôi nói ai sai tôi đóng ván."
+    }
+  ]
+}

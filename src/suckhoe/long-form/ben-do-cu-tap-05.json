@@ -1,0 +1,132 @@
+{
+  "id": "ben-do-cu-tap-05",
+  "arc": "ben-do-cu",
+  "arcTitle": "BẾN ĐÒ CŨ",
+  "episode": 5,
+  "slug": "ben-do-cu-tap-05",
+  "title": "Chiếc Vòng Bạc Dưới Sàn - Đêm Cuối Cùng Có Tiếng Chèo",
+  "description": "Trước dân làng, Hòa đưa mẹ và bác Lợi đối chất với ông Khải, buộc những người sống phải nói hết chuyện hai mẹ con dưới bến. Khi chiếc sàn tự bật mở giữa cơn mưa, một chiếc vòng bạc đưa bí mật cuối cùng ra ánh sáng, trả lại tên sạch cho người chết. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ben-do-cu"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Broken silver bracelet engraved with two fish, trapped inside rotten wood beside upright rusty nails",
+    "Bloodied bare heel above a black plank gap with tiny wet handprints"
+  ],
+  "thumbTitle": "VÒNG BẠC DƯỚI VÁN",
+  "scenePrompts": {
+    "nails": "Photorealistic cinematic close-up at an abandoned rural Vietnamese ferry landing at night, rusty nails rising vertically out of rotten wooden planks, black water seeping through a narrow gap, fresh tiny wet handprints, warm hurricane lantern light against cold rain, grounded Vietnamese folk horror, no visible monster, no text, vertical composition.",
+    "confrontation": "Photorealistic cinematic scene at an old Vietnamese ferry landing during a rainy night, young Vietnamese man Hoa holding decayed burlap rice sacks and blocking a slippery stone stairway, elderly woman narrator Tu holding a hurricane lantern, frightened middle-aged mother Duyen and elderly carpenter Loi facing wealthy rice merchant Khai, villagers gathering behind them, authentic rural clothing, no text.",
+    "rice_evidence": "Photorealistic cinematic close-up of waterlogged burlap rice sacks with faded red warehouse stamps and black spoiled rice, an old handwritten relief ledger beside them on wet stone steps, thin elderly Vietnamese widow pointing at the sacks, lantern illumination, tense rural Vietnamese folk horror atmosphere, no legible text.",
+    "duyen_confession": "Photorealistic cinematic portrait of middle-aged Vietnamese woman Duyen confessing before villagers, rainwater and tears on her exhausted face, trembling empty hands held forward, her young adult son Hoa beside her, elderly woman Tu holding a lantern in the foreground, old riverside shrine behind them, natural skin texture, no text.",
+    "loi_confession": "Photorealistic cinematic scene of elderly Vietnamese carpenter Loi lifting his trouser cuff to reveal a bruised rope mark around his ankle, wet villagers listening in silence, rotten ferry planks and old woodworking tools nearby, dramatic hurricane lantern lighting, emotionally restrained rural folk horror, no text.",
+    "bracelet_reveal": "Photorealistic cinematic macro shot of a broken silver bracelet engraved with two fish lying on wet stone beside a suddenly lifted rotten ferry plank, one half of its clasp missing, black river mud inside the silver grooves, a small personal inscription inside the band, lantern reflections, ominous realism, no readable lettering, no text overlay.",
+    "khai_caught": "Photorealistic cinematic scene of Vietnamese rice merchant Khai recoiling and hiding his bare wrist inside his dark shirt, two adult male villagers holding his shoulders as he tries to escape the ferry steps, young man Hoa standing nearby, rain and lantern light, frightened human expressions, no supernatural figure, no text.",
+    "accountability": "Photorealistic cinematic rural Vietnamese community office in daylight, police officers documenting a broken silver bracelet and sealed rice sack evidence, elderly woman Tu witnessing, mother Duyen and carpenter Loi waiting to give statements, restrained realistic atmosphere, authentic modest furnishings, no readable documents, no text.",
+    "reburial": "Photorealistic cinematic Vietnamese rural reburial ceremony in soft morning light, two modest adjacent graves for a mother and child, incense smoke, white mourning cloth, banana leaf wrapped mung bean cakes on an offering tray, a recovered pair of small weathered sandals beside the child's grave, young Vietnamese man Hoa kneeling, elderly woman Tu nearby, respectful and non-graphic, no text.",
+    "silent_vigil": "Photorealistic cinematic scene of elderly Vietnamese woman Tu and young adult man Hoa sitting quietly on old ferry stone steps through a rainy night approaching dawn, dismantled planks exposing still river water, a small ginger tea kettle and two cups beside them, empty landing at peace, distant fishing hamlet cooking smoke, natural subdued colors, no ghosts, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "nails",
+      "caption": "Đầu đinh dựng như răng người chết",
+      "text": "Những đầu đinh gỉ bật lên, dựng đứng như răng người chết dưới đèn. Tiếng móng tay cào ràn rạt chạy thẳng tới chân ông Khải đang đứng. Tôi chộp vai Hòa, kéo mạnh khỏi khe ván đang rịn nước đen ngòm. Bà Duyên khuỵu xuống, úp hai bàn tay run rẩy lên miệng tái nhợt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confrontation",
+      "caption": "Hài cốt đi rồi, ai còn cào?",
+      "text": "Ai đang cào dưới đó khi hài cốt hai mẹ con đã đưa đi? Ông Khải giẫm chặt khe ván, gót chân trần lập tức tóe máu đỏ. Hòa ôm những bao thóc mục, đứng chắn ngang lối lên bờ trơn trượt. Tôi nghe tiếng trẻ khóc nghẹn ngào, ngay dưới bàn chân hắn đang run."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confrontation",
+      "caption": "Dân làng khép kín đường qua miếu",
+      "text": "Bác Lợi kéo bà Duyên đứng dậy, đẩy tới trước ngọn đèn bão chao. Hòa đặt những bao thóc lên bậc đá, ngay cạnh chân tôi đang đứng. Dấu vựa Khải còn đỏ nguyên, hiện rõ dưới lớp bùn đen đặc quánh. Dân làng Đông Hạ lặng lẽ khép vòng, chặn kín con đường qua miếu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice_evidence",
+      "caption": "Phần thóc của người chết đói",
+      "text": "Tôi cầm đèn soi miệng bao vừa moi từ giếng lấp sau miếu, thấy đường chỉ mục đã bung, thóc bên trong đen quánh thành từng cục. Hòa đặt cạnh đó tờ danh sách cứu đói nó xin được ở xã, có tên những nhà nhận thiếu phần. Một bà góa nhận ra dấu son trên bao, liền giơ bàn tay gầy hỏi ông Khải phần thóc nuôi hai đứa cháu mình đâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "duyen_confession",
+      "caption": "Bà Duyên bước ra nhận tội",
+      "text": "Ông Khải bảo bao của vựa thì ai cũng có thể lấy, còn người chết chẳng thể đứng dậy làm chứng cho ai. Tôi thấy hắn nhìn bà Duyên, ngón tay gõ lên cán ô ba cái, giống người vẫn quen sai bảo kẻ dưới. Bà níu tay Hòa một lần rồi buông, bước tới chỗ sáng và nói chính mình đã giữ cổ tay chị Thắm đêm ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "duyen_confession",
+      "caption": "Chị chỉ xin thả đứa nhỏ",
+      "text": "Tôi nghe từng lời bà Duyên lọt qua tiếng mưa: chị Thắm bắt gặp thóc cứu đói bị giấu để bán đắt, nên bị ông Khải gọi xuống bến. Hắn dọa đuổi mẹ con bà khỏi căn nhà đang ở nhờ nếu bà không giúp trói chị. Bà nói chị Thắm cứ xin thả đứa nhỏ trước, còn bà đã cúi mặt làm theo, để rồi suốt ba năm chẳng dám nhìn thẳng con mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "loi_confession",
+      "caption": "Người đóng sàn che xác lên tiếng",
+      "text": "Bác Lợi vén ống quần, cho mọi người xem vết dây neo còn bầm quanh mắt cá, nhưng tôi thấy bác run hơn lúc bị kéo khỏi giường. Bác nhận đã đóng sàn che hai mẹ con theo lệnh ông Khải, khi trên bậc đò vẫn còn đôi dép của đứa nhỏ. Bác kể chính mắt mình thấy hắn đẩy người mẹ bị trói xuống khoảng tối dưới bến, rồi chặn luôn đường đứa con chạy theo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nails",
+      "caption": "Ba nhịp chèo dưới bãi đất cạn",
+      "text": "Ông Khải giằng lấy đèn của tôi, chửi bác Lợi bịa chuyện để đổ tội, nhưng Hòa đã giữ được cổ tay hắn. Ngay lúc ấy, tiếng mái chèo nện xuống ba nhịp, vang từ dưới sàn đang nằm sát bãi đất cạn. Tôi cúi nhìn khe gỗ: nước đen dâng ngược lên, mang theo mùi bùn lâu năm và một sợi chỉ đỏ mắc trên đầu đinh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bracelet_reveal",
+      "caption": "Chiếc vòng bạc bật khỏi mối gỗ",
+      "text": "Tấm ván giữa sàn bật dựng, hất chiếc ô của ông Khải lăn xuống bậc đá, rồi một vật bạc rơi đánh keng ngay trước mặt tôi. Đó là chiếc vòng chạm hai con cá, khóa vòng gãy mất một nửa, bên trong còn khắc chữ Khải nhỏ bằng hạt gạo. Tôi giữ mọi người lùi lại, soi đèn xuống khoảng trống nơi chiếc vòng vừa tuột khỏi mối gỗ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "khai_caught",
+      "caption": "Cổ tay hắn trống từ đêm ấy",
+      "text": "Tôi từng thấy chiếc vòng ấy trên tay ông Khải những buổi hắn ngồi đếm tiền ở chợ, nên vừa nhìn đã nhận ra. Bác Lợi chỉ vào mối ván, nói đêm giấu xác đã thấy vòng hắn mắc cọc rồi đứt khóa, rơi vào khe; hắn bắt bác đóng kín luôn. Người thợ bạc trong làng xác nhận nét chạm mình làm; ông Khải bỗng giấu cổ tay trống vào ngực áo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "khai_caught",
+      "caption": "Lời cấm đã che tội giết người",
+      "text": "Tôi nghe bà Duyên nói thêm rằng chính ông Khải đã bày chuyện chị Thắm lấy thóc rồi trốn lụt, bắt bà nhắc lại với xóm giềng. Hắn còn nhốt gà trong chum, mượn tiếng gáy méo mó dựng lời cấm xuống bến, nhưng chẳng ai sai được tiếng chèo đêm nay. Tới đó hắn xô Hòa định chạy, vừa chạm bậc trên thì hai người trai làng giữ chặt lấy vai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "accountability",
+      "caption": "Ba người sống phải khai hết",
+      "text": "Khi công an tới, tôi đứng cạnh ngọn đèn cho họ ghi lại chỗ sàn bật, chiếc vòng và những bao thóc, chẳng cho ai nhặt thứ gì đem về. Ông Khải bị dẫn đi giữa hai hàng người ướt sũng; bà Duyên cùng bác Lợi cũng xin theo để khai hết phần tội của mình. Hòa đưa áo che đầu mẹ, rồi lặng lẽ rút tay khi bà định níu nó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "accountability",
+      "caption": "Trả lại những phần cứu đói",
+      "text": "Về sau, khi số tiền bán thóc gian được thu hồi, tôi cùng mấy bà trong xóm đến xã nhận phần hoàn trả. Người ta đối chiếu sổ cứu đói với từng nhà, cả những nhà có người đã chết cũng được ghi đủ phần cho thân nhân. Tôi thấy Hòa đem phần nhà mình mua hương và vải trắng, còn những đồng dư nó đặt vào tay bà góa hôm trước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "reburial",
+      "caption": "Gọi tên người bị oan trước làng",
+      "text": "Ngày cải táng, tôi gói bánh ít nhân đậu, thứ bánh chị Thắm từng đội đi bán, đặt bên hai cỗ tiểu đã được sửa soạn sạch sẽ. Trước bà con, tên hai mẹ con được đọc rõ cùng lời xác nhận họ bị vu oan chuyện lấy thóc; mấy người từng mắng chị cúi đầu xin lỗi. Hòa thay mẹ thắp hương, rồi đặt đôi dép nhỏ đã tìm được bên phần mộ đứa con."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silent_vigil",
+      "caption": "Hòa ngồi chờ hết một đêm mưa",
+      "text": "Đêm mưa sau lễ an táng, tôi mang ấm trà gừng xuống bến, thấy Hòa ngồi trên bậc đá từ lúc đèn nhà cuối xóm vừa tắt. Nó bảo phải ngồi hết đêm, để lỡ chị Thắm còn điều gì oan khuất thì có người nghe; tôi trải tấm áo tơi cạnh nó. Mưa rơi qua chỗ sàn đã tháo, xuống mặt nước trống không, từng giọt nghe rõ mồn một."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silent_vigil",
+      "caption": "Không còn một nhịp chèo nào",
+      "text": "Tôi ngồi với Hòa tới khi người xóm chài bắt đầu nhóm bếp, mùi khoai nướng theo gió sớm bay xuống bậc đò. Suốt đêm ấy chẳng có tiếng móng tay, tiếng khóc trẻ con hay một nhịp chèo nào trở lại, chỉ có mưa rồi thưa dần. Hòa rót chén trà cuối xuống bến, gọi rõ tên mẹ con chị Thắm, sau đó đứng lên cùng tôi đi về."
+    }
+  ]
+}

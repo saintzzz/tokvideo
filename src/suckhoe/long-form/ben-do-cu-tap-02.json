@@ -1,0 +1,132 @@
+{
+  "id": "ben-do-cu-tap-02",
+  "arc": "ben-do-cu",
+  "arcTitle": "BẾN ĐÒ CŨ",
+  "episode": 2,
+  "slug": "ben-do-cu-tap-02",
+  "title": "Dấu Tay Nhỏ Quanh Giường Mẹ - Hai Bộ Xương Dưới Sàn Đò",
+  "description": "Nước mang mùi bùn sông rỉ qua nền nhà, để lại những dấu bàn tay nhỏ quanh giường bà Duyên. Khi Hòa nhờ bác Lợi tháo sàn bến đò, hai bộ xương cùng một mảnh áo buộc cổ tay khiến mẹ anh không thể tiếp tục im lặng. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ben-do-cu"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Tiny wet child handprints appearing on a blanket clutched by a terrified Vietnamese mother",
+    "An adult skeleton curled protectively around a child skeleton beneath rotten ferry boards",
+    "A brown cloth strip with crooked green stitches binding a skeletal wrist"
+  ],
+  "thumbTitle": "AI ÔM ĐỨA TRẺ?",
+  "scenePrompts": {
+    "nuoc-duoi-giuong": "Photorealistic cinematic Vietnamese rural folk horror, tiny wet child handprints emerging around the legs of a bamboo bed, black river water seeping upward through cracked terracotta floor tiles, an elderly Vietnamese woman holding a brass basin beside the bed, a frightened middle-aged Vietnamese mother clutching a blanket, her young adult son holding an oil lamp, deep shadows beneath the bed, intimate low angle, restrained supernatural dread, no text.",
+    "bep-chao": "Photorealistic cinematic interior of a modest Vietnamese village kitchen, an elderly Vietnamese woman cooking mung bean rice porridge over a wood fire, sesame salt in a small ceramic dish, a distressed middle-aged woman in an old brown blouse hiding her wrists beneath her arms, bamboo bed visible through the doorway, pale morning light and lingering dampness, natural textures, no text.",
+    "van-bat": "Photorealistic cinematic Vietnamese folk horror, a newly nailed wooden ferry landing board forced upright from below during heavy rain, bright bent nails protruding from the wet timber, a young Vietnamese man struggling to hold it down, several villagers recoiling, empty river visibly below the raised platform, no boats, oppressive realistic atmosphere, no text.",
+    "xuong-moc": "Photorealistic cinematic Vietnamese village carpenter workshop, an older Vietnamese carpenter named Loi staring at bent iron nails on a worn workbench, one hand withdrawing beneath his shirt hem, a young Vietnamese man and an elderly Vietnamese woman watching him, wood shavings, hand tools and dark tea in chipped cups, narrow morning light, subtle fear, no text.",
+    "ao-va": "Photorealistic cinematic close shot of a distressed middle-aged Vietnamese woman wearing a faded brown blouse with a triangular underarm patch and crooked green stitches, her arm pressed tightly against her side to conceal the repair, her adult son watching her face, elderly Vietnamese woman supporting her shoulder, muted earthy colors, psychological folk horror, no text.",
+    "san-do": "Photorealistic cinematic scene at an abandoned Vietnamese ferry landing at low tide, older carpenter carefully prying overlapping wooden braces from one edge of the platform, young Vietnamese man holding a rope on the bank, elderly woman watching near the steps, small weathered village shrine behind them, exposed river pilings, tactile damp wood, tense daylight, no text.",
+    "khe-xuong": "Photorealistic cinematic close-up beneath a partially dismantled Vietnamese ferry platform, warm hurricane lantern illuminating a small human tooth still attached to a fragment of jawbone in dried river mud, older carpenter gripping a young man's wrist to stop him reaching down, splintered boards framing the discovery, non-graphic archaeological remains, no text.",
+    "hai-bo-xuong": "Photorealistic cinematic overhead view into a shallow mud-filled recess beneath old Vietnamese ferry boards, an adult female skeleton curled around a small child skeleton, remnants of decayed brown clothing, protective arm position clearly visible, warm lantern light against cool daylight, elderly Vietnamese woman seated in shock at the edge, respectful non-graphic depiction, no text.",
+    "vai-buoc-tay": "Photorealistic cinematic extreme close-up of an adult skeletal wrist wrapped with an old brown cloth strip, crooked parallel green stitches and a triangular torn edge distinctly visible, cloth end caught beneath a wooden brace, mud and decayed fabric, hurricane lantern light, a young Vietnamese man observing without touching, respectful non-graphic folk horror, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "nuoc-duoi-giuong",
+      "caption": "Dấu tay bò quanh giường mẹ",
+      "text": "Năm dấu tay bé xíu vừa nổi quanh chân giường tre của bà Duyên. Tôi cúi xuống, nước đen đang rịn ngược qua những đường gạch nứt ngang. Dưới gầm giường, tiếng móng tay cào chậm rãi sát bên bàn chân tôi. Bà ấy co giật, kéo chăn che miệng rồi cắn chặt đến bật máu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nuoc-duoi-giuong",
+      "caption": "Trong nhà không có đứa trẻ nào",
+      "text": "Ai đang bò dưới giường, khi cửa vẫn cài chặt từ hồi chập tối? Hòa nghiêng ngọn đèn trước mặt mình, bàn tay rung đến đổ cả dầu. Một dấu tay mới in hằn lên chiếc chăn bà đang ôm trước ngực. Tôi kéo cậu lùi lại, nhưng nước đã quấn lạnh buốt hai gót chân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nuoc-duoi-giuong",
+      "caption": "Nước chỉ tìm đến chỗ bà nằm",
+      "text": "Tôi bưng chiếc thau đồng hứng nước, mùi bùn sông xộc lên tận óc. Ở làng Cồn Sậy, nhà bà Duyên nằm cao hơn những bậc đò cũ. Hòa vừa dìu mẹ khỏi bến, tôi đã sang thức canh cùng cậu ấy. Vậy mà nền ngoài khô trắng, nước chỉ đùn quanh chiếc giường bà nằm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bep-chao",
+      "caption": "Bà Duyên không chịu rửa tay",
+      "text": "Tới sáng, tôi nhóm bếp nấu nồi cháo đậu xanh, rắc chút muối mè cho bà Duyên dễ nuốt, còn Hòa múc nước giếng rửa nền. Những dấu tay trôi đi hết, riêng mùi bùn vẫn quẩn dưới giường, hễ nhấc chiếu lên là nghe tanh lạnh. Tôi đem khăn ấm lau tay cho bà, bà giấu hai cổ tay vào nách, cứ lắc đầu mà nhìn ra cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "van-bat",
+      "caption": "Tấm ván bật khỏi đinh mới",
+      "text": "Xế chiều, Hòa nhờ mấy người bên xóm đóng lại chỗ sàn đò vừa bị mở, tôi cũng theo ra mang ấm nước chè. Cậu vừa cất búa thì một trận mưa quất xuống, tấm ván giữa sàn bật dựng, kéo theo cả mấy chiếc đinh mới còn sáng. Từ cái khe đen ấy, ba tiếng khua nước vọng lên đều đặn, trong khi mặt sông phía ngoài chẳng có chiếc thuyền nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "van-bat",
+      "caption": "Có thứ đang đẩy từ bên dưới",
+      "text": "Tôi thấy Hòa quỳ hẳn xuống, lấy cả sức ghì tấm ván về chỗ cũ, nhưng dưới bàn tay cậu cứ có gì thúc lên từng chặp. Một người định bảo nước lớn đội sàn, rồi im ngay khi nhìn khoảng trống giữa mặt sông và những thanh đà. Mưa vừa ngớt, tấm ván tự hạ xuống, nằm ngay ngắn đến nỗi tiếng thở của mấy người đứng cạnh cũng nghe rõ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "xuong-moc",
+      "caption": "Bác Lợi nhận ra kiểu đóng đinh",
+      "text": "Sáng sau, tôi dẫn Hòa tới xưởng bác Lợi ở cuối xóm, nơi còn thơm mùi dăm gỗ và nước trà đặc. Cậu đặt mấy chiếc đinh cong lên bàn, nhờ bác tháo sàn tìm chỗ phát tiếng động; bác vừa nhìn đã kéo vạt áo che bàn tay mình. Tôi hỏi bác có đau đâu không, bác chỉ gạt đinh vào góc rồi dặn phải ra bến lúc nước ròng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ao-va",
+      "caption": "Miếng vá dưới nách áo mẹ",
+      "text": "Trước khi đi, Hòa ghé nhà lấy chiếc đèn bão, tôi ở lại dặn bà Duyên ăn cháo và để cửa cho người hàng xóm sang ngồi. Bà chồm dậy níu tay áo tôi, để lộ miếng vá hình tam giác ngay dưới nách chiếc áo nâu cũ. Bà hỏi có phải bác Lợi chịu ra bến rồi không, tới khi tôi gật đầu, móng tay bà bấm sâu vào cổ tay tôi đau nhói."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "san-do",
+      "caption": "Bác chỉ tháo một mép sàn",
+      "text": "Ra tới đò, tôi thấy bác Lợi đã cắm sẵn cây sào đo nước, còn Hòa đứng trên bờ giữ cuộn dây để kéo ván vào. Bác không đụng tấm ván đã bật, cứ cạy từ mép ngoài, mỗi lần nghe tiếng gỗ rên lại ngoái nhìn ngôi miếu. Tôi vừa bước tới chỗ bậc xuống thì bác quát ngăn, giọng lạc hẳn đi, dù bàn chân tôi còn chưa chạm sàn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "san-do",
+      "caption": "Đinh đóng chồng lên dấu cũ",
+      "text": "Dưới tấm ván đầu tiên là những thanh nẹp đóng chồng rất sít, chiếc nọ đè lên chiếc kia, bịt kín một khoảng sát chân bến. Hòa hỏi sao sàn đò lại phải nẹp dày đến vậy, bác Lợi ngậm chặt môi, đổi sang chiếc đục nhỏ trong túi. Tôi nhìn những đầu đinh cũ chìm sâu dưới lớp rêu, chợt hiểu cái chỗ bị che ấy đã nằm đây từ rất lâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "khe-xuong",
+      "caption": "Một chiếc răng trong bùn",
+      "text": "Khi thanh nẹp cuối rời ra, một mùi tù hãm bốc lên làm tôi phải lấy khăn bịt mũi, còn Hòa đưa đèn sát xuống hốc. Giữa lớp bùn đóng váng có vật trắng nhỏ bằng hạt bắp, cậu tưởng vỏ ốc nên định đưa tay nhặt. Bác Lợi chụp lấy cổ tay cậu, tôi soi kỹ mới thấy đó là chiếc răng còn mắc trong một mẩu xương hàm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hai-bo-xuong",
+      "caption": "Hai mẹ con nằm dưới sàn",
+      "text": "Chúng tôi kéo nốt tấm ván phủ ngang cái hốc, ánh đèn trườn qua một bộ xương người lớn nằm co, hai cánh tay vòng quanh một bộ xương trẻ nhỏ. Chiếc áo mục trên thân người lớn còn giữ dáng đàn bà, phần xương bé bỏng nép sát vào ngực như được ôm tới phút cuối. Tôi ngồi sụp trên bậc đất, nhớ những bàn tay bé xíu đêm qua mà không sao gọi nổi Hòa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hai-bo-xuong",
+      "caption": "Hòa giữ nguyên chỗ hai người nằm",
+      "text": "Hòa buộc dây ngang lối xuống, dặn tôi nhờ người báo trưởng thôn và công an, đừng để ai bước vào chỗ hai mẹ con. Tôi gọi một anh đang gánh cỏ đi ngang, rồi trở lại đứng cạnh cậu, nhìn bác Lợi ngồi bó gối dưới chân miếu. Bác cứ chà hai bàn tay vào ống quần, chà tới đỏ ửng, còn trong cái hốc vừa mở bắt đầu vang tiếng nước nhỏ từng giọt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vai-buoc-tay",
+      "caption": "Mảnh áo buộc quanh cổ tay",
+      "text": "Tôi cầm đèn cho Hòa nhìn từ mép sàn, chính lúc ấy cậu thấy một dải vải nâu quấn mấy vòng quanh cổ tay bộ xương người đàn bà. Phần đầu vải mắc dưới thanh gỗ, có đường chỉ xanh khâu lệch thành hai hàng, giống hệt đường khâu tôi vừa thấy trên áo bà Duyên. Hòa không đưa tay chạm vào, chỉ ghé sát thêm rồi gọi tôi nhìn cái mép vải rách hình tam giác."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ao-va",
+      "caption": "Bà Duyên giấu vết áo rách",
+      "text": "Người hàng xóm dìu bà Duyên ra tới bờ khi Hòa còn ngồi bất động cạnh chiếc đèn, bà vừa thấy sàn mở đã khuỵu hai đầu gối. Cậu hỏi mẹ có nhận ra đường chỉ xanh không, bà lập tức ghì cánh tay vào sườn, che kín miếng vá dưới nách áo. Tôi đỡ lưng bà mà nghe từng hơi thở mắc trong cổ, còn bác Lợi đứng bên kia cứ cúi mặt xuống đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vai-buoc-tay",
+      "caption": "Mẹ biết người nằm dưới bến",
+      "text": "Hòa quỳ trước mẹ, hỏi tại sao vải áo của mẹ lại buộc trên tay người chết, bà Duyên chỉ nhìn cái hốc và bật khóc. Từ dưới sàn, tiếng mái chèo khua đúng ba nhịp, tôi thấy bà đưa cả hai tay bịt tai rồi van khe khẽ rằng đừng bắt đứa nhỏ chờ nữa. Hòa giữ lấy tay bà, hỏi đứa nhỏ nào, và lần này bà nhìn thẳng con mình, miệng run run định nói."
+    }
+  ]
+}

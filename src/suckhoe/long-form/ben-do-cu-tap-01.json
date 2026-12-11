@@ -1,0 +1,134 @@
+{
+  "id": "ben-do-cu-tap-01",
+  "arc": "ben-do-cu",
+  "arcTitle": "BẾN ĐÒ CŨ",
+  "episode": 1,
+  "slug": "ben-do-cu-tap-01",
+  "title": "Móng Tay Cào Dưới Bến Bỏ Hoang",
+  "description": "Sau tiếng gà khuya, Hòa giật tấm phên bịt bến đò bỏ hoang và nghe móng tay cào dưới ván. Khi tiếng gà phát ra từ chiếc chum úp cạnh miếu, mẹ anh chạy tới van người dưới sàn đừng gọi tên con mình. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ben-do-cu"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "wet fingernails scraping beneath old dock planks",
+    "overturned ceramic jar with a trapped rooster",
+    "terrified elderly mother clutching her son's ankle"
+  ],
+  "thumbTitle": "MÓNG TAY DƯỚI VÁN",
+  "scenePrompts": {
+    "phien_ben": "Photorealistic cinematic Vietnamese folk horror, a young Vietnamese man violently tearing open a woven bamboo screen blocking an abandoned riverside ferry dock at midnight, rain-slick wood, oil lamp trembling, deep shadows, moody blue-black lighting, 16:9",
+    "moc_cao_go": "Extreme close-up of pale wet fingernails scratching the underside of rotten wooden dock planks, splinters and black river water seeping through nail gaps, cinematic horror lighting, photorealistic, 16:9",
+    "ben_do_mua": "Abandoned wooden ferry landing on a flooded rural Vietnamese river at night, invisible oar strokes disturbing dark water beside the empty dock, heavy rain and mist, oil lamp glow, photorealistic cinematic folk horror, 16:9",
+    "lang_vam_say": "Quiet Vietnamese village called Vam Say after a flood, clay paths, banana leaves, distant shrine, a deserted ferry dock sealed for years, humid night atmosphere, photorealistic cinematic realism, 16:9",
+    "chum_sanh": "An overturned weathered ceramic jar beside a tiny roadside shrine, wet grass trembling around its rim, rooster feathers and rice grains nearby, eerie lamp light, photorealistic Vietnamese folk horror, 16:9",
+    "day_neo": "A frayed ferry mooring rope stretched taut across wet wooden steps, one end disappearing beneath the dock, muddy water glistening, close cinematic composition, photorealistic horror, 16:9",
+    "vet_nuoc": "Perfect circular puddles appearing on dry planks under a roof, black water rising from rusty nail holes, a muddy sandal print beside them, unsettling photorealistic cinematic detail, 16:9",
+    "bac_mieu": "Small weathered village shrine with red incense ash, mossy bricks and a dark space behind it, an oil lamp casting warped shadows, rainy Vietnamese night, photorealistic cinematic folk horror, 16:9",
+    "ga_trong": "A soaked red rooster bursting from beneath an overturned ceramic jar, its legs tangled in wet straw cord, feathers clinging to its body, dramatic oil lamp light, photorealistic cinematic horror, 16:9",
+    "me_duyen": "Terrified elderly Vietnamese mother in a rain-soaked headscarf kneeling on the muddy riverbank, gripping her son's ankle and staring at the dock planks, trembling hands, photorealistic cinematic folk horror, 16:9",
+    "khe_van_go": "Dark narrow gap between old dock boards, a woman's wet mouth and shadow barely visible below, water dripping upward, oppressive close-up, photorealistic cinematic Vietnamese horror, 16:9"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "phien_ben",
+      "caption": "Hòa giật phên sau tiếng gà khuya",
+      "text": "Hòa giật phăng tấm phên chắn bến sau tiếng gà khuya méo mó. Dưới chân nó, móng tay cào mặt gỗ thành từng vệt rợn người. Tôi chụp ngọn đèn, thấy nước đen rịn qua những chiếc đinh hoen gỉ. Ngoài mép sàn, tiếng mái chèo khua đều giữa khoảng sông trống hoác."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "moc_cao_go",
+      "caption": "Ai đang cào dưới sàn ba năm?",
+      "text": "Ai đang cào dưới những tấm ván đóng kín suốt ba năm trời? Hòa vừa nhấc chân, tiếng cào liền đuổi theo gót dép lấm bùn. Tôi kéo vạt áo nó, chạm phải mảng lạnh nhơn nhớt như nhớt cá. Từ kẽ ván tối đen, tiếng đàn bà thở hổn hển chen giữa nhịp chèo ngoài sông."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ben_do_mua",
+      "caption": "Bến Vàm Sậy bỏ trống ba năm",
+      "text": "Bến đò làng Vàm Sậy bỏ trống từ trận lụt ba năm trước. Tôi đứng giữ ngọn đèn chao đảo, còn Hòa ghì phên trước ngực. Phía ngôi miếu, tiếng gà nghẹn ngào như bị bóp ngang cuống họng. Nó ngoảnh nhìn tôi, hỏi ai mang gà ra bến vào giờ này, giữa đêm ướt lạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phien_ben",
+      "caption": "Lời cấm bị phá giữa đêm",
+      "text": "Tôi bảo Hòa đặt tấm phên xuống, hai dì cháu hãy về rồi tính, bởi dân làng vẫn dặn sau tiếng gà khuya tuyệt đối đừng mở lối xuống bậc đò. Nó chẳng cãi, chỉ đưa cánh tay đầy vết xước ra trước ngọn đèn tôi cầm. Khi nãy có tiếng người kêu cứu, nó nói, nghe rõ là một người đàn bà đang hụp nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lang_vam_say",
+      "caption": "Bữa cháo trước chuyến ra bến",
+      "text": "Đầu hôm, tôi còn ngồi bên nhà mẹ nó, bà Duyên, ăn chén cháo đậu xanh với mấy miếng cá kho tiêu. Hòa đi làm xa mới về, thấy mẹ cứ trở dậy cài then cửa ngó ra sông nên đòi theo tôi về cho bà yên bụng. Hai dì cháu ngang bến thì nghe tiếng kêu, rồi tiếng gà cất lên ngay lúc tay nó chạm tấm phên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "day_neo",
+      "caption": "Sợi dây neo trườn ngược dốc",
+      "text": "Tôi rọi đèn xuống lối vừa mở, thấy ba bậc gỗ nhẵn bóng vì nước, bậc cuối mất hút trong bóng sàn bên dưới. Một sợi dây neo đứt đầu nằm vắt ngang, đoạn trên khô bạc mà đoạn khuất dưới ván lại căng lên từng chút. Hòa cúi nhặt, tôi vội giữ cổ tay nó vì sợi dây đang trườn ngược dốc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "moc_cao_go",
+      "caption": "Bên dưới gõ trả hai tiếng",
+      "text": "Tiếng chèo dừng khi ngọn đèn soi tới sợi dây, để lộ một tiếng cộc ngay dưới lòng bàn chân tôi. Hòa gõ cán dao vào ván hai cái, bên dưới lập tức gõ trả hai cái, chậm rãi như có người đợi sẵn. Tôi kéo nó lùi, nhưng tiếng gõ thứ ba đã vang lên phía sau lưng hai dì cháu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vet_nuoc",
+      "caption": "Nước trồi lên từ khe đinh",
+      "text": "Trên mặt ván cũ có một vòng nước bằng miệng chén, rồi thêm vòng nữa sát mũi dép Hòa, dù chỗ ấy nằm dưới mái che. Tôi ngẩng nhìn, mái lá vẫn khô, chẳng có giọt nào rơi xuống. Nó lấy chân quệt đi, nước lại dâng lên từ khe đinh, mang theo mùi cơm nguội ngâm chua khiến tôi lợm giọng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bac_mieu",
+      "caption": "Bà Duyên luôn cúng cháo bên miếu",
+      "text": "Hòa hỏi hồi đóng bến người ta có xem ngày không, sao miếu còn nhang mà chẳng ai dám xuống sửa sàn. Tôi nhớ những bữa cúng rằm, bà Duyên luôn nhờ tôi đặt chén cháo trắng tận gốc miếu, tuyệt nhiên không chịu bước qua cọc neo. Tôi chưa kịp nói thì tiếng gà lại rít lên, lần này sát bên tai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chum_sanh",
+      "caption": "Tiếng gà phát từ trong chum",
+      "text": "Tôi quay đèn về phía miếu và thấy một chiếc chum sành úp trên hai viên gạch, miệng chum khuất sau bụi cỏ gà. Mỗi khi tiếng gáy bật ra, ngọn cỏ trước khe hở lại rung một lượt dù gió đang thổi ngược. Hòa đặt phên xuống, bước tới ngồi thụp bên chum, bàn tay còn giữ chặt con dao dùng cắt lạt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chum_sanh",
+      "caption": "Một chiếc lông ướt dưới vành chum",
+      "text": "Nó ghé tai nghe, rồi bảo tôi đưa đèn thấp xuống vì tiếng gà phát ngay trong lòng chum. Dưới vành sành dính một chiếc lông ướt cùng mấy hạt thóc còn nguyên vỏ, có hạt chưa kịp mềm vì mưa. Tôi đưa tay chặn nó, chợt thấy bùn cạnh viên gạch in một dấu gót dép mới, mép dấu còn sắc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ga_trong",
+      "caption": "Con gà bị buộc dưới miếu",
+      "text": "Hòa chỉ nhấc nghiêng chum một gang, một con gà trống ướt rượt liền chui ra, chân quấn sợi lạt mắc vào viên gạch. Nó giãy đành đạch, cất tiếng gáy nghẹn trong lúc tôi cúi gỡ lạt. Hòa nhìn khoảng tối sau miếu rồi nói nhỏ, vậy là có người đem gà tới dọa dân làng, biết đâu tiếng kêu cũng do người bày."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "day_neo",
+      "caption": "Ba tiếng cào át tiếng gà",
+      "text": "Nó vừa dứt lời, từ dưới sàn vang lên ba tiếng cào dài, át cả tiếng con gà đập cánh trong tay tôi. Ngọn đèn chao tới chân cọc, soi được đầu dây neo đang nhấc lên khỏi mặt gỗ, như bị níu từ phía dưới. Hòa đứng sững, còn tôi ôm chặt con gà, nghe tiếng mái chèo lại khua ngay dưới bậc đò."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "me_duyen",
+      "caption": "Bà Duyên chạy tới trong mưa",
+      "text": "Từ đầu dốc có tiếng dép trượt bùn, bà Duyên chạy tới mà chiếc khăn đội đầu đã tuột xuống vai. Bà nhìn cái chum bị lật, rồi nhìn khoảng phên mở, hai bàn tay cứ quờ trước ngực như tìm vật gì để bấu. Tôi gọi bà cẩn thận kẻo ngã, bà chẳng đáp, chỉ chằm chằm nhìn chân con trai đang đứng trên sàn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "me_duyen",
+      "caption": "Mẹ van đừng gọi tên con",
+      "text": "Bà Duyên bám cọc tre, quỵ xuống bờ đất, miệng van người dưới ván đừng gọi tên con mình. Tôi lạnh cả gáy, bởi từ lúc mở phên tới giờ hai dì cháu chưa hề nghe ai gọi tên Hòa. Nó quay sang mẹ, hỏi sao mẹ biết có người ở dưới, bà liền bò tới chụp lấy cổ chân nó mà kéo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "khe_van_go",
+      "caption": "Giọng dưới ván gọi đúng tên Hòa",
+      "text": "Hòa vừa lùi khỏi ván, một giọng đàn bà bỗng cất lên sát khe gỗ, gọi đúng tên nó bằng hơi dài sũng nước. Bà Duyên bịt miệng con, bàn tay run đến mức răng nó va vào chiếc nhẫn cưới của bà. Tôi cúi nhặt đèn, nghe dưới tấm sàn có tiếng trẻ nhỏ hỏi rành rọt: Má ơi, bà ấy chịu mở chưa?"
+    }
+  ]
+}

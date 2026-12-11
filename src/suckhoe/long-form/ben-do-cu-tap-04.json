@@ -1,0 +1,133 @@
+{
+  "id": "ben-do-cu-tap-04",
+  "arc": "ben-do-cu",
+  "arcTitle": "BẾN ĐÒ CŨ",
+  "episode": 4,
+  "slug": "ben-do-cu-tap-04",
+  "title": "Kẻ Đóng Sàn Che Xác - Tiếng Chèo Dưới Đất Khô",
+  "description": "Cứu bác Lợi khỏi bậc đò, Hòa nghe lời thú nhận về chiếc sàn che xác và đôi tay bị buộc của chị Thắm. Bí mật tiếng gà trong chum vừa sáng tỏ thì ông Khải mang dầu tới miếu, đánh thức nhịp chèo ngay dưới nền đất khô. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ben-do-cu"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Tiny corpse-pale hand gripping beneath an elderly carpenter's armpit",
+    "Rusty wooden floor nail protruding between a terrified carpenter's lips",
+    "Wet wooden oar blade emerging through cracked dry shrine earth"
+  ],
+  "thumbTitle": "TIẾNG CHÈO DƯỚI ĐẤT",
+  "scenePrompts": {
+    "rope_rescue": "Photorealistic cinematic Vietnamese folk horror, rural southern Vietnam, nighttime at abandoned wooden ferry steps, elderly Vietnamese carpenter Loi dragged face down by a soaked mooring rope, young Vietnamese man Hoa and elderly Vietnamese woman Tu struggling to rescue him, a tiny corpse-pale hand gripping beneath his armpit, restrained blood on fingertips, practical lantern light, oppressive shadows, vertical composition, no text.",
+    "nail_confession": "Photorealistic cinematic close-up of elderly Vietnamese carpenter Loi in a soaked brown shirt, trembling open mouth with a rusty floor nail resting against his lower lip, muddy hands, dark finger-shaped bruises around his neck, elderly woman holding a cotton handkerchief beside him, lantern illumination, Vietnamese rural folk horror, no text.",
+    "shrine_porridge": "Photorealistic cinematic interior of a small Vietnamese village shrine, elderly carpenter kneeling before a weathered altar, bowl of cold white rice porridge bearing two tiny finger impressions, incense ash and plain ceramic cups, elderly woman Tu and young man Hoa nearby, dim oil lamp, authentic rural textures, no text.",
+    "floor_memory": "Photorealistic cinematic flashback at a Vietnamese ferry landing after a flood, carpenter Loi fastening fresh planks over a shadowed cavity, wealthy grain merchant Khai standing behind him in a dark buttoned shirt, two still human silhouettes mostly concealed beneath the boards, non-graphic, lantern light, damp timber, no text.",
+    "duyen_wrists": "Photorealistic cinematic Vietnamese folk horror, older Vietnamese mother Duyen sitting on a shrine threshold, frayed brown blouse cuff and shaking hands in close focus, young man Hoa kneeling opposite her, elderly woman Tu witnessing, guilt and grief, warm lamp against blue darkness, no text.",
+    "hidden_grain": "Photorealistic cinematic flashback in rural Vietnam during flood relief, Vietnamese woman Tham carrying an empty woven cake basket discovers burlap rice sacks hidden inside a masonry well behind a shrine, sacks branded with a simple red geometric grain depot stamp without lettering, wealthy merchant watching from the doorway, ominous lantern light, no text.",
+    "bound_tham": "Photorealistic cinematic non-graphic historical crime flashback at a flooded Vietnamese ferry landing, frightened mother Tham holding her small son close, torn brown cloth binding her wrists, older woman Duyen frozen beside her, merchant Khai blocking the path, carpenter's lantern at frame edge, solemn rural folk horror, no text.",
+    "rooster_jar": "Photorealistic cinematic close-up of a large overturned earthenware jar tilted slightly on a brick beside a Vietnamese shrine, rooster feathers caught beneath the rim, scattered rice grains and a small ventilation gap, elderly carpenter pointing with a shaking hand, eerie oil lamp lighting, no text.",
+    "khai_oil": "Photorealistic cinematic Vietnamese rural thriller, wealthy middle-aged grain merchant Khai entering an old village shrine holding a dented kerosene tin and an unlit matchbox, spilled oil darkening woven mats and altar cloth, young man Hoa confronting him, elderly witnesses in background, tense practical lighting, no text.",
+    "earth_oar": "Photorealistic cinematic supernatural horror inside a Vietnamese village shrine, cracked dry earthen floor with a wet wooden oar blade forcing upward through a narrow fissure, pale river mud seeping around it, unlit match lying beside polished sandals, terrified merchant retreating, lantern reflections, no flames, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "rope_rescue",
+      "caption": "Bàn tay nhỏ giữ người dưới bến",
+      "text": "Sợi dây neo ướt nhẫy siết cổ bác Lợi, kéo sấp xuống bậc đò. Mười đầu móng tay bác bật máu trên những thớ ván mục đen ngòm. Tôi choàng ngang ngực bác, chạm phải một bàn tay lạnh ngắt cứng đờ. Bàn tay ấy nằm dưới nách áo bác, nhỏ bằng tay đứa trẻ con."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "nail_confession",
+      "caption": "Chiếc đinh trong miệng bác Lợi",
+      "text": "Ai đang giữ bác dưới bậc đò hoang vắng đã bỏ trống ba năm? Hòa chặt phăng dây, nhưng cổ bác vẫn hằn thêm những vết siết tím. Tôi kéo bật cổ áo nâu, thấy dấu ngón tay đang tím dần thêm. Bác há miệng lẩy bẩy, nhả chiếc đinh đóng sàn còn dính bùn nhão."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine_porridge",
+      "caption": "Bác quỳ xin được nói",
+      "text": "Tôi nhét chiếc đinh vào khăn tay, bảo Hòa dìu bác lên ngôi miếu. Dân xóm Bãi Dâu vẫn cúng cháo trắng tại ngôi miếu này mỗi rằm. Bữa ấy, chén cháo nguội bỗng in hai dấu ngón tay bé xíu xiu. Bác Lợi quỳ sụp xuống, xin mẹ con chị Thắm cho mình được nói."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "floor_memory",
+      "caption": "Người đóng sàn che xác",
+      "text": "Tôi đỡ vai bác, nghe từng tiếng lọt qua cổ họng khản đặc: chính bác đã đóng kín sàn bến theo lệnh ông Khải. Đêm nước rút ba năm trước, bác nhìn thấy chị Thắm nằm nghiêng dưới chân cọc, đứa con trai vẫn nép trong lòng. Bác còn nhớ bàn chân thằng nhỏ thò khỏi vạt áo mẹ, nhưng vẫn đặt tấm ván đầu tiên lên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "floor_memory",
+      "caption": "Đóng xong vẫn còn nghe tiếng cào",
+      "text": "Tôi hỏi sao bác nỡ xuống búa, bác úp mặt vào hai bàn tay trầy xước, nói ông Khải dọa đuổi cả nhà khỏi mảnh đất đang ở nhờ. Đóng tới tấm cuối, bác nghe dưới chân cào ba lượt, tưởng chị Thắm còn sống nên khựng lại. Ông Khải giằng chiếc đèn soi xuống, bảo xác mắc vào cọc thôi, rồi bắt bác đóng tiếp cho kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "duyen_wrists",
+      "caption": "Mẹ Hòa nhận ra chiếc đinh",
+      "text": "Bà Duyên theo tới miếu, vừa thấy chiếc đinh trong khăn tôi đã ngồi bệt xuống ngạch cửa, hai bàn tay giấu vào nách. Hòa quỳ trước mẹ, đặt mảnh áo tìm được bên hài cốt lên đầu gối bà, hỏi một câu mà tôi nghe nhói tận ngực: tay chị Thắm do ai buộc. Bà kéo cổ tay áo sờn xuống, thú nhận chính mình đã xé vạt áo làm dây."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hidden_grain",
+      "caption": "Thóc cứu đói nằm sau miếu",
+      "text": "Tôi ngồi sát bên để nghe bà kể, vì cứ tới tên chị Thắm là giọng bà lại hụt đi. Hôm ấy chị mang rổ bánh ít ra chia cho mấy nhà hết gạo, tình cờ thấy người của ông Khải chuyển thóc cứu đói xuống giếng cạn sau miếu. Chị nhận ra dấu vựa trên bao, rồi nghe hắn dặn giữ lại chờ dân đói thêm mới bán được giá."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bound_tham",
+      "caption": "Vạt áo buộc tay người oan",
+      "text": "Tôi thấy Hòa nắm chặt mảnh áo khi bà Duyên kể chị Thắm đòi đem chuyện ấy ra đình, trước mặt những nhà chưa được lĩnh thóc. Ông Khải giữ chị lại, lấy chuyện Hòa đang làm công trong vựa ra dọa, ép bà buộc tay chị để hắn tra hỏi. Bà làm theo, miệng còn dỗ chị ngồi yên, lát nữa nói phải trái xong sẽ được về."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bound_tham",
+      "caption": "Đứa trẻ không chịu rời mẹ",
+      "text": "Tôi hỏi đứa con chị Thắm lúc ấy ở đâu, bà Duyên cúi gập xuống, nói nó ôm ngang bụng mẹ, gỡ mãi cũng không chịu buông. Bà đã thấy ông Khải xô cả hai xuống khoảng trống giữa bến và mạn đò, rồi ngăn người tới cứu. Sáng sau, bà nghe hắn vu chị lấy thóc bỏ trốn, vậy mà vẫn cắn răng đứng lẫn trong đám người nghe."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine_porridge",
+      "caption": "Lời thật phải nói trước dân",
+      "text": "Tôi giữ vai Hòa khi nó lùi khỏi mẹ, mặt trắng như vừa ngâm nước lạnh, còn bà Duyên cứ chìa hai cổ tay về phía con. Nó bảo mẹ thương mình mà để một đứa trẻ mất mẹ, rồi cúi nhặt mảnh áo bà đánh rơi. Tôi đặt chén nước trước ba người, dặn lời nào vừa nói ở miếu thì sáng mai phải nói lại trước dân làng và công an."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_jar",
+      "caption": "Tiếng gà bị nhốt trong chum",
+      "text": "Bác Lợi níu tay tôi, chỉ chiếc chum úp cạnh cửa, bảo tiếng gà khuya năm ấy cũng do ông Khải bày ra. Hắn nhốt gà trong chum, chừa khe thở sát đất, khiến tiếng gáy vọng qua lòng đất nung nghe nghẹn như người bị bóp cổ. Chính bác đã kê viên gạch dưới miệng chum, rồi nhận lời rêu rao ai mở bậc đò sau tiếng gáy ấy sẽ bị gọi tên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_jar",
+      "caption": "Chum rỗng, tiếng chèo còn đó",
+      "text": "Tôi cùng Hòa nghiêng chiếc chum, bên trong chỉ có lông gà khô, trấu mục và mấy hạt thóc lép, chẳng còn con vật nào. Bác Lợi nói trò ấy dùng những đêm đầu để dân sợ, về sau lời cấm tự truyền từ bếp nhà này sang hàng rào nhà khác. Hòa nhìn vào đáy chum rồi hỏi bác: vậy tiếng mái chèo suốt ba năm nay, ai đã ngồi ngoài sông mà khua?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "khai_oil",
+      "caption": "Ông Khải mang dầu tới miếu",
+      "text": "Bác chưa đáp thì tôi ngửi thấy mùi dầu hỏa hắt vào từ cửa sau, nồng đến cay cả sống mũi. Ông Khải bước qua ngạch, chiếc can móp còn nhỏ giọt lên đôi dép, mắt liếc ngay chiếc khăn gói đinh trong tay tôi. Hắn bảo miếu mục phải đốt bỏ, nhưng bàn tay đã hất dầu vào mảnh chiếu cạnh những bao thóc chúng tôi vừa kéo khỏi giếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "khai_oil",
+      "caption": "Hắn biết chỗ giấu thóc",
+      "text": "Tôi kéo bà Duyên tránh khỏi vệt dầu, còn Hòa đứng chắn trước mấy bao thóc, hỏi sao ông Khải biết chúng được giấu ở đây. Hắn quát rằng thóc dưới giếng đã mục, chẳng ai chứng được là thóc cứu đói, rồi chợt mím miệng khi bác Lợi ngẩng lên. Bác nói mình chưa hề nhắc chỗ tìm thấy thóc trước mặt hắn, và lần này bác sẽ kể hết, kể cả nhát búa cuối cùng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "earth_oar",
+      "caption": "Mái chèo khua dưới đất khô",
+      "text": "Ông Khải vừa rút que diêm thì dưới gót chân tôi vang lên một tiếng khua nước, chậm và nặng như mái chèo vừa nhấc khỏi sông. Tôi cúi xuống, nền miếu vẫn khô trắng, bụi đất còn bám nguyên trên mép dép, vậy mà tiếng chèo tiếp tục đi từ bàn thờ tới tận chân hắn. Que diêm chưa kịp quẹt đã rơi, nằm cạnh một đường nứt đang rịn bùn tanh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "earth_oar",
+      "caption": "Dưới miếu có người chống chèo",
+      "text": "Tôi thấy đầu mái chèo ướt trồi qua đường nứt, tì xuống nền miếu như có người bên dưới đang chống đò cập bến. Ông Khải lùi tới cửa, nhưng mỗi bước chân lại gặp một tiếng gõ từ dưới đất, còn bác Lợi bò tới giữ chặt can dầu. Tôi giục Hòa đi gọi dân làng; sau lưng nó, giọng đàn bà nghẹn nước cất lên ngay dưới chân mẹ nó: còn thiếu một người."
+    }
+  ]
+}
