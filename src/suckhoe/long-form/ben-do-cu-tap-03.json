@@ -130,5 +130,18 @@
       "caption": "Ai đang đợi dưới bậc đò?",
       "text": "Tới đầu lối bến, tôi thấy bác Lợi bị kéo khuất sau đám cỏ lác, chỉ còn tiếng gót chân nện xuống từng bậc gỗ. Hòa lao theo, gọi bác bám lấy cọc, còn dưới chân bến vang lên tiếng đứa nhỏ đếm chậm rãi những nhát búa. Tôi rọi đèn xuống đúng lúc bác ngẩng đầu, nhìn khoảng trống trước mặt rồi van: Chị Thắm ơi, để tôi nói ai sai tôi đóng ván."
     }
-  ]
+  ],
+  "sceneImages": {
+    "loi-thu": "images/suckhoe-long/ben-do-cu-tap-03/loi-thu.jpg",
+    "dau-tay": "images/suckhoe-long/ben-do-cu-tap-03/dau-tay.jpg",
+    "ganh-banh": "images/suckhoe-long/ben-do-cu-tap-03/ganh-banh.jpg",
+    "mai-cheo": "images/suckhoe-long/ben-do-cu-tap-03/mai-cheo.jpg",
+    "gieng-lap": "images/suckhoe-long/ben-do-cu-tap-03/gieng-lap.jpg",
+    "bao-thoc": "images/suckhoe-long/ben-do-cu-tap-03/bao-thoc.jpg",
+    "dau-vua": "images/suckhoe-long/ben-do-cu-tap-03/dau-vua.jpg",
+    "vua-khai": "images/suckhoe-long/ben-do-cu-tap-03/vua-khai.jpg",
+    "giuong-loi": "images/suckhoe-long/ben-do-cu-tap-03/giuong-loi.jpg",
+    "day-neo": "images/suckhoe-long/ben-do-cu-tap-03/day-neo.jpg",
+    "bac-do": "images/suckhoe-long/ben-do-cu-tap-03/bac-do.jpg"
+  }
 }

@@ -129,5 +129,17 @@
       "caption": "Dưới miếu có người chống chèo",
       "text": "Tôi thấy đầu mái chèo ướt trồi qua đường nứt, tì xuống nền miếu như có người bên dưới đang chống đò cập bến. Ông Khải lùi tới cửa, nhưng mỗi bước chân lại gặp một tiếng gõ từ dưới đất, còn bác Lợi bò tới giữ chặt can dầu. Tôi giục Hòa đi gọi dân làng; sau lưng nó, giọng đàn bà nghẹn nước cất lên ngay dưới chân mẹ nó: còn thiếu một người."
     }
-  ]
+  ],
+  "sceneImages": {
+    "rope_rescue": "images/suckhoe-long/ben-do-cu-tap-04/rope_rescue.jpg",
+    "nail_confession": "images/suckhoe-long/ben-do-cu-tap-04/nail_confession.jpg",
+    "shrine_porridge": "images/suckhoe-long/ben-do-cu-tap-04/shrine_porridge.jpg",
+    "floor_memory": "images/suckhoe-long/ben-do-cu-tap-04/floor_memory.jpg",
+    "duyen_wrists": "images/suckhoe-long/ben-do-cu-tap-04/duyen_wrists.jpg",
+    "hidden_grain": "images/suckhoe-long/ben-do-cu-tap-04/hidden_grain.jpg",
+    "bound_tham": "images/suckhoe-long/ben-do-cu-tap-04/bound_tham.jpg",
+    "rooster_jar": "images/suckhoe-long/ben-do-cu-tap-04/rooster_jar.jpg",
+    "khai_oil": "images/suckhoe-long/ben-do-cu-tap-04/khai_oil.jpg",
+    "earth_oar": "images/suckhoe-long/ben-do-cu-tap-04/earth_oar.jpg"
+  }
 }

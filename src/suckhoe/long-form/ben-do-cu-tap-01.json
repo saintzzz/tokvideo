@@ -130,5 +130,18 @@
       "caption": "Giọng dưới ván gọi đúng tên Hòa",
       "text": "Hòa vừa lùi khỏi ván, một giọng đàn bà bỗng cất lên sát khe gỗ, gọi đúng tên nó bằng hơi dài sũng nước. Bà Duyên bịt miệng con, bàn tay run đến mức răng nó va vào chiếc nhẫn cưới của bà. Tôi cúi nhặt đèn, nghe dưới tấm sàn có tiếng trẻ nhỏ hỏi rành rọt: Má ơi, bà ấy chịu mở chưa?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "phien_ben": "images/suckhoe-long/ben-do-cu-tap-01/phien_ben.jpg",
+    "moc_cao_go": "images/suckhoe-long/ben-do-cu-tap-01/moc_cao_go.jpg",
+    "ben_do_mua": "images/suckhoe-long/ben-do-cu-tap-01/ben_do_mua.jpg",
+    "lang_vam_say": "images/suckhoe-long/ben-do-cu-tap-01/lang_vam_say.jpg",
+    "chum_sanh": "images/suckhoe-long/ben-do-cu-tap-01/chum_sanh.jpg",
+    "day_neo": "images/suckhoe-long/ben-do-cu-tap-01/day_neo.jpg",
+    "vet_nuoc": "images/suckhoe-long/ben-do-cu-tap-01/vet_nuoc.jpg",
+    "bac_mieu": "images/suckhoe-long/ben-do-cu-tap-01/bac_mieu.jpg",
+    "ga_trong": "images/suckhoe-long/ben-do-cu-tap-01/ga_trong.jpg",
+    "me_duyen": "images/suckhoe-long/ben-do-cu-tap-01/me_duyen.jpg",
+    "khe_van_go": "images/suckhoe-long/ben-do-cu-tap-01/khe_van_go.jpg"
+  }
 }

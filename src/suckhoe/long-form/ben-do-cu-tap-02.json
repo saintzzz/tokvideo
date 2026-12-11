@@ -128,5 +128,16 @@
       "caption": "Mẹ biết người nằm dưới bến",
       "text": "Hòa quỳ trước mẹ, hỏi tại sao vải áo của mẹ lại buộc trên tay người chết, bà Duyên chỉ nhìn cái hốc và bật khóc. Từ dưới sàn, tiếng mái chèo khua đúng ba nhịp, tôi thấy bà đưa cả hai tay bịt tai rồi van khe khẽ rằng đừng bắt đứa nhỏ chờ nữa. Hòa giữ lấy tay bà, hỏi đứa nhỏ nào, và lần này bà nhìn thẳng con mình, miệng run run định nói."
     }
-  ]
+  ],
+  "sceneImages": {
+    "nuoc-duoi-giuong": "images/suckhoe-long/ben-do-cu-tap-02/nuoc-duoi-giuong.jpg",
+    "bep-chao": "images/suckhoe-long/ben-do-cu-tap-02/bep-chao.jpg",
+    "van-bat": "images/suckhoe-long/ben-do-cu-tap-02/van-bat.jpg",
+    "xuong-moc": "images/suckhoe-long/ben-do-cu-tap-02/xuong-moc.jpg",
+    "ao-va": "images/suckhoe-long/ben-do-cu-tap-02/ao-va.jpg",
+    "san-do": "images/suckhoe-long/ben-do-cu-tap-02/san-do.jpg",
+    "khe-xuong": "images/suckhoe-long/ben-do-cu-tap-02/khe-xuong.jpg",
+    "hai-bo-xuong": "images/suckhoe-long/ben-do-cu-tap-02/hai-bo-xuong.jpg",
+    "vai-buoc-tay": "images/suckhoe-long/ben-do-cu-tap-02/vai-buoc-tay.jpg"
+  }
 }

@@ -128,5 +128,17 @@
       "caption": "Không còn một nhịp chèo nào",
       "text": "Tôi ngồi với Hòa tới khi người xóm chài bắt đầu nhóm bếp, mùi khoai nướng theo gió sớm bay xuống bậc đò. Suốt đêm ấy chẳng có tiếng móng tay, tiếng khóc trẻ con hay một nhịp chèo nào trở lại, chỉ có mưa rồi thưa dần. Hòa rót chén trà cuối xuống bến, gọi rõ tên mẹ con chị Thắm, sau đó đứng lên cùng tôi đi về."
     }
-  ]
+  ],
+  "sceneImages": {
+    "nails": "images/suckhoe-long/ben-do-cu-tap-05/nails.jpg",
+    "confrontation": "images/suckhoe-long/ben-do-cu-tap-05/confrontation.jpg",
+    "rice_evidence": "images/suckhoe-long/ben-do-cu-tap-05/rice_evidence.jpg",
+    "duyen_confession": "images/suckhoe-long/ben-do-cu-tap-05/duyen_confession.jpg",
+    "loi_confession": "images/suckhoe-long/ben-do-cu-tap-05/loi_confession.jpg",
+    "bracelet_reveal": "images/suckhoe-long/ben-do-cu-tap-05/bracelet_reveal.jpg",
+    "khai_caught": "images/suckhoe-long/ben-do-cu-tap-05/khai_caught.jpg",
+    "accountability": "images/suckhoe-long/ben-do-cu-tap-05/accountability.jpg",
+    "reburial": "images/suckhoe-long/ben-do-cu-tap-05/reburial.jpg",
+    "silent_vigil": "images/suckhoe-long/ben-do-cu-tap-05/silent_vigil.jpg"
+  }
 }
