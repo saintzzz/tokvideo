@@ -2,7 +2,7 @@
   "_comment": "CR-004 closed-loop distribution experiment. Flipped automatically by scripts/local/experiment-watch.mjs - never wait for a human. Levers are cumulative: each rung keeps previous rungs applied.",
   "currentLever": 6,
   "teaserVariant2": false,
-  "titleMode": "standalone",
+  "titleMode": "suffix",
   "openingVisual": "punch",
   "leversApplied": [
     "cold-open-off",
@@ -28,6 +28,11 @@
       "lever": 6,
       "reason": "po-decision: cross-arc peak decay 232->101->63->~0 with constant render quality = structural farm signal (cadence+fingerprint). 1 teaser/20h + per-arc visual identity. ao-sen cohort cannot reverse a cross-arc trend - acting now per owner directive",
       "at": "2026-12-09T18:20:31.197Z"
+    },
+    {
+      "lever": 6,
+      "reason": "config-honesty: watchdog has enforced the (xem trước) suffix uniformly all along - standalone was never live on any published teaser, so the config claimed a test that never ran. Reconciling to reality; suffix is honest labeling and uniform across strong+weak performers alike (not a distribution variable)",
+      "at": "2026-12-12T15:50:00.487Z"
     }
   ],
   "teaserRenderer": "cinematic",
