@@ -1,8 +1,8 @@
-# Channel report — 2026-12-11
+# Channel report — 2026-12-12
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
-Total views: 33
+Total views: 34
 Total videos: 14
 
 ## Last 28 days (channel-wide)
@@ -32,12 +32,12 @@ Videos under 15% avg retention: 3/3 — low % means viewers abandon early (hook 
 
 | videoId | Impressions | CTR% |
 |---|---|---|
-| 1ook5C5HtBs | 20 | 0.00 |
+| 1ook5C5HtBs | 16 | 0.00 |
 | 3dcnsv3-Aas | 14 | 0.00 |
-| dN9w4Ixoqes | 11 | 0.00 |
-| dElz6HMW_J0 | 9 | 0.00 |
+| dN9w4Ixoqes | 12 | 0.00 |
+| dElz6HMW_J0 | 8 | 0.00 |
 | W2b3hBVNfic | 7 | 0.00 |
-| e1PQlrGSovM | 7 | 0.00 |
+| e1PQlrGSovM | 5 | 0.00 |
 | hU3zmJBJ3UM | 3 | 0.00 |
 | A85bT7_67XM | 2 | 0.00 |
 | d8DI_8Iccig | 1 | 0.00 |
@@ -60,7 +60,7 @@ Videos with zero impressions: 0/10 recent uploads — 0 means YouTube never surf
 | They met in the middle of the field, each with a sack on his shoulder - Part 2 #Shorts | 10 | 0 | 0 | 2026-09-28 |
 | Two brothers split the harvest in half - then the piles stopped making sense - Part 1 #Shorts | 0 | 0 | 0 | 2026-09-28 |
 | Why a turnip became a pumpkin - the end of Stingy Jack - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-27 |
-| Stingy Jack tricked the Devil himself - Part 1 #Shorts | 3 | 0 | 0 | 2026-09-27 |
+| Stingy Jack tricked the Devil himself - Part 1 #Shorts | 4 | 0 | 0 | 2026-09-27 |
 | By square 40 the treasurers went pale - the math of the rice chessboard - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-27 |
 | The inventor asked for 'just rice' - the whole court laughed - Part 1 #Shorts | 2 | 0 | 0 | 2026-09-27 |
 
