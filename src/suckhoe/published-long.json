@@ -1793,24 +1793,28 @@
     "videoId": "_kP5QSIF_Ps",
     "publishedAt": "2026-12-11T12:11:27.384Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyUemGddamlVvZEL0x4AaABAg"
   },
   "ao-sen-tap-04": {
     "videoId": "FFAe6VEdyoE",
     "publishedAt": "2026-12-11T12:11:01Z",
     "locale": "vi",
-    "globalEp": 119
+    "globalEp": 119,
+    "pinnedCommentId": "UgyYPRpSiLmVdkNcW0N4AaABAg"
   },
   "ao-sen-tap-05-teaser": {
     "videoId": "n-svp-URlKo",
     "publishedAt": "2026-12-12T00:16:21.923Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyzwT-Xv8z02Wqtgh14AaABAg"
   },
   "ao-sen-tap-05": {
     "videoId": "n05q0C_Y-VQ",
     "publishedAt": "2026-12-12T00:16:09Z",
     "locale": "vi",
-    "globalEp": 120
+    "globalEp": 120,
+    "pinnedCommentId": "Ugy2CAcJ_PnvUpUGJ3F4AaABAg"
   }
 }
