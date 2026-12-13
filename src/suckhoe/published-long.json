@@ -1834,5 +1834,11 @@
     "publishedAt": "2026-12-13T10:02:05.142Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "ben-do-cu-tap-02": {
+    "videoId": "V-jFAIWR_ro",
+    "publishedAt": "2026-12-13T10:02:05Z",
+    "locale": "vi",
+    "globalEp": 122
   }
 }
