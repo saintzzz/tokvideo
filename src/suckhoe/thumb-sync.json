@@ -95,11 +95,11 @@
   "hom-go-so-tap-04": "16a6464ab58bce5c9aa0b1bc8836471a",
   "hom-go-so-tap-05": "03127fea6f24678daa81da00dfb72be2",
   "tieng-khan-phat-tap-01": "10fb7b533340047d5723259cfdecb3b0",
-  "tieng-khan-phat-tap-02": "fca836ba669b0201c22cc6c176abd56a",
+  "tieng-khan-phat-tap-02": "f57cbfef5723f6c02aee11d513038c94",
   "tieng-khan-phat-tap-03": "6e113ec49baa468f29066206623f6bcb",
-  "tieng-khan-phat-tap-04": "5bfd9f0128e0d869c7a8f362509ebacd",
+  "tieng-khan-phat-tap-04": "3f13254dc493d2d69cec38fb80d5461a",
   "tieng-khan-phat-tap-05": "3029a37ad3b99b490460c94f1c6f81e4",
-  "dam-cuoi-do-tap-01": "57b797bde4b0f34e4078e0abc1f8fcf4",
+  "dam-cuoi-do-tap-01": "0da625a2dbc93af44437a6b4e53776ce",
   "dam-cuoi-do-tap-02": "b6b8f52a93eb77844602ad591180f280",
   "dam-cuoi-do-tap-03": "33721fe8aedee8faf392a423b585d014",
   "dam-cuoi-do-tap-04": "2aca2807feead55e418f1e6820d51cbf",
@@ -108,5 +108,7 @@
   "ao-sen-tap-02": "c00bea05b4ed51af8109d59720bbf886",
   "ao-sen-tap-03": "ab9a47ea403315985e9b7947f22809f0",
   "ao-sen-tap-04": "40078f83b0fa77019a51d0fa29d927f7",
-  "ao-sen-tap-05": "974028d98efc0f391cccc561b5d684b6"
+  "ao-sen-tap-05": "974028d98efc0f391cccc561b5d684b6",
+  "ben-do-cu-tap-01": "49d57bb3b43632ef6d70b846c82259c6",
+  "ben-do-cu-tap-02": "84a0e8a7c0521aaffc863ae0ca268fab"
 }

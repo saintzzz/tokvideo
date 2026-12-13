@@ -1821,24 +1821,28 @@
     "videoId": "3d3BcmT-tcs",
     "publishedAt": "2026-12-12T22:59:27.174Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugy0qfLUlN4N5ECjsm14AaABAg"
   },
   "ben-do-cu-tap-01": {
     "videoId": "lvLN9whIVj0",
     "publishedAt": "2026-12-12T22:59:10Z",
     "locale": "vi",
-    "globalEp": 121
+    "globalEp": 121,
+    "pinnedCommentId": "UgxygDZENMfZ8muxuYJ4AaABAg"
   },
   "ben-do-cu-tap-02-teaser": {
     "videoId": "0DdBPw33HDc",
     "publishedAt": "2026-12-13T10:02:05.142Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgwVdohe6CImgAGkmBN4AaABAg"
   },
   "ben-do-cu-tap-02": {
     "videoId": "V-jFAIWR_ro",
     "publishedAt": "2026-12-13T10:02:05Z",
     "locale": "vi",
-    "globalEp": 122
+    "globalEp": 122,
+    "pinnedCommentId": "Ugyp6t0o58v7tEuXEjh4AaABAg"
   }
 }
