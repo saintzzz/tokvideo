@@ -272,3 +272,78 @@ re-roll the confirmed weak thumbs sitting on the most impressions.
   already covers funnel+reach; noting it twice is enough unless it
   misses a full week.
 - Ledgers, quarantine, thumb-sync.json: untouched (watchdog owns sync).
+
+## 2026-12-13 (sixth run)
+
+**Data seen:**
+- channel-report-vi (28d): 12248 views (was 13720), 2293 watch-min (was
+  2628), +38 net subs (was +48), 320 subs. First down week after five
+  consecutive up - growth is slowing, not reversing.
+- channel-review.md stale once more (last regenerated 2026-12-06 -
+  third week of the same GitHub cron lag). Decisions rest on the fresh
+  report committed today 20:49 VN.
+- Retention regressed on paper: 6/15 under 15% avg. Mapping videoIds
+  shows the weak rows concentrate in dam-cuoi-do (a weak new arc:
+  teasers 9-20 views, longs 0-16 views) plus 1-16-view noise samples
+  elsewhere. A dead motif, not a hook regression - next review's
+  avoidMotifs list absorbs it.
+- Thumbnail audit, fourth week of the same root cause: all 5 newest
+  arcs (ao-sen, dam-cuoi-do, ben-do-cu, xac-song, tieng-khan-phat)
+  shipped with no ARC_SUBJECT entry and no thumbPrompt. Visual check
+  confirms the coin-flip: dam-cuoi-do-tap-01 got a figure (bride),
+  ao-sen-tap-01 got a jar prop, tieng-khan-phat taps 02/04 got
+  near-abstract prop/texture stills.
+- Reach ties it to real impressions: tieng-khan-phat-tap-04 589 imp
+  @0.85 (abstract red texture), tieng-khan-phat-tap-02 293 @0.68 (crowbar
+  prop), dam-cuoi-do-tap-01 632 @0.63 (murky bride), ao-sen-tap-05 211
+  @0.95.
+- Second pattern confirmed: figure-bearing but desaturated thumbs still
+  fail - can-nha-rong-tap-05's own re-roll (ghost girl, near-B&W) sits
+  at 296 imp @0.34 while saturated red/amber thumbs run 2.4-3.2%.
+
+**Decision:** one theme - the thumbnail figure anchor, made structural.
+Stop patching ARC_SUBJECT by hand every week: the writer now emits the
+anchor once at outline level and every episode JSON carries it, so a new
+arc can never ship anchor-less again. Backfill anchors for the 5 arcs
+already shipped, force the saturated palette in the style string, and
+re-roll the 3 confirmed-weak thumbs on the most impressions.
+
+**Changes:**
+- `scripts/queue-refill.mjs`: arcPrompt outline JSON gains
+  `arcThumbAnchor` (one recurring frightening figure/face per arc);
+  SCHEMA_NOTE describes the field; normalizeEpisode writes it onto every
+  episode (outline value preferred, episode-emitted value as fallback).
+  Backward-compatible - missing field degrades to today's behavior.
+- `scripts/gen-thumb-visuals.mjs`: arcAnchor now falls back to
+  `episode.arcThumbAnchor`; ARC_SUBJECT remains the override + covers
+  pre-change arcs. Warn updated. THUMB_STYLE adds "vivid saturated
+  deep-red and amber palette" (murk kills even figure thumbs). Added
+  ARC_SUBJECT entries for ao-sen, dam-cuoi-do, ben-do-cu, xac-song,
+  tieng-khan-phat.
+- Re-rolled thumb.jpg + thumb-composed.jpg (FORCE, SEED_OFFSET=63, all
+  visually verified): tieng-khan-phat-tap-04 (abstract texture ->
+  kneeling praying ghost), tieng-khan-phat-tap-02 (crowbar prop ->
+  white-robed ghost girl), dam-cuoi-do-tap-01 (murky bride -> saturated
+  red-veiled bride). Watchdog fix-thumbnails md5-diff pushes them next
+  ticks (3 < 6-push cap).
+- `node --check` both edited scripts: OK. `validate-episodes.mjs`: 132
+  episodes OK.
+
+**Not changed, and why:**
+- Hooks/queue-refill beat rules: the retention dip is a weak-arc
+  artifact (dam-cuoi-do) plus sub-20-view noise; motif steering already
+  handles dead arcs. No new hook evidence.
+- Cadence/render.yml: one down week, subs still +38, no upload-limit
+  errors - no signal for a slot change.
+- can-nha-rong-tap-05: already re-rolled once; the saturation style fix
+  is the systemic response - re-rolling it again blind is churn. Watch
+  next week's reach data.
+- Titles: CTR spread is still explained by thumbnail content; the
+  title-order test stays premature.
+- channel-review cron lag: reported two weeks running; the report
+  covers funnel+reach so the only cost is a stale motif list for one
+  queue-refill cycle. Escalate only if a full review week is missed.
+- ao-sen/dam-cuoi-do/ben-do-cu/xac-song thumbs not flagged above:
+  impression samples are thin (0-211); ARC_SUBJECT now covers any future
+  re-roll - decide on next week's data.
+- Ledgers, quarantine, thumb-sync.json: untouched (watchdog owns sync).

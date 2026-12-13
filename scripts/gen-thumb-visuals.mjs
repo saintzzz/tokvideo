@@ -66,13 +66,27 @@ const ARC_SUBJECT = {
     "a Vietnamese ghost woman rising from an ancient stone well at night with black snails crawling over her rotting face and wet hair, hollow black eyes, red slime trails down her cheeks, pale hand gripping the well rim covered in snail shells",
   "hom-go-so":
     "a waterlogged oak chest overflowing with severed black braids at the rim of a dark village well, a pale ghost woman's rotting face rising out of the well water behind it, hollow black eyes, loose wet braids crawling over the chest edge toward the camera",
+  "ao-sen":
+    "a drowned Vietnamese ghost woman rising waist-deep from a black lotus pond at night, mud-caked rotting face, hollow black eyes, wet hair tangled with dead lotus stems, pale hand gripping a forbidden bamboo stake",
+  "dam-cuoi-do":
+    "a ghost bride in a soaked crimson wedding veil standing in a dark flooded house at night, swollen rotting face half-showing under the damp veil, hollow black eyes, muddy handprint on her red sleeve, dead red candles behind her",
+  "ben-do-cu":
+    "a drowned ghost woman's pale rotting face rising between the rotten planks of an abandoned river ferry dock at night, hollow black eyes, wet black hair dripping black water, fingernails hooked over a plank edge",
+  "xac-song":
+    "a waterlogged ghost woman floating upright in black river water at night, swollen grey rotting face, hollow black eyes, a cracked silver bracelet on her muddy wrist, wet hair over half her face",
+  "tieng-khan-phat":
+    "a kneeling Vietnamese ghost woman in a torn white mourning robe praying at a stained wall shrine at night, rotting face turned over her shoulder to the camera, hollow black eyes, clasped pale hands, a dead yellow hen at her feet",
 };
 
 // 2026-12-06: reach data shows two thumbs shipped with model-hallucinated
 // text (a fake caption line, a fake UI bar) — "YouTube thumbnail" in the
 // prompt makes the model draw YouTube's interface. Explicit no-text guard.
+// 2026-12-13: reach data shows figure-bearing but desaturated thumbs
+// still convert <1% (can-nha-rong-tap-05 re-roll 296 imp @0.34) while
+// saturated red/amber thumbs run 2.4-3.2% — the style must force the
+// palette, not just the subject.
 const THUMB_STYLE =
-  "horror movie thumbnail art, extreme close-up filling the frame, blood-red rim lighting, thin fog, pitch black background, hyper-detailed skin texture, cinematic horror film poster, high contrast, terrifying, unsettling, no text, no letters, no subtitles, no watermark, no user interface elements";
+  "horror movie thumbnail art, extreme close-up filling the frame, blood-red rim lighting, vivid saturated deep-red and amber palette, thin fog, pitch black background, hyper-detailed skin texture, cinematic horror film poster, high contrast, terrifying, unsettling, no text, no letters, no subtitles, no watermark, no user interface elements";
 
 const MODEL_CHAIN = (process.env.POLLINATIONS_MODELS ?? "flux,zimage,klein").split(",");
 const pollinationsUrl = (prompt, seed, model, w, h) =>
@@ -138,13 +152,16 @@ for (const file of files) {
   const epIdx = Math.max(0, (parseInt(slug.match(/-tap-(\d+)$/)?.[1] ?? "1", 10) - 1));
   const subjects = Array.isArray(episode.thumbnailSubjects) ? episode.thumbnailSubjects : [];
   const epSubject = subjects[epIdx % Math.max(subjects.length, 1)] ?? episode.thumbPrompt;
-  const arcAnchor = ARC_SUBJECT[arcBase(slug)];
+  // 2026-12-13: the writer now emits `arcThumbAnchor` at outline level —
+  // new arcs self-describe their figure and the ARC_SUBJECT table only
+  // needs entries for arcs written before that (or to override).
+  const arcAnchor = ARC_SUBJECT[arcBase(slug)] ?? episode.arcThumbAnchor;
   // 2026-11-29: reach data shows anchor-less thumbs (prop/scenery stills)
   // convert at ~0.5-1% CTR vs 1.5-2.8% for figure-bearing ones — a new
-  // arc without an ARC_SUBJECT entry must fail loudly, not silently ship
+  // arc without any anchor must fail loudly, not silently ship
   // a scenery thumbnail.
   if (!arcAnchor && !episode.thumbPrompt) {
-    console.warn(`${slug}: arc "${arcBase(slug)}" has no ARC_SUBJECT entry — thumbnail will lack the figure anchor. Add one.`);
+    console.warn(`${slug}: arc "${arcBase(slug)}" has no ARC_SUBJECT entry and no arcThumbAnchor — thumbnail will lack the figure anchor.`);
   }
   const subject = arcAnchor && epSubject
     ? `${arcAnchor}, set within: ${epSubject}`

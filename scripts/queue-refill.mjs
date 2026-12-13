@@ -161,6 +161,7 @@ const SCHEMA_NOTE = `Mỗi episode là 1 file JSON object với đúng các fiel
   "description": "<2-3 câu tóm tắt + #truyenma #kechuyen #truyendangian>",
   "tags": ["truyện ma", "truyện ma dân gian", "kể chuyện", "<arc>"],
   "narrator": "vi-VN-NamMinhNeural",
+  "arcThumbAnchor": "<mô tả tiếng Anh hình tượng ma quái rùng mình xuyên suốt arc - giống nhau ở cả 5 tập>",
   "thumbnailSubjects": ["<2-3 mô tả ngắn tiếng Anh cho ảnh thumbnail>"],
   "scenePrompts": { "<scene-key>": "<english photorealistic cinematic prompt>" },
   "beats": [ { "speaker": "narrator", "scene": "<scene-key>", "caption": "<tối đa 45 ký tự>", "text": "<2-4 câu, 250-500 ký tự>" } ]
@@ -174,6 +175,7 @@ LUẬT BẮT BUỘC:
 - Beat 2 nâng ngay thành một câu hỏi hoặc mối nguy cụ thể chưa có lời giải (ai/cái gì/tại sao). Bối cảnh, lai lịch, tên làng chỉ được ghép vào từ beat 3 trở đi.
 - 30 giây đầu (beat 1-3): câu NGẮN dưới 15 từ, nhịp dứt khoáy - mỗi câu là một hình ảnh hoặc một nhát dao vào bí mật, không câu ghép mô tả dài.
 - thumbnailSubjects: 2-3 gợi ý ảnh RIÊNG của tập này - PHẢI là đối tượng rùng mình cụ thể trong tập (mặt/vật thể của ma, vật bị cấm, xác, món đồ nhuốm máu), KHÔNG phải phong cảnh chung chung (nhà, sông, cây không ai). Không lặp subject giữa các tập.
+- arcThumbAnchor: MỘT hình tượng đáng sợ cụ thể của cả arc (mặt ma, bóng người, xác chết gắn với motif) - KHÔNG phải phong cảnh hay đạo cụ trơ trọi. Cùng một mô tả giữ nguyên ở cả 5 tập; gen-thumb-visuals ghép nó với thumbnailSubjects từng tập.
 - Tập nào cũng phải có hook mạnh trong 2 beat đầu, leo thang giữa, kết mở dẫn sang tập sau (trừ tập cuối kết trọn, trả nợ minh oan).
 - KHÔNG markdown, KHÔNG giải thích - output chỉ là JSON thuần của 1 episode.`;
 
@@ -184,8 +186,8 @@ function arcPrompt(motif) {
     : "";
   return `Bạn là nhà biên kịch truyện ma dân gian Việt Nam cho kênh "Truyện Ma Dài Kỳ".
 Viết outline cho 1 arc 5 tập với motif: ${motif.hook} (arc id "${motif.arc}", tên "${motif.title}").
-Output JSON thuần (không markdown): { "arcTitle": "${motif.title}", "premises": ["<tóm tắt 1-2 câu tập 1>", ... 5 phần tử] }
-Quy tắc: tập 1 mở thẳng vào khoảnh khắc lời cấm sắp/đang bị phá hoặc hậu quả đầu tiên - bối cảnh làng chỉ ghép dần sau, KHÔNG mở bằng giới thiệu dài dòng; tập 2-4 leo thang + mở bí mật (xác chết, món nợ, kẻ gây nghiệp); tập 5 đối chất + trả nợ + minh oan. Nhân vật quê, tên Việt thật. Không em-dash.${dirNote}`;
+Output JSON thuần (không markdown): { "arcTitle": "${motif.title}", "arcThumbAnchor": "<english description of the arc's recurring frightening figure>", "premises": ["<tóm tắt 1-2 câu tập 1>", ... 5 phần tử] }
+Quy tắc: tập 1 mở thẳng vào khoảnh khắc lời cấm sắp/đang bị phá hoặc hậu quả đầu tiên - bối cảnh làng chỉ ghép dần sau, KHÔNG mở bằng giới thiệu dài dòng; tập 2-4 leo thang + mở bí mật (xác chết, món nợ, kẻ gây nghiệp); tập 5 đối chất + trả nợ + minh oan. Nhân vật quê, tên Việt thật. Không em-dash. arcThumbAnchor là MỘT hình/mặt người ma hay xác chết gắn với motif - KHÔNG phải phong cảnh hay đạo cụ.${dirNote}`;
 }
 
 function epPrompt(motif, premises, i) {
@@ -260,7 +262,7 @@ async function generate(prompt) {
 }
 
 // ------------------------------------------------------------ validate ---
-function normalizeEpisode(raw, motif, i) {
+function normalizeEpisode(raw, motif, i, arcThumbAnchor) {
   const slug = `${motif.arc}-tap-0${i + 1}`;
   const ep = {
     id: slug, arc: motif.arc, arcTitle: motif.title.toUpperCase(), episode: i + 1,
@@ -271,6 +273,11 @@ function normalizeEpisode(raw, motif, i) {
     narrator: "vi-VN-NamMinhNeural",
     locale: "vi", // required by upload-long-teaser (rejects locale!=vi)
     thumbnailSubjects: Array.isArray(raw.thumbnailSubjects) ? raw.thumbnailSubjects : [],
+    // Arc-level thumbnail anchor from the outline — gen-thumb-visuals
+    // composes it with per-episode thumbnailSubjects. Without it a new
+    // arc ships figure-less thumbs at ~0.5-1% CTR (reach audit
+    // 2026-12-13: third week the ARC_SUBJECT table lagged the writer).
+    arcThumbAnchor: String(arcThumbAnchor || raw.arcThumbAnchor || "").trim() || undefined,
     // thumbTitle drives the big thumbnail text — must read at feed size
     // (shorts-vs-long CTR audit 2026-11-14: long titles wrap to 4 lines
     // and vanish). Writer provides it; fallback = the hook clause after
@@ -335,7 +342,7 @@ while (pending.length < MIN_QUEUE && arcsWritten < MAX_ARCS_PER_RUN) {
   for (let i = 0; i < ARC_SIZE; i++) {
     let ep = null, lastErr = null;
     for (let attempt = 0; attempt < 3 && !ep; attempt++) {
-      try { ep = normalizeEpisode(extractJson(await generate(epPrompt(motif, premises, i))), motif, i); }
+      try { ep = normalizeEpisode(extractJson(await generate(epPrompt(motif, premises, i))), motif, i, outline.arcThumbAnchor); }
       catch (e) { lastErr = e; console.warn(`  tap-0${i + 1} attempt ${attempt + 1}: ${e.message}`); }
     }
     if (!ep) throw new Error(`tap-0${i + 1} failed: ${lastErr?.message}`);
