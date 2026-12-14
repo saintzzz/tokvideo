@@ -1849,25 +1849,29 @@
     "videoId": "IYnrPj-apck",
     "publishedAt": "2026-12-13T21:58:09.954Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugw_jPJ5l038cy8mu2J4AaABAg"
   },
   "ben-do-cu-tap-03": {
     "videoId": "kF5DlBQn-vo",
     "publishedAt": "2026-12-13T21:58:04Z",
     "locale": "vi",
-    "globalEp": 123
+    "globalEp": 123,
+    "pinnedCommentId": "UgwMcuyMIsMFyr275nJ4AaABAg"
   },
   "ben-do-cu-tap-04-teaser": {
     "videoId": "G61kP-z6wzY",
     "publishedAt": "2026-12-13T22:39:21.273Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugw4QSr16gNBB6SaWbN4AaABAg"
   },
   "ben-do-cu-tap-04": {
     "videoId": "XYQ_Ip2YTyM",
     "publishedAt": "2026-12-13T22:39:26Z",
     "locale": "vi",
-    "globalEp": 124
+    "globalEp": 124,
+    "pinnedCommentId": "UgzYZmi-ouxo71asrXV4AaABAg"
   },
   "ben-do-cu-tap-05-teaser": {
     "videoId": "4WspmMDv4fg",
