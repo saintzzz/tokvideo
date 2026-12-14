@@ -1,4 +1,4 @@
-# Channel report — 2026-12-13
+# Channel report — 2026-12-14
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
@@ -32,13 +32,13 @@ Videos under 15% avg retention: 3/3 — low % means viewers abandon early (hook 
 
 | videoId | Impressions | CTR% |
 |---|---|---|
-| 3dcnsv3-Aas | 15 | 0.00 |
-| 1ook5C5HtBs | 12 | 0.00 |
-| dN9w4Ixoqes | 10 | 0.00 |
+| 3dcnsv3-Aas | 19 | 0.00 |
+| 1ook5C5HtBs | 11 | 0.00 |
+| dN9w4Ixoqes | 9 | 0.00 |
 | W2b3hBVNfic | 7 | 0.00 |
-| dElz6HMW_J0 | 7 | 0.00 |
+| dElz6HMW_J0 | 6 | 0.00 |
+| e1PQlrGSovM | 4 | 0.00 |
 | hU3zmJBJ3UM | 4 | 0.00 |
-| e1PQlrGSovM | 3 | 0.00 |
 | Jr8ifVp_bjo | 2 | 0.00 |
 | A85bT7_67XM | 2 | 0.00 |
 | d8DI_8Iccig | 1 | 0.00 |
