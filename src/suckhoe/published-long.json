@@ -1892,5 +1892,13 @@
     "publishedAt": "2026-12-15T12:06:10.343Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "xac-song-tap-01": {
+    "videoId": "572lUlQl9Ts",
+    "publishedAt": "2026-12-15T12:16:01.859Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 126,
+    "thumbnailPending": false
   }
 }
