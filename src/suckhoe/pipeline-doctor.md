@@ -1,12 +1,12 @@
-# Pipeline doctor — 2026-12-14
+# Pipeline doctor — 2026-12-15
 
 ## Queue
 
-Ready unpublished episodes: 7
+Ready unpublished episodes: 4
 
 ## Failed workflow runs (last 24h)
 
-None — all runs green.
+- 2026-12-15T11:59 3a6e302 https://github.com/saintzzz/tokvideo/actions/runs/49534954243
 
 ## Findings
 
@@ -18,6 +18,7 @@ None — all runs green.
 - Ledger "loi-nguyen-gieng-cu-tap-02-fb" -> 1153591567318579 no longer exists on channel.
 - Ledger "chuyen-do-dem-tap-02-fb" -> 1118955610723284 no longer exists on channel.
 - Ledger "chuyen-do-dem-tap-03-fb" -> 2659591444472347 no longer exists on channel.
+- Queue below one full arc (4/5 ready) — write the next arc before the channel goes quiet.
 
 ## Actions taken
 
