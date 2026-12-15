@@ -1,4 +1,4 @@
-# Channel report — 2026-12-14
+# Channel report — 2026-12-15
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
@@ -7,7 +7,7 @@ Total videos: 14
 
 ## Last 28 days (channel-wide)
 
-Views: 4
+Views: 5
 Watch time (minutes): 0
 Subscribers gained: 0
 Subscribers lost: 0
@@ -22,7 +22,7 @@ Watch hours 365d: 1/4000 — chưa đủ tốc độ (0.0 giờ/ngày)
 
 | videoId | Views | WatchMin | AvgView(s) | AvgView% | Subs+ |
 |---|---|---|---|---|---|
-| e1PQlrGSovM | 2 | 0.0 | 8 | 12.6 | 0 |
+| e1PQlrGSovM | 3 | 0.0 | 8 | 12.6 | 0 |
 | 3dcnsv3-Aas | 1 | 0.0 | 0 | 0.0 | 0 |
 | dN9w4Ixoqes | 1 | 0.0 | 0 | 0.0 | 0 |
 
@@ -33,12 +33,12 @@ Videos under 15% avg retention: 3/3 — low % means viewers abandon early (hook 
 | videoId | Impressions | CTR% |
 |---|---|---|
 | 3dcnsv3-Aas | 19 | 0.00 |
-| 1ook5C5HtBs | 11 | 0.00 |
 | dN9w4Ixoqes | 9 | 0.00 |
+| 1ook5C5HtBs | 7 | 0.00 |
 | W2b3hBVNfic | 7 | 0.00 |
-| dElz6HMW_J0 | 6 | 0.00 |
-| e1PQlrGSovM | 4 | 0.00 |
-| hU3zmJBJ3UM | 4 | 0.00 |
+| hU3zmJBJ3UM | 6 | 0.00 |
+| dElz6HMW_J0 | 4 | 0.00 |
+| e1PQlrGSovM | 3 | 0.00 |
 | Jr8ifVp_bjo | 2 | 0.00 |
 | A85bT7_67XM | 2 | 0.00 |
 | d8DI_8Iccig | 1 | 0.00 |
