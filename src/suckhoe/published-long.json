@@ -1918,5 +1918,11 @@
     "privacyStatus": "public",
     "globalEp": 128,
     "thumbnailPending": false
+  },
+  "xac-song-tap-04-teaser": {
+    "videoId": "8PXgIkx4Vgk",
+    "publishedAt": "2026-12-16T06:34:28.064Z",
+    "locale": "vi",
+    "privacyStatus": "public"
   }
 }
