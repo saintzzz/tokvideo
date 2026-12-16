@@ -1910,5 +1910,13 @@
     "globalEp": 127,
     "thumbnailPending": false,
     "pinnedCommentId": "UgxMERzImfWywlOKt5N4AaABAg"
+  },
+  "xac-song-tap-03": {
+    "videoId": "ExTYn0su7gY",
+    "publishedAt": "2026-12-16T06:16:57.278Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 128,
+    "thumbnailPending": false
   }
 }
