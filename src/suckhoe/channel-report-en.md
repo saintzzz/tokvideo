@@ -1,4 +1,4 @@
-# Channel report — 2026-12-15
+# Channel report — 2026-12-16
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
@@ -32,18 +32,17 @@ Videos under 15% avg retention: 3/3 — low % means viewers abandon early (hook 
 
 | videoId | Impressions | CTR% |
 |---|---|---|
-| 3dcnsv3-Aas | 19 | 0.00 |
-| dN9w4Ixoqes | 9 | 0.00 |
-| 1ook5C5HtBs | 7 | 0.00 |
+| 3dcnsv3-Aas | 17 | 0.00 |
+| 1ook5C5HtBs | 8 | 0.00 |
+| dN9w4Ixoqes | 8 | 0.00 |
 | W2b3hBVNfic | 7 | 0.00 |
-| hU3zmJBJ3UM | 6 | 0.00 |
-| dElz6HMW_J0 | 4 | 0.00 |
-| e1PQlrGSovM | 3 | 0.00 |
-| Jr8ifVp_bjo | 2 | 0.00 |
-| A85bT7_67XM | 2 | 0.00 |
+| e1PQlrGSovM | 4 | 0.00 |
+| hU3zmJBJ3UM | 3 | 0.00 |
+| dElz6HMW_J0 | 3 | 0.00 |
+| Jr8ifVp_bjo | 1 | 0.00 |
 | d8DI_8Iccig | 1 | 0.00 |
 
-Videos with zero impressions: 0/10 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
+Videos with zero impressions: 0/9 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
 
 ## Most recent 14 videos
 
@@ -53,7 +52,7 @@ Videos with zero impressions: 0/10 recent uploads — 0 means YouTube never surf
 | Sleepy Hollow, 1820 - the teacher who rode home at midnight and never arrived - Part 1 #Shorts | 4 | 0 | 0 | 2026-11-09 |
 | The Silver Bridge fell at rush hour - 46 people died - was it a warning? - Part 2 #Shorts | 1 | 0 | 0 | 2026-10-10 |
 | Point Pleasant 1966 - the red-eyed thing that warned the town - Part 1 #Shorts | 0 | 0 | 0 | 2026-10-10 |
-| Vasilisa outsmarts Baba Yaga - the skull-lanterns burn - Part 2 #Shorts | 7 | 0 | 0 | 2026-10-09 |
+| Vasilisa outsmarts Baba Yaga - the skull-lanterns burn - Part 2 #Shorts | 9 | 0 | 0 | 2026-10-09 |
 | The hut on chicken legs - the real Baba Yaga story - Part 1 #Shorts | 5 | 0 | 0 | 2026-10-09 |
 | The photograph on the mantel that explains everything - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | The girl in the pale dress on the lonely road - Part 1 #Shorts | 0 | 0 | 0 | 2026-09-29 |
