@@ -1702,13 +1702,15 @@
     "videoId": "j2hJQXSfUXQ",
     "publishedAt": "2026-12-09T05:52:22.373Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyqYLRd7wF6VbD1QNF4AaABAg"
   },
   "xac-song-tap-02-teaser": {
     "videoId": "0dGehv3B7yg",
     "publishedAt": "2026-12-09T05:57:01.203Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugw5won0XhruAlBEjjN4AaABAg"
   },
   "dam-cuoi-do-tap-02": {
     "videoId": "YZmX5qKf5aU",
@@ -1891,7 +1893,8 @@
     "videoId": "-Jwpf3k2nEs",
     "publishedAt": "2026-12-15T12:06:10.343Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugxx0WeqXnrALJQ42Kx4AaABAg"
   },
   "xac-song-tap-01": {
     "videoId": "572lUlQl9Ts",
@@ -1917,18 +1920,21 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 128,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgzG64frvfRgbfw9cMN4AaABAg"
   },
   "xac-song-tap-04-teaser": {
     "videoId": "8PXgIkx4Vgk",
     "publishedAt": "2026-12-16T06:34:28.064Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgwSwNhNf84-f-zGkvR4AaABAg"
   },
   "xac-song-tap-04": {
     "videoId": "ogrzI2J2uMA",
     "publishedAt": "2026-12-16T06:34:21Z",
     "locale": "vi",
-    "globalEp": 129
+    "globalEp": 129,
+    "pinnedCommentId": "UgyOxO_lptzranPS2gx4AaABAg"
   }
 }
