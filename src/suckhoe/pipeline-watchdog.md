@@ -1,10 +1,11 @@
-# Pipeline Watchdog - 2026-12-15 19:01 VN
+# Pipeline Watchdog - 2026-12-16 12:58 VN
 
-Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **5 tập**.
+Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **3 tập**.
 
 ## Đã tự xử lý
-- ngày trống (tick sáng bị drop): tự dispatch arc-start `xac-song-tap-01` dù ngoài khung giờ
-- Shorts stall 25h: tự dispatch teaser-ahead cho `xac-song-tap-03` (cron teaser bị drop)
+- run 49534954243 job pipeline-watchdog: lỗi tạm thời (TTS/mạng/asset-vừa-fix) - rerun failed jobs
+- tick bị drop/delay: upload mới nhất đã 808 phút trước - tự dispatch `xac-song-tap-03`
 
 ## Cần người xem
-- **STALL 25h**: còn 5 tập chưa đăng mà upload mới nhất đã 25h trước - auto-heal không cứu được, cần người xem
+- **QUEUE LOW**: chỉ còn 3 tập chưa đăng (< 5) - queue-refill cần chạy
+- Shorts stall 18h nhưng teaser-ahead picker trả rỗng - mọi tập chưa đăng đã có teaser; cần arc mới từ queue-refill

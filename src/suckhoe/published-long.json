@@ -1702,13 +1702,15 @@
     "videoId": "j2hJQXSfUXQ",
     "publishedAt": "2026-12-09T05:52:22.373Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgzfAr8AK4NY5X-Z8lJ4AaABAg"
   },
   "xac-song-tap-02-teaser": {
     "videoId": "0dGehv3B7yg",
     "publishedAt": "2026-12-09T05:57:01.203Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugz1-iYMLhktUQoxF8t4AaABAg"
   },
   "dam-cuoi-do-tap-02": {
     "videoId": "YZmX5qKf5aU",
@@ -1899,7 +1901,8 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 126,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgxTfDwlAhpL072VG5h4AaABAg"
   },
   "xac-song-tap-02": {
     "videoId": "t-QYEqw_R2M",
@@ -1907,6 +1910,7 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 127,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgxMERzImfWywlOKt5N4AaABAg"
   }
 }
