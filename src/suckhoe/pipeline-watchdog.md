@@ -1,4 +1,4 @@
-# Pipeline Watchdog - 2026-12-17 12:53 VN
+# Pipeline Watchdog - 2026-12-17 20:06 VN
 
 Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **0 tập**.
 
@@ -7,4 +7,4 @@ Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: *
 
 ## Cần người xem
 - **QUEUE LOW**: chỉ còn 0 tập chưa đăng (< 5) - queue-refill cần chạy
-- Shorts stall 12h nhưng teaser-ahead picker trả rỗng - mọi tập chưa đăng đã có teaser; cần arc mới từ queue-refill
+- Shorts stall 20h nhưng teaser-ahead picker trả rỗng - mọi tập chưa đăng đã có teaser; cần arc mới từ queue-refill
