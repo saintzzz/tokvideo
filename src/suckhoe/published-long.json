@@ -1941,12 +1941,14 @@
     "videoId": "x9vypEphCPs",
     "publishedAt": "2026-12-16T17:34:21.233Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugxj5hgW8Evgd4PKGKh4AaABAg"
   },
   "xac-song-tap-05": {
     "videoId": "dU_0zZ4udBs",
     "publishedAt": "2026-12-16T17:34:22Z",
     "locale": "vi",
-    "globalEp": 130
+    "globalEp": 130,
+    "pinnedCommentId": "Ugziv-9KgCSSi0NLmYl4AaABAg"
   }
 }
