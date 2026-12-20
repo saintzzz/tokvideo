@@ -804,7 +804,7 @@ jobs:
             # Gateway accepts coding clients only (Codex CLI), so write a
             # minimal config and drive the refill through `codex exec`
             # instead of raw API calls (chat/completions is disabled).
-            npm install -g @openai/codex@0.163.0 --silent
+            npm install -g @openai/codex@0.179.0 --silent
             mkdir -p "$HOME/.codex"
             printf 'model_provider = "OpenAI"\nmodel = "gpt-6.1-sol"\n\n[model_providers.OpenAI]\nname = "OpenAI"\nbase_url = "https://api.xingchiapi.com/v1"\nwire_api = "responses"\nrequires_openai_auth = false\nexperimental_bearer_token = "%s"\n' "$CODEX_API_KEY" > "$HOME/.codex/config.toml"
             node scripts/queue-refill.mjs --write --agent codex

@@ -29,7 +29,11 @@ if [ -f "$COOLDOWN" ] && [ $(( $(date +%s) - $(stat -f %m "$COOLDOWN") )) -lt 36
   echo "queue-refill skipped (codex cooldown $(( (3600 - ($(date +%s) - $(stat -f %m "$COOLDOWN"))) / 60 ))min left)"
 else
   rm -f "$COOLDOWN"
-  node scripts/queue-refill.mjs --write --agent codex || { rc=$?; [ "$rc" = 1 ] && touch "$COOLDOWN"; true; }
+  WRITER_AGENTS=codex
+  if command -v freehand >/dev/null 2>&1; then
+    WRITER_AGENTS=freehand,codex
+  fi
+  node scripts/queue-refill.mjs --write --agent "$WRITER_AGENTS" || { rc=$?; [ "$rc" = 1 ] && touch "$COOLDOWN"; true; }
 fi
 
 # Land the arc JSONs IMMEDIATELY (CR-003): the CI watchdog refill picks

@@ -5,7 +5,8 @@
 // thì tự viết kịch bản, đừng để tao phải đụng tay".
 //
 // Writer backends, tried in order:
-//   --agent claude|codex   local agent CLI (best quality; used by the
+//   --agent freehand|claude|codex
+//                          local agent CLI (best quality; used by the
 //                          mac crontab so new arcs get committed audio
 //                          generated locally)
 //   GEMINI_API_KEY         Gemini generateContent
@@ -44,6 +45,7 @@ const WRITE = process.argv.includes("--write");
 const agentIdx = process.argv.indexOf("--agent");
 const AGENT = agentIdx > -1 ? process.argv[agentIdx + 1] : process.env.LOCAL_AGENT || "";
 const AI_MODEL = process.env.AI_MODEL || "";
+let pollinationsNextAt = 0;
 
 // ---------------------------------------------------------------- pool ---
 // Rotating Vietnamese folk-horror settings. The picker prefers a motif
@@ -206,14 +208,27 @@ function extractJson(text) {
   return JSON.parse(text.slice(s, e + 1));
 }
 
-function callAgent(prompt) {
-  if (AGENT === "claude") {
+function callAgent(prompt, agent) {
+  if (agent === "freehand") {
+    return execFileSync("freehand", ["-p", "-"], {
+      input: prompt,
+      encoding: "utf8",
+      maxBuffer: 64 << 20,
+      timeout: 600000,
+    });
+  }
+  if (agent === "claude") {
     return execFileSync("claude", ["-p", prompt], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 600000 });
   }
-  if (AGENT === "codex") {
-    return execFileSync("codex", ["exec", "--skip-git-repo-check", prompt], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 600000 });
+  if (agent === "codex") {
+    return execFileSync("codex", ["exec", "--skip-git-repo-check", prompt], {
+      encoding: "utf8",
+      maxBuffer: 64 << 20,
+      timeout: 600000,
+      env: { ...process.env, CODEX_INTERNAL_ORIGINATOR_OVERRIDE: "codex_cli_rs" },
+    });
   }
-  throw new Error(`unknown agent ${AGENT}`);
+  throw new Error(`unknown agent ${agent}`);
 }
 
 async function callApi(prompt) {
@@ -256,12 +271,30 @@ async function callApi(prompt) {
   }
   // Pollinations anonymous text endpoint - OpenAI-compatible, no key.
   backends.push(["pollinations", async () => {
-    const r = await fetch("https://text.pollinations.ai/openai", {
-      method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ model: AI_MODEL || "openai", messages: [{ role: "user", content: prompt }] }),
-    });
-    if (!r.ok) throw new Error(`pollinations-text ${r.status}`);
-    return (await r.json()).choices?.[0]?.message?.content || "";
+    const model = AI_MODEL || "openai-fast";
+    let lastErr = null;
+    for (let attempt = 0; attempt < 5; attempt++) {
+      const waitMs = Math.max(0, pollinationsNextAt - Date.now());
+      if (waitMs) {
+        console.warn(`  pollinations free-tier pacing: waiting ${Math.ceil(waitMs / 1000)}s`);
+        await new Promise((r) => setTimeout(r, waitMs));
+      }
+      pollinationsNextAt = Math.max(pollinationsNextAt, Date.now() + 45_000);
+      const r = await fetch("https://text.pollinations.ai/openai", {
+        method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ model, messages: [{ role: "user", content: prompt }] }),
+      });
+      if (r.status === 402) {
+        const text = await r.text();
+        const retryAfter = Number(text.match(/Retry after (\d+)/i)?.[1] ?? 45);
+        pollinationsNextAt = Date.now() + (retryAfter + 2) * 1000;
+        lastErr = new Error(`pollinations-text 402 free-tier pacing`);
+        continue;
+      }
+      if (!r.ok) throw new Error(`pollinations-text ${r.status}`);
+      return (await r.json()).choices?.[0]?.message?.content || "";
+    }
+    throw lastErr ?? new Error("pollinations-text retry exhausted");
   }]);
 
   let lastErr = null;
@@ -275,15 +308,20 @@ async function callApi(prompt) {
   throw lastErr ?? new Error("no writer backend available");
 }
 
-let agentFailed = false;
+const AGENTS = AGENT.split(",").map((a) => a.trim()).filter(Boolean);
+const agentFailures = new Map();
 async function generate(prompt) {
-  if (AGENT && !agentFailed) {
-    try { return callAgent(prompt); }
+  let lastErr = null;
+  for (const agent of AGENTS) {
+    if ((agentFailures.get(agent) || 0) >= 2) continue;
+    try { return callAgent(prompt, agent); }
     catch (e) {
-      agentFailed = true;
-      console.warn(`  writer agent ${AGENT} failed: ${e.message.split("\n")[0].slice(0, 180)}; falling back to api/pollinations`);
+      agentFailures.set(agent, (agentFailures.get(agent) || 0) + 1);
+      lastErr = e;
+      console.warn(`  writer agent ${agent} failed: ${e.message.split("\n")[0].slice(0, 180)}`);
     }
   }
+  if (lastErr) console.warn("  falling back to api/pollinations");
   return callApi(prompt);
 }
 
@@ -360,7 +398,12 @@ while (pending.length < MIN_QUEUE && arcsWritten < MAX_ARCS_PER_RUN) {
   const motif = pickMotif();
   console.log(`writing arc "${motif.title}" (${motif.arc}) via ${AGENT || "api/pollinations"}`);
 
-  const outline = extractJson(await generate(arcPrompt(motif)));
+  let outline = null, outlineErr = null;
+  for (let attempt = 0; attempt < 3 && !outline; attempt++) {
+    try { outline = extractJson(await generate(arcPrompt(motif))); }
+    catch (e) { outlineErr = e; console.warn(`  outline attempt ${attempt + 1}: ${e.message}`); }
+  }
+  if (!outline) throw new Error(`outline failed: ${outlineErr?.message}`);
   const premises = (outline.premises || []).slice(0, ARC_SIZE);
   if (premises.length !== ARC_SIZE) throw new Error(`outline gave ${premises.length} premises`);
 
