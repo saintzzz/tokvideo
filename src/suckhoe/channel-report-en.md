@@ -1,4 +1,4 @@
-# Channel report — 2026-12-19
+# Channel report — 2026-12-20
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
@@ -7,7 +7,7 @@ Total videos: 14
 
 ## Last 28 days (channel-wide)
 
-Views: 6
+Views: 5
 Watch time (minutes): 0
 Subscribers gained: 0
 Subscribers lost: 0
@@ -23,7 +23,7 @@ Watch hours 365d: 1/4000 — chưa đủ tốc độ (0.0 giờ/ngày)
 | videoId | Views | WatchMin | AvgView(s) | AvgView% | Subs+ |
 |---|---|---|---|---|---|
 | dN9w4Ixoqes | 3 | 0.0 | 0 | 0.0 | 0 |
-| e1PQlrGSovM | 3 | 0.0 | 8 | 12.6 | 0 |
+| e1PQlrGSovM | 2 | 0.0 | 0 | 0.0 | 0 |
 
 Videos under 15% avg retention: 2/2 — low % means viewers abandon early (hook problem), not a click problem.
 
@@ -31,18 +31,17 @@ Videos under 15% avg retention: 2/2 — low % means viewers abandon early (hook 
 
 | videoId | Impressions | CTR% |
 |---|---|---|
-| W2b3hBVNfic | 17 | 0.00 |
+| W2b3hBVNfic | 18 | 0.00 |
 | 3dcnsv3-Aas | 14 | 0.00 |
 | 1ook5C5HtBs | 10 | 0.00 |
-| dN9w4Ixoqes | 8 | 0.00 |
+| dN9w4Ixoqes | 6 | 0.00 |
 | e1PQlrGSovM | 4 | 0.00 |
 | hU3zmJBJ3UM | 3 | 0.00 |
-| dElz6HMW_J0 | 2 | 0.00 |
 | HiJsHfuE6o4 | 1 | 0.00 |
 | Jr8ifVp_bjo | 1 | 0.00 |
 | d8DI_8Iccig | 1 | 0.00 |
 
-Videos with zero impressions: 0/10 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
+Videos with zero impressions: 0/9 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
 
 ## Most recent 14 videos
 
