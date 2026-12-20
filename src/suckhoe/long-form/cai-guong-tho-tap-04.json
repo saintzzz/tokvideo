@@ -1,0 +1,122 @@
+{
+  "id": "cai-guong-tho-tap-04",
+  "arc": "cai-guong-tho",
+  "arcTitle": "CÁI GƯƠNG THỜ",
+  "episode": 4,
+  "slug": "cai-guong-tho-tap-04",
+  "title": "Xác Trôi Bờ Ao - Vết Rát Khớp Vết Cứa",
+  "description": "Xác người trôi dạt bờ ao gần miếu mang vết cắt ngang cổ giống hệt vết rát trên gáy Hoan. Chiếc gương thờ nứt ngang mặt kính như báo hiệu món nợ máu năm xưa đang đòi đúng từng người trong dòng họ. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-guong-tho"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "floating corpse at muddy village pond edge with a clean horizontal cut across the neck",
+    "cracked antique bronze altar mirror showing a sharp horizontal fracture line across the glass",
+    "bloodstained coarse hemp cloth wrapping a pale cold hand pulled from dark mud"
+  ],
+  "arcThumbAnchor": "pale female ghost with dark bloodstained neck and hollow staring eyes standing silently behind a villager in dim candlelight",
+  "thumbTitle": "NỢ MÁU TÍNH ĐỦ",
+  "scenePrompts": {
+    "pond_corpse": "Photorealistic cinematic wide shot of a dark muddy pond bank in rural Vietnam at dawn, pale body half-submerged in murky water and duckweed with a horizontal neck wound, mist rising, moody folk horror lighting, 35mm film grain",
+    "neck_wound_closeup": "Photorealistic cinematic close-up of a young Vietnamese man's bare nape in dim lantern light, faint red burning mark across the skin matching a sharp horizontal cut, tense shadows, moody film photography",
+    "cracked_mirror_altar": "Photorealistic cinematic close-up of an antique bronze mirror resting on a traditional Vietnamese ancestral altar, a sharp horizontal crack splitting the reflective glass in dim incense smoke, eerie shadows",
+    "village_shrine_mist": "Photorealistic cinematic shot of an old weathered Vietnamese village shrine beside dark water in early morning fog, mossy roof tiles, quiet dread, authentic rural atmosphere",
+    "hemp_cloth_hand": "Photorealistic cinematic close-up of coarse rough hemp fabric wrapped around a pale lifeless hand emerging from dark wet soil, dim moody light, folk horror realism",
+    "hoan_porch_dread": "Photorealistic cinematic medium shot of a young Vietnamese man standing frozen on a wooden village house porch at night holding an oil lamp, dark yard behind him, anxious expression, low-key lighting",
+    "ba_tu_shrine_talk": "Photorealistic cinematic medium shot of an elderly Vietnamese woman in dark traditional clothes sitting near a small shrine lantern at night, serious grave expression, warm flickering light against deep shadow",
+    "clan_house_courtyard": "Photorealistic cinematic wide shot of a traditional Vietnamese brick courtyard and tiled ancestral hall under a heavy overcast sky, wet stone tiles, quiet foreboding mood",
+    "water_ripples_night": "Photorealistic cinematic close-up of dark pond water at night with faint concentric ripples and floating fallen leaves under pale moonlight, eerie stillness",
+    "incense_bowl_flicker": "Photorealistic cinematic close-up of a brass incense burner on a wooden altar with a single thin wisp of smoke and dying ember in dark room, quiet tension"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "pond_corpse",
+      "caption": "Xác trôi bờ ao mang vết cắt ngang cổ.",
+      "text": "Xác người trôi dạt lên bờ ao. Vết cắt ngang cổ đỏ sẫm. Bèo tây bám đầy vai áo ướt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "neck_wound_closeup",
+      "caption": "Vết rát sau gáy Hoan khớp từng ly.",
+      "text": "Gáy Hoan rát buốt cùng lúc. Vết hằn ngang cổ khớp y hệt. Ai đang đứng sau lưng?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cracked_mirror_altar",
+      "caption": "Gương thờ nứt ngang giữa đêm.",
+      "text": "Trên ban thờ, mặt gương nứt một đường ngang. Tiếng rạn khẽ như dao cứa. Đêm canh ba đã sang."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_shrine_mist",
+      "caption": "Sáng tinh mơ quanh miếu làng Vạn.",
+      "text": "Sáng tinh mơ ở làng Vạn, tiếng mõ rao làm cả xóm bàng hoàng. Người chết trôi ngay mép ao sát miếu đầu làng, mặt úp xuống bùn non lạnh ngắt. Khi người ta lật xác lên, ai nấy đều lạnh sống lưng vì đường cắt gọn gàng như phạm vào điều cấm kỵ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "neck_wound_closeup",
+      "caption": "Hoan giật mình sờ sau gáy mình.",
+      "text": "Hoan đứng lẫn trong đám đông mà mồ hôi vã ra như tắm. Từ lúc gà gáy canh ba, gáy anh cứ nóng rát từng cơn y như có lưỡi lam kề sát. Càng nhìn vết thương trên xác người trôi ao, anh càng thấy rợn người vì vị trí ấy trùng khít."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "clan_house_courtyard",
+      "caption": "Người trôi ao là chú ruột Hoan.",
+      "text": "Người xấu số lại chính là chú ruột của Hoan trong họ Đặng. Đêm qua chú đi ngang bờ ao sau chầu rượu ở nhà hàng xóm, chẳng hiểu sao trượt chân hay bị dẫn dụ xuống nước. Mùi bùn ao tanh nồng quyện với mùi lông gà đen thoang thoảng khiến Hoan nhớ tới bóng dáng trong gương."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cracked_mirror_altar",
+      "caption": "Gương đồng trên ban thờ nứt đôi.",
+      "text": "Chạy vội về nhà lúc nhá nhem tối, Hoan thắp nén hương lên ban thờ tổ tiên. Ánh đèn dầu hắt lên chiếc gương đồng cổ thì anh sững người thấy mặt kính nứt một đường ngang rõ mồn một. Vết nứt chạy thẳng qua chỗ vẫn thường soi bóng người đứng sau lưng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hemp_cloth_hand",
+      "caption": "Mảnh sô gai dưới gốc cau còn ám.",
+      "text": "Hôm trước đào gốc cau sau nhà, Hoan đã chạm phải mảnh vải sô gai quấn quanh bàn tay lạnh buốt. Nay nghĩ lại chuyện tráo đất mộ phần năm xưa, anh mới hiểu mọi thứ không phải ngẫu nhiên. Dòng họ đang bị réo tên từng người một."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_shrine_talk",
+      "caption": "Bà Tư dặn kỹ chuyện trả nợ.",
+      "text": "Tôi sang miếu sớm thì gặp Hoan mặt mày xanh như tàu lá chuối. Tôi bảo nó rằng người giữ miếu năm xưa bị dìm chết dưới ao làng vì dám tố cáo kẻ tráo mộ. Khi nghiệp chưa trả xong, oan hồn không chịu buông tha cho phần gốc rễ đã làm sai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "water_ripples_night",
+      "caption": "Mặt ao gợn sóng giữa đêm vắng.",
+      "text": "Chiều xuống, mặt ao làng Vạn phẳng lặng như tờ giấy ướt, chỉ thỉnh thoảng gợn lên một vòng sóng nhỏ. Chẳng có gió thổi qua nhưng bèo dạt sang hai bên như có bàn tay đẩy nhẹ. Ai đi ngang qua lúc này cũng bước vội, chẳng dám ngoái đầu nhìn lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hoan_porch_dread",
+      "caption": "Hoan ngồi bên hiên chờ canh ba.",
+      "text": "Hoan ngồi bên hiên nhà cầm ngọn đèn dầu mà tay run bần bật. Trong nhà, mùi trầm hương lẫn mùi bùn ẩm quẩn quanh không tan dù cửa đã mở rộng. Cứ mỗi lần nghe tiếng côn trùng rỉ rả ngoài vườn, gáy anh lại giật thót như bị kim châm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense_bowl_flicker",
+      "caption": "Nén hương tàn trước ban thờ.",
+      "text": "Nén hương trên ban thờ cháy dở rồi tắt phụt, để lại vệt khói xám bốc thẳng lên trần nhà. Bóng chiếc gương nứt ngang in lên vách gỗ trông như một vết sẹo cũ đang rỉ máu. Trong căn nhà im ắng, tiếng thở của chính Hoan cũng nghe rõ mồn một."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_shrine_talk",
+      "caption": "Món nợ máu đang tính đúng người.",
+      "text": "Tôi nhìn thằng bé mà thương đứt ruột, vì người gây tội năm xưa chưa chắc đã là người chịu đòn đầu tiên. Oan hồn bám theo tiếng gà canh ba để đòi lại phần công bằng bị chôn vùi dưới bùn sâu. Mỗi cái chết, mỗi vết hằn đều như đang tính đúng từng người trong dòng họ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cracked_mirror_altar",
+      "caption": "Gương nứt gọi tên người tiếp theo.",
+      "text": "Đêm nay, chiếc gương trên ban thờ vẫn nằm đó với vết nứt ngang lạnh lẽo. Nếu không tìm ra kẻ tráo mộ thật sự trước khi canh ba điểm tiếp, người tiếp theo nằm trên bờ ao có thể là chính Hoan."
+    }
+  ]
+}

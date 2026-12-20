@@ -1,0 +1,134 @@
+{
+  "id": "thap-tram-nam-tap-01",
+  "arc": "thap-tram-nam",
+  "arcTitle": "THẠP TRĂM NĂM",
+  "episode": 1,
+  "slug": "thap-tram-nam-tap-01",
+  "title": "Lưỡi Cuốc Chạm Nắp Thạp Cổ - Tóc Đen Trườn Ra Canh Ba",
+  "description": "Tiếng cuốc sắt gõ chan chát trúng nắp thạp cổ giữa đồng lúc gà gáy canh ba, phá vỡ lời cấm đào gò vong. Từ miệng thạp bật tung, mùi hôi tanh xộc lên cùng những lọn tóc đen ướt sũng trườn ra ngoài. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "thap-tram-nam"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "wet tangled black hair crawling out of a popped ancient ceramic jar lid",
+    "rusty hoe blade striking a buried ancient lid in dark mud",
+    "stagnant dark water and foul vapor rising from a cracked urn"
+  ],
+  "arcThumbAnchor": "Pale, emaciated female corpse face with long tangled black hair tightly wrapped around bleached human collarbones and jawbone, sunken hollow eyes staring from dark mud, wet soil clinging to skin",
+  "thumbTitle": "TÓC TRƯỜN THẠP CỔ",
+  "scenePrompts": {
+    "hoe_strikes_lid": "Cinematic low-key photorealistic shot of a rusty iron hoe blade hitting a cracked ancient terracotta jar lid in dark wet rice field mud at night, sparks and mud splash, volumetric moonlight, 35mm film grain, Vietnamese folklore horror atmosphere",
+    "rooster_crow_midnight": "Atmospheric night scene of a dark rural field and distant dilapidated village shrine at the third watch of night, low fog over flooded furrows, cold blue moonlight, photorealistic cinema lighting, haunting mood",
+    "go_vong_mound": "Wide cinematic night shot of an overgrown taboo earth mound in the middle of wet paddy fields, twisted wild weeds and damp soil, eerie mist, dramatic shadows, photorealistic horror style",
+    "old_tu_warning": "Close medium portrait of an elderly Vietnamese rural shrine keeper in worn dark cotton clothes holding a dim oil lantern at night, stern warning expression, warm lantern light against cold night shadows, photorealistic",
+    "bay_vui_digging": "Medium shot of a rough man in his thirties with sweat-soaked shirt digging furiously in dark mud with a hoe at night, tense expression, harsh side light from a small kerosene lamp, photorealistic",
+    "lid_pops_open": "Dramatic close-up of an ancient weathered ceramic jar lid cracking and popping upward out of wet earth at night, dark foul mist escaping the gap, moody chiaroscuro lighting, photorealistic",
+    "wet_hair_crawling": "Horrific close-up of thick wet tangled black hair strands slithering out of a dark cracked urn mouth over wet mud, glistening droplets under dim moonlight, chilling folklore horror, photorealistic",
+    "stagnant_stench_mist": "Low angle shot over a cracked ancient jar rim as thick dark stagnant vapor and oily mud bubbles rise into cold night air, eerie rim light, photorealistic cinema style",
+    "lantern_flicker_field": "Shot of a kerosene hurricane lantern swaying on wet ground beside a dug pit in a dark field, flame flickering wildly in sudden cold draft, deep shadows, photorealistic",
+    "footsteps_in_mud": "Close-up of bare mud-caked feet stepping backward in flooded rice field furrows at night, ripples spreading in dark water, unsettling night atmosphere, photorealistic"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "hoe_strikes_lid",
+      "caption": "Lưỡi cuốc gõ trúng nắp thạp giữa đồng.",
+      "text": "Keng một tiếng khô khốc. Lưỡi cuốc sắt bổ thẳng xuống bùn đen. Thứ nằm dưới đất không phải đá tảng. Nắp thạp cổ bật tung khỏi miệng hố."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_hair_crawling",
+      "caption": "Tóc đen ướt sũng trườn ra khỏi thạp.",
+      "text": "Cái gì đang nằm gọn trong chiếc thạp chôn sâu? Từng lọn tóc đen ướt sũng trườn qua khe nứt. Chúng quằn lên như đàn đỉa no nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_crow_midnight",
+      "caption": "Gà trống gáy lạc giọng lúc canh ba.",
+      "text": "Ngoài đồng làng Đầm Mây, gà trống cất tiếng gáy lạc giọng. Đúng lúc canh ba. Gió bấc thổi rạt qua ruộng chiêm ngập nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "go_vong_mound",
+      "caption": "Gò vong giữa đồng bị cấm đào bới.",
+      "text": "Chỗ Bảy Vui đang đứng là gò vong giữa đồng. Đất ở đây gồ lên như lưng trâu nằm, cỏ dại mọc um tùm quanh năm. Người làng không ai dám cắm mũi cuốc xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old_tu_warning",
+      "caption": "Ông Tư coi miếu dặn kỹ lời cấm.",
+      "text": "Chiều hôm trước, ông Tư coi miếu đã cầm đèn dầu chặn Bảy Vui ngoài đầu ngõ. Ông dặn đi dặn lại rằng gò này giữ của yểm oan, đào lên là rước họa vào thân. Bảy Vui chỉ cười khẩy cho ông già lẩm cẩm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_vui_digging",
+      "caption": "Bảy Vui mù quáng đào tìm vàng ròng.",
+      "text": "Trong đầu Bảy Vui lúc ấy chỉ có tiếng vàng bạc va vào nhau. Hắn nghe đồn ngày xưa nhà hào lý giấu hũ vàng ròng ngay dưới gò đất này. Cuốc thêm vài nhát nữa là hắn đổi đời, chẳng cần cắm mặt cày thuê cuốc mướn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hoe_strikes_lid",
+      "caption": "Nắp đất nứt toác lộ vành gốm cổ.",
+      "text": "Bùn nhão bắn tung tóe lên ống quần xắn cao của Bảy Vui. Vành thạp gốm sẫm màu hiện ra rõ mồn một dưới ánh đèn bão. Hắn nạy mạnh cán cuốc, cậy bật chiếc nắp dày cộp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lid_pops_open",
+      "caption": "Nắp thạp bật tung giữa đêm tối.",
+      "text": "Rắc một tiếng nặng nề, nắp thạp lật nghiêng rồi rơi phịch xuống vũng nước. Không có ánh vàng lấp lánh nào hắt lên từ lòng hố sâu. Chỉ có bóng tối đặc quánh trào ra như mực đổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "stagnant_stench_mist",
+      "caption": "Mùi hôi tanh xộc thẳng vào mũi.",
+      "text": "Một luồng khí hôi tanh bốc lên, nồng nặc mùi bùn thối lẫn tanh tưởi như cá ươn phơi nắng. Bảy Vui sặc sụa, lấy tay áo che mũi mà lùi lại nửa bước. Hơi lạnh từ miệng thạp phả ra buốt giá tận xương sống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_hair_crawling",
+      "caption": "Búi tóc dài quấn chặt quanh miệng thạp.",
+      "text": "Dưới ánh đèn vàng vọt, những sợi tóc đen nhánh dính bết bùn non cứ thế trườn dài ra ngoài. Tóc xoắn thành từng lọn to bằng ngón chân cái, đuôi tóc quệt lướt trên mặt đất ẩm. Có cảm giác từng sợi tóc đang dò dẫm tìm hơi ấm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern_flicker_field",
+      "caption": "Ngọn đèn bão chao đảo giữa ruộng.",
+      "text": "Ngọn lửa đèn bão bỗng co rút lại thành đốm xanh lè rồi vụt tắt. Bốn bề đồng ruộng chìm vào màn đêm đặc sệt, chỉ nghe tiếng nước rỉ rách dưới rãnh cày. Bảy Vui đứng chết lặng, mồ hôi lạnh túa ra ướt đẫm lưng áo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "footsteps_in_mud",
+      "caption": "Tiếng bước chân lội bùn sau lưng.",
+      "text": "Giữa ruộng vắng không một bóng người, bỗng vang lên tiếng bước chân bì bõm lội bùn ngay sau lưng. Bảy Vui quay phắt người lại, quơ cuốc che trước ngực. Trong bóng tối mịt mù, mặt thạp vẫn há hoác như cái miệng đang thở dốc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "go_vong_mound",
+      "caption": "Gò vong đêm nay dậy sóng oan hồn.",
+      "text": "Đêm ấy, người ở xóm Đông nghe tiếng chó sủa dồn dập hướng ra gò vong. Cứ mỗi lần chó tru, tiếng gáy lạc giọng của con gà trống lại vọng về nghe rợn cả da đầu. Lời cấm của ông Tư coi miếu đã bị đạp đổ giữa canh ba."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_vui_digging",
+      "caption": "Bảy Vui thò tay sâu vào lòng thạp.",
+      "text": "Sáng hôm sau Bảy Vui vẫn không chịu bỏ cuộc, vẫn quay lại bên miệng thạp với đôi mắt đỏ ngầu. Hắn nghiến răng thò tay sâu xuống đáy bùn lạnh ngắt để moi tìm kho báu. Đầu ngón tay hắn chạm phải thứ gì trơn nhẫy và cứng đanh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_hair_crawling",
+      "caption": "Tóc rối quấn chặt lấy xương trắng.",
+      "text": "Bảy Vui kéo mạnh tay lên, mang theo cả một búi tóc rối bện chặt như dây thừng. Quấn giữa búi tóc đen kịt là đốt xương sườn trắng bệch cùng chiếc vòng bạc cũ kỹ. Thứ nằm trong thạp cổ hóa ra không phải vàng ròng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_crow_midnight",
+      "caption": "Đêm sau tiếng gà gáy gọi oan hồn.",
+      "text": "Món đồ đào được từ gò vong ấy đã mở khóa cho một chuỗi đêm kinh hoàng ở làng Đầm Mây. Khi màn đêm buông xuống, tiếng gà trống gáy lạc giọng lại vang lên quanh miếu hoang. Bóng người đàn bà ướt át bắt đầu lần theo dấu chân kẻ đào mộ."
+    }
+  ]
+}

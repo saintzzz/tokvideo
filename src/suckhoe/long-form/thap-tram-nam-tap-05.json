@@ -1,0 +1,128 @@
+{
+  "id": "thap-tram-nam-tap-05",
+  "arc": "thap-tram-nam",
+  "arcTitle": "THẠP TRĂM NĂM",
+  "episode": 5,
+  "slug": "thap-tram-nam-tap-05",
+  "title": "Nợ Máu Giữa Sân Miếu - Gà Gáy Gọi Hồn Đòi Mạng",
+  "description": "Tiếng gà gáy sáng vừa dứt thì cổ áo kẻ giữ đất gò thạp siết chặt như có bàn tay ướt lạnh bóp nghẹt. Trước mặt dân làng, lời khai trăm năm phơi bày, oan hồn cô Út Lành mới chịu buông tay để hài cốt được về đất lành. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "thap-tram-nam"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "tangled wet black hair choking a greedy landowner's collar at dawn in a temple courtyard",
+    "mud-soaked skeletal female face staring beside a tarnished silver bracelet on a stone altar",
+    "white rib bones wrapped in dark hair emerging from an unearthed ancient clay jar at sunrise"
+  ],
+  "arcThumbAnchor": "Pale, emaciated female corpse face with long tangled black hair tightly wrapped around bleached human collarbones and jawbone, sunken hollow eyes staring from dark mud, wet soil clinging to skin",
+  "thumbTitle": "ĐÒI MẠNG SÂN MIẾU",
+  "scenePrompts": {
+    "temple-dawn-courtyard": "Photorealistic cinematic shot of an old Vietnamese village temple courtyard at pre-dawn blue hour, damp brick tiles, misty ancient banyan trees, moody lantern light, atmospheric horror.",
+    "strangled-collar-dawn": "Photorealistic cinematic close-up of a terrified middle-aged man's collar tightening by itself in morning mist, dark wet hair strands wrapping around his neck, eerie low-key lighting.",
+    "ghost-rib-hair-anchor": "Photorealistic cinematic horror shot of a pale spectral woman with long tangled wet black hair coiled around white rib bones and a tarnished silver bracelet, mud-stained hollow cheeks, dim dawn light.",
+    "village-crowd-shrine": "Photorealistic cinematic wide shot of Vietnamese villagers gathered around a weathered stone shrine at daybreak, holding oil lamps and wooden poles, tense fearful expressions, foggy field behind.",
+    "landowner-confession": "Photorealistic cinematic medium shot of a wealthy village landowner kneeling on wet courtyard bricks in pale morning light, sweat and fear on his face, confessing beside an ancient clay jar.",
+    "silver-bracelet-mud": "Photorealistic cinematic close-up of an old tarnished silver bracelet and tangled black hair resting on damp dark earth beside an ancient cracked ceramic jar, soft morning light.",
+    "incense-smoke-shrine": "Photorealistic cinematic shot of thick incense smoke rising from a stone burner in front of an old village shrine at sunrise, quiet solemn atmosphere, warm golden light breaking through mist.",
+    "burial-procession-field": "Photorealistic cinematic wide shot of a quiet Vietnamese reburial procession walking along a muddy rice field path at sunrise, white cloth bundle carried with care, peaceful misty horizon.",
+    "jar-excavated-field": "Photorealistic cinematic shot of a large ancient ceramic jar dug up in a muddy rice field at dawn, dark soil and tangled roots around the rim, cold morning mist.",
+    "rooster-crow-mist": "Photorealistic cinematic atmospheric shot of a dark village rooftop and misty yard at first light, faint silhouettes of roosters, eerie quiet before sunrise."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "strangled-collar-dawn",
+      "caption": "Cổ áo siết chặt lúc gà gáy sáng",
+      "text": "Tiếng gà gáy sáng vừa rộ lên. Cổ áo gã giữ đất bỗng siết chặt. Từng sợi tóc ướt lạnh quấn quanh cổ họng. Gã trợn mắt không hít nổi một hơi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost-rib-hair-anchor",
+      "caption": "Bóng trắng quấn xương hiện ra",
+      "text": "Ai đã bóp cổ gã giữa sân trống. Bóng đàn bà ướt sũng bước tới. Tóc đen rối quấn quanh xương sườn trắng bệch. Chiếc vòng bạc cũ va vào nhau lách cách."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "temple-dawn-courtyard",
+      "caption": "Sân miếu lạnh ngắt đầu ngày",
+      "text": "Sương sớm rơi nặng trên nền gạch sân miếu. Gió từ ruộng thổi vào buốt thấu da thịt. Giờ này dân làng chưa kịp dọn mâm cơm sáng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-crowd-shrine",
+      "caption": "Dân làng kéo tới trước sân miếu",
+      "text": "Nghe tiếng kêu ú ớ vang xa, bà con ở xóm Gò Trũng vội cầm đèn dầu chạy ra. Ai cũng nhớ chuyện gã lái buôn đồng nát bỏ mạng mấy hôm trước với vết quấn tím bầm trên cổ tay. Thấy bóng người đàn bà mặt xương xẩu đẫm bùn đứng sững giữa sân, mấy người lớn tuổi rùng mình lùi lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "landowner-confession",
+      "caption": "Kẻ giữ đất quỳ sụp khai thật",
+      "text": "Gã đàn ông giữ mảnh đất gò thạp bị lực vô hình quật ngã xuống nền gạch ẩm. Hắn khóc lóc van xin, không dám giấu giếm nữa. Hắn khai rõ tổ tiên dòng họ mình từng chôn sống cô Út Lành dưới chiếc thạp cổ để yểm của cải giữ lộc qua đời."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet-mud",
+      "caption": "Chiếc vòng bạc hé lộ oan tình",
+      "text": "Ông Tư coi miếu bước lên, đặt chiếc vòng bạc cũ kỹ bên cạnh miệng thạp. Bà cụ giữ hương gật đầu xác nhận đó là vật của cô Út Lành mất tích từ mùa mất mùa trăm năm trước. Cả sân miếu lặng ngắt, chỉ còn tiếng thở dốc của kẻ đứng tên mảnh đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "jar-excavated-field",
+      "caption": "Mảnh đất gò thạp gắn với lời nguyền",
+      "text": "Mảnh đất giữa đồng ấy vốn chẳng có vàng ròng như lời đồn thổi. Dòng họ kia giữ khư khư thửa ruộng suốt mấy đời chỉ vì sợ mất phần đất yểm. Khi sự thật bị phơi bày trước mặt dân làng, từng lời dối trá đều rơi xuống bùn đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost-rib-hair-anchor",
+      "caption": "Oan hồn đòi lại món nợ máu",
+      "text": "Khuôn mặt xương xẩu đẫm bùn đất hướng thẳng về kẻ thừa kế tham lam. Tóc đen ướt sũng vẫn quấn chặt quanh bộ xương trắng bệch và chiếc vòng bạc mờ cũ. Oan hồn cô Út Lành đứng đó, chờ một lời tạ tội thật lòng sau trăm năm bị giam cầm trong tối."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "landowner-confession",
+      "caption": "Lời khai phơi bày trước dân làng",
+      "text": "Trước đông đủ hương chức và bà con trong làng, gã thừa kế phải đọc từng chữ nhận tội thay cho tổ tiên. Gã tuyên bố trả lại quyền quản lý gò thạp cho cộng đồng để lo việc hương khói. Tiếng khai vang lên giữa sương sớm, nặng như đá đè lên ngực kẻ có tội."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense-smoke-shrine",
+      "caption": "Nén hương thắp lên giải oan",
+      "text": "Ông Tư coi miếu châm nén nhang trầm cắm vào bát hương đá trước sân. Làn khói trắng cuộn lên thẳng tắp, quyện vào ánh nắng nhạt đầu ngày. Từng lọn tóc đen quanh cổ gã thừa kế dần nới lỏng rồi tan biến vào làn khói."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster-crow-mist",
+      "caption": "Tiếng gà gáy không còn lạc giọng",
+      "text": "Ngoài đầu ngõ, đàn gà trống cất tiếng gáy đều đặn, vang xa qua những mái ngói rêu phong. Tiếng gáy sáng nay trong trẻo, không còn tiếng lạc giọng rờn rợn như những đêm trước. Không khí nặng nề quanh miếu làng bắt đầu dịu xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet-mud",
+      "caption": "Hài cốt được gom nhặt cẩn trọng",
+      "text": "Dưới sự chứng kiến của dân làng, hài cốt cô Út Lành được nâng niu đưa ra khỏi chiếc thạp cổ. Chiếc vòng bạc cũ được lau sạch bùn đất và đặt trang trọng bên cạnh. Chẳng ai còn dám nhìn vào chỗ đó với lòng tham lam nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burial-procession-field",
+      "caption": "Đưa hài cốt về nơi an táng đàng hoàng",
+      "text": "Đoàn người lặng lẽ đi dọc bờ ruộng để đưa hài cốt về chôn cất ở khu đất cao ráo, có mộ phần đàng hoàng. Bát cơm trắng, quả trứng luộc và nén hương được đặt đúng lễ nghĩa quê nhà. Cô Út Lành từ nay có chỗ nằm yên ổn, không còn bị vùi dưới bùn sâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "temple-dawn-courtyard",
+      "caption": "Sân miếu yên bình khi nắng lên",
+      "text": "Nắng sớm trải vàng lên nền gạch sân miếu, hong khô những vệt ẩm còn sót lại. Gã thừa kế ngồi bệt xuống đất, mặt tái mét sau một phen hú vía nhớ đời. Dân làng lần lượt quay về lo công việc đồng áng trong sự nhẹ nhõm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense-smoke-shrine",
+      "caption": "Món nợ trăm năm khép lại",
+      "text": "Chuyện chiếc thạp trăm năm giữa đồng khép lại từ buổi sáng hôm ấy. Oan khuất cũ được giải tỏa, người sống biết sợ nghiệp chướng mà giữ đạo làm người. Nén hương tàn chậm, để lại sự yên tĩnh cho cả vùng quê."
+    }
+  ]
+}

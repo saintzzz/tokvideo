@@ -1,0 +1,128 @@
+{
+  "id": "cai-guong-tho-tap-05",
+  "arc": "cai-guong-tho",
+  "arcTitle": "CÁI GƯƠNG THỜ",
+  "episode": 5,
+  "slug": "cai-guong-tho-tap-05",
+  "title": "Lễ Gà Trắng Canh Ba - Lật Mặt Kẻ Tráo Mộ Thật Sự",
+  "description": "Đúng canh ba, Hoan bày lễ gà trắng trước ban thờ và miếu làng để đối diện bóng người áo nâu sờn. Kẻ tráo đất mộ phần năm xưa lộ diện, giúp oan hồn giữ miếu được minh oan và khép lại lời nguyền soi gương. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-guong-tho"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "ritual white rooster offering beside a cracked bronze mirror in flickering oil lamp light",
+    "weathered hand holding coarse hemp shroud cloth stained with dark pond mud",
+    "terrified young man kneeling before an ancestral altar as a shadowy figure looms behind him"
+  ],
+  "arcThumbAnchor": "pale female ghost with dark bloodstained neck and hollow staring eyes standing silently behind a villager in dim candlelight",
+  "thumbTitle": "GƯƠNG VỠ MINH OAN",
+  "scenePrompts": {
+    "mirror_crack_night": "cinematic photorealistic close-up of a cracked antique bronze mirror on a dark wooden ancestral altar at night, flickering oil lamp casting sharp shadows, eerie atmosphere, Vietnamese rural home",
+    "white_rooster_ritual": "cinematic photorealistic view of a ritual white rooster with betel leaves, incense smoke, and candles arranged on a wooden tray before an altar at midnight, moody folk horror lighting",
+    "hoan_kneeling_altar": "cinematic photorealistic medium shot of a young Vietnamese man kneeling on a brick floor in front of a carved wooden ancestral altar, tense expression, dim oil lamp glow, shadows stretching",
+    "ghost_behind_shoulder": "cinematic photorealistic folk horror shot of a pale woman in a worn brown shirt standing silently behind a kneeling man's shoulder in dim candlelight, haunting expression, shallow depth of field",
+    "village_shrine_midnight": "cinematic photorealistic wide shot of an old weathered Vietnamese village shrine at midnight, mist rolling across a dark pond nearby, swaying bamboo leaves, cold moonlight",
+    "hemp_shroud_evidence": "cinematic photorealistic close-up of coarse hemp cloth and muddy grave soil laid out on a wooden mat beside a lit oil lamp, dramatic chiaroscuro lighting, folk mystery mood",
+    "uncle_guilty_face": "cinematic photorealistic medium close-up of an older Vietnamese man with a sweating, guilty face in harsh lantern light, tense dramatic shadows, night setting",
+    "pond_mist_dawn": "cinematic photorealistic shot of a quiet village pond at early dawn, thin mist rising over dark water, lotus stems and reed grass, somber peaceful atmosphere",
+    "incense_smoke_clearing": "cinematic photorealistic close-up of curling white incense smoke rising from a brass burner in front of a cracked mirror as first pale dawn light enters",
+    "ancestral_hall_quiet": "cinematic photorealistic interior of a traditional Vietnamese wooden house at daybreak, quiet ancestral altar, extinguished candle, calm resolved mood"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "mirror_crack_night",
+      "caption": "Gương nứt ngang mặt, nhang tắt ngóm.",
+      "text": "Vết nứt ngang mặt gương đỏ rực ánh đèn dầu. Ba nén nhang trên ban thờ bỗng tắt ngóm cùng lúc. Sau gáy Hoan lạnh buốt như có lưỡi dao kề sát."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost_behind_shoulder",
+      "caption": "Bóng áo nâu đứng sát sau lưng.",
+      "text": "Ai đang thở dốc ngay sau lưng Hoan? Bóng người đàn bà áo nâu sờn không hề lùi bước. Gà đầu làng chưa gáy, mà cơn rát cổ đã siết chặt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "white_rooster_ritual",
+      "caption": "Gà trắng bày lễ lúc canh ba.",
+      "text": "Đêm ấy là đúng canh ba tại xóm Ao Sen, làng Đông Yên. Hoan dọn mâm lễ gà trống trắng, trầu cau, rượu nếp đặt trước ban thờ tổ tiên. Anh quyết gọi oan hồn giữ miếu ra đối chất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hoan_kneeling_altar",
+      "caption": "Hoan quỳ khấn trước ban thờ cổ.",
+      "text": "Tôi đứng ngoài hiên nhìn Hoan quỳ thẳng lưng, giọng run nhưng không hề trốn chạy. Gương thờ trên ban vẫn phản chiếu căn nhà vắng, chỉ có góc kính nứt là ánh lên sắc xám đục. Từng tiếng thở của Hoan vang rõ giữa gian nhà gỗ im ắng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hemp_shroud_evidence",
+      "caption": "Mảnh sô gai và đất mộ tráo.",
+      "text": "Bên cạnh mâm lễ, Hoan đặt mảnh vải sô gai đào được dưới gốc cau sau nhà cùng nắm đất đen pha bùn ao. Đó là thứ gói ghém kẻ năm xưa đã tráo đất mộ phần của tổ tiên. Bóng dáng trong gương khẽ lay động khi ánh đèn chạm vào mảnh sô."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_shrine_midnight",
+      "caption": "Gió lạnh thổi từ miếu đầu làng.",
+      "text": "Gió đêm từ phía miếu đầu làng tràn qua sân gạch, mang theo mùi bùn ao tanh nồng. Trong gương, người đàn bà áo nâu hiện rõ đôi bàn tay dính bùn, ngón tay trỏ thẳng về phía gian buồng trong. Hoan bưng mâm lễ gà trắng bước ra sân, hướng thẳng về miếu cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "uncle_guilty_face",
+      "caption": "Người bác cả lộ vẻ hoảng loạn.",
+      "text": "Vừa chạm bậc thềm miếu, Hoan gọi lớn tên người bác cả đang nấp sau bụi tre. Ánh đèn dầu hắt lên gương mặt tái mét, mồ hôi vã đầy trán của ông ta. Đôi mắt người bác đảo liên hồi khi nhìn thấy mảnh vải sô gai trên tay cháu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost_behind_shoulder",
+      "caption": "Bóng ma đứng sau lưng kẻ gây nợ.",
+      "text": "Trong mặt gương cổ Hoan mang theo, bóng người đàn bà giữ miếu đã rời sau gáy Hoan để đứng ngay sau lưng người bác. Tiếng gà gáy canh ba vang lên vọng từ đầu xóm, nghe sắc như tiếng kim loại va vào nhau. Người bác lảo đảo quỵ xuống nền gạch lạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hemp_shroud_evidence",
+      "caption": "Lời thú nhận về vụ tráo đất mộ.",
+      "text": "Bị dồn đến bước đường cùng, người bác lắp bắp khai ra toàn bộ chuyện cũ. Năm xưa, vì tham phần đất đẹp gần gò cao, ông ta cùng tay chân đã tráo đất mộ phần và dìm người đàn bà giữ miếu xuống ao sâu khi bà phát hiện. Món nợ máu kéo dài qua bao mùa cấy gặt cuối cùng cũng chạm mặt sự thật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "white_rooster_ritual",
+      "caption": "Hoan thắp hương minh oan trước miếu.",
+      "text": "Hoan châm thêm ba nén nhang, đặt lễ gà trắng ngay trước cửa miếu làng Đông Yên. Anh khấn to từng lời, xin tổ tiên và người đàn bà giữ miếu chứng giám cho sự thật đã được phơi bày. Khói nhang quện vào sương đêm, phủ lên mâm lễ trắng muốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mirror_crack_night",
+      "caption": "Gương thờ ngừng phản chiếu bóng lạ.",
+      "text": "Tôi nhìn kỹ vào mặt gương thờ đặt trên chiếc bàn nhỏ trước sân miếu. Vết nứt ngang vẫn nằm đó, nhưng bóng người đàn bà áo nâu sờn không còn đứng sau lưng ai nữa. Mùi bùn ao tanh lạnh dần tan đi trong làn gió đêm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost_behind_shoulder",
+      "caption": "Ánh nhìn oan hồn dịu lại trước lễ.",
+      "text": "Khoảnh khắc cuối cùng hiện lên trong gương là dáng người đàn bà cúi đầu khẽ gật trước mâm lễ gà trắng. Nỗi oan ức bị dìm dưới ao sâu suốt bao năm dường như được trút bỏ phần nào. Cổ Hoan thôi rát buốt, hơi ấm từ ngọn đèn dầu lan nhẹ khắp bàn tay anh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond_mist_dawn",
+      "caption": "Ao làng mờ sương lúc rạng đông.",
+      "text": "Trời làng Đông Yên bắt đầu hửng sáng, sương mỏng giăng ngang mặt ao đầu xóm. Nước ao phẳng lặng, không còn gợn sóng lạ hay tiếng động kỳ quái như những đêm trước. Kẻ gây nghiệp phải đối diện với pháp luật và lương tâm mình sau bao năm giấu giếm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense_smoke_clearing",
+      "caption": "Khói nhang tan vào ánh sáng sớm.",
+      "text": "Nén nhang trên ban thờ cháy hết tàn, làn khói mảnh tan dần vào ánh nắng ban mai đầu tiên. Chiếc gương đồng cổ nằm yên trên ban thờ, không còn lời nguyền soi bóng mỗi canh ba. Sự thật được sáng tỏ đã khép lại chuỗi ngày kinh hoàng của cả dòng họ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ancestral_hall_quiet",
+      "caption": "Gian thờ yên tĩnh sau cơn bão nghiệp.",
+      "text": "Tôi dọn lại chén nước, bát cơm cúng trên ban thờ tổ tiên khi xóm làng đã thức giấc. Làm người ở đời, đất có thể dời nhưng đạo nghĩa và oan khuất không bao giờ chôn vùi mãi được. Cái gương thờ từ hôm nay chỉ còn là một vật kỷ niệm cũ kỹ trong nhà."
+    }
+  ]
+}

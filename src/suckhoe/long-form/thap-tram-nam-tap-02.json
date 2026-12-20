@@ -1,0 +1,127 @@
+{
+  "id": "thap-tram-nam-tap-02",
+  "arc": "thap-tram-nam",
+  "arcTitle": "THẠP TRĂM NĂM",
+  "episode": 2,
+  "slug": "thap-tram-nam-tap-02",
+  "title": "Búi Tóc Quấn Xương Sườn - Tiếng Gà Gáy Lạc Giọng",
+  "description": "Thay vì vàng ròng như lời đồn, lưỡi cuốc của Bảy Vui chạm vào búi tóc đen bện chặt quanh xương sườn trắng bệch và chiếc vòng bạc cũ kỹ. Từ đêm đó, tiếng gà trống gáy lạc giọng vang lên quanh miếu hoang và bóng người đàn bà ướt át bám theo kẻ đào mộ. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "thap-tram-nam"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Pale white human ribcage tangled in thick black hair with a tarnished silver bracelet",
+    "Hoarse crowing rooster perched on a weathered mossy shrine wall at night",
+    "Soaking wet woman figure with mud-stained face trailing behind a digging man in fog"
+  ],
+  "arcThumbAnchor": "Pale, emaciated female corpse face with long tangled black hair tightly wrapped around bleached human collarbones and jawbone, sunken hollow eyes staring from dark mud, wet soil clinging to skin",
+  "thumbTitle": "TÓC QUẤN XƯƠNG",
+  "scenePrompts": {
+    "bone_hair_jar": "Photorealistic cinematic close-up inside a cracked ancient Vietnamese ceramic jar at night, pale white human ribs tightly wrapped in wet black hair and a dull silver bracelet, oil lamp glow, moody shadows, 35mm film grain.",
+    "bay_vui_trembling": "Photorealistic cinematic medium shot of a Vietnamese man named Bay Vui kneeling beside a muddy pit at night, hands covered in dark mud and tangled hair, terrified expression lit by flickering kerosene lantern, deep shadows.",
+    "village_shrine_night": "Photorealistic cinematic wide shot of an old abandoned Vietnamese village shrine surrounded by bamboo and wet rice paddies at night, thick mist, eerie lantern light, damp earth, atmospheric horror.",
+    "rooster_crowing_dusk": "Photorealistic cinematic shot of a dark rooster with ruffled feathers perched on a cracked mossy brick wall of a rural shrine before dawn, heavy fog over rice fields, haunting cold lighting.",
+    "wet_woman_stalking": "Photorealistic cinematic shot of a soaking wet woman in dark traditional clothes with long wet hair and mud-streaked pale skin standing in mist behind a walking villager at night, blurred eerie depth of field.",
+    "ba_tu_telling_story": "Photorealistic cinematic portrait of an elderly Vietnamese woman in traditional brown blouse sitting by a wooden table with a brass teapot and rice wine cup in a dim rural home at night, warm low lamp light, calm storytelling mood.",
+    "muddy_paddy_path": "Photorealistic cinematic shot of a narrow muddy dirt path between flooded rice fields in rural Vietnam at night, footprints filled with water, cold mist rising from the ground, dim moonlight.",
+    "silver_bracelet_mud": "Photorealistic cinematic close-up of an old tarnished silver bracelet and tangled black strands caked in wet dark mud on a wooden tray beside a flickering oil lamp, moody rural Vietnamese setting.",
+    "lantern_shrine_gate": "Photorealistic cinematic shot of an old mossy brick gate of a village shrine at night, swinging oil lantern casting long shadows across wet stone steps and weeds, eerie Vietnamese folklore atmosphere."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "bone_hair_jar",
+      "caption": "Xương sườn trắng bệch quấn tóc đen.",
+      "text": "Xương sườn trắng bệch quấn chặt tóc đen. Không có vàng ròng. Chỉ có tóc rối và chiếc vòng bạc lạnh ngắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_vui_trembling",
+      "caption": "Ai đã nhét xương vào thạp cổ?",
+      "text": "Ai đã nhét bộ xương vào chiếc thạp cổ giữa đồng? Tại sao ngón tay Bảy Vui run lên khi chạm vào vòng bạc?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_vui_trembling",
+      "caption": "Mùi tanh bùn bốc lên giữa đồng.",
+      "text": "Gió đồng Gò Sậy thổi rát mặt. Mùi tanh bùn quyện mùi tóc ướt xộc thẳng vào mũi. Bảy Vui ngồi sụp bên miệng hố, mồ hôi vã như tắm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bone_hair_jar",
+      "caption": "Tóc bện chặt từng đốt xương.",
+      "text": "Tưởng cuốc trúng hũ vàng chôn giấu từ thời loạn lạc, ai dè lôi ra thứ khiến người sống rụng rời. Từng lọn tóc đen nhánh quấn siết quanh xương sườn, kéo căng như dây gân chưa đứt. Chiếc vòng bạc cũ xỉn nằm lọt thỏm giữa đám tóc ướt nhẹp bùn non."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver_bracelet_mud",
+      "caption": "Chiếc vòng bạc cũ mang dấu lạ.",
+      "text": "Bảy Vui gạt lớp bùn đọng trên mặt vòng bạc, thấy vài vạch khắc mờ như vết cào móng tay. Lời dặn cấm đào bới gò vong của ông Tư coi miếu vang lên văng vẳng bên tai. Nhưng lòng tham và nỗi sợ quấn lấy nhau, khiến gã chẳng dám vùi lại cho yên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_telling_story",
+      "caption": "Bà Tư kể chuyện đêm sau đào thạp.",
+      "text": "Quê mình có bát canh khoai sọ nấu với rau ngổ thơm lừng bữa chiều, thế mà tối ấy chẳng ai nuốt trôi. Tôi ngồi bên chén nước chè xanh, nghe tiếng chân bước bì bõm ngoài ngõ mà lòng thắt lại. Chuyện dữ bắt đầu từ lúc mặt trời tắt hẳn sau rặng tre."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_crowing_dusk",
+      "caption": "Gà trống gáy lạc giọng quanh miếu.",
+      "text": "Chưa tới canh ba, tiếng gà trống quanh miếu hoang bỗng cất lên lạc giọng, khàn đục như bị bóp nghẹt cổ. Tiếng gáy rền rĩ kéo dài rồi tắt lịm giữa sương mù dày đặc. Người trong xóm giật mình thức giấc, nghe rờn rợn sống lưng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_shrine_night",
+      "caption": "Miếu hoang chìm trong sương mù tối.",
+      "text": "Ngôi miếu cũ nằm cuối cánh đồng vốn ít người qua lại sau chạng vạng. Đêm nay, làn sương trắng quấn quanh mái ngói rêu phong, che khuất cả lối đi ra bờ ruộng. Không khí nặng trịch khiến ngọn đèn dầu trong nhà cũng chao đảo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy_paddy_path",
+      "caption": "Bảy Vui bước vội trên bờ ruộng.",
+      "text": "Bảy Vui vẫn lén ra đồng kiểm tra chiếc thạp lần nữa, chân bước vội trên con đường đất trơn trượt. Mỗi bước chân lún sâu để lại vũng nước đục ngầu dưới ánh trăng mờ. Gã ngoái nhìn sau lưng, chỉ thấy bờ cỏ lay động trong gió lạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_woman_stalking",
+      "caption": "Bóng đàn bà ướt át bám theo sau.",
+      "text": "Rồi gã khựng lại khi thấy một bóng người đàn bà ướt sũng đứng cách vài bước chân. Tóc đen dài bết nước rủ che nửa khuôn mặt nhợt nhạt dính bùn đất. Bóng ấy không phát ra tiếng động, chỉ lặng lẽ nhích từng bước theo gót chân gã."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_woman_stalking",
+      "caption": "Bước chân ướt át không rời gót.",
+      "text": "Bảy Vui tăng tốc sải bước, bóng người đàn bà cũng sải bước theo đúng nhịp ấy. Nước từ vạt áo ướt át nhỏ giọt xuống nền đất khô khốc. Dù gã rẽ sang lối bờ mương hẹp, hình bóng ấy vẫn bám sát không rời."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern_shrine_gate",
+      "caption": "Ánh đèn dầu le lói trước cổng miếu.",
+      "text": "Gã chạy bán sống bán chết về phía cổng miếu, nơi ánh đèn dầu le lói hắt ra từ gian thờ. Tiếng gió lùa qua khe cửa nghe như tiếng người thở dốc ngay sau gáy. Bàn tay bám chặt cổng gạch của gã lạnh buốt như vừa cầm phải băng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver_bracelet_mud",
+      "caption": "Chiếc vòng bạc bị bỏ lại bên thạp.",
+      "text": "Khi về tới nhà, Bảy Vui mới sực nhớ mình đánh rơi chiếc vòng bạc ngay cạnh miệng thạp. Gã định quay lại nhặt vì sợ mang họa vào thân, nhưng cánh cửa gỗ cứ rung lên bần bật. Bên ngoài sân, tiếng gà gáy lạc giọng lại vang lên một lần nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_shrine_night",
+      "caption": "Sáng hôm sau tin dữ lan khắp xóm.",
+      "text": "Sáng hôm sau, cả xóm chưa kịp dọn mâm cơm sáng đã nghe tin dữ truyền đi nhanh như gió. Có kẻ lạ mặt từng lảng vảng quanh gò thạp giờ gặp nạn ngay trong đêm. Lời cảnh báo của ông Tư coi miếu hóa ra chưa chạm tới phần sâu nhất của oan khuất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_telling_story",
+      "caption": "Bí mật chiếc vòng bạc chưa khép lại.",
+      "text": "Tôi nhấp ngụm trà nguội, nhìn ra khoảng sân tối đen ngoài hiên mà lòng nặng trĩu. Chiếc vòng bạc cũ kỹ ấy không chỉ là món đồ vô chủ nằm lẫn trong bùn đất. Ai đã đeo nó, và oán hận nào đang lần mò từng người một?"
+    }
+  ]
+}

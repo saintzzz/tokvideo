@@ -1,0 +1,127 @@
+{
+  "id": "thap-tram-nam-tap-04",
+  "arc": "thap-tram-nam",
+  "arcTitle": "THẠP TRĂM NĂM",
+  "episode": 4,
+  "slug": "thap-tram-nam-tap-04",
+  "title": "Giam Sống Yểm Của - Khuôn Mặt Bùn Đất Trước Ngõ",
+  "description": "Từ chiếc vòng bạc cũ kỹ, bà cụ giữ hương ở miếu làng mở ra uẩn khúc cô Út Lành bị giam sống trong thạp để yểm của cải nhà hào lý. Càng chạm gần chân tướng kẻ đẩy cô xuống hố, khuôn mặt xương xẩu đẫm bùn đất càng hiện rõ trước cửa từng nhà. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "thap-tram-nam"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "skeletal woman face caked in wet mud peering past wooden village gate at night",
+    "iron latch bolted shut over a dark buried ceramic jar with damp hair seeping out",
+    "old silver bangle resting beside muddy footprints on a dark brick threshold"
+  ],
+  "arcThumbAnchor": "Pale, emaciated female corpse face with long tangled black hair tightly wrapped around bleached human collarbones and jawbone, sunken hollow eyes staring from dark mud, wet soil clinging to skin",
+  "thumbTitle": "GIAM SỐNG YỂM OF",
+  "scenePrompts": {
+    "muddy-face-gate": "Cinematic photorealistic horror scene at night in a rural Vietnamese village, skeletal woman face caked in wet mud and damp black hair faintly visible in the dark beside a weathered wooden gate, moody moonlight, volumetric mist, 35mm film grain.",
+    "incense-keeper-shrine": "Cinematic photorealistic scene inside a dimly lit old Vietnamese village shrine at night, frail elderly woman tending smoldering incense sticks, warm amber glow against dark shadows, authentic wooden altar, 35mm film grain.",
+    "sealed-jar-pit": "Cinematic photorealistic dark historical flashback in an old Vietnamese courtyard at night, heavy stone slab and iron bar sealing a large ancient ceramic jar buried in earth, cold blue moonlight, dramatic shadows, 35mm film grain.",
+    "silver-bangle-clue": "Cinematic photorealistic close-up on a dark wooden table by oil lamp light, a tarnished old silver bangle beside dried mud flakes and an old land deed, tense atmosphere, shallow depth of field, 35mm film grain.",
+    "harrow-family-manor": "Cinematic photorealistic night shot of a grand old Vietnamese tiled brick manor house with heavy carved wooden doors, eerie fog creeping across the courtyard, ominous stillness, 35mm film grain.",
+    "muddy-footprints-yard": "Cinematic photorealistic close-up of wet muddy footprints and dark streaks on worn red courtyard bricks at night, dim lantern light, damp soil texture, suspenseful horror mood, 35mm film grain.",
+    "villagers-whispering-lane": "Cinematic photorealistic night scene in a narrow Vietnamese village lane, frightened villagers standing in doorways holding small oil lamps, heavy shadows, anxious expressions, 35mm film grain.",
+    "lantern-night-walk": "Cinematic photorealistic shot of an old man walking along a dark earthen path at night holding a flickering oil lantern, tall bamboo shadows swaying in wind, eerie atmosphere, 35mm film grain.",
+    "charred-incense-ash": "Cinematic photorealistic macro shot of curling gray smoke and fallen ash from burnt incense sticks on a dark altar tray at night, somber mood, low-key lighting, 35mm film grain."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "muddy-face-gate",
+      "caption": "Khuôn mặt bùn đất áp sát cánh cổng gỗ.",
+      "text": "Khuôn mặt xương xẩu đẫm bùn đất áp sát cánh cổng gỗ. Hai hốc mắt sâu hoắm nhìn thẳng vào thềm nhà. Tóc đen ướt sũng rủ xuống che nửa gò má."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy-face-gate",
+      "caption": "Bóng vong tìm ai giữa đêm khuya?",
+      "text": "Bóng vong ấy tìm ai giữa đêm khuya? Ai đã đẩy người con gái xấu số xuống đáy thạp sâu? Cái giá phải trả đang gõ từng nhịp lên cánh cửa đóng then."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bangle-clue",
+      "caption": "Chiếc vòng bạc hé lộ thân phận Út Lành.",
+      "text": "Sau cái chết của Thìn cò ở xóm Gò, ông Tư cầm chiếc vòng bạc cũ kỹ lên miếu. Bà cụ giữ hương nhìn thoáng qua đã rùng mình nhận ra vật của cô Út Lành. Làng Đồng Mạ xưa vốn nghèo rớt mồng tơi, chỉ có nhà hào lý cũ mới sắm nổi bạc nén."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense-keeper-shrine",
+      "caption": "Bà cụ giữ hương kể chuyện giam sống.",
+      "text": "Bà cụ giữ hương năm nay đã ngoài tám mươi, mắt mờ nhưng trí nhớ sắc như dao cau. Bà bảo mùa mất mùa năm xưa, Út Lành chẳng hề bỏ trốn theo trai như lời đồn. Cô bé bị chính người trong nhà hào lý nhốt sống xuống thạp để trấn yểm của cải giấu kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-jar-pit",
+      "caption": "Tục yểm của bằng sinh mạng người.",
+      "text": "Người đời tham vàng tiếc của thường bày ra tà thuật yểm bùa giữ của. Kẻ ác chọn một mạng sống hiền lành, ép vào chiếc thạp cổ rồi chôn sâu dưới đất. Họ tin rằng oan khí bị nén chặt sẽ giữ cho đống vàng bạc không bao giờ lọt ra ngoài."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "harrow-family-manor",
+      "caption": "Dòng họ giàu nhất vùng mang nợ máu.",
+      "text": "Nghe đến đây, ai cũng nín thở khi bà cụ nhắc tới tổ tiên của dòng họ đang giàu nhất vùng. Căn nhà ngói ba gian bề thế nhất làng Đồng Mạ ngày nay dựng lên từ chính mảnh đất gò thạp ấy. Bao đời con cháu ăn trắng mặc trơn mà không hay nền móng dưới chân mình thấm đầy nước mắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy-footprints-yard",
+      "caption": "Dấu chân bùn nhão xuất hiện trước ngõ.",
+      "text": "Tối hôm sau, vừa chập choạng tối, nhà trưởng họ nghe tiếng gõ nhè nhẹ ngoài cổng. Bước ra soi đèn, ông ta chết lặng thấy vệt bùn đen nhão nhoét in rõ thành từng bước chân. Mùi tanh nồng của đất ẩm dưới sâu bốc lên ngai ngái giữa sân gạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy-face-gate",
+      "caption": "Gương mặt hốc hác hiện rõ qua khe cửa.",
+      "text": "Ánh đèn dầu lay nhẹ làm lộ khuôn mặt xương xẩu đẫm bùn đất đứng ngay sau chấn song. Đôi môi thâm tím mấp máy như gọi tên người đã từng sai người dìm mình xuống hố. Ông trưởng họ vội sập cửa cài then, lưng toát mồ hôi lạnh dù gió đêm thổi se sắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "villagers-whispering-lane",
+      "caption": "Người dân xì xào chuyện oan hồn đòi nợ.",
+      "text": "Tin đồn lan nhanh khắp xóm như lửa bén rơm khô. Dân làng tụ tập đầu ngõ bàn tán râm ran, ai cũng sợ hãi không dám bước ra khỏi nhà sau chạng vạng. Chén chè xanh nguội ngắt trên bàn cũng chẳng ai buồn nhấp vì lòng nặng trĩu nỗi lo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern-night-walk",
+      "caption": "Ông Tư đi tuần quanh gò thạp giữa đêm.",
+      "text": "Ông Tư xách đèn bão đi dọc bờ ruộng dẫn ra gò thạp để kiểm tra lại lớp đất đào dở. Gió đồng thổi ào ào qua rặng tre khiến ngọn đèn chao đảo liên hồi. Từ xa vọng lại tiếng bước chân lội bùn bì bõm, đều đặn mà không hề có tiếng thở."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed-jar-pit",
+      "caption": "Lời nguyền yểm của phản phệ ngược lại.",
+      "text": "Bà cụ giữ hương dặn kỹ rằng khi bí mật bị khui ra, bùa yểm mất thiêng. Oan hồn bị giam cầm suốt trăm năm sẽ lần theo huyết thống để đòi từng giọt máu nợ. Càng nhiều người biết sự thật, bóng vong càng hiện rõ khuôn mặt xương xẩu đẫm bùn đất trước cửa từng nhà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy-face-gate",
+      "caption": "Từng cánh cửa trong làng đều bị gõ.",
+      "text": "Đến canh hai, không chỉ nhà trưởng họ mà hai căn nhà bà con xa gần cũng nghe tiếng gọi khẽ. Từng vệt bùn non bám trên bậu cửa như dấu tay níu kéo của người chưa siêu thoát. Ai từng hưởng lộc từ mảnh đất ấy đều thấy lòng mình bất an khôn nguôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "charred-incense-ash",
+      "caption": "Nén hương trên bàn thờ tắt ngúm bất thường.",
+      "text": "Trong gian thờ nhà hào lý, nén hương dâng lên bỗng cong gập rồi tắt ngúm dù cửa nẻo kín mít. Tàn tro rơi xuống mặt đĩa tạo thành đường ngoằn ngoèo giống hệt búi tóc rối quấn quanh xương. Không khí trong nhà đặc quánh lại khiến ngọn đèn dầu cũng phải thu nhỏ đầu lửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "harrow-family-manor",
+      "caption": "Kẻ thừa kế cố giấu nhẹm vết nhơ gia tộc.",
+      "text": "Dù thấy điềm dữ dồn dập, người thừa kế đương thời vẫn cố giấu nhẹm mọi chuyện vì sợ mất danh tiếng. Hắn cho người khóa chặt cổng lớn, thuê thêm người canh gác quanh khu đất gò thạp. Hắn tưởng khóa được cổng nhà là khóa được cả oan khuất kéo dài suốt một thế kỷ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern-night-walk",
+      "caption": "Đêm tàn báo hiệu màn đối mặt khốc liệt.",
+      "text": "Gà rừng ngoài bìa rừng chưa kịp cất tiếng gáy sáng thì bóng tối đã dày đặc hơn bao giờ hết. Bóng dáng người đàn bà ướt sũng đang hướng thẳng về phía gò thạp nơi kẻ nắm giữ mảnh đất đang đứng. Món nợ máu trăm năm sắp bước vào giờ tính sổ rùng rợn nhất."
+    }
+  ]
+}

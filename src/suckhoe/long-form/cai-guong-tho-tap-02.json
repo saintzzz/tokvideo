@@ -1,0 +1,128 @@
+{
+  "id": "cai-guong-tho-tap-02",
+  "arc": "cai-guong-tho",
+  "arcTitle": "CÁI GƯƠNG THỜ",
+  "episode": 2,
+  "slug": "cai-guong-tho-tap-02",
+  "title": "Mùi Bùn Ao Sau Gáy - Bàn Tay Lạnh Dưới Gốc Cau",
+  "description": "Mùi bùn ao tanh nồng bốc lên từ chiếc gương đồng cổ, mỗi tiếng gà canh ba lại kéo bóng người sau gáy Hoan xích lại gần hơn. Khi đào gốc cau sau nhà, Hoan chạm tay vào mảnh vải sô gai quấn bàn tay lạnh ngắt. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-guong-tho"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Cold pale human hand wrapped in rough hemp sackcloth emerging from dark soil beneath betel palm roots",
+    "Wet black pond mud smear and scattered black chicken feathers beside an antique bronze mirror",
+    "Close-up of a stinging red cut across a man's back neck with a shadowy silhouette behind him"
+  ],
+  "arcThumbAnchor": "pale female ghost with dark bloodstained neck and hollow staring eyes standing silently behind a villager in dim candlelight",
+  "thumbTitle": "TAY LẠNH DƯỚI CAU",
+  "scenePrompts": {
+    "muddy_mirror_close": "Close-up cinematic shot of an old tarnished bronze mirror on a wooden altar reflecting a faint woman silhouette, smeared dark pond mud and black chicken feathers resting on the altar edge, dim oil lamp, photorealistic, 8k",
+    "hoan_nape_stinging": "Medium shot from behind a young Vietnamese man sitting near a wooden altar in the dark, hand touching his stinging back neck, eerie dim reflection in a bronze mirror ahead, moody shadows, photorealistic, 8k",
+    "rooster_crow_shrine": "Nighttime wide shot of a rustic Vietnamese village shrine and bamboo hedge under mist, dark shadows, dim lantern light, quiet ominous atmosphere, photorealistic, 8k",
+    "footstep_closer_mirror": "Low-angle suspense shot looking past a wooden table toward an antique bronze mirror at midnight, shadow figure behind a man appearing slightly closer, flickering candle, photorealistic, 8k",
+    "backyard_areca_trees": "Nighttime shot of tall areca palm trees and damp earth behind an old tiled Vietnamese house, silver moonlight through leaves, digging spade leaning against trunk, photorealistic, 8k",
+    "digging_damp_soil": "Close-up shot of a metal spade cutting into dark wet earth and tangled roots under an areca tree at night, faint lantern light, gritty soil texture, photorealistic, 8k",
+    "hemp_cloth_cold_hand": "Close-up horror shot in dark soil showing rough woven hemp sackcloth wrapped around a pale lifeless hand, dirt clinging to fingers, dim flashlight beam, photorealistic, 8k",
+    "ba_tu_telling_story": "Medium shot of an elderly Vietnamese woman with grey hair bunned neatly in dark attire, sitting by a warm oil lamp at night with a calm grave expression, photorealistic, 8k",
+    "village_pond_fog": "Nighttime shot of a quiet rural Vietnamese pond covered in thin mist and water weeds near old trees, dark water reflection, eerie stillness, photorealistic, 8k",
+    "altar_incense_midnight": "Medium shot of a traditional Vietnamese ancestral altar at midnight with glowing incense sticks, bronze mirror, tea cup, deep shadows in a brick house, photorealistic, 8k"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "muddy_mirror_close",
+      "caption": "Mùi bùn ao tanh nồng bám trên gương đồng",
+      "text": "Mùi bùn ao tanh nồng xộc thẳng vào mũi. Trên mép gương đồng dính vệt bùn đen ướt nhẹp. Vài sợi lông gà đen nằm vương bên chân đèn dầu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hoan_nape_stinging",
+      "caption": "Sau gáy Hoan rát buốt như bị cứa",
+      "text": "Ai đặt bùn ao lên ban thờ lúc nửa đêm? Sau gáy Hoan rát buốt như bị lưỡi dao cứa. Bóng đàn bà áo nâu sờn vẫn đứng im sau lưng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_crow_shrine",
+      "caption": "Tiếng gà gáy canh ba vang ngoài miếu",
+      "text": "Ở làng Kim Trì, canh ba vừa điểm thì tiếng gà gáy vang lên ngoài miếu đầu làng. Hoan nín thở nhìn chăm chăm vào mặt gương đồng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "footstep_closer_mirror",
+      "caption": "Mỗi tiếng gà gáy, bóng ma nhích thêm bước",
+      "text": "Tiếng gà gáy thứ nhất dứt, bóng người trong gương nhích tới nửa bước. Tiếng gà thứ hai vọng qua rặng tre, mũi Hoan sực mùi nước ao tù đọng. Thằng Hoan cứng đờ người trên phản gỗ, mồ hôi lạnh chảy ròng ròng xuống cổ áo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_incense_midnight",
+      "caption": "Đêm trước Hoan lén lau gương tổ tiên",
+      "text": "Đêm trước, Hoan lén lau sáng chiếc gương đồng cổ trên ban thờ tổ tiên rồi soi bóng mình giữa khuya. Từ lúc đó, cổ anh cứ râm ran rát bỏng mỗi lần mặt gương ánh lên. Trong nhà yên ắng đến mức nghe rõ từng hạt sương rơi trên mái ngói."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "footstep_closer_mirror",
+      "caption": "Bóng sau gáy áp sát hơn qua gương",
+      "text": "Tiếng gà gáy thứ ba vang lên chát chúa ngoài ngõ. Trong mặt gương mờ đục, bóng đàn bà áo nâu sờn đã đứng sát ngay sau gáy Hoan. Gương không phản chiếu căn phòng trống phía sau, chỉ có dáng người kia lặng lẽ rình rập."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy_mirror_close",
+      "caption": "Lông gà đen và bùn ao trên ban thờ",
+      "text": "Hoan đưa tay quệt nhẹ lên mặt gỗ trước gương, đầu ngón tay dính đầy bùn non lạnh ngắt. Sợi lông gà đen khô cứng nằm cạnh chén nước chè cúng đã nguội ngắt từ tối. Cái mùi tanh ấy giống hệt mùi nước dưới ao làng những ngày nắng gắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "backyard_areca_trees",
+      "caption": "Hoan ra sau vườn nhìn gốc cau cũ",
+      "text": "Không ngủ nổi tới sáng, Hoan vác cuốc ra khoảng đất sau nhà. Hàng cau già che kín một góc vườn ẩm thấp, cỏ dại mọc um tùm quanh gốc. Đất dưới gốc cau mềm hơn hẳn những luống khoai lang bên cạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "digging_damp_soil",
+      "caption": "Lưỡi cuốc xắn sâu vào lớp đất ướt",
+      "text": "Hoan nhổ từng nhát cuốc sâu xuống lớp đất bùn sẫm màu. Đất đào lên ẩm ướt và nặng trịch như vừa được vớt từ đáy ao lên. Càng đào sâu xuống dưới rễ cau, mùi bùn tanh càng nồng nặc hơn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hemp_cloth_cold_hand",
+      "caption": "Chạm vải sô gai quấn bàn tay lạnh ngắt",
+      "text": "Lưỡi cuốc khẽ khựng lại giữa đám rễ tơ chằng chịt. Hoan gạt lớp đất đen sang bên rồi sững người khi thấy mảnh vải sô gai thô ráp. Bên trong lớp vải quấn chặt là một bàn tay lạnh ngắt, ngón tay cứng đơ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hemp_cloth_cold_hand",
+      "caption": "Bàn tay vùi sâu dưới gốc cau sau nhà",
+      "text": "Bàn tay ấy trắng bệch như ngâm nước lâu ngày, vẫn vương chút bùn đen ở kẽ móng. Mảnh vải sô gai mục nát bám chặt vào cổ tay gầy guộc. Hoan buông vội cán cuốc, lùi lại mấy bước mà chân tay run bần bật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_pond_fog",
+      "caption": "Ao làng và gốc cau có mối liên hệ",
+      "text": "Ao làng cách sau vườn chỉ một bờ tre thưa thớt. Đất đắp quanh gốc cau sao lại mang mùi bùn ao và dấu vết vải sô gai? Chôn giấu thứ gì dưới đất vườn nhà mình suốt bao năm nay, gia đình Hoan chưa từng ai nhắc tới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hoan_nape_stinging",
+      "caption": "Vết rát trên gáy bỗng nhói lên dữ dội",
+      "text": "Ngay lúc bàn tay lạnh ngắt hiện ra trong hố đất, gáy Hoan lại rát buốt như vừa bị cứa thêm một đường. Trong đầu anh văng vẳng tiếng gà gáy canh ba dù trời đã rạng sáng. Cái gương đồng trên ban thờ dường như đang chờ đêm xuống để soi tiếp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_telling_story",
+      "caption": "Bà Tư giữ miếu biết bí mật năm xưa",
+      "text": "Chuyện này chỉ có người trông miếu lâu năm như tôi mới tường tận đầu đuôi. Chiếc gương thờ kia không chỉ soi bóng người sống, mà còn giữ lại oan khuất cũ. Đêm nay mà Hoan còn nhìn vào gương, bóng người sau lưng sẽ chẳng dừng lại nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_telling_story",
+      "caption": "Bí mật người đàn bà giữ miếu sắp hé lộ",
+      "text": "Người đàn bà mặc áo nâu sờn ấy rốt cuộc là ai mà bám theo con cháu nhà Hoan? Vì sao bàn tay quấn vải sô gai lại nằm vùi dưới gốc cau sau nhà? Tôi sẽ kể rõ đầu đuôi chuyện cũ dưới ao làng ngay ở tập sau."
+    }
+  ]
+}

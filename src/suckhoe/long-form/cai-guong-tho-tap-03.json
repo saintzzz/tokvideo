@@ -1,0 +1,134 @@
+{
+  "id": "cai-guong-tho-tap-03",
+  "arc": "cai-guong-tho",
+  "arcTitle": "CÁI GƯƠNG THỜ",
+  "episode": 3,
+  "slug": "cai-guong-tho-tap-03",
+  "title": "Bàn Tay Dính Vải Sô Gai - Tiếng Gà Canh Ba Đòi Nợ",
+  "description": "Đào gốc cau xong, Hoan mới hay bàn tay lạnh ngắt dưới đất gắn liền với oan hồn người giữ miếu năm xưa. Bà Tư mở khóa ký ức về vụ tráo đất mộ phần và lời nguyền theo tiếng gà canh ba. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-guong-tho"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Cold pale severed hand wrapped in rough hemp mourning cloth emerging from wet black soil",
+    "Black rooster feathers and dark pond mud smeared across an old bronze mirror",
+    "Sunken village pond at night with pale fingers gripping wet reeds"
+  ],
+  "arcThumbAnchor": "pale female ghost with dark bloodstained neck and hollow staring eyes standing silently behind a villager in dim candlelight",
+  "thumbTitle": "AO LÀNG DÌM OAN",
+  "scenePrompts": {
+    "hand_in_soil": "Close-up cinematic shot of a pale cold hand wrapped in coarse rough hemp cloth buried in dark damp garden soil beside a betel palm root at night, dim oil lantern light, Vietnamese folk horror photorealistic",
+    "hoan_shocked": "Young Vietnamese man kneeling in a dim backyard at night, terrified expression, cold sweat on face, rough hemp fabric in hand, moody shadows, photorealistic film grain",
+    "ba_tu_shrine": "Elderly Vietnamese woman keeper of an ancient village shrine sitting in low candlelight, weathered face, calm yet grave expression, incense smoke curling in dark room, photorealistic",
+    "sunken_pond": "Dark misty Vietnamese village pond at midnight, still black water, reed grass along bank, faint eerie mist rising, low-key moonlight, photorealistic cinema",
+    "grave_soil_swap": "Nighttime view of old earthen tombs and freshly dug damp soil in a rural Vietnamese cemetery, faint lantern glow, heavy eerie atmosphere, photorealistic",
+    "bronze_mirror_night": "Tarnished antique round bronze mirror on a dark wooden ancestral altar at night, flickering candle flame, faint ghostly silhouette behind shoulder in reflection, photorealistic",
+    "rooster_crow_dawn": "Black rooster perched on a weathered wooden fence near a village shrine before dawn, dim twilight fog, tense ominous atmosphere, photorealistic",
+    "hoan_neck_burn": "Close-up of a young Vietnamese man turning his head in a dimly lit room at night, red irritated mark on back of neck, anxious eyes, photorealistic",
+    "ancestral_hall": "Traditional northern Vietnamese wooden house interior at night, dark carved pillars, brass incense burner, faint candle glow, quiet dread, photorealistic",
+    "pond_bank_reeds": "Wet muddy bank of a village pond at night with tangled reeds and scattered black feathers, cold damp texture, photorealistic cinema"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "hand_in_soil",
+      "caption": "Vải sô gai quấn quanh bàn tay lạnh",
+      "text": "Mảnh vải sô gai thô ráp quấn chặt bàn tay lạnh ngắt. Đất đen ướt đẫm quanh gốc cau. Đầu ngón tay trồi lên giữa lớp bùn nhão."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hoan_shocked",
+      "caption": "Bàn tay dưới đất thuộc về ai?",
+      "text": "Bàn tay đó chôn dưới vườn nhà Hoan từ bao giờ. Ai đã cắt rời rồi giấu kín ở đây. Vì sao nó lại trồi lên đúng lúc này?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_shrine",
+      "caption": "Hoan mang nỗi sợ tìm gặp Bà Tư",
+      "text": "Hoan vùi vội đất lại rồi chạy thẳng ra miếu đầu làng. Đèn dầu leo lét hắt bóng lên vách đất. Bà Tư ngồi im bên lư hương nguội."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sunken_pond",
+      "caption": "Ao làng từng nhận chìm một mạng người",
+      "text": "Bà Tư kể chuyện cũ của làng Đồng Chiêm với giọng khàn đặc. Mùa mưa năm ấy, nước ao dâng ngập bờ cỏ. Có người đàn bà giữ miếu bị dìm chết ngay dưới làn nước đen đó. Bà ấy đi theo từng bước chân của Hoan từ tối qua."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grave_soil_swap",
+      "caption": "Vụ tráo đất mộ phần bị phát giác",
+      "text": "Năm xưa, vài người lớn trong họ nhà Hoan âm thầm tráo đất mộ phần. Họ lấy đất phong thủy tốt đắp cho mồ mả nhà mình, rồi đẩy đất xấu sang phần mộ người khác. Bà giữ miếu trông thấy sự việc nên đem chuyện ra tố cáo trước làng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_shrine",
+      "caption": "Lời tố cáo đổi bằng cái chết oan",
+      "text": "Những kẻ tham đất không chịu để chuyện vỡ lở. Đêm tối, họ kéo bà giữ miếu ra bờ ao làng rồi dìm xuống nước cho tắt thở. Xác bà chìm nghỉm trong bùn, chẳng ai dám đứng ra làm chứng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hand_in_soil",
+      "caption": "Bàn tay giữ miếu nằm lại dưới gốc cau",
+      "text": "Lúc bị lôi đi, bà giữ miếu bám chặt lấy mép xuồng và cào rách tay người khác. Có kẻ hận bà nên chặt đứt một bàn tay rồi chôn giấu. Mảnh vải sô gai quấn quanh cổ tay chính là vải tang của dòng họ năm ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bronze_mirror_night",
+      "caption": "Gương thờ mở lối cho oan hồn trở về",
+      "text": "Từ ngày chiếc gương đồng cổ được đặt lên ban thờ tổ tiên, mặt gương như mở ra một lối đi khác. Bóng người đàn bà mặc áo nâu sờn không còn nằm im dưới đáy ao nữa. Mỗi đêm, bà đứng sau lưng người soi gương để đòi lại công bằng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_crow_dawn",
+      "caption": "Tiếng gà canh ba gọi bóng ma tiến tới",
+      "text": "Bà Tư dặn Hoan phải nhớ kỹ quy luật của canh ba. Khi tiếng gà gáy đầu tiên vang lên ngoài miếu, linh khí đất trời chuyển động. Oan hồn mượn tiếng gà gáy để nhích lại gần con cháu kẻ gây nghiệp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hoan_neck_burn",
+      "caption": "Vết rát sau gáy là dấu vết bị nhắm tới",
+      "text": "Hoan đưa tay sờ lên gáy mình, nơi da thịt vẫn rát buốt như vừa bị cứa. Bà Tư bảo vết rát ấy không phải ngẫu nhiên mà có. Đó là dấu hiệu oan hồn đã khóa chặt hơi thở của anh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond_bank_reeds",
+      "caption": "Mùi bùn ao và lông gà đen bám theo",
+      "text": "Mỗi lần bóng người trong gương tiến thêm một bước, mùi bùn ao tanh nồng lại xộc vào mũi. Những sợi lông gà đen rụng rải rác trên lối đi gần ao. Vong hồn gom đủ hơi lạnh để tính sổ từng người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ancestral_hall",
+      "caption": "Gian thờ tổ tiên nặng trĩu uẩn khúc",
+      "text": "Hoan trở về nhà khi mâm cơm nguội ngắt trên bàn gỗ. Trong gian thờ, khói nhang quẩn quanh mặt gương đồng mờ đục. Từng lời kể của Bà Tư khiến Hoan thấy mình đang đứng giữa một bản án cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bronze_mirror_night",
+      "caption": "Mặt gương phản chiếu ánh nhìn oán hờn",
+      "text": "Hoan không dám nhìn thẳng vào mặt gương nhưng vẫn thấy bóng mờ chuyển động. Ánh mắt người đàn bà áo nâu sờn hướng thẳng về phía anh. Không ai trong nhà hay biết chuyện tráo đất năm xưa đã bị khơi lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grave_soil_swap",
+      "caption": "Món nợ đất mộ phần chưa từng khép lại",
+      "text": "Đất mộ phần tráo đổi năm xưa vẫn nằm yên dưới cỏ dại, nhưng oan khuất thì chưa từng nguôi. Người gây nghiệp có thể đã già hoặc đã khuất, còn con cháu phải gánh phần nghiệp báo. Gương thờ soi rõ từng mối liên kết máu mủ không thể chối cãi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_crow_dawn",
+      "caption": "Canh ba sắp điểm, hiểm nguy cận kề",
+      "text": "Ngoài đầu làng, gió đêm thổi xào xạc qua rặng tre. Chỉ còn ít phút nữa là tới canh ba, lúc tiếng gà gáy cất lên. Hoan biết mình không thể trốn mãi sau cánh cửa đóng kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sunken_pond",
+      "caption": "Nước ao làng dậy sóng giữa đêm khuya",
+      "text": "Từ phía ao làng gần miếu, mặt nước tối đen khẽ gợn sóng dù không có gió. Một biến cố dữ dội đang chờ sẵn ngay bên bờ ao. Đêm nay, món nợ máu sẽ lộ diện rõ ràng hơn bao giờ hết."
+    }
+  ]
+}

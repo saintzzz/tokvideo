@@ -136,6 +136,16 @@ import BenDoCuTap02 from "./ben-do-cu-tap-02.json";
 import BenDoCuTap03 from "./ben-do-cu-tap-03.json";
 import BenDoCuTap04 from "./ben-do-cu-tap-04.json";
 import BenDoCuTap05 from "./ben-do-cu-tap-05.json";
+import CaiGuongThoTap01 from "./cai-guong-tho-tap-01.json";
+import CaiGuongThoTap02 from "./cai-guong-tho-tap-02.json";
+import CaiGuongThoTap03 from "./cai-guong-tho-tap-03.json";
+import CaiGuongThoTap04 from "./cai-guong-tho-tap-04.json";
+import CaiGuongThoTap05 from "./cai-guong-tho-tap-05.json";
+import ThapTramNamTap01 from "./thap-tram-nam-tap-01.json";
+import ThapTramNamTap02 from "./thap-tram-nam-tap-02.json";
+import ThapTramNamTap03 from "./thap-tram-nam-tap-03.json";
+import ThapTramNamTap04 from "./thap-tram-nam-tap-04.json";
+import ThapTramNamTap05 from "./thap-tram-nam-tap-05.json";
 export const LONG_FORM_EPISODES: LongFormEpisode[] = [
   baNgayTruocDamCuoi,
   threeDaysBeforeTheWedding,
@@ -321,4 +331,14 @@ export const LONG_FORM_EPISODES: LongFormEpisode[] = [
   BenDoCuTap03,
   BenDoCuTap04,
   BenDoCuTap05,
+  CaiGuongThoTap01,
+  CaiGuongThoTap02,
+  CaiGuongThoTap03,
+  CaiGuongThoTap04,
+  CaiGuongThoTap05,
+  ThapTramNamTap01,
+  ThapTramNamTap02,
+  ThapTramNamTap03,
+  ThapTramNamTap04,
+  ThapTramNamTap05,
 ] as LongFormEpisode[];

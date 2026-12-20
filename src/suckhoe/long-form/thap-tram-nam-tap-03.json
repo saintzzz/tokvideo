@@ -1,0 +1,128 @@
+{
+  "id": "thap-tram-nam-tap-03",
+  "arc": "thap-tram-nam",
+  "arcTitle": "THẠP TRĂM NĂM",
+  "episode": 3,
+  "slug": "thap-tram-nam-tap-03",
+  "title": "Vết Siết Trên Cổ Tay Thìn Cò - Chiếc Vòng Bạc Mùa Mất Mùa",
+  "description": "Gã lái buôn đồng nát Thìn cò gục chết bất thường với lằn siết kỳ lạ quanh cổ tay. Ông Tư coi miếu lần ra manh mối từ chiếc vòng bạc cũ, gọi về oan hồn cô Út Lành từ mùa đói trăm năm trước. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "thap-tram-nam"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "dead man wrist with deep dark strangulation marks made of wet black hair strands",
+    "tarnished old silver bracelet covered in dark mud beside pale human bones",
+    "old village keeper examining an antique silver bangle with a flickering oil lamp at night"
+  ],
+  "arcThumbAnchor": "Pale, emaciated female corpse face with long tangled black hair tightly wrapped around bleached human collarbones and jawbone, sunken hollow eyes staring from dark mud, wet soil clinging to skin",
+  "thumbTitle": "VẾT TÓC SIẾT CỔ",
+  "scenePrompts": {
+    "dead-man-wrist": "Close up cinematic shot of a pale man lying motionless on a wooden bed at night, dark strangulation marks like tangled hair around his wrist, dim yellow oil lamp light, gritty Vietnamese village horror atmosphere, photorealistic, film grain",
+    "village-courtyard-dawn": "Early morning mist over a traditional northern Vietnamese village courtyard, neighbors gathering in shock near a brick house, damp ground, muted cold colors, cinematic realism, photorealistic",
+    "scrap-cart-night": "Abandoned wooden scrap cart loaded with old metal and rusted junk parked along a dark mud path at night, faint fog, eerie stillness, cinematic lighting, photorealistic",
+    "old-keeper-lamp": "Elderly Vietnamese temple keeper with weathered face and silver hair holding a small brass oil lamp in a dim old shrine, shadows stretching across brick walls, suspenseful mood, photorealistic",
+    "silver-bracelet-clue": "Macro shot of a tarnished antique silver bracelet resting on a dark wooden table beside a flickering flame, fine engravings worn by time, moody chiaroscuro lighting, photorealistic",
+    "ancient-clay-jar": "Half-buried ancient ceramic jar in a muddy field at dusk with wet black hair strands trailing from the rim, eerie mist, cinematic Vietnamese folk horror, photorealistic",
+    "famine-field-memory": "Bleak barren rice field under a gray sky with cracked dry earth and sparse weeds, haunting historical mood, photorealistic cinematic film style",
+    "shrine-incense-smoke": "Thin curls of incense smoke rising inside a quiet old Vietnamese village shrine at night, carved wooden altar in soft shadows, somber atmosphere, photorealistic",
+    "muddy-footprints": "Fresh wet mud footprints leading up to a wooden threshold in the dark, faint lantern light on damp soil, tense mystery atmosphere, photorealistic",
+    "night-shrine-path": "Narrow muddy village lane leading toward an old mossy shrine under a cloudy night sky, eerie silence, cinematic photorealistic lighting"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "dead-man-wrist",
+      "caption": "Cổ tay Thìn cò có lằn siết như tóc.",
+      "text": "Cổ tay Thìn cò tím bầm. Lằn siết hằn sâu như sợi tóc. Hắn nằm cứng đờ giữa giường. Mắt trợn trừng nhìn trần nhà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dead-man-wrist",
+      "caption": "Ai siết cổ tay hắn lúc nửa đêm?",
+      "text": "Ai siết cổ tay hắn lúc nửa đêm? Không dây thừng. Không vết dao. Vậy thứ gì quấn chặt da thịt hắn đến tắt thở?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-courtyard-dawn",
+      "caption": "Sáng tinh mơ, xóm Hạ rúng động.",
+      "text": "Sáng tinh mơ, xóm Hạ làng Cát rúng động. Bà con xúm quanh nhà Thìn cò, ai nấy mặt cắt không còn giọt máu. Mới hôm qua hắn còn cười khề khà khoe sắp đổi đời nhờ mấy món đồ cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "scrap-cart-night",
+      "caption": "Chiếc xe cút kít nằm trơ ngoài ngõ.",
+      "text": "Chiếc xe cút kít chở đồng nát nằm trơ ngoài ngõ bùn. Thìn cò chuyên đi gom sắt vụn, nồi đồng vỡ quanh vùng, hễ nghe đâu có đồ cổ là đánh hơi tới liền. Từ bữa gò thạp bị đào bới, hắn cứ lén lút ra vào khu đồng ruộng ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old-keeper-lamp",
+      "caption": "Ông Tư coi miếu cau mày lặng im.",
+      "text": "Ông Tư coi miếu đứng ngoài rìa đám đông, tay cầm chiếc đèn dầu đã tắt bấc, đôi mắt đục ngầu nhìn chằm vào cổ tay người chết. Ông biết cái chết này chẳng phải cảm gió trúng hàn. Nó mang hơi lạnh của thứ nằm sâu dưới lòng đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet-clue",
+      "caption": "Chiếc vòng bạc cũ lộ ra dưới gầm chiếu.",
+      "text": "Khi người nhà dọn chiếu cho Thìn cò, một vật sáng lóe lăn ra nền gạch. Đó là chiếc vòng bạc cũ kỹ, méo mó và bám đầy bùn khô. Vòng bạc không có hoa văn rồng phượng mà chạm khắc những đường vân nhỏ li ti như sóng nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet-clue",
+      "caption": "Chiếc vòng bạc từ thạp cổ chuyển sang tay hắn.",
+      "text": "Hôm trước, Thìn cò đã lân la dò hỏi chuyện bán chác đồ cổ với kẻ moi được búi tóc và khúc xương trắng từ chiếc thạp kia. Hắn ham rẻ nên ôm trọn món đồ mang về. Nào ngờ thứ hắn cầm trên tay lại là bùa gọi oan hồn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old-keeper-lamp",
+      "caption": "Ông Tư nhận ra dấu tích của người xưa.",
+      "text": "Ông Tư cầm chiếc vòng bạc lên soi dưới ánh đèn dầu, ngón tay run nhẹ khi chạm vào vết lõm nhỏ ở mép trong. Trong ký ức già nua của ông, món đồ này từng thuộc về một cô gái trẻ. Tên cô là Út Lành, người đã bặt tăm từ mùa mất mùa trăm năm trước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "famine-field-memory",
+      "caption": "Mùa mất mùa năm xưa đất nứt nẻ.",
+      "text": "Mùa mất mùa năm ấy, ruộng đồng nứt nẻ như da trâu, dân làng ăn cháo cám, củ chuối rừng cầm hơi qua ngày. Nhiều gia đình dắt díu nhau đi tha phương cầu thực, còn những người ở lại thì chết dần chết mòn trong cảnh đói khát."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "famine-field-memory",
+      "caption": "Cô Út Lành biến mất không một lời từ biệt.",
+      "text": "Cô Út Lành vốn hiền lành, chịu thương chịu khó, nổi tiếng nhất vùng nhờ làn da trắng trẻo và mái tóc đen dài mượt mà. Thế nhưng đùng một cái, cô biến mất giữa lúc loạn lạc, không mộ phần, không tang lễ. Người ta chỉ đồn cô bỏ trốn theo đoàn người đi phu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ancient-clay-jar",
+      "caption": "Hài cốt trong thạp khớp với lời đồn năm cũ.",
+      "text": "Giờ nghĩ lại, búi tóc rối bện chặt quanh xương sườn trắng bệch trong chiếc thạp cổ kia chính là dấu vết của cô Út Lành. Đứa con gái bạc mệnh ấy chẳng hề đi xa khỏi mảnh đất này. Cô đã nằm kẹt trong cái hũ sành tối om suốt cả trăm năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine-incense-smoke",
+      "caption": "Khói hương nghi ngút nơi miếu làng u tịch.",
+      "text": "Ông Tư mang chiếc vòng bạc vào đặt trước bàn thờ miếu, châm thêm nén nhang trầm. Làn khói trắng uốn lượn rồi bất ngờ bẻ quặt sang hướng gò ruộng ngoài đồng. Mùi tanh nồng của bùn đất quyện lẫn mùi nhang khiến không khí đặc quánh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy-footprints",
+      "caption": "Dấu chân bùn ướt dẫn thẳng tới cửa sau.",
+      "text": "Chiều tối hôm đó, vài người đi làm đồng về ngang qua đầu xóm thì phát hiện những vệt bùn nhão in thành từng dấu chân nhỏ. Dấu chân không đi thẳng mà rẽ ngoặt qua mấy bậc thềm nhà của những kẻ từng nhúng tay vào chuyện gò thạp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night-shrine-path",
+      "caption": "Tiếng gọi khẽ vang lên giữa ngõ tối.",
+      "text": "Đêm xuống, gió bấc thổi rào rạt qua rặng tre đầu làng, mang theo tiếng thì thầm nhỏ như sợi chỉ. Người ta nghe như có tiếng ai đó gọi tên mình giữa làn sương lạnh, nhắc lại một món nợ cũ chưa từng được trả."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ancient-clay-jar",
+      "caption": "Vì sao Út Lành lại nằm trong chiếc thạp ấy?",
+      "text": "Thìn cò bỏ mạng chỉ là khởi đầu cho cơn thịnh nộ bị giam cầm suốt một thế kỷ. Nhưng ai mới là kẻ nhốt cô Út Lành sống trong chiếc thạp giữa đồng ruộng năm xưa? Bí mật ấy đang ẩn giấu sau cánh cửa của một gia tộc giàu có nhất vùng."
+    }
+  ]
+}

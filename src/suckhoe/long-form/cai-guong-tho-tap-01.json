@@ -1,0 +1,122 @@
+{
+  "id": "cai-guong-tho-tap-01",
+  "arc": "cai-guong-tho",
+  "arcTitle": "CÁI GƯƠNG THỜ",
+  "episode": 1,
+  "slug": "cai-guong-tho-tap-01",
+  "title": "Bóng Người Sau Gáy Lúc Canh Ba - Vết Rát Nơi Cổ Gương Đồng",
+  "description": "Chưa tới ba mươi Tết, Hoan lén lau sáng mặt gương đồng cổ trên ban thờ tổ tiên rồi soi bóng lúc nửa đêm. Đúng tiếng gà gáy canh ba ngoài miếu đầu làng, bóng người đàn bà áo nâu sờn hiện sau gáy khiến cổ anh rát buốt như bị cứa. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-guong-tho"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "tarnished ancient bronze altar mirror reflecting a eerie woman's shadow behind a young man's neck in dark candlelight",
+    "reddish burn-like slash mark on a man's bare nape beside a dusty ritual mirror at midnight",
+    "worn brown cloth sleeve pressing close behind a trembling neck inside a dim mirror frame"
+  ],
+  "arcThumbAnchor": "pale female ghost with dark bloodstained neck and hollow staring eyes standing silently behind a villager in dim candlelight",
+  "thumbTitle": "BÓNG SAU GÁY",
+  "scenePrompts": {
+    "mirror_nape_close": "Cinematic photorealistic horror close-up of a young Vietnamese man looking into a tarnished antique bronze mirror at midnight, a pale woman in a worn brown tunic standing inches behind his nape, dim flickering oil lamp, dark shadows, film grain, 35mm lens",
+    "altar_room_night": "Cinematic photorealistic wide shot of a traditional northern Vietnamese wooden house interior at night, ancestral altar with incense smoke, brass urns, and an old round bronze mirror catching faint moonlight, moody shadows, realistic textures",
+    "polishing_cloth_hand": "Cinematic photorealistic close-up of a man's hand rubbing black soot and dust off an old bronze mirror with a damp rag late at night, subtle metallic sheen emerging on dark bronze, eerie quiet room, low key lighting",
+    "hoan_staring_mirror": "Cinematic photorealistic medium shot of a young Vietnamese man in dark home clothes leaning forward before a round bronze altar mirror, tense shoulders, sweating neck, dim amber light from a small wick lamp",
+    "rooster_midnight_shrine": "Cinematic photorealistic atmospheric night shot of a weathered Vietnamese village shrine gate in mist, dark banyan silhouette, faint lantern glow, eerie stillness before dawn, natural low light, filmic realism",
+    "brown_tunic_shadow": "Cinematic photorealistic horror medium close-up inside a dark mirror reflection showing a ghostly woman in a faded brown peasant tunic standing right behind a man's back, pale face partially veiled in shadow, chilling realism",
+    "neck_slash_sensation": "Cinematic photorealistic close-up of a young man's hand touching the back of his neck in shock at night, skin flushed red as if stung by a blade, dim room lighting, raw emotional tension, photorealistic",
+    "village_courtyard_tet": "Cinematic photorealistic overcast late-afternoon shot of a traditional Vietnamese brick courtyard and betel nut trees before Tet, drying bundles of incense and straw, quiet rural atmosphere, realistic colors",
+    "elder_storyteller_porch": "Cinematic photorealistic medium shot of an elderly Vietnamese woman sitting on a wooden porch at dusk, grey hair tied back, calm weathered face, warm fading daylight on old tiles, authentic documentary realism",
+    "extinguished_lamp_smoke": "Cinematic photorealistic close-up of a blown-out oil lamp wick curling thin grey smoke upward in a dark room at night, quiet dread, shadow play, photorealistic film still"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "mirror_nape_close",
+      "caption": "Gương soi thấy bóng người sau gáy",
+      "text": "Mặt gương đồng tối om bỗng hiện thêm một bóng người. Bóng đó đứng sát sau gáy Hoan. Gương chỉ có một người soi. Ai đứng sau lưng anh?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "brown_tunic_shadow",
+      "caption": "Áo nâu sờn nép sát cổ",
+      "text": "Tà áo nâu sờn bạc nép sát ngay mép cổ. Gương không hề rung động. Hơi lạnh phả thẳng vào sau ót. Thứ gì đang chờ anh quay đầu?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "neck_slash_sensation",
+      "caption": "Sau gáy rát buốt như cứa",
+      "text": "Sau gáy Hoan chợt rát buốt như bị lưỡi dao cứa ngang. Anh giật thót người. Tay anh sờ lên cổ, da nóng rực. Cái rát ấy từ đâu tới?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_courtyard_tet",
+      "caption": "Chưa tới ba mươi đã lau gương",
+      "text": "Chuyện xảy ra ở làng chiêm trũng nhà tôi, lúc ba mươi Tết chưa tới. Người già trong xóm vẫn dặn cuối năm không động chạm đồ thờ cúng bừa bãi, nhất là mặt gương cổ trên ban ông bà. Hoan mới ngoài hai mươi, tính nóng vội, thấy chiếc gương đồng đen xỉn liền muốn đánh bóng cho kịp đón khách."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "elder_storyteller_porch",
+      "caption": "Bà Tư kể chuyện làng chiêm",
+      "text": "Tôi là Tư, trông coi cái miếu nhỏ đầu làng suốt bao mùa nước nổi. Nghe tin thằng Hoan lén lau gương giữa đêm khuya, lòng tôi đã thấy nhói lên một điềm chẳng lành. Đồ đồng cổ để lâu năm trên ban thờ không chỉ giữ bụi, mà còn giữ cả hơi hướng cũ của người xưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_room_night",
+      "caption": "Đêm khuya trên ban thờ tổ tiên",
+      "text": "Khi cả nhà đã chìm vào giấc ngủ sau bữa cơm canh măng khô, gian thờ chỉ còn ánh đèn dầu leo lét. Không khí se lạnh của những ngày giáp Tết luồn qua khe cửa gỗ lim. Hoan rón rén bưng chậu nước ấm cùng miếng giẻ mềm bước tới trước ban thờ tổ tiên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "polishing_cloth_hand",
+      "caption": "Hoan lén lau sáng mặt gương",
+      "text": "Hoan nhấc chiếc gương đồng tròn đặt nghiêng trên chiếc khay gỗ, rồi tỉ mẩn lau từng vòng tròn. Lớp muội đen bám lâu ngày bong ra, để lộ ánh đồng vàng sẫm lấp loáng dưới ánh đèn. Anh mải mê ngắm mặt gương sáng dần lên mà quên mất lời kiêng kỵ chưa tới ba mươi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hoan_staring_mirror",
+      "caption": "Hoan cúi xuống soi bóng mình",
+      "text": "Lau xong, Hoan chống tay lên mép bàn thờ rồi cúi sát mặt xuống soi bóng mình. Ánh sáng nhỏ xíu hắt lên gương làm gương mặt anh hiện rõ nét, vừa thoáng vẻ đắc ý. Đúng lúc ấy, không gian trong nhà bỗng lặng ngắt đến rợn người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_midnight_shrine",
+      "caption": "Gà gáy canh ba ngoài miếu",
+      "text": "Ngoài miếu đầu làng, tiếng gà trống gáy vang lên đúng canh ba khuya khoắt. Tiếng gáy xé toạc màn sương ẩm ướt, vọng dài qua mấy rặng tre rồi dội thẳng vào gian nhà thờ. Trong đêm vắng, tiếng gà ấy nghe lạc lõng và nặng nề như tiếng gọi hồn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "brown_tunic_shadow",
+      "caption": "Bóng đàn bà áo nâu hiện ra",
+      "text": "Ngay sau tiếng gáy canh ba, mặt gương đồng bỗng sẫm lại như vừa nhúng xuống nước. Trong lòng gương hiện rõ bóng một người đàn bà mặc chiếc áo nâu sờn cũ, đứng sát ngay sau gáy Hoan. Bà ta không cử động, chỉ lặng lẽ nhìn vào khoảng trống sau cổ anh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "neck_slash_sensation",
+      "caption": "Cổ rát buốt như bị cứa ngang",
+      "text": "Cảm giác rát buốt lập tức bùng lên dọc theo gáy Hoan, buốt sắc như bị sợi dây đồng hay lưỡi dao mảnh cứa ngang qua da. Anh cứng đờ người, mồ hôi lạnh túa ra ướt đẫm cổ áo. Chỉ cần nhúc nhích một chút, anh sợ thứ sau lưng sẽ chạm hẳn vào mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hoan_staring_mirror",
+      "caption": "Hoan không dám quay đầu lại",
+      "text": "Hoan cố giữ ánh mắt nhìn thẳng vào mặt gương, không dám quay đầu nhìn ra gian nhà phía sau. Trong gương, người đàn bà áo nâu vẫn đứng nguyên ở vị trí cũ, sát đến mức dường như hơi thở lạnh lẽo đang lan dần vào từng thớ thịt. Căn phòng im phăng phắc, chỉ nghe tiếng tim đập thình thịch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "extinguished_lamp_smoke",
+      "caption": "Ngọn đèn dầu tắt phụt giữa đêm",
+      "text": "Một luồng gió lạnh bất ngờ lướt qua làm ngọn đèn dầu tắt phụt, để lại vệt khói mảnh bốc lên trong bóng tối. Dù đèn đã tắt, mặt gương đồng vẫn ánh lên một vệt sáng mờ ảo đủ để thấy bóng dáng ấy chưa chịu rời đi. Hoan chết lặng giữa mùi khói đèn quyện với hơi ẩm lạnh lẽo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_room_night",
+      "caption": "Đêm dài chưa dứt sau canh ba",
+      "text": "Sáng hôm sau, Hoan chẳng dám kể ai nghe chuyện đêm qua, chỉ thấy vùng cổ sau gáy vẫn âm ỉ rát mỗi khi gió lùa qua. Thế nhưng đêm tiếp theo, khi màn đêm buông xuống và tiếng gà canh ba lại vang lên, chiếc gương thờ vẫn nằm nguyên trên ban ông bà."
+    }
+  ]
+}
