@@ -1,10 +1,9 @@
-# Pipeline Watchdog - 2026-12-20 17:10 VN
+# Pipeline Watchdog - 2026-12-20 19:18 VN
 
-Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **0 tập**.
+Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **10 tập**.
 
 ## Đã tự xử lý
-
+- ngày trống (tick sáng bị drop): tự dispatch arc-start `cai-guong-tho-tap-01` dù ngoài khung giờ
 
 ## Cần người xem
-- **QUEUE LOW**: chỉ còn 0 tập chưa đăng (< 5) - queue-refill cần chạy
-- Shorts stall 89h nhưng teaser-ahead picker trả rỗng - mọi tập chưa đăng đã có teaser; cần arc mới từ queue-refill
+- **STALL 91h**: còn 10 tập chưa đăng mà upload mới nhất đã 91h trước - auto-heal không cứu được, cần người xem
