@@ -217,47 +217,73 @@ function callAgent(prompt) {
 }
 
 async function callApi(prompt) {
-  const body = { contents: [{ parts: [{ text: prompt }] }] };
+  const backends = [];
   if (process.env.GEMINI_API_KEY) {
-    const model = AI_MODEL || "gemini-2.0-flash";
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${process.env.GEMINI_API_KEY}`, {
-      method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
-    });
-    if (!r.ok) throw new Error(`gemini ${r.status}`);
-    const d = await r.json();
-    return d.candidates?.[0]?.content?.parts?.map(p => p.text).join("") || "";
+    backends.push(["gemini", async () => {
+      const model = AI_MODEL || "gemini-2.0-flash";
+      const body = { contents: [{ parts: [{ text: prompt }] }] };
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${process.env.GEMINI_API_KEY}`, {
+        method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
+      });
+      if (!r.ok) throw new Error(`gemini ${r.status}`);
+      const d = await r.json();
+      return d.candidates?.[0]?.content?.parts?.map(p => p.text).join("") || "";
+    }]);
   }
   if (process.env.OPENAI_API_KEY) {
-    const model = AI_MODEL || "gpt-4o-mini";
-    const r = await fetch("https://api.openai.com/v1/chat/completions", {
-      method: "POST",
-      headers: { "content-type": "application/json", authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
-      body: JSON.stringify({ model, messages: [{ role: "user", content: prompt }] }),
-    });
-    if (!r.ok) throw new Error(`openai ${r.status}`);
-    return (await r.json()).choices?.[0]?.message?.content || "";
+    backends.push(["openai", async () => {
+      const model = AI_MODEL || "gpt-4o-mini";
+      const r = await fetch("https://api.openai.com/v1/chat/completions", {
+        method: "POST",
+        headers: { "content-type": "application/json", authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
+        body: JSON.stringify({ model, messages: [{ role: "user", content: prompt }] }),
+      });
+      if (!r.ok) throw new Error(`openai ${r.status}`);
+      return (await r.json()).choices?.[0]?.message?.content || "";
+    }]);
   }
   if (process.env.ANTHROPIC_API_KEY) {
-    const model = AI_MODEL || "claude-haiku-4-5-20251001";
-    const r = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
-      body: JSON.stringify({ model, max_tokens: 16000, messages: [{ role: "user", content: prompt }] }),
-    });
-    if (!r.ok) throw new Error(`anthropic ${r.status}`);
-    return (await r.json()).content?.map(c => c.text).join("") || "";
+    backends.push(["anthropic", async () => {
+      const model = AI_MODEL || "claude-haiku-4-5-20251001";
+      const r = await fetch("https://api.anthropic.com/v1/messages", {
+        method: "POST",
+        headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
+        body: JSON.stringify({ model, max_tokens: 16000, messages: [{ role: "user", content: prompt }] }),
+      });
+      if (!r.ok) throw new Error(`anthropic ${r.status}`);
+      return (await r.json()).content?.map(c => c.text).join("") || "";
+    }]);
   }
   // Pollinations anonymous text endpoint - OpenAI-compatible, no key.
-  const r = await fetch("https://text.pollinations.ai/openai", {
-    method: "POST", headers: { "content-type": "application/json" },
-    body: JSON.stringify({ model: AI_MODEL || "openai", messages: [{ role: "user", content: prompt }] }),
-  });
-  if (!r.ok) throw new Error(`pollinations-text ${r.status}`);
-  return (await r.json()).choices?.[0]?.message?.content || "";
+  backends.push(["pollinations", async () => {
+    const r = await fetch("https://text.pollinations.ai/openai", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ model: AI_MODEL || "openai", messages: [{ role: "user", content: prompt }] }),
+    });
+    if (!r.ok) throw new Error(`pollinations-text ${r.status}`);
+    return (await r.json()).choices?.[0]?.message?.content || "";
+  }]);
+
+  let lastErr = null;
+  for (const [label, fn] of backends) {
+    try { return await fn(); }
+    catch (e) {
+      lastErr = e;
+      console.warn(`  writer backend ${label} failed: ${e.message}`);
+    }
+  }
+  throw lastErr ?? new Error("no writer backend available");
 }
 
+let agentFailed = false;
 async function generate(prompt) {
-  if (AGENT) return callAgent(prompt);
+  if (AGENT && !agentFailed) {
+    try { return callAgent(prompt); }
+    catch (e) {
+      agentFailed = true;
+      console.warn(`  writer agent ${AGENT} failed: ${e.message.split("\n")[0].slice(0, 180)}; falling back to api/pollinations`);
+    }
+  }
   return callApi(prompt);
 }
 
