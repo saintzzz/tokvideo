@@ -118,5 +118,17 @@
       "caption": "Gương nứt gọi tên người tiếp theo.",
       "text": "Đêm nay, chiếc gương trên ban thờ vẫn nằm đó với vết nứt ngang lạnh lẽo. Nếu không tìm ra kẻ tráo mộ thật sự trước khi canh ba điểm tiếp, người tiếp theo nằm trên bờ ao có thể là chính Hoan."
     }
-  ]
+  ],
+  "sceneImages": {
+    "pond_corpse": "images/suckhoe-long/cai-guong-tho-tap-04/pond_corpse.jpg",
+    "neck_wound_closeup": "images/suckhoe-long/cai-guong-tho-tap-04/neck_wound_closeup.jpg",
+    "cracked_mirror_altar": "images/suckhoe-long/cai-guong-tho-tap-04/cracked_mirror_altar.jpg",
+    "village_shrine_mist": "images/suckhoe-long/cai-guong-tho-tap-04/village_shrine_mist.jpg",
+    "hemp_cloth_hand": "images/suckhoe-long/cai-guong-tho-tap-04/hemp_cloth_hand.jpg",
+    "hoan_porch_dread": "images/suckhoe-long/cai-guong-tho-tap-04/hoan_porch_dread.jpg",
+    "ba_tu_shrine_talk": "images/suckhoe-long/cai-guong-tho-tap-04/ba_tu_shrine_talk.jpg",
+    "clan_house_courtyard": "images/suckhoe-long/cai-guong-tho-tap-04/clan_house_courtyard.jpg",
+    "water_ripples_night": "images/suckhoe-long/cai-guong-tho-tap-04/water_ripples_night.jpg",
+    "incense_bowl_flicker": "images/suckhoe-long/cai-guong-tho-tap-04/incense_bowl_flicker.jpg"
+  }
 }

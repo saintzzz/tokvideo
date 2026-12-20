@@ -124,5 +124,17 @@
       "caption": "Bí mật người đàn bà giữ miếu sắp hé lộ",
       "text": "Người đàn bà mặc áo nâu sờn ấy rốt cuộc là ai mà bám theo con cháu nhà Hoan? Vì sao bàn tay quấn vải sô gai lại nằm vùi dưới gốc cau sau nhà? Tôi sẽ kể rõ đầu đuôi chuyện cũ dưới ao làng ngay ở tập sau."
     }
-  ]
+  ],
+  "sceneImages": {
+    "muddy_mirror_close": "images/suckhoe-long/cai-guong-tho-tap-02/muddy_mirror_close.jpg",
+    "hoan_nape_stinging": "images/suckhoe-long/cai-guong-tho-tap-02/hoan_nape_stinging.jpg",
+    "rooster_crow_shrine": "images/suckhoe-long/cai-guong-tho-tap-02/rooster_crow_shrine.jpg",
+    "footstep_closer_mirror": "images/suckhoe-long/cai-guong-tho-tap-02/footstep_closer_mirror.jpg",
+    "backyard_areca_trees": "images/suckhoe-long/cai-guong-tho-tap-02/backyard_areca_trees.jpg",
+    "digging_damp_soil": "images/suckhoe-long/cai-guong-tho-tap-02/digging_damp_soil.jpg",
+    "hemp_cloth_cold_hand": "images/suckhoe-long/cai-guong-tho-tap-02/hemp_cloth_cold_hand.jpg",
+    "ba_tu_telling_story": "images/suckhoe-long/cai-guong-tho-tap-02/ba_tu_telling_story.jpg",
+    "village_pond_fog": "images/suckhoe-long/cai-guong-tho-tap-02/village_pond_fog.jpg",
+    "altar_incense_midnight": "images/suckhoe-long/cai-guong-tho-tap-02/altar_incense_midnight.jpg"
+  }
 }

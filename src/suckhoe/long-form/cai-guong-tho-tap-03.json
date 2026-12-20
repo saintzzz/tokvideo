@@ -130,5 +130,17 @@
       "caption": "Nước ao làng dậy sóng giữa đêm khuya",
       "text": "Từ phía ao làng gần miếu, mặt nước tối đen khẽ gợn sóng dù không có gió. Một biến cố dữ dội đang chờ sẵn ngay bên bờ ao. Đêm nay, món nợ máu sẽ lộ diện rõ ràng hơn bao giờ hết."
     }
-  ]
+  ],
+  "sceneImages": {
+    "hand_in_soil": "images/suckhoe-long/cai-guong-tho-tap-03/hand_in_soil.jpg",
+    "hoan_shocked": "images/suckhoe-long/cai-guong-tho-tap-03/hoan_shocked.jpg",
+    "ba_tu_shrine": "images/suckhoe-long/cai-guong-tho-tap-03/ba_tu_shrine.jpg",
+    "sunken_pond": "images/suckhoe-long/cai-guong-tho-tap-03/sunken_pond.jpg",
+    "grave_soil_swap": "images/suckhoe-long/cai-guong-tho-tap-03/grave_soil_swap.jpg",
+    "bronze_mirror_night": "images/suckhoe-long/cai-guong-tho-tap-03/bronze_mirror_night.jpg",
+    "rooster_crow_dawn": "images/suckhoe-long/cai-guong-tho-tap-03/rooster_crow_dawn.jpg",
+    "hoan_neck_burn": "images/suckhoe-long/cai-guong-tho-tap-03/hoan_neck_burn.jpg",
+    "ancestral_hall": "images/suckhoe-long/cai-guong-tho-tap-03/ancestral_hall.jpg",
+    "pond_bank_reeds": "images/suckhoe-long/cai-guong-tho-tap-03/pond_bank_reeds.jpg"
+  }
 }
