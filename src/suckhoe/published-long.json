@@ -1955,24 +1955,28 @@
     "videoId": "QRxrxr4vZSo",
     "publishedAt": "2026-12-20T11:44:24.604Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugxhn14YaVttZb9Ut4l4AaABAg"
   },
   "cai-guong-tho-tap-01": {
     "videoId": "B5LLTO8W_lU",
     "publishedAt": "2026-12-20T11:44:18Z",
     "locale": "vi",
-    "globalEp": 131
+    "globalEp": 131,
+    "pinnedCommentId": "Ugz5iaswH7wmir3MrS54AaABAg"
   },
   "cai-guong-tho-tap-02-teaser": {
     "videoId": "154EomVAMao",
     "publishedAt": "2026-12-20T13:02:44.539Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugy7sssOnfQTOvcLUhZ4AaABAg"
   },
   "cai-guong-tho-tap-02": {
     "videoId": "3ZDHWrAde0Y",
     "publishedAt": "2026-12-20T13:02:37Z",
     "locale": "vi",
-    "globalEp": 132
+    "globalEp": 132,
+    "pinnedCommentId": "UgxdRMHYzCDXHSoqhQd4AaABAg"
   }
 }
