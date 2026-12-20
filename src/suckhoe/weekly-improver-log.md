@@ -347,3 +347,64 @@ re-roll the 3 confirmed-weak thumbs on the most impressions.
   impression samples are thin (0-211); ARC_SUBJECT now covers any future
   re-roll - decide on next week's data.
 - Ledgers, quarantine, thumb-sync.json: untouched (watchdog owns sync).
+
+## 2026-12-20 (seventh run)
+
+**Data seen:**
+- channel-report-vi (28d): 10615 views (was 12248), 1768 watch-min (was
+  2293), +28 net subs (was +38), 322 subs. Second consecutive down week;
+  watch-min keeps sliding because longs still pull 0-24 views each.
+- channel-review.md regenerated 2026-12-14 - a week stale at run time
+  (same Sunday cron lag, fourth week). A full review week has NOT been
+  missed, so per last week's note this still does not escalate.
+  Decisions rest on the fresh report committed today.
+- Retention on paper regressed to 10/25 under 15% avg, but the weak rows
+  are 0-19-view noise; every video with a real sample (20+ views) holds
+  18-81%. No hook evidence.
+- Last week's measurable re-roll verdict is in: dam-cuoi-do-tap-01 went
+  632 imp @0.63 -> 144 @3.47 (5.5x CTR). The figure+saturated formula
+  confirmed working. tieng-khan-phat taps 02/04 fell below the 20-imp
+  floor - unmeasurable, not failed.
+- New weak-thumb set on the largest live impression blocks:
+  xac-song-tap-01 514 imp @0.00 (visual check: door/bolt scenery, the
+  model dropped the ARC_SUBJECT figure - generation-luck failure, not a
+  missing config; taps 02/03/05 same arc carry figures and run
+  1.90-3.65%), ben-do-cu-tap-01 2735 @1.43 (figure but desaturated -
+  pre-12-13 style, biggest impression block this week), ao-sen-tap-04
+  924 @1.08, ao-sen-tap-02 758 @1.32, ao-sen-tap-03 668 @1.20 (all
+  desaturated figure/prop thumbs predating the saturated-palette style).
+- Shorts->Long funnel still 0/78: all long views arrive via
+  RELATED_VIDEO. Teaser description already carries the direct watch
+  link + arc playlist link + named pinned comment - the upload-time
+  bridge has no missing piece left; the lever remains long-thumb CTR.
+
+**Decision:** one theme - re-roll the confirmed-weak thumbs burning the
+largest impression inventory, under the now-validated figure+saturated
+compose. The structural fix (arcThumbAnchor + palette style) covers new
+arcs; this week's work is the catalog tail generated before it.
+
+**Changes:**
+- Re-rolled thumb.jpg + thumb-composed.jpg (FORCE, SEED_OFFSET 71;
+  ben-do-cu-tap-01 needed a second pass at 83 after Pollinations 402
+  backoff; all visually verified):
+  xac-song-tap-01 (door scenery -> drowned ghost face against the
+  door), ben-do-cu-tap-01 (desaturated face -> ghost rising between
+  dock planks), ao-sen-tap-02 (rooster prop -> woman in lotus pond,
+  tear-streaked red eyes), ao-sen-tap-03 (shrouded lump -> woman in a
+  rotted hull), ao-sen-tap-04 (beaten man's face -> woman in the pond
+  by candlelight). Watchdog fix-thumbnails md5-diff pushes them next
+  ticks (5 < 6-push cap).
+- No script edits this week, so no node --check needed; assets only.
+
+**Not changed, and why:**
+- Hooks/queue-refill: low-retention rows are sub-20-view noise; real
+  samples hold. No evidence.
+- Titles: CTR spread is still explained by thumbnail content; the
+  title-order test stays premature (fourth week deferred).
+- Cadence/render.yml: two down weeks but subs still +28, teasers spiky
+  not sustained, no upload-limit errors - no slot signal.
+- ao-sen-tap-01 (572 @1.57) + dam-cuoi-do-tap-05 (586 @1.54): just over
+  the weak band and hitting the push cap anyway - watch next week.
+- channel-review cron lag: fourth occurrence, but no full week missed;
+  report covers funnel+reach. Noted again per the escalation rule.
+- Ledgers, quarantine, thumb-sync.json: untouched (watchdog owns sync).
