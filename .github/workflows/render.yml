@@ -413,6 +413,15 @@ jobs:
           echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
           if [ -z "$SLUG" ]; then echo "No unpublished long-form episode left."; fi
 
+      # CR-003/CR-008: an empty queue is a pipeline outage, not a benign
+      # no-op. Without this gate every publish slot stayed green for six
+      # days in Dec 2026 while the writer backends were all down.
+      - name: Empty queue gate
+        if: steps.pick.outputs.slug == ''
+        run: |
+          echo "::error::No unpublished long-form episode left - story queue refill is failing"
+          exit 1
+
       - name: Generate voiceover for this episode
         if: steps.pick.outputs.slug != ''
         env:
