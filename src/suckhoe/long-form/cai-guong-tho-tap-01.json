@@ -118,5 +118,17 @@
       "caption": "Đêm dài chưa dứt sau canh ba",
       "text": "Sáng hôm sau, Hoan chẳng dám kể ai nghe chuyện đêm qua, chỉ thấy vùng cổ sau gáy vẫn âm ỉ rát mỗi khi gió lùa qua. Thế nhưng đêm tiếp theo, khi màn đêm buông xuống và tiếng gà canh ba lại vang lên, chiếc gương thờ vẫn nằm nguyên trên ban ông bà."
     }
-  ]
+  ],
+  "sceneImages": {
+    "mirror_nape_close": "images/suckhoe-long/cai-guong-tho-tap-01/mirror_nape_close.jpg",
+    "altar_room_night": "images/suckhoe-long/cai-guong-tho-tap-01/altar_room_night.jpg",
+    "polishing_cloth_hand": "images/suckhoe-long/cai-guong-tho-tap-01/polishing_cloth_hand.jpg",
+    "hoan_staring_mirror": "images/suckhoe-long/cai-guong-tho-tap-01/hoan_staring_mirror.jpg",
+    "rooster_midnight_shrine": "images/suckhoe-long/cai-guong-tho-tap-01/rooster_midnight_shrine.jpg",
+    "brown_tunic_shadow": "images/suckhoe-long/cai-guong-tho-tap-01/brown_tunic_shadow.jpg",
+    "neck_slash_sensation": "images/suckhoe-long/cai-guong-tho-tap-01/neck_slash_sensation.jpg",
+    "village_courtyard_tet": "images/suckhoe-long/cai-guong-tho-tap-01/village_courtyard_tet.jpg",
+    "elder_storyteller_porch": "images/suckhoe-long/cai-guong-tho-tap-01/elder_storyteller_porch.jpg",
+    "extinguished_lamp_smoke": "images/suckhoe-long/cai-guong-tho-tap-01/extinguished_lamp_smoke.jpg"
+  }
 }
