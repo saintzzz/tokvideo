@@ -11,7 +11,7 @@
 # and reported 8 "pickable" while can-nha-rong taps 02-04 had zero image
 # files - the queue looked healthy, the chain never ran, and CI burned
 # every slot at the coverage gate. Existence checks cannot phantom.
-export PATH="/Users/kazu.nx/.npm-global/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"
+export PATH="/Users/kazu.nx/.local/bin:/Users/kazu.nx/.npm-global/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"
 export HOME=/Users/kazu.nx
 cd /Users/kazu.nx/devin_app/tokvideo || exit 1
 LOCK=/tmp/tokvideo-refill.lock

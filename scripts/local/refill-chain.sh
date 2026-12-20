@@ -2,7 +2,7 @@
 # Refill chain: codex writes arc when queue thin -> repair EVERY gap in
 # unpublished episodes (audio+captions -> thumb -> scene visuals) -> push.
 # Fired by selfheal-monitor on any missing-file list or ready<8.
-export PATH="/Users/kazu.nx/.npm-global/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"
+export PATH="/Users/kazu.nx/.local/bin:/Users/kazu.nx/.npm-global/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"
 export HOME=/Users/kazu.nx
 cd /Users/kazu.nx/devin_app/tokvideo || exit 1
 
