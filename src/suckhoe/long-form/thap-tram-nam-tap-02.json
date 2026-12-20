@@ -123,5 +123,16 @@
       "caption": "Bí mật chiếc vòng bạc chưa khép lại.",
       "text": "Tôi nhấp ngụm trà nguội, nhìn ra khoảng sân tối đen ngoài hiên mà lòng nặng trĩu. Chiếc vòng bạc cũ kỹ ấy không chỉ là món đồ vô chủ nằm lẫn trong bùn đất. Ai đã đeo nó, và oán hận nào đang lần mò từng người một?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "bone_hair_jar": "images/suckhoe-long/thap-tram-nam-tap-02/bone_hair_jar.jpg",
+    "bay_vui_trembling": "images/suckhoe-long/thap-tram-nam-tap-02/bay_vui_trembling.jpg",
+    "village_shrine_night": "images/suckhoe-long/thap-tram-nam-tap-02/village_shrine_night.jpg",
+    "rooster_crowing_dusk": "images/suckhoe-long/thap-tram-nam-tap-02/rooster_crowing_dusk.jpg",
+    "wet_woman_stalking": "images/suckhoe-long/thap-tram-nam-tap-02/wet_woman_stalking.jpg",
+    "ba_tu_telling_story": "images/suckhoe-long/thap-tram-nam-tap-02/ba_tu_telling_story.jpg",
+    "muddy_paddy_path": "images/suckhoe-long/thap-tram-nam-tap-02/muddy_paddy_path.jpg",
+    "silver_bracelet_mud": "images/suckhoe-long/thap-tram-nam-tap-02/silver_bracelet_mud.jpg",
+    "lantern_shrine_gate": "images/suckhoe-long/thap-tram-nam-tap-02/lantern_shrine_gate.jpg"
+  }
 }

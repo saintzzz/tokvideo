@@ -123,5 +123,16 @@
       "caption": "Đêm tàn báo hiệu màn đối mặt khốc liệt.",
       "text": "Gà rừng ngoài bìa rừng chưa kịp cất tiếng gáy sáng thì bóng tối đã dày đặc hơn bao giờ hết. Bóng dáng người đàn bà ướt sũng đang hướng thẳng về phía gò thạp nơi kẻ nắm giữ mảnh đất đang đứng. Món nợ máu trăm năm sắp bước vào giờ tính sổ rùng rợn nhất."
     }
-  ]
+  ],
+  "sceneImages": {
+    "muddy-face-gate": "images/suckhoe-long/thap-tram-nam-tap-04/muddy-face-gate.jpg",
+    "incense-keeper-shrine": "images/suckhoe-long/thap-tram-nam-tap-04/incense-keeper-shrine.jpg",
+    "sealed-jar-pit": "images/suckhoe-long/thap-tram-nam-tap-04/sealed-jar-pit.jpg",
+    "silver-bangle-clue": "images/suckhoe-long/thap-tram-nam-tap-04/silver-bangle-clue.jpg",
+    "harrow-family-manor": "images/suckhoe-long/thap-tram-nam-tap-04/harrow-family-manor.jpg",
+    "muddy-footprints-yard": "images/suckhoe-long/thap-tram-nam-tap-04/muddy-footprints-yard.jpg",
+    "villagers-whispering-lane": "images/suckhoe-long/thap-tram-nam-tap-04/villagers-whispering-lane.jpg",
+    "lantern-night-walk": "images/suckhoe-long/thap-tram-nam-tap-04/lantern-night-walk.jpg",
+    "charred-incense-ash": "images/suckhoe-long/thap-tram-nam-tap-04/charred-incense-ash.jpg"
+  }
 }

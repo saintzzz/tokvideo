@@ -124,5 +124,17 @@
       "caption": "Gian thờ yên tĩnh sau cơn bão nghiệp.",
       "text": "Tôi dọn lại chén nước, bát cơm cúng trên ban thờ tổ tiên khi xóm làng đã thức giấc. Làm người ở đời, đất có thể dời nhưng đạo nghĩa và oan khuất không bao giờ chôn vùi mãi được. Cái gương thờ từ hôm nay chỉ còn là một vật kỷ niệm cũ kỹ trong nhà."
     }
-  ]
+  ],
+  "sceneImages": {
+    "mirror_crack_night": "images/suckhoe-long/cai-guong-tho-tap-05/mirror_crack_night.jpg",
+    "white_rooster_ritual": "images/suckhoe-long/cai-guong-tho-tap-05/white_rooster_ritual.jpg",
+    "hoan_kneeling_altar": "images/suckhoe-long/cai-guong-tho-tap-05/hoan_kneeling_altar.jpg",
+    "ghost_behind_shoulder": "images/suckhoe-long/cai-guong-tho-tap-05/ghost_behind_shoulder.jpg",
+    "village_shrine_midnight": "images/suckhoe-long/cai-guong-tho-tap-05/village_shrine_midnight.jpg",
+    "hemp_shroud_evidence": "images/suckhoe-long/cai-guong-tho-tap-05/hemp_shroud_evidence.jpg",
+    "uncle_guilty_face": "images/suckhoe-long/cai-guong-tho-tap-05/uncle_guilty_face.jpg",
+    "pond_mist_dawn": "images/suckhoe-long/cai-guong-tho-tap-05/pond_mist_dawn.jpg",
+    "incense_smoke_clearing": "images/suckhoe-long/cai-guong-tho-tap-05/incense_smoke_clearing.jpg",
+    "ancestral_hall_quiet": "images/suckhoe-long/cai-guong-tho-tap-05/ancestral_hall_quiet.jpg"
+  }
 }

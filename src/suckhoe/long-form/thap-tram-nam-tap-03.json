@@ -124,5 +124,17 @@
       "caption": "Vì sao Út Lành lại nằm trong chiếc thạp ấy?",
       "text": "Thìn cò bỏ mạng chỉ là khởi đầu cho cơn thịnh nộ bị giam cầm suốt một thế kỷ. Nhưng ai mới là kẻ nhốt cô Út Lành sống trong chiếc thạp giữa đồng ruộng năm xưa? Bí mật ấy đang ẩn giấu sau cánh cửa của một gia tộc giàu có nhất vùng."
     }
-  ]
+  ],
+  "sceneImages": {
+    "dead-man-wrist": "images/suckhoe-long/thap-tram-nam-tap-03/dead-man-wrist.jpg",
+    "village-courtyard-dawn": "images/suckhoe-long/thap-tram-nam-tap-03/village-courtyard-dawn.jpg",
+    "scrap-cart-night": "images/suckhoe-long/thap-tram-nam-tap-03/scrap-cart-night.jpg",
+    "old-keeper-lamp": "images/suckhoe-long/thap-tram-nam-tap-03/old-keeper-lamp.jpg",
+    "silver-bracelet-clue": "images/suckhoe-long/thap-tram-nam-tap-03/silver-bracelet-clue.jpg",
+    "ancient-clay-jar": "images/suckhoe-long/thap-tram-nam-tap-03/ancient-clay-jar.jpg",
+    "famine-field-memory": "images/suckhoe-long/thap-tram-nam-tap-03/famine-field-memory.jpg",
+    "shrine-incense-smoke": "images/suckhoe-long/thap-tram-nam-tap-03/shrine-incense-smoke.jpg",
+    "muddy-footprints": "images/suckhoe-long/thap-tram-nam-tap-03/muddy-footprints.jpg",
+    "night-shrine-path": "images/suckhoe-long/thap-tram-nam-tap-03/night-shrine-path.jpg"
+  }
 }

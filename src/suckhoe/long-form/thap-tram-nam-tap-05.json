@@ -124,5 +124,17 @@
       "caption": "Món nợ trăm năm khép lại",
       "text": "Chuyện chiếc thạp trăm năm giữa đồng khép lại từ buổi sáng hôm ấy. Oan khuất cũ được giải tỏa, người sống biết sợ nghiệp chướng mà giữ đạo làm người. Nén hương tàn chậm, để lại sự yên tĩnh cho cả vùng quê."
     }
-  ]
+  ],
+  "sceneImages": {
+    "temple-dawn-courtyard": "images/suckhoe-long/thap-tram-nam-tap-05/temple-dawn-courtyard.jpg",
+    "strangled-collar-dawn": "images/suckhoe-long/thap-tram-nam-tap-05/strangled-collar-dawn.jpg",
+    "ghost-rib-hair-anchor": "images/suckhoe-long/thap-tram-nam-tap-05/ghost-rib-hair-anchor.jpg",
+    "village-crowd-shrine": "images/suckhoe-long/thap-tram-nam-tap-05/village-crowd-shrine.jpg",
+    "landowner-confession": "images/suckhoe-long/thap-tram-nam-tap-05/landowner-confession.jpg",
+    "silver-bracelet-mud": "images/suckhoe-long/thap-tram-nam-tap-05/silver-bracelet-mud.jpg",
+    "incense-smoke-shrine": "images/suckhoe-long/thap-tram-nam-tap-05/incense-smoke-shrine.jpg",
+    "burial-procession-field": "images/suckhoe-long/thap-tram-nam-tap-05/burial-procession-field.jpg",
+    "jar-excavated-field": "images/suckhoe-long/thap-tram-nam-tap-05/jar-excavated-field.jpg",
+    "rooster-crow-mist": "images/suckhoe-long/thap-tram-nam-tap-05/rooster-crow-mist.jpg"
+  }
 }

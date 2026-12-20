@@ -130,5 +130,17 @@
       "caption": "Đêm sau tiếng gà gáy gọi oan hồn.",
       "text": "Món đồ đào được từ gò vong ấy đã mở khóa cho một chuỗi đêm kinh hoàng ở làng Đầm Mây. Khi màn đêm buông xuống, tiếng gà trống gáy lạc giọng lại vang lên quanh miếu hoang. Bóng người đàn bà ướt át bắt đầu lần theo dấu chân kẻ đào mộ."
     }
-  ]
+  ],
+  "sceneImages": {
+    "hoe_strikes_lid": "images/suckhoe-long/thap-tram-nam-tap-01/hoe_strikes_lid.jpg",
+    "rooster_crow_midnight": "images/suckhoe-long/thap-tram-nam-tap-01/rooster_crow_midnight.jpg",
+    "go_vong_mound": "images/suckhoe-long/thap-tram-nam-tap-01/go_vong_mound.jpg",
+    "old_tu_warning": "images/suckhoe-long/thap-tram-nam-tap-01/old_tu_warning.jpg",
+    "bay_vui_digging": "images/suckhoe-long/thap-tram-nam-tap-01/bay_vui_digging.jpg",
+    "lid_pops_open": "images/suckhoe-long/thap-tram-nam-tap-01/lid_pops_open.jpg",
+    "wet_hair_crawling": "images/suckhoe-long/thap-tram-nam-tap-01/wet_hair_crawling.jpg",
+    "stagnant_stench_mist": "images/suckhoe-long/thap-tram-nam-tap-01/stagnant_stench_mist.jpg",
+    "lantern_flicker_field": "images/suckhoe-long/thap-tram-nam-tap-01/lantern_flicker_field.jpg",
+    "footsteps_in_mud": "images/suckhoe-long/thap-tram-nam-tap-01/footsteps_in_mud.jpg"
+  }
 }
