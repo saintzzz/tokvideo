@@ -107,6 +107,7 @@ Task: find the root cause in the code and apply a MINIMAL fix by editing files d
     execFileSync("codex", ["exec", "--skip-git-repo-check", prompt], {
       cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"],
       maxBuffer: 64 << 20, timeout: 600000,
+      env: { ...process.env, CODEX_INTERNAL_ORIGINATOR_OVERRIDE: "codex_cli_rs" },
     });
   } catch (e) {
     return { ok: false, reason: `codex exited badly: ${e.message.split("\n")[0]}` };

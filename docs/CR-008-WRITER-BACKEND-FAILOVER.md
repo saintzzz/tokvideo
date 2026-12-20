@@ -22,15 +22,21 @@ stack of writer-backend failures rather than a single bad render:
    `openai/gpt-6-luna:classic` backend and returns HTTP 400.
 4. The working local Freehand/Claude channel existed on the Mac, but
    the launchd PATH omitted `~/.local/bin`, so the refill chain never
-   saw it.
+   saw it. In practice Freehand is also too slow/unstable for long-form
+   generation unless its local reasoning pool is tuned.
 5. Empty publish queues were treated as benign no-ops, so the scheduled
    publisher remained green while the channel starved.
+6. During recovery the refill chain's collision handler used
+   `git reset --hard origin/main` after any rebase failure. A routine
+   "unstaged changes" failure therefore deleted the just-written arc
+   commit and returned the queue to zero.
 
 ## Requirement changes
 
-- Local story writing must try working subscription-backed agent
-  channels before paid/fragile relays: Freehand first, Codex second,
-  then the existing API-key and anonymous fallbacks.
+- Local story writing must try working subscription-backed channels
+  before paid/fragile relays: Gemini web automation first, Freehand
+  second, Codex third, then the existing API-key and anonymous
+  fallbacks.
 - Writer backends must fail over independently. One broken agent must
   not poison the whole run, and a transient agent failure must not send
   the writer straight to a dead anonymous fallback.
@@ -42,10 +48,12 @@ stack of writer-backend failures rather than a single bad render:
 ## Scope implemented
 
 - `scripts/queue-refill.mjs`
+  - Added the `gemini-web` writer, driven by the persistent Gemini web
+    session already used by adjacent content pipelines.
   - Added the `freehand` writer (`freehand -p -`, prompt on stdin).
   - `--agent` now accepts comma-separated agent chains such as
-    `freehand,codex`; each agent is retired only after repeated process
-    failures.
+    `gemini-web,freehand,codex`; each agent is retired only after
+    repeated process failures.
   - Codex child processes use the gateway-compatible client identity
     expected by the xingchi Responses endpoint.
   - The Pollinations fallback uses canonical `openai-fast`, honors the
@@ -53,9 +61,19 @@ stack of writer-backend failures rather than a single bad render:
     collapsing on the first rate-limit response.
   - Outline generation now has the same retry discipline episode
     generation already had.
+- `scripts/local/gemini-web-writer.mjs`
+  - New one-shot Playwright writer using `gemini-auth.json` first and
+    the persistent Gemini profile only as fallback.
+  - Waits for stable JSON-bearing responses, treats rate-limit/sign-in
+    text as failure, exits non-zero on errors, and closes the browser
+    without leaking the persistent-profile Chromium process.
 - `scripts/local/refill-chain.sh` and `scripts/local/selfheal-monitor.sh`
   - Added `~/.local/bin` to the daemon PATH.
-  - The chain uses `freehand,codex` when Freehand is installed.
+  - The chain uses `gemini-web,freehand,codex` when the local Gemini
+    writer and Freehand are installed.
+  - Commit recovery no longer uses `git reset --hard`; failed rebases
+    keep local commits for repair instead of deleting freshly written
+    arcs.
 - `.github/workflows/render.yml`
   - CI uses Codex 0.179.0 for the writer gateway.
   - `suckhoe-long-next` now fails with an explicit error when no
@@ -88,8 +106,9 @@ stack of writer-backend failures rather than a single bad render:
   403 as `codex_exec`; interactive-compatible Responses calls pass that
   gate but currently receive upstream 503; Pollinations long-form
   requests reproduce HTTP 400.
-- Live refill verification is the committed `cai-guong-tho` arc plus a
-  successful `validate-episodes.mjs` run and subsequent asset generation.
+- Live refill verification: Gemini web wrote `cai-guong-tho` and
+  `thap-tram-nam` (10 episodes total); `validate-episodes.mjs` passed
+  with 142 long-form episodes before asset generation.
 
 ## Rollback
 

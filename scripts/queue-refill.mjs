@@ -5,8 +5,8 @@
 // thì tự viết kịch bản, đừng để tao phải đụng tay".
 //
 // Writer backends, tried in order:
-//   --agent freehand|claude|codex
-//                          local agent CLI (best quality; used by the
+//   --agent gemini-web|freehand|claude|codex
+//                          local subscription/browser writer (best quality; used by the
 //                          mac crontab so new arcs get committed audio
 //                          generated locally)
 //   GEMINI_API_KEY         Gemini generateContent
@@ -209,6 +209,14 @@ function extractJson(text) {
 }
 
 function callAgent(prompt, agent) {
+  if (agent === "gemini-web") {
+    return execFileSync(process.execPath, [path.join(ROOT, "scripts/local/gemini-web-writer.mjs")], {
+      input: prompt,
+      encoding: "utf8",
+      maxBuffer: 64 << 20,
+      timeout: 450000,
+    });
+  }
   if (agent === "freehand") {
     return execFileSync("freehand", ["-p", "-"], {
       input: prompt,

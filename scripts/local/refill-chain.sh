@@ -14,7 +14,14 @@ commit_push() {
   msg=$1
   git diff --staged --quiet && return 0
   git commit -m "$msg" || return 0
-  git pull --rebase -X ours || { git rebase --abort 2>/dev/null; git reset --hard origin/main; }
+  # Never reset --hard here: a routine rebase failure used to delete the
+  # arc commit the chain had just written (and every uncommitted repair),
+  # sending the queue back to zero. Keep the local commit for recovery.
+  git pull --rebase -X ours --autostash || {
+    git rebase --abort 2>/dev/null
+    echo "rebase failed; keeping local commit for recovery" >&2
+    return 1
+  }
   git push
 }
 
@@ -32,6 +39,9 @@ else
   WRITER_AGENTS=codex
   if command -v freehand >/dev/null 2>&1; then
     WRITER_AGENTS=freehand,codex
+  fi
+  if [ -f scripts/local/gemini-web-writer.mjs ]; then
+    WRITER_AGENTS=gemini-web,${WRITER_AGENTS}
   fi
   node scripts/queue-refill.mjs --write --agent "$WRITER_AGENTS" || { rc=$?; [ "$rc" = 1 ] && touch "$COOLDOWN"; true; }
 fi
