@@ -1983,24 +1983,28 @@
     "videoId": "wLANLVPZXds",
     "publishedAt": "2026-12-20T19:33:32.301Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxzGVIPZLU5QaXl6sR4AaABAg"
   },
   "cai-guong-tho-tap-03": {
     "videoId": "l6IMGFACMMA",
     "publishedAt": "2026-12-20T19:33:36Z",
     "locale": "vi",
-    "globalEp": 133
+    "globalEp": 133,
+    "pinnedCommentId": "Ugy_Mc4SV8b2Q9dzikV4AaABAg"
   },
   "cai-guong-tho-tap-04-teaser": {
     "videoId": "0QrWM61ExDc",
     "publishedAt": "2026-12-21T01:41:03.689Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxdMDoO_4be39Ne_6p4AaABAg"
   },
   "cai-guong-tho-tap-04": {
     "videoId": "7iEefB6psNo",
     "publishedAt": "2026-12-21T01:41:03Z",
     "locale": "vi",
-    "globalEp": 134
+    "globalEp": 134,
+    "pinnedCommentId": "Ugz8A7HVNl3Wf1IvfOZ4AaABAg"
   }
 }
