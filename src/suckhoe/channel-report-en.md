@@ -1,8 +1,8 @@
-# Channel report — 2026-12-20
+# Channel report — 2026-12-21
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
-Total views: 36
+Total views: 37
 Total videos: 14
 
 ## Last 28 days (channel-wide)
@@ -32,9 +32,9 @@ Videos under 15% avg retention: 2/2 — low % means viewers abandon early (hook 
 | videoId | Impressions | CTR% |
 |---|---|---|
 | W2b3hBVNfic | 18 | 0.00 |
-| 3dcnsv3-Aas | 14 | 0.00 |
-| 1ook5C5HtBs | 10 | 0.00 |
-| dN9w4Ixoqes | 6 | 0.00 |
+| 3dcnsv3-Aas | 15 | 0.00 |
+| dN9w4Ixoqes | 8 | 0.00 |
+| 1ook5C5HtBs | 7 | 0.00 |
 | e1PQlrGSovM | 4 | 0.00 |
 | hU3zmJBJ3UM | 3 | 0.00 |
 | HiJsHfuE6o4 | 1 | 0.00 |
@@ -52,7 +52,7 @@ Videos with zero impressions: 0/9 recent uploads — 0 means YouTube never surfa
 | The Silver Bridge fell at rush hour - 46 people died - was it a warning? - Part 2 #Shorts | 1 | 0 | 0 | 2026-10-10 |
 | Point Pleasant 1966 - the red-eyed thing that warned the town - Part 1 #Shorts | 0 | 0 | 0 | 2026-10-10 |
 | Vasilisa outsmarts Baba Yaga - the skull-lanterns burn - Part 2 #Shorts | 9 | 0 | 0 | 2026-10-09 |
-| The hut on chicken legs - the real Baba Yaga story - Part 1 #Shorts | 5 | 0 | 0 | 2026-10-09 |
+| The hut on chicken legs - the real Baba Yaga story - Part 1 #Shorts | 6 | 0 | 0 | 2026-10-09 |
 | The photograph on the mantel that explains everything - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | The girl in the pale dress on the lonely road - Part 1 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | They met in the middle of the field, each with a sack on his shoulder - Part 2 #Shorts | 10 | 0 | 0 | 2026-09-28 |
