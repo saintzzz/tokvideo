@@ -129,5 +129,16 @@
       "caption": "Tiếng chèo đêm lại vọng về khi màn đêm buông",
       "text": "Khi bóng tối sụp xuống hẳn, mặt sông lại chìm vào thứ im lặng rợn người. Từ xa ngoài cồn cát trắng, tiếng mái chèo khua nước khẽ khàng lại vang lên giữa màn sương đặc quánh. Và lần này, cái bóng ấy dường như đang tiến gần hơn về phía đầu làng."
     }
-  ]
+  ],
+  "sceneImages": {
+    "sandbank_corpse_dawn": "images/suckhoe-long/khuc-song-trang-tap-02/sandbank_corpse_dawn.jpg",
+    "empty_bamboo_basket": "images/suckhoe-long/khuc-song-trang-tap-02/empty_bamboo_basket.jpg",
+    "villagers_whispering_bank": "images/suckhoe-long/khuc-song-trang-tap-02/villagers_whispering_bank.jpg",
+    "midnight_oar_shadow": "images/suckhoe-long/khuc-song-trang-tap-02/midnight_oar_shadow.jpg",
+    "thay_hai_divination": "images/suckhoe-long/khuc-song-trang-tap-02/thay_hai_divination.jpg",
+    "flood_season_flashback": "images/suckhoe-long/khuc-song-trang-tap-02/flood_season_flashback.jpg",
+    "village_well_wet_tracks": "images/suckhoe-long/khuc-song-trang-tap-02/village_well_wet_tracks.jpg",
+    "dusk_river_fog": "images/suckhoe-long/khuc-song-trang-tap-02/dusk_river_fog.jpg",
+    "vengeful_spirit_grip": "images/suckhoe-long/khuc-song-trang-tap-02/vengeful_spirit_grip.jpg"
+  }
 }

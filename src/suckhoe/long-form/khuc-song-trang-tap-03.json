@@ -117,5 +117,16 @@
       "caption": "Bóng áo nâu bám sát bờ cát chờ đêm tới.",
       "text": "Chiều xuống, sương trắng bắt đầu phủ kín mặt nước ngoài cồn cát, che mờ cả vạt lau ven bờ. Tiếng chèo vô hình chưa vang lên nhưng cảm giác lạnh sống lưng đã len lỏi vào từng nếp nhà quanh giếng làng. Đêm nay, bóng áo nâu sồng sẽ còn kéo ai ra cồn cát nữa đây?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "well_brown_tunic": "images/suckhoe-long/khuc-song-trang-tap-03/well_brown_tunic.jpg",
+    "rooster_crowing_night": "images/suckhoe-long/khuc-song-trang-tap-03/rooster_crowing_night.jpg",
+    "lane_end_shadow": "images/suckhoe-long/khuc-song-trang-tap-03/lane_end_shadow.jpg",
+    "sandbank_mist_oars": "images/suckhoe-long/khuc-song-trang-tap-03/sandbank_mist_oars.jpg",
+    "blind_elder_hut": "images/suckhoe-long/khuc-song-trang-tap-03/blind_elder_hut.jpg",
+    "memory_sand_barge": "images/suckhoe-long/khuc-song-trang-tap-03/memory_sand_barge.jpg",
+    "villager_doorway_fear": "images/suckhoe-long/khuc-song-trang-tap-03/villager_doorway_fear.jpg",
+    "riverbank_reeds_dawn": "images/suckhoe-long/khuc-song-trang-tap-03/riverbank_reeds_dawn.jpg",
+    "incense_altar_village": "images/suckhoe-long/khuc-song-trang-tap-03/incense_altar_village.jpg"
+  }
 }

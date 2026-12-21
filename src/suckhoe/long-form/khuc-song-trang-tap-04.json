@@ -124,5 +124,17 @@
       "caption": "Sương sớm phủ kín bến cát chờ đối chất",
       "text": "Sương trắng bắt đầu giăng dày đặc trên mặt sông trước khi rạng sáng ló dạng. Khúc sông cát trắng im ắng lạ thường như đang nín thở chờ màn đối chất sinh tử. Điều gì sẽ xảy ra khi bình minh lên ngay trên bãi cát nhuốm oan khuất này?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "well_night_footprints": "images/suckhoe-long/khuc-song-trang-tap-04/well_night_footprints.jpg",
+    "sandbank_rhythm": "images/suckhoe-long/khuc-song-trang-tap-04/sandbank_rhythm.jpg",
+    "wooden_door_shadow": "images/suckhoe-long/khuc-song-trang-tap-04/wooden_door_shadow.jpg",
+    "lantern_gathering": "images/suckhoe-long/khuc-song-trang-tap-04/lantern_gathering.jpg",
+    "digging_wet_sand": "images/suckhoe-long/khuc-song-trang-tap-04/digging_wet_sand.jpg",
+    "bones_and_stone": "images/suckhoe-long/khuc-song-trang-tap-04/bones_and_stone.jpg",
+    "village_altar_incense": "images/suckhoe-long/khuc-song-trang-tap-04/village_altar_incense.jpg",
+    "river_fog_dawn": "images/suckhoe-long/khuc-song-trang-tap-04/river_fog_dawn.jpg",
+    "hearth_tea_quiet": "images/suckhoe-long/khuc-song-trang-tap-04/hearth_tea_quiet.jpg",
+    "hypocrite_villager": "images/suckhoe-long/khuc-song-trang-tap-04/hypocrite_villager.jpg"
+  }
 }

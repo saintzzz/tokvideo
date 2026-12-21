@@ -118,5 +118,17 @@
       "caption": "Khúc sông trắng lặng lẽ bình yên",
       "text": "Khúc sông cát trắng trải dài phẳng lặng dưới ánh sáng đầu ngày, không còn bóng đen nào lướt qua mặt nước. Tiếng chèo ghe vô hình đã tắt hẳn, nhường chỗ cho tiếng nước vỗ hiền hòa quanh cồn cát. Món nợ oan nghiệt khép lại, trả lại sự yên tĩnh vốn có cho dòng sông."
     }
-  ]
+  ],
+  "sceneImages": {
+    "dawn_sandbar_bones": "images/suckhoe-long/khuc-song-trang-tap-05/dawn_sandbar_bones.jpg",
+    "bamboo_basket_sand": "images/suckhoe-long/khuc-song-trang-tap-05/bamboo_basket_sand.jpg",
+    "spectral_figure_dawn": "images/suckhoe-long/khuc-song-trang-tap-05/spectral_figure_dawn.jpg",
+    "villagers_and_shaman": "images/suckhoe-long/khuc-song-trang-tap-05/villagers_and_shaman.jpg",
+    "guilty_man_confronted": "images/suckhoe-long/khuc-song-trang-tap-05/guilty_man_confronted.jpg",
+    "spectral_pointing": "images/suckhoe-long/khuc-song-trang-tap-05/spectral_pointing.jpg",
+    "broken_oar_and_sand": "images/suckhoe-long/khuc-song-trang-tap-05/broken_oar_and_sand.jpg",
+    "village_well_morning": "images/suckhoe-long/khuc-song-trang-tap-05/village_well_morning.jpg",
+    "incense_ritual_dawn": "images/suckhoe-long/khuc-song-trang-tap-05/incense_ritual_dawn.jpg",
+    "calm_river_dawn": "images/suckhoe-long/khuc-song-trang-tap-05/calm_river_dawn.jpg"
+  }
 }

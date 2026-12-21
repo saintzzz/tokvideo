@@ -121,5 +121,15 @@
       "caption": "Rạng sáng mở ra bí mật dưới dòng sông.",
       "text": "Tôi đứng chết lặng bên bờ giếng cho tới khi chân trời phía đông hửng sáng, lòng nặng trĩu nỗi lo cho số phận Thơm. Chưa kịp về nhà báo tin cho người thân, tiếng la ó của dân làng đã vọng lên từ phía cồn cát ngoài sông. Khi ánh bình minh vừa ló dạng, thứ trôi dạt vào bãi cát khiến cả làng rụng rời tay chân."
     }
-  ]
+  ],
+  "sceneImages": {
+    "sandbar_moon": "images/suckhoe-long/khuc-song-trang-tap-01/sandbar_moon.jpg",
+    "oar_ripples": "images/suckhoe-long/khuc-song-trang-tap-01/oar_ripples.jpg",
+    "thom_rooster_edge": "images/suckhoe-long/khuc-song-trang-tap-01/thom_rooster_edge.jpg",
+    "rooster_cry_night": "images/suckhoe-long/khuc-song-trang-tap-01/rooster_cry_night.jpg",
+    "wet_footprints_sand": "images/suckhoe-long/khuc-song-trang-tap-01/wet_footprints_sand.jpg",
+    "village_well_night": "images/suckhoe-long/khuc-song-trang-tap-01/village_well_night.jpg",
+    "làng_bờ_sông_chiều": "images/suckhoe-long/khuc-song-trang-tap-01/làng_bờ_sông_chiều.jpg",
+    "ban_tho_lời_dặn": "images/suckhoe-long/khuc-song-trang-tap-01/ban_tho_lời_dặn.jpg"
+  }
 }
