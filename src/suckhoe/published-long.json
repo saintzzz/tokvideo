@@ -2011,12 +2011,14 @@
     "videoId": "seHkrOQm51g",
     "publishedAt": "2026-12-21T10:54:36.802Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxweANTigKJD4otSZR4AaABAg"
   },
   "cai-guong-tho-tap-05": {
     "videoId": "r0LHLtCKIi0",
     "publishedAt": "2026-12-21T10:54:17Z",
     "locale": "vi",
-    "globalEp": 135
+    "globalEp": 135,
+    "pinnedCommentId": "UgyUEFWBV7AE0y5ZCx94AaABAg"
   }
 }
