@@ -1,0 +1,128 @@
+{
+  "id": "khuc-song-trang-tap-04",
+  "arc": "khuc-song-trang",
+  "arcTitle": "KHÚC SÔNG TRẮNG",
+  "episode": 4,
+  "slug": "khuc-song-trang-tap-04",
+  "title": "Dấu Chân Lạnh Quanh Giếng Làng - Hài Cốt Buộc Đá Dưới Bãi Cát",
+  "description": "Đêm xuống, tiếng mái chèo vô hình dồn dập sát bờ cát trắng, kéo theo cái bóng lạnh lẽo rình rập từng nếp nhà quanh giếng làng. Thầy Hai cùng trai tráng đào sâu lớp cát ướt và phát hiện hài cốt bị buộc đá chìm, hé lộ kẻ gây nghiệp đang đội lốt người lương thiện. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "khuc-song-trang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "human skeletal remains bound to a heavy dark river stone half-buried in wet white sand",
+    "cold wet footprints leading from a dark well to a dimly lit wooden house door at night",
+    "rusted iron oar hook and tattered brown linen cloth pulled from dark wet sand"
+  ],
+  "arcThumbAnchor": "Pale drowned villager with a rooster feather tangled in wet hair staring blankly from shallow white sandbar water",
+  "thumbTitle": "HÀI CỐT BUỘC ĐÁ",
+  "scenePrompts": {
+    "well_night_footprints": "Photorealistic cinematic night shot of an old Vietnamese brick village well surrounded by wet dark footprints under dim moonlight, eerie mist, shallow depth of field, film grain",
+    "sandbank_rhythm": "Photorealistic cinematic wide shot of a white river sandbank at night with gentle ripples and no boat in sight, moody silver moonlight, atmospheric fog, 35mm lens",
+    "wooden_door_shadow": "Photorealistic cinematic medium shot of a weathered Vietnamese wooden house door at night with a faint cold silhouette lingering outside, oil lantern glow inside, tense shadows",
+    "lantern_gathering": "Photorealistic cinematic shot of a Vietnamese folk healer and strong young villagers holding flickering brass lanterns near a river edge at night, dark shadows, dramatic rim light",
+    "digging_wet_sand": "Photorealistic cinematic low-angle shot of villagers digging deep into wet white river sand with iron hoes under lantern light, flying sand grains, gritty realistic texture",
+    "bones_and_stone": "Photorealistic cinematic close-up of weathered human bones tied with old hemp rope to a heavy dark river stone emerging from wet sand, eerie dim light, realistic detail",
+    "village_altar_incense": "Photorealistic cinematic shot of a traditional Vietnamese wooden ancestral altar with burning incense sticks and smoke curling in a dim room, quiet solemn mood",
+    "river_fog_dawn": "Photorealistic cinematic shot of a misty Vietnamese river at pre-dawn with white sandbars emerging from low fog, cold blue-grey light, melancholic atmosphere",
+    "hearth_tea_quiet": "Photorealistic cinematic interior shot of a rustic Vietnamese kitchen at night with dying embers in a clay stove and a ceramic teapot, quiet suspenseful mood",
+    "hypocrite_villager": "Photorealistic cinematic close-up of a middle-aged Vietnamese man in simple clothes standing in lantern shadow with a strained, uneasy expression, dramatic chiaroscuro"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "well_night_footprints",
+      "caption": "Dấu chân ướt sũng quanh giếng đêm",
+      "text": "Dấu chân ướt sũng xếp vòng quanh thành giếng. Nước nhỏ giọt xuống mặt đá lạnh buốt. Đêm khuya, chẳng ai ra ngoài múc nước. Vậy ai vừa đứng rình ngay thềm giếng?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sandbank_rhythm",
+      "caption": "Tiếng chèo dồn dập sát bờ cát",
+      "text": "Tiếng chèo khua nước dồn dập hơn mọi đêm. Nhịp khua đập sát mép bãi cát trắng. Mặt sông tối đen mà tiếng chèo nghe như ngay trước sân. Cái gì đang áp sát xóm bãi?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wooden_door_shadow",
+      "caption": "Cái bóng lạnh bám từng nếp nhà",
+      "text": "Cái bóng lạnh lẽo lướt qua từng khe cửa gỗ. Ngọn đèn dầu trong nhà bỗng chao nghiêng. Hơi lạnh phả vào gáy khiến da gà nổi rần. Tôi ngồi bên bếp tro ở xóm Bãi mà lòng nặng trĩu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hearth_tea_quiet",
+      "caption": "Nồi chè khoai nguội lạnh canh khuya",
+      "text": "Bà con xóm Bãi quen gọi khúc sông này là Bến Cát Trắng, nơi mùa nước nổi từng cuốn trôi bao phận người. Nồi chè khoai sáp tôi nấu từ chiều đã nguội ngắt trên bếp lò. Ngoài ngõ, tiếng chó sủa tắt lịm sau hai tiếng ư ử đầy sợ hãi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wooden_door_shadow",
+      "caption": "Hơi lạnh luồn qua vách nứa",
+      "text": "Từ sau lời kể rời rạc của bà cụ mù về chiếc thuyền cát lật đêm tối năm nào, cả xóm không ai ngủ yên. Cái bóng lạnh lẽo cứ bám riết lấy từng nếp nhà quanh giếng làng. Mỗi lần gió thổi qua rặng tre, vách nứa lại rung lên như có bàn tay gõ nhẹ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sandbank_rhythm",
+      "caption": "Tiếng chèo đổi nhịp như gọi hồn",
+      "text": "Khác với tiếng chèo đều đặn những đêm trước, tối nay nhịp mái chèo khua gấp gáp rồi dừng đột ngột. Ngay sau khoảng lặng rợn người là tiếng nước vỗ ì oạp sát cồn cát trắng. Người yếu bóng vía nghe tiếng ấy dễ lú lẫn mà bước chân ra mép nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern_gathering",
+      "caption": "Thầy Hai tụ họp trai tráng làng",
+      "text": "Thầy Hai không ngồi yên trong nhà nữa mà cầm nón lá cùng cây gậy trúc đi gọi trai tráng. Mấy anh em khỏe mạnh trong làng vác cuốc thuổng, mang theo đèn bão ra bãi cát. Ánh sáng vàng vọt soi rõ từng vệt bùn non lấp loáng dưới sương đêm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_altar_incense",
+      "caption": "Nén nhang cháy nghiêng trước ban thờ",
+      "text": "Trước khi xuống bãi, thầy Hai thắp nén nhang khấn xin thổ địa và linh hồn khuất mặt cho phép đào bới tìm lẽ thật. Khói nhang quẩn quanh rồi bẻ gập sang hướng cồn cát phía tây. Thầy Hai khẽ gật đầu, bảo rằng vật chứng đang nằm chôn giấu dưới lớp cát ướt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "digging_wet_sand",
+      "caption": "Cuốc thuổng bổ sâu xuống cát ướt",
+      "text": "Nhóm trai tráng chia nhau đào sâu xuống lớp cát trắng ướt đẫm nước sông. Càng đào sâu, cát càng sũng lạnh và nặng trịch trên lưỡi cuốc. Mùi bùn tanh ngai ngái bốc lên lẫn với hơi sương đêm làm ai nấy đều nín thở."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "digging_wet_sand",
+      "caption": "Lưỡi cuốc chạm vật cứng cồm cộp",
+      "text": "Quá nửa đêm, lưỡi cuốc của thằng Tín chạm vào vật gì cứng cồm cộp, nghe khô khốc giữa bãi cát ướt. Cả nhóm dừng tay, quỳ xuống dùng tay gạt từng vốc cát ẩm. Một sợi dây gai mục nát hiện ra, quấn chặt quanh khối đá cuội đen sì."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bones_and_stone",
+      "caption": "Hài cốt buộc đá chìm lộ diện",
+      "text": "Dưới ánh đèn bão rung rung, bộ hài cốt cũ kỹ dần lộ ra nguyên vẹn bên tảng đá nặng trịch. Sợi dây gai buộc đá vào xương chậu đã mục rữa nhưng vẫn giữ nguyên mối thắt cố ý dìm xuống đáy sông. Kẻ gây án năm xưa không hề muốn xác người này trôi dạt vào bờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern_gathering",
+      "caption": "Dân làng bàng hoàng quanh hố cát",
+      "text": "Vài người dân làng nghe tin cũng kéo ra đứng quanh miệng hố cát trắng. Ai nấy đều sững sờ khi thấy tảng đá lớn đến mức hai người khiêng mới nổi. Nợ máu từ mùa nước nổi năm nào giờ đã có vật chứng nằm phơi giữa sương gió."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hypocrite_villager",
+      "caption": "Kẻ đội lốt lương thiện lộ vẻ lo sợ",
+      "text": "Thầy Hai cầm đoạn dây gai giơ lên trước ánh đèn, chỉ ra cách buộc nút thắt của người chuyên làm nghề sông nước. Ánh mắt thầy quét qua đám đông rồi dừng lại ở một người đàn ông vẫn mang tiếng hiền lành, hay đi lễ chùa đầu làng. Hắn cúi gằm mặt, mồ hôi lấm tấm dù gió sông thổi lạnh buốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_night_footprints",
+      "caption": "Dấu chân lạnh tiến sát ngõ nhà",
+      "text": "Đúng lúc ấy, tiếng mái chèo vô hình lại khua một nhịp dài ngoài bãi cát trắng. Từ phía giếng làng, hàng dấu chân ướt sũng dường như đang tiến thẳng về hướng nhà kẻ đội lốt lương thiện. Đêm tàn chưa kịp sáng, oan hồn đã tìm đúng cửa người gây nghiệp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "river_fog_dawn",
+      "caption": "Sương sớm phủ kín bến cát chờ đối chất",
+      "text": "Sương trắng bắt đầu giăng dày đặc trên mặt sông trước khi rạng sáng ló dạng. Khúc sông cát trắng im ắng lạ thường như đang nín thở chờ màn đối chất sinh tử. Điều gì sẽ xảy ra khi bình minh lên ngay trên bãi cát nhuốm oan khuất này?"
+    }
+  ]
+}

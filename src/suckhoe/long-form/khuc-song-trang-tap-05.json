@@ -1,0 +1,122 @@
+{
+  "id": "khuc-song-trang-tap-05",
+  "arc": "khuc-song-trang",
+  "arcTitle": "KHÚC SÔNG TRẮNG",
+  "episode": 5,
+  "slug": "khuc-song-trang-tap-05",
+  "title": "Hài Cốt Buộc Đá Giữa Bãi Cát - Oan Hồn Chỉ Mặt Kẻ Giấu Thuyền",
+  "description": "Rạng sáng trên bãi cát trắng, bộ hài cốt buộc đá lộ diện cùng chiếc giỏ tre rỗng trước ánh mắt kinh hoàng của cả làng. Oan hồn áo nâu sồng hiện hình chỉ mặt kẻ gây nghiệp, phơi bày bí mật lật thuyền cát năm xưa và giải tỏa món nợ máu. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "khuc-song-trang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Half-buried human skeleton bound to heavy river stones on wet sand beside an empty bamboo basket",
+    "Trembling village man in dark clothes recoiling in terror as a ghostly figure points a pale finger at dawn",
+    "Wet white rooster feathers scattered beside a bloodstained wooden oar handle on pale river sand"
+  ],
+  "arcThumbAnchor": "Pale drowned villager with a rooster feather tangled in wet hair staring blankly from shallow white sandbar water",
+  "thumbTitle": "ÁO NÂU ĐỨNG TRƯỚC MẶT",
+  "scenePrompts": {
+    "dawn_sandbar_bones": "Cinematic photorealistic wide shot of a pale white river sandbar at early dawn, half-buried skeleton tied with frayed rope to heavy dark stones, mist rising low over wet sand, muted Vietnamese folklore film palette, 35mm lens.",
+    "bamboo_basket_sand": "Close-up cinematic photograph of a weathered empty woven bamboo basket half-sunken in wet pale river sand at first light, damp grains clinging to split bamboo, cold morning fog, realistic shadows.",
+    "spectral_figure_dawn": "Photorealistic cinematic shot of a pale spectral figure in a soaked brown peasant tunic standing motionless on white sand at dawn, faint mist swirling around ankles, eerie quiet atmosphere, natural dim light.",
+    "villagers_and_shaman": "Cinematic medium shot of anxious rural Vietnamese villagers and an older shaman holding incense and ritual items gathered along the edge of a white sandbar at dawn, pale faces lit by grey morning light.",
+    "guilty_man_confronted": "Cinematic close-up of a middle-aged Vietnamese man in a coarse shirt sweating profusely with a guilty, terrified expression on his face during early morning confrontation near a river sandbar, realistic film grain.",
+    "spectral_pointing": "Photorealistic cinematic medium shot of a pale ghostly figure in a wet brown tunic raising a cold, pale hand to point directly through morning mist, haunting low-key lighting over white sand.",
+    "broken_oar_and_sand": "Cinematic close-up of an old wooden boat oar half-buried in pale sand at dawn, dark stains and wet silt along the blade, quiet river bank in soft morning haze.",
+    "village_well_morning": "Photorealistic wide shot of a traditional Vietnamese village brick well at dawn with damp footprints leading from the water edge toward earthen paths, mist lifting over trees and thatched roofs.",
+    "incense_ritual_dawn": "Cinematic shot of glowing incense sticks held steady in morning mist near a white river sandbar, thin smoke rising straight into cool dawn air, solemn folk ritual atmosphere.",
+    "calm_river_dawn": "Photorealistic wide cinematic shot of a wide calm river and pale white sandbar under clear early morning light after fog lifts, gentle ripples on water, peaceful quietness."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "dawn_sandbar_bones",
+      "caption": "Hài cốt buộc đá lộ giữa bãi cát",
+      "text": "Hài cốt buộc đá nằm phơi giữa bãi cát trắng. Dây thừng mục nát siết chặt xương ống chân. Mùi bùn tanh bốc lên lạnh buốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "spectral_figure_dawn",
+      "caption": "Bóng áo nâu ướt sũng đứng im",
+      "text": "Bóng người mặc áo nâu sồng đứng lặng ở mép nước. Ai đang đòi nợ máu giữa rạng sáng? Kẻ nào giấu xác suốt bao mùa nước nổi?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo_basket_sand",
+      "caption": "Chiếc giỏ tre rỗng nằm trơ trọi",
+      "text": "Chiếc giỏ tre rỗng nằm nghiêng bên vũng cát ướt. Gà trống trắng chưa gáy mà gió sông đã rít qua tai. Máu cũ sắp phơi bày."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_morning",
+      "caption": "Dấu chân ướt dẫn từ bờ giếng",
+      "text": "Từ bận Thơm bế gà trống trắng xuống nước rồi nghe tiếng chèo khua đêm khuya, cả xóm Bến Cát chẳng ai chợp mắt nổi. Dấu chân ướt sũng từ bờ giếng làng kéo thẳng ra bãi cát trắng như dẫn đường cho buổi đối chất sáng nay. Thầy Hai cùng trai tráng đào sâu lớp cát ẩm, lật tung từng mảng bùn đen mới thấy bộ hài cốt buộc đá chìm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "villagers_and_shaman",
+      "caption": "Dân làng nín thở quanh bãi cát",
+      "text": "Dân làng đứng san sát dọc triền cát trắng, ai cũng ghì chặt vạt áo vì sương sớm ngấm lạnh. Tiếng mái chèo khua nước đều đặn vang lên ngoài sông dù mặt nước phẳng lặng không một chiếc ghe nào qua lại. Thầy Hai cắm nén nhang xuống cát, mắt nheo nhìn bóng trắng chập chờn giữa làn sương mờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "spectral_figure_dawn",
+      "caption": "Oan hồn hiện hình trước mặt dân làng",
+      "text": "Làn sương mỏng cuộn tròn rồi tách làm đôi, để lộ bóng người áo nâu sồng đứng sừng sững ngay trước bộ hài cốt. Nước từ vạt áo rách nhỏ từng giọt xuống nền cát trắng, tạo thành những chấm sẫm màu loang rộng. Không ai dám thở mạnh khi oan hồn ngẩng mặt nhìn thẳng vào đám đông."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "broken_oar_and_sand",
+      "caption": "Mái chèo gãy vùi dưới lớp cát",
+      "text": "Chiếc mái chèo gãy nằm chéo cạnh hố đào gợi lại đêm lật thuyền cát năm nào. Khi ấy trời tối đen như mực, chiếc ghe chở đầy cát nặng chao đảo giữa dòng xoáy mà không có tiếng hô cứu. Người chèo ghe bị dìm xuống đáy sâu cùng lời dối trá giấu kín suốt nhiều năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "guilty_man_confronted",
+      "caption": "Ông Năm tái mặt đổ mồ hôi lạnh",
+      "text": "Giữa đám đông, ông Năm vốn nổi tiếng hiền lành, hay làm phước ở đầu làng bỗng tái xanh mặt mày. Mồ hôi vã đầy trán dù gió sông thổi mát rượi, hai bàn tay ông run bần bật giấu sau lưng. Ánh mắt oan hồn khóa chặt lấy ông khiến bước chân ông lùi lại từng chút trên cát."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "spectral_pointing",
+      "caption": "Ngón tay lạnh lẽo chỉ thẳng kẻ gây nghiệp",
+      "text": "Bóng áo nâu sồng bước tới một nhịp, giơ cánh tay trắng bệch chỉ thẳng về phía ông Năm. Tiếng mái chèo khua nước vọng lên chát chúa rồi tắt lịm ngay sau lời chỉ mặt không cần cất tiếng. Cả bãi cát trắng lặng tờ, chỉ còn tiếng sóng vỗ nhè nhẹ vào bờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "guilty_man_confronted",
+      "caption": "Lời thú tội bật ra giữa sương sớm",
+      "text": "Chịu hết nổi sức ép vô hình đè nặng lên ngực, ông Năm quỵ gối xuống nền cát ẩm và bật khóc nức nở. Ông thú nhận chính tay mình đã đạp gãy mái chèo, cột đá dìm bạn chèo xuống sông để cướp mối lái và ém nhẹm chuyện lật thuyền. Bao năm đội lốt người lương thiện, ông chưa từng ngủ yên mỗi khi nghe tiếng gà gáy canh ba."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense_ritual_dawn",
+      "caption": "Nén nhang cháy đều giải oan nghiệt",
+      "text": "Thầy Hai khấn vái rõ ràng từng lời trước sự chứng kiến của dân làng và hương hồn người xấu số. Nén nhang bỗng bừng sáng, cột khói thẳng tắp bay lên cao rồi tan loãng vào nắng sớm. Món nợ máu năm xưa được phơi bày, trả lại sự trong sạch cho người chết oan."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo_basket_sand",
+      "caption": "Chiếc giỏ tre nằm yên bên bãi cạn",
+      "text": "Chiếc giỏ tre rỗng và con gà trống trắng được đặt gọn gàng theo đúng lễ tục quê nhà. Không còn tiếng gọi bóng sông đêm hay tiếng mái chèo nhại lại ở đầu giếng, cuối ngõ nữa. Sự oán giận tích tụ qua bao mùa nước nổi dần lắng xuống theo từng làn gió nhẹ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_morning",
+      "caption": "Bờ giếng đầu làng trở lại yên bình",
+      "text": "Nắng mai bắt đầu rải vàng lên mái rạ và mặt giếng đầu làng, xua tan vệt ẩm ướt kéo dài từ đêm trước. Tiếng cười nói dè dặt của bà con vang lên khi ai nấy đều hiểu rằng điều ác giấu kín rồi cũng có ngày ra ánh sáng. Giếng làng lại là nơi múc nước nấu cơm canh thường nhật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "calm_river_dawn",
+      "caption": "Khúc sông trắng lặng lẽ bình yên",
+      "text": "Khúc sông cát trắng trải dài phẳng lặng dưới ánh sáng đầu ngày, không còn bóng đen nào lướt qua mặt nước. Tiếng chèo ghe vô hình đã tắt hẳn, nhường chỗ cho tiếng nước vỗ hiền hòa quanh cồn cát. Món nợ oan nghiệt khép lại, trả lại sự yên tĩnh vốn có cho dòng sông."
+    }
+  ]
+}

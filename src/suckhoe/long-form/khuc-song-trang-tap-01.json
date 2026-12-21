@@ -1,0 +1,125 @@
+{
+  "id": "khuc-song-trang-tap-01",
+  "arc": "khuc-song-trang",
+  "arcTitle": "KHÚC SÔNG TRẮNG",
+  "episode": 1,
+  "slug": "khuc-song-trang-tap-01",
+  "title": "Gà Trắng Gáy Lạc Giọng Bên Mép Nước - Dấu Chân Ướt Tới Bờ Giếng",
+  "description": "Đêm trăng mờ bên cồn cát trắng, tiếng mái chèo khua đều giữa mặt sông trống vắng khi Thơm bế gà trống trắng bước xuống mép nước. Tiếng gáy lạc giọng vang lên giữa bãi vắng rồi để lại hàng chân ướt sũng chạy thẳng tới bờ giếng đầu làng. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "khuc-song-trang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "white rooster with ruffled feathers and wide terrified eyes held near dark water edge",
+    "row of soaking wet bare footprints leading across pale sand toward an ancient stone well"
+  ],
+  "arcThumbAnchor": "Pale drowned villager with a rooster feather tangled in wet hair staring blankly from shallow white sandbar water",
+  "thumbTitle": "GÀ GÁY LẠC GIỌNG",
+  "scenePrompts": {
+    "sandbar_moon": "Cinematic photorealistic night shot of a pale white river sandbar under dim diffused moonlight, dark river water stretching beside it, eerie mist hovering over wet sand, 35mm film grain, moody low-key lighting.",
+    "oar_ripples": "Close-up cinematic photorealistic view of dark river water rippling rhythmically as if pushed by an unseen wooden oar, faint moon reflection on black water, completely empty surface around the ripples.",
+    "thom_rooster_edge": "Photorealistic cinematic shot of a young Vietnamese village woman in dark cotton clothes holding a white rooster tightly at the edge of dark river water at night, pale moonlight catching her tense face and white feathers.",
+    "rooster_cry_night": "Dramatic low-key photorealistic shot of a white rooster stretching its neck in distress on a dim sandy bank at night, wet sand grains, haunting shadow behind it under faint moonlight.",
+    "wet_footprints_sand": "Top-angle cinematic photorealistic shot of a winding trail of dark soaking wet footprints pressed into pale white sand at night, cold silver moonlight, unsettling empty trail.",
+    "village_well_night": "Photorealistic night scene of an old moss-covered Vietnamese stone village well surrounded by damp ground and dark banyan shadows, faint pale light on wet stone rim, quiet eerie atmosphere.",
+    "làng_bờ_sông_chiều": "Photorealistic late-afternoon scene of a rural Vietnamese riverside village with tiled roofs, bamboo clumps, and a family eating simple boiled sweet potatoes and salted peanuts before dusk.",
+    "ban_tho_lời_dặn": "Cinematic photorealistic interior shot of a traditional Vietnamese wooden house at dusk, warm oil lamp glow on ancestral altar and woven bamboo mat, solemn elders speaking in hushed tones."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "oar_ripples",
+      "caption": "Tiếng chèo khua giữa mặt sông trống.",
+      "text": "Mái chèo khua nước đều đặn giữa khúc sông đen ngòm. Mặt nước gợn sóng trắng xóa. Ngước lên chỉ thấy sông trống trơn. Chẳng có chiếc ghe nào lướt qua."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thom_rooster_edge",
+      "caption": "Thơm bế gà trắng bước xuống mép nước.",
+      "text": "Thơm vẫn bế con gà trống trắng. Chân nàng đạp sát mép nước lạnh. Ai đang chèo ghe dưới đáy sông kia? Sao Thơm dám gọi bóng sông đêm?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_cry_night",
+      "caption": "Gà trống gáy lạc giọng giữa bãi vắng.",
+      "text": "Thơm chưa kịp quay đầu. Con gà bỗng rướn cổ. Một tiếng gáy lạc giọng rạch ngang bãi cát. Lạnh buốt sống lưng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "làng_bờ_sông_chiều",
+      "caption": "Cồn cát trắng nổi giữa sông làng Bến Cát.",
+      "text": "Quê tôi ở làng Bến Cát, nơi con sông lớn uốn mình qua bãi bồi rồi phơi ra cồn cát trắng mịn như rắc vôi mỗi mùa cạn. Chiều chập choạng, nhà nào nhà nấy dọn mâm khoai lang luộc chấm muối mè, ăn vội trước khi bóng tối sập xuống mặt nước. Người lớn dặn con cháu từ lúc còn mập mờ tối rằng đêm xuống không được gọi bóng sông."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ban_tho_lời_dặn",
+      "caption": "Kiêng gọi bóng sông và tiếng chèo đêm.",
+      "text": "Theo lệ làng, nghe tiếng chèo khua ngoài bãi cát mà không thấy bóng ghe thì phải cúi mặt bước nhanh, tuyệt đối không được cất tiếng gọi hay mang vật trắng ra mép nước. Vật mang sắc trắng tinh như lông gà trống dễ hút ánh nhìn của thứ trôi nổi dưới sông. Thơm lại quen tính bướng bỉnh, chiều ấy mải dỗ con gà bị thương nên quên bẵng lời căn dặn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sandbar_moon",
+      "caption": "Đêm trăng mờ phủ kín cồn cát trắng.",
+      "text": "Khuya ấy trăng chỉ còn một vệt mờ đục vắt ngang ngọn tre, soi lên cồn cát trắng nhợt nhạt như tấm vải liệm trải dài bên dòng nước. Gió sông thổi mang theo hơi ẩm tanh ngái của bùn non và phù sa cũ. Giữa sự im ắng nặng nề, tiếng khua nước nhịp một nhịp hai cứ đều đặn vọng vào bờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "oar_ripples",
+      "caption": "Nhịp chèo đều đặn không thấy bóng ghe.",
+      "text": "Tôi đứng nép sau bụi trúc đầu bãi, mắt căng ra nhìn dọc mặt sông tối đen. Tiếng mái chèo cắm xuống nước rồi quạt ngược nghe rõ mồn một, y như có người đang chèo ghe ngược dòng. Thế nhưng từ đầu cồn tới cuối bãi, không hề có mũi ghe hay bóng người nào hiện ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thom_rooster_edge",
+      "caption": "Thơm bước xuống mép nước bế gà trắng.",
+      "text": "Bất chợt, bóng Thơm hiện ra trên triền cát, hai tay ôm chặt con gà trống lông trắng muốt đang rúc đầu vào vạt áo. Nàng bước từng bước chậm rãi xuống sát mép nước, nơi bùn non sủi bọt lăn tăn theo từng nhịp chèo vô hình. Đôi mắt Thơm đờ đẫn như bị thứ gì dưới lòng sông kéo hồn đi mất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_cry_night",
+      "caption": "Tiếng gáy lạc giọng xé toạc màn đêm.",
+      "text": "Ngay lúc Thơm dừng lại sát làn nước đen, con gà trống trắng giãy giụa dữ dội rồi cất tiếng gáy lạc giọng, méo mó như tiếng người bị bóp nghẹt cổ. Tiếng gáy vang đi xa giữa cồn cát vắng rồi tắt ngấm đột ngột như bị nước nuốt chửng. Gió đêm bỗng ngừng thổi, mặt sông phẳng lặng đến rợn người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_footprints_sand",
+      "caption": "Dấu chân ướt sũng in trên cát trắng.",
+      "text": "Khi tôi rón rén bước ra mép bãi, Thơm đã biến mất tự lúc nào, chỉ còn lại vệt bùn nhão nhoẹt dưới chân. Dưới ánh trăng mờ, một hàng dấu chân trần ướt sũng nước in rõ rệt trên lớp cát khô trắng xóa. Những dấu chân ấy không quay ngược lên phía nhà Thơm mà rẽ ngoặt về hướng làng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_footprints_sand",
+      "caption": "Hàng chân ướt kéo dài không đứt đoạn.",
+      "text": "Tôi cúi thấp người soi kỹ từng dấu chân ướt đẫm, thấy ngón chân bấm sâu xuống cát như người đang chạy trốn hoặc bị kéo lê. Nước từ dấu chân rỉ ra thấm loang lổ trên nền cát trắng, nối tiếp nhau thành một đường thẳng tắp. Càng đi xa mép sông, không khí quanh tôi càng lạnh buốt như vừa bước vào hầm đá."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_night",
+      "caption": "Dấu chân ướt dẫn thẳng tới bờ giếng.",
+      "text": "Hàng dấu chân ướt sũng băng qua đám cỏ dại rồi dừng lại ngay sát thành giếng đá cổ ở đầu làng Bến Cát. Mặt giếng tối om, nước bên dưới phản chiếu vầng trăng mờ run rẩy như có người đang thở dưới đáy. Thành đá rêu phong ướt đẫm giọt nước lạ, nhỏ từng giọt tí tách xuống nền đất ẩm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_night",
+      "caption": "Giếng đầu làng lạnh lẽo giữa đêm khuya.",
+      "text": "Bình thường giếng đầu làng là nơi gánh nước mát lành cho cả xóm, nhưng đêm nay nhìn xuống chỉ thấy một vùng đen sâu thăm thẳm. Không có tiếng bước chân nào rời khỏi bờ giếng, cũng chẳng thấy bóng dáng Thơm đâu cả. Chỉ còn tiếng nước nhỏ giọt đều đều vọng lên từ lòng giếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sandbar_moon",
+      "caption": "Cồn cát trắng và giếng làng cùng lặng im.",
+      "text": "Từ cồn cát trắng ngoài sông tới bờ giếng đầu làng, mọi thứ nối liền nhau qua hàng dấu chân ướt sũng lạnh lẽo. Tiếng mái chèo ngoài sông dường như đã dạt vào tận góc làng tối om. Đêm nay chưa kịp tàn, chuyện rùng rợn ở làng Bến Cát mới chỉ vừa mở đầu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_night",
+      "caption": "Rạng sáng mở ra bí mật dưới dòng sông.",
+      "text": "Tôi đứng chết lặng bên bờ giếng cho tới khi chân trời phía đông hửng sáng, lòng nặng trĩu nỗi lo cho số phận Thơm. Chưa kịp về nhà báo tin cho người thân, tiếng la ó của dân làng đã vọng lên từ phía cồn cát ngoài sông. Khi ánh bình minh vừa ló dạng, thứ trôi dạt vào bãi cát khiến cả làng rụng rời tay chân."
+    }
+  ]
+}

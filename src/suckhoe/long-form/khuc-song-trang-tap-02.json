@@ -1,0 +1,133 @@
+{
+  "id": "khuc-song-trang-tap-02",
+  "arc": "khuc-song-trang",
+  "arcTitle": "KHÚC SÔNG TRẮNG",
+  "episode": 2,
+  "slug": "khuc-song-trang-tap-02",
+  "title": "Xác Trôi Giữa Cồn Cát - Nợ Máu Mùa Nước Nổi",
+  "description": "Một xác chết phù nề trôi dạt vào cồn cát trắng lúc rạng sáng cùng chiếc giỏ tre rỗng, mở ra lời đồn về bóng đen lúc gà gáy canh ba. Thầy Hai bốc quẻ nhận ra linh hồn người xấu số đang bị giữ chân đòi nợ máu cũ từ mùa nước nổi năm nào. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "khuc-song-trang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "bloated drowned corpse half-buried on white river sand bank",
+    "empty woven bamboo basket floating beside wet footprints in mud",
+    "divination slips and incense smoke beside a cold river lantern at dawn"
+  ],
+  "arcThumbAnchor": "Pale drowned villager with a rooster feather tangled in wet hair staring blankly from shallow white sandbar water",
+  "thumbTitle": "XÁC TRÔI GIỎ RỖNG",
+  "scenePrompts": {
+    "sandbank_corpse_dawn": "Photorealistic cinematic wide shot of a pale white river sandbank at early dawn in rural northern Vietnam, misty river water, a bloated drowned body washed ashore near wet sand, eerie quiet atmosphere, film grain, natural morning fog",
+    "empty_bamboo_basket": "Photorealistic cinematic close-up of an empty weathered woven bamboo basket resting on damp white sand beside faint dark water stains and wet footprints at dawn, moody Vietnamese folk horror lighting, shallow depth of field",
+    "villagers_whispering_bank": "Photorealistic cinematic medium shot of rural Vietnamese villagers gathered cautiously along a white sandy riverbank in morning mist, hushed worried faces, bamboo groves and river reeds in the background, natural documentary realism",
+    "midnight_oar_shadow": "Photorealistic cinematic dark night shot of a wide misty river and white sandbar under pale moonlight, a faint dark human silhouette gliding over water with no boat visible, ripples spreading silently, ominous folk horror mood",
+    "thay_hai_divination": "Photorealistic cinematic medium shot of an elderly Vietnamese folk diviner in dark traditional clothes sitting by an oil lamp and wooden altar at dusk, bamboo divination tube and incense smoke, tense shadows, realistic skin texture",
+    "flood_season_flashback": "Photorealistic cinematic moody shot of a swollen muddy river during flood season at night, dark swirling current, a capsized wooden sand boat half-submerged in murky water, storm clouds, haunting historical tone",
+    "village_well_wet_tracks": "Photorealistic cinematic low-angle shot of an old stone village well in Vietnam at twilight, wet dark footprints leading away from the well curb across dusty earth, quiet dread, natural dim lighting",
+    "dusk_river_fog": "Photorealistic cinematic atmospheric shot of a white sand bend along a Vietnamese river as dusk falls, thick gray mist rising from the water, a lone lantern flickering near the shore, eerie stillness",
+    "vengeful_spirit_grip": "Photorealistic cinematic eerie medium shot in dim lantern light showing pale ghostly hands emerging from dark river mist toward a trembling hand, cold blue-gray color grading, Vietnamese supernatural folklore aesthetic"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "sandbank_corpse_dawn",
+      "caption": "Xác trôi dạt cồn cát trắng lúc mờ sáng",
+      "text": "Xác người trôi dạt vào cồn cát trắng lúc mờ sáng. Da thịt trương phềnh, trắng bệch như ngâm nước lâu ngày. Mắt trợn trừng nhìn thẳng lên trời xám. Cát ướt dính chặt quanh cổ áo rách."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "empty_bamboo_basket",
+      "caption": "Chiếc giỏ tre rỗng nằm trơ trọi bên xác",
+      "text": "Bên cạnh cái xác nằm trơ một chiếc giỏ tre rỗng. Không một con cá, không một hạt lúa. Ai đã đẩy cái xác vào bờ? Vì sao chiếc giỏ lại trống không?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midnight_oar_shadow",
+      "caption": "Bóng đen lướt qua mặt nước canh ba",
+      "text": "Đêm qua lúc gà gáy canh ba, có kẻ thấy bóng đen lướt trên mặt sông. Không ghe thuyền. Chỉ nghe tiếng chèo khua nước đều đều."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sandbank_corpse_dawn",
+      "caption": "Dấu chân từ đêm trước dẫn ra bãi cát",
+      "text": "Hôm qua con Thơm bế gà trống trắng xuống mép nước rồi bỏ chạy khi gà gáy lạc giọng. Sáng nay, người ta phát hiện cái xác nằm ngay chỗ nước vỗ ngang cồn cát của xóm Bến Cát. Gió sông thổi lạnh buốt, mùi bùn tanh nồng nặc xộc thẳng vào mũi ai đứng gần."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "villagers_whispering_bank",
+      "caption": "Dân làng xôn xao bàn tán bên bờ sông",
+      "text": "Dân làng xóm Bến Cát tụ tập đông nghịt trên bờ đất cao, không ai dám bước hẳn xuống bãi cát trắng. Người thì bảo xác trôi từ thượng nguồn về sau cơn nước dâng, kẻ lại thì thào rằng cái chết này có uẩn khúc. Tiếng xì xào râm ran át cả tiếng sóng vỗ nhè nhẹ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "empty_bamboo_basket",
+      "caption": "Chiếc giỏ tre quen thuộc của người xấu số",
+      "text": "Nhìn kỹ chiếc giỏ tre nằm nghiêng bên mép nước, mấy bác đi câu nhận ra ngay đồ của thằng Điền, người chuyên gánh mướn quanh xóm. Hôm qua nó vác giỏ đi dọc bãi từ chiều muộn để mò cua bắt hến. Vậy mà đến sáng nó lại thành cái xác lạnh ngắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midnight_oar_shadow",
+      "caption": "Lời kể về bóng đen lúc gà gáy canh ba",
+      "text": "Bác Chín gác đò run rẩy kể rằng lúc gà gáy canh ba, bác hé cửa nhìn ra sông. Giữa làn sương trắng đục, một bóng đen lướt dài trên mặt nước phẳng lặng mà chẳng có thân ghe. Tiếng mái chèo khua nhẹ rồi tắt ngấm ngay chỗ cồn cát sáng nay có xác."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_wet_tracks",
+      "caption": "Nỗi ám ảnh từ bờ giếng lan ra cả xóm",
+      "text": "Từ hôm qua, dấu chân ướt sũng ở bờ giếng đầu làng đã khiến cả xóm ăn không ngon ngủ không yên. Người lớn dặn trẻ nhỏ chiều tối phải đóng chặt cổng tre, không được ngó ra sông khi nghe tiếng mái chèo. Tục lệ giữ lửa bếp đỏ suốt đêm cũng được dựng lại vội vàng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thay_hai_divination",
+      "caption": "Người nhà tìm đến Thầy Hai bốc quẻ",
+      "text": "Thấy cái chết của thằng Điền kỳ lạ quá, gia đình vội bưng trầu cau sang nhờ Thầy Hai ở cuối làng bốc quẻ. Ánh đèn dầu lay lắt chiếu lên gương mặt trầm ngâm của ông thầy cúng. Khói hương nghi ngút quyện vào mùi trầu cay khiến căn nhà nhỏ thêm nặng nề."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thay_hai_divination",
+      "caption": "Ống quẻ rung lên báo điềm dữ",
+      "text": "Thầy Hai xóc ống tre ba hồi rồi gieo quẻ xuống chiếu trúc. Quẻ rớt ra nằm chồng chéo, tiếng tre va vào nhau khô khốc giữa im ắng. Ông cau mày lẩm bẩm rồi nhìn thẳng vào người nhà bằng ánh mắt sắc lạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vengeful_spirit_grip",
+      "caption": "Linh hồn bị giữ chân không thể siêu thoát",
+      "text": "Thầy Hai phán rằng hồn thằng Điền chưa kịp rời khỏi khúc sông đã bị một oan hồn níu chặt chân. Lực giữ ấy lạnh lẽo và dai dẳng đến mức xác nó bị đẩy dạt đúng vào cồn cát trắng như một lời nhắn gửi. Kẻ xấu số không tự chết đuối mà bị kéo xuống dưới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "flood_season_flashback",
+      "caption": "Nợ máu cũ từ mùa nước nổi năm nào",
+      "text": "Theo quẻ bốc, oan hồn kia mang theo món nợ máu cũ từ mùa nước nổi năm nào. Khi ấy nước sông cuộn đỏ ngầu, cuốn phăng bao nhiêu bè mảng và ruộng nương ven bờ. Có kẻ đã bỏ mặc người gặp nạn giữa dòng nước xiết để giữ mạng sống cho riêng mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "flood_season_flashback",
+      "caption": "Mối liên kết mờ ám giữa người chết và quá khứ",
+      "text": "Thằng Điền vốn chẳng có thù oán lớn với ai trong xóm, nhưng lúc còn sống nó từng lỡ miệng hay khoe khoang chuyện cũ. Biết đâu nó đã vô tình chạm vào bí mật chôn giấu từ mùa nước nổi ấy. Cái giỏ tre rỗng kia giống như đã bị ai đó giật đi vật chứng trước khi xác dạt bờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dusk_river_fog",
+      "caption": "Chiều xuống, sương trắng phủ kín cồn cát",
+      "text": "Chiều hôm ấy, mây xám kéo phủ kín bầu trời xóm Bến Cát sớm hơn mọi ngày. Sương trắng từ mặt sông bò lan lên cồn cát, nuốt chửng từng bụi lau sậy ven bờ. Ai đi ngang qua cũng rảo bước thật nhanh, chẳng dám ngoái đầu nhìn lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "vengeful_spirit_grip",
+      "caption": "Oan hồn đòi nợ vẫn chưa chịu buông tha",
+      "text": "Thầy Hai dặn kỹ người nhà phải đốt thêm nhang đèn và canh giữ thi thể cẩn thận, đừng để hơi lạnh xâm nhập. Oan hồn đòi nợ máu năm xưa đã thức giấc sau tiếng gọi đêm qua. Một cái chết mới chỉ là bước mở đầu cho cơn sóng dữ sắp ập tới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midnight_oar_shadow",
+      "caption": "Tiếng chèo đêm lại vọng về khi màn đêm buông",
+      "text": "Khi bóng tối sụp xuống hẳn, mặt sông lại chìm vào thứ im lặng rợn người. Từ xa ngoài cồn cát trắng, tiếng mái chèo khua nước khẽ khàng lại vang lên giữa màn sương đặc quánh. Và lần này, cái bóng ấy dường như đang tiến gần hơn về phía đầu làng."
+    }
+  ]
+}

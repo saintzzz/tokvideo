@@ -1,0 +1,121 @@
+{
+  "id": "khuc-song-trang-tap-03",
+  "arc": "khuc-song-trang",
+  "arcTitle": "KHÚC SÔNG TRẮNG",
+  "episode": 3,
+  "slug": "khuc-song-trang-tap-03",
+  "title": "Bóng Áo Nâu Đầu Giếng - Tiếng Chèo Nhại Gọi Người",
+  "description": "Gà trống gáy gờm giữa đêm cũng là lúc bóng áo nâu sồng đứng lặng ở đầu giếng và cuối ngõ, nhại tiếng chèo khua nước dụ người yếu bóng vía ra cồn cát trắng. Từ những lời rời rạc của bà cụ mù, bí mật chiếc thuyền cát bị lật giấu kín bao năm dần hé mở. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "khuc-song-trang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "a eerie figure in a wet coarse brown tunic standing motionless beside an old stone village well at midnight with faint paddle ripples glowing in the dark",
+    "a blind elderly woman with milky eyes holding a trembling oil lamp beside a shadowy figure mimicking oar strokes",
+    "a submerged wooden sand barge overturned under dark swirling river water with pale bones half visible beneath the silt"
+  ],
+  "arcThumbAnchor": "Pale drowned villager with a rooster feather tangled in wet hair staring blankly from shallow white sandbar water",
+  "thumbTitle": "ÁO NÂU ĐẦU GIẾNG",
+  "scenePrompts": {
+    "well_brown_tunic": "Photorealistic cinematic night scene in a rural Vietnamese village, a shadowy figure in a soaked coarse brown tunic standing silently beside an old mossy stone well under dim moonlight, eerie mist, 35mm film grain, moody chiaroscuro lighting",
+    "rooster_crowing_night": "Photorealistic cinematic dark courtyard at night in northern Vietnam, a white rooster perched on a wooden beam with feathers ruffled in alarm, dim oil lantern glow, heavy shadows, authentic folk horror atmosphere",
+    "lane_end_shadow": "Photorealistic cinematic narrow village dirt lane at night lined with bamboo hedges and low brick walls, a tall wet silhouette in a brown tunic standing at the far end of the lane, fog creeping along the ground, high contrast shadows",
+    "sandbank_mist_oars": "Photorealistic cinematic white river sandbank at night with calm dark water reflecting pale moonlight, subtle water ripples with no boat in sight, haunting quiet atmosphere, realistic textures",
+    "blind_elder_hut": "Photorealistic cinematic dim interior of an old Vietnamese thatched house at night, a blind elderly woman sitting on a bamboo mat with a small flickering wick lamp, warm amber light against deep dark shadows, emotional tense mood",
+    "memory_sand_barge": "Photorealistic cinematic dark flashback scene on a wide river at night, a heavy wooden sand barge tilting and sinking into swirling black water under storm clouds, dramatic rim lighting, gritty realism",
+    "villager_doorway_fear": "Photorealistic cinematic wooden door of a rural Vietnamese house slightly ajar at night, a terrified villager peering out into darkness, pale moonlight on a weathered wooden threshold, suspenseful framing",
+    "riverbank_reeds_dawn": "Photorealistic cinematic early pre-dawn river edge with tall wild reeds and wet white sand, cold blue-grey mist rising from the water, quiet foreboding tension before sunrise",
+    "incense_altar_village": "Photorealistic cinematic traditional Vietnamese ancestral altar in a dim village house, burning incense sticks with thin smoke curls, dark wood grain, solemn grave mood"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "well_brown_tunic",
+      "caption": "Bóng áo nâu đứng im bên miệng giếng.",
+      "text": "Bóng áo nâu ướt sũng đứng im bên miệng giếng. Mặt quay về phía sông. Chân không chạm đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_crowing_night",
+      "caption": "Gà vừa gáy gờm, bóng liền đổi chỗ?",
+      "text": "Gà trống vừa gáy gờm một tiếng rát cổ. Bóng ấy liền biến mất. Ai đang đứng cuối ngõ kia?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sandbank_mist_oars",
+      "caption": "Tiếng mái chèo nhại gọi ngoài cồn cát.",
+      "text": "Rồi tiếng mái chèo khua nước vang lên. Đều đặn. Lạnh buốt. Thứ đó đang nhại tiếng chèo để dụ ai?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_brown_tunic",
+      "caption": "Cồn cát trắng xóm Bến Chiều những đêm rằm.",
+      "text": "Xóm Bến Chiều nằm sát khúc sông có cồn cát trắng nổi giữa dòng, chỗ người làng vẫn kiêng gọi bóng nước lúc đêm khuya. Sau chuyện xác chết trôi dạt và lời quẻ của thầy Hai, cả xóm không ai dám ra sân sau khi tắt đèn. Thế nhưng cứ qua canh ba, tiếng chèo vô hình lại vọng vào tận ngõ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_crowing_night",
+      "caption": "Tiếng gà gáy gờm như báo điềm dữ.",
+      "text": "Gà gáy thường là gáy canh, sang sáng, nhưng mấy đêm nay con gà trống trắng nhà bác cả cứ vỗ cánh đập phành phạch rồi rướn cổ gáy gờm. Tiếng gáy lạc đi nửa tông như bị bóp nghẹt cổ họng. Ngay lúc tiếng gáy tắt, bóng người mặc áo nâu sồng lại hiện ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lane_end_shadow",
+      "caption": "Bóng áo nâu lướt qua đầu giếng cuối ngõ.",
+      "text": "Lúc thì nó đứng sừng sững ngay đầu giếng đá, tay áo nâu rủ xuống nhỏ từng giọt nước đen. Lúc thì nó đứng khuất sau bụi tre cuối ngõ, vai hơi so lại như người mang nặng. Ai yếu bóng vía nghe tiếng gọi khẽ là chân tự bước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sandbank_mist_oars",
+      "caption": "Tiếng khua nước nhại theo nhịp chèo đêm.",
+      "text": "Điều khiến người lớn cũng rợn tóc gáy là tiếng mái chèo khua nước ngoài cồn cát không hề giống tiếng ghe chở khách bình thường. Nhịp khua nặng nề, lê thê rồi khựng lại, y hệt tiếng nhại lại để đánh lừa tai người. Bước ra tới mép cát trắng là nghe gió thổi ù bên tai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "villager_doorway_fear",
+      "caption": "Người yếu bóng vía suýt bước ra sông.",
+      "text": "Tối hôm qua, thằng Út nhà bên đang sốt hầm hập bỗng hé cửa bước ra sân, miệng lẩm bẩm có người gọi đi lấy gàu múc nước. May mà mẹ nó kịp túm áo kéo giật ngược vào trong, chốt chặt then gỗ. Ngoài kia, tiếng chèo khua nước khẽ khàng như đang cười."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "blind_elder_hut",
+      "caption": "Bà cụ mù nhắc chuyện cũ giữa ánh đèn dầu.",
+      "text": "Sáng hôm sau, tôi mang bát cháo cám rang sang cho bà cụ mù ở cuối xóm, người sống lâu năm nhất vùng này. Đôi mắt bà trắng đục nhưng tai thính lạ thường, nghe tiếng bước chân tôi liền chắt lưỡi bảo sông đêm nay giận dữ lắm. Bà bảo tiếng áo nâu ấy quen thuộc từ lâu rồi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "blind_elder_hut",
+      "caption": "Lời kể rời rạc về đêm tối trên sông.",
+      "text": "Bà cụ run run nhấp ngụm nước chè xanh rồi kể từng câu đứt quãng như người đang nhớ lại cơn ác mộng. Bà nhắc tới một đêm mùa nước nổi năm nào, trời tối đen như mực, gió quật ào ào vào bờ bãi. Khi ấy trên khúc sông này có chiếc thuyền chở cát chạy chuyến muộn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "memory_sand_barge",
+      "caption": "Chiếc thuyền cát lật chìm giữa đêm tối.",
+      "text": "Theo lời bà cụ, chiếc thuyền cát nặng trịch bất ngờ chao đảo rồi lật úp giữa dòng nước xoáy. Tiếng kêu cứu chìm nghỉm trong tiếng nước gào thét, chẳng ai kịp quăng sào cứu vớt. Thế nhưng điều kỳ lạ là sự cố ấy lại bị ém nhẹm đi suốt bao nhiêu năm trời."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "memory_sand_barge",
+      "caption": "Món nợ đẫm máu bị chôn giấu nhiều năm.",
+      "text": "Bà cụ bảo thuyền lật không chỉ vì sóng dữ mà còn dính tới một món nợ máu cũ chưa từng trả xong. Người trên thuyền năm ấy bị đẩy vào thế chết chìm, còn kẻ giữ phần lợi lại thản nhiên sống tiếp như chưa hề có chuyện gì. Cát sông lấp lên tất cả nhưng oan khuất không chịu chìm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense_altar_village",
+      "caption": "Nén hương thắp lên giữa lòng xóm bất an.",
+      "text": "Nghe xong lời bà cụ, tôi thắp nén hương cắm lên bàn thờ tổ tiên mà lòng không yên nổi một phút. Ở cái xóm nhỏ này, ai cũng biết mặt nhau từ tấm bé, vậy ai mới là kẻ giấu chuyện năm xưa. Càng nghĩ kỹ, càng thấy ánh mắt vài người trong xóm nhìn tôi lảng tránh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "riverbank_reeds_dawn",
+      "caption": "Bóng áo nâu bám sát bờ cát chờ đêm tới.",
+      "text": "Chiều xuống, sương trắng bắt đầu phủ kín mặt nước ngoài cồn cát, che mờ cả vạt lau ven bờ. Tiếng chèo vô hình chưa vang lên nhưng cảm giác lạnh sống lưng đã len lỏi vào từng nếp nhà quanh giếng làng. Đêm nay, bóng áo nâu sồng sẽ còn kéo ai ra cồn cát nữa đây?"
+    }
+  ]
+}
