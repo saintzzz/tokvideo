@@ -1,13 +1,13 @@
-# Channel report — 2026-12-21
+# Channel report — 2026-12-22
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
-Total views: 37
+Total views: 38
 Total videos: 14
 
 ## Last 28 days (channel-wide)
 
-Views: 5
+Views: 6
 Watch time (minutes): 0
 Subscribers gained: 0
 Subscribers lost: 0
@@ -24,24 +24,27 @@ Watch hours 365d: 1/4000 — chưa đủ tốc độ (0.0 giờ/ngày)
 |---|---|---|---|---|---|
 | dN9w4Ixoqes | 3 | 0.0 | 0 | 0.0 | 0 |
 | e1PQlrGSovM | 2 | 0.0 | 0 | 0.0 | 0 |
+| 1ook5C5HtBs | 1 | 0.0 | 0 | 0.0 | 0 |
 
-Videos under 15% avg retention: 2/2 — low % means viewers abandon early (hook problem), not a click problem.
+Videos under 15% avg retention: 3/3 — low % means viewers abandon early (hook problem), not a click problem.
 
 ## Reach per video (impressions/CTR)
 
 | videoId | Impressions | CTR% |
 |---|---|---|
-| W2b3hBVNfic | 18 | 0.00 |
-| 3dcnsv3-Aas | 15 | 0.00 |
-| dN9w4Ixoqes | 8 | 0.00 |
+| 3dcnsv3-Aas | 14 | 0.00 |
+| W2b3hBVNfic | 14 | 0.00 |
 | 1ook5C5HtBs | 7 | 0.00 |
+| dN9w4Ixoqes | 7 | 0.00 |
 | e1PQlrGSovM | 4 | 0.00 |
 | hU3zmJBJ3UM | 3 | 0.00 |
+| Vf361_VAlJc | 2 | 0.00 |
+| pHDtvbWUM-Q | 1 | 0.00 |
 | HiJsHfuE6o4 | 1 | 0.00 |
 | Jr8ifVp_bjo | 1 | 0.00 |
 | d8DI_8Iccig | 1 | 0.00 |
 
-Videos with zero impressions: 0/9 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
+Videos with zero impressions: 0/11 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
 
 ## Most recent 14 videos
 
@@ -52,7 +55,7 @@ Videos with zero impressions: 0/9 recent uploads — 0 means YouTube never surfa
 | The Silver Bridge fell at rush hour - 46 people died - was it a warning? - Part 2 #Shorts | 1 | 0 | 0 | 2026-10-10 |
 | Point Pleasant 1966 - the red-eyed thing that warned the town - Part 1 #Shorts | 0 | 0 | 0 | 2026-10-10 |
 | Vasilisa outsmarts Baba Yaga - the skull-lanterns burn - Part 2 #Shorts | 9 | 0 | 0 | 2026-10-09 |
-| The hut on chicken legs - the real Baba Yaga story - Part 1 #Shorts | 6 | 0 | 0 | 2026-10-09 |
+| The hut on chicken legs - the real Baba Yaga story - Part 1 #Shorts | 7 | 0 | 0 | 2026-10-09 |
 | The photograph on the mantel that explains everything - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | The girl in the pale dress on the lonely road - Part 1 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | They met in the middle of the field, each with a sack on his shoulder - Part 2 #Shorts | 10 | 0 | 0 | 2026-09-28 |
