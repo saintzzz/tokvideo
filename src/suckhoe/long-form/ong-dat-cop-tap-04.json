@@ -1,0 +1,134 @@
+{
+  "id": "ong-dat-cop-tap-04",
+  "arc": "ong-dat-cop",
+  "arcTitle": "ÔNG ĐẤT CỌP",
+  "episode": 4,
+  "slug": "ong-dat-cop-tap-04",
+  "title": "Thi Thể Trong Bụng Cọp - Căn Buồng Nhốt Người Sống",
+  "description": "Thầy Bảy vừa đặt gạch bịt giếng, tượng cọp đã rỉ ra mùi tóc cháy và để lộ bí mật về cái chết của ông Định. Theo dấu bát cơm nguội sau từ đường, Lộc tìm đến người đàn bà bị Bá Kính giấu kín suốt mười bảy năm. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ong-dat-cop"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A charred human wrist fused inside the broken clay ribs of a tiger statue",
+    "An emaciated elderly woman with a rope scar around her ankle pressing her face against a locked wooden hatch",
+    "Four rigid clay tiger paws scraping bloody grooves across old brick"
+  ],
+  "arcThumbAnchor": "The ghost of a gaunt Vietnamese peasant with a cracked ochre-clay face, pale human eyes, a tiger-like cleft upper lip, and black rooster feathers wedged between his teeth, wearing a mud-stained brown peasant tunic.",
+  "thumbTitle": "NUNG CẢ NGƯỜI SỐNG",
+  "scenePrompts": {
+    "sealed_well": "Photorealistic cinematic Vietnamese folk horror, early twentieth century rural courtyard, ritual master placing a brick over a sealed well, black water forcing through mortar, oil lamp lighting, no text",
+    "tiger_crack": "Photorealistic cinematic close-up of a cracked earthen tiger guardian, charred human wrist bone embedded inside thick fired clay, soot and coarse rice husks, restrained horror, no text",
+    "ritual_mat": "Photorealistic cinematic Vietnamese folk horror, elderly ritual master kneeling beside a fallen brass bell and scattered rice, frightened villagers behind him, dim courtyard, no text",
+    "kiln_memory": "Photorealistic cinematic historical Vietnamese horror reconstruction, sinister landlord heir beside a primitive brick kiln, restrained clay sculptor enclosed within a hollow unfired tiger, smoky torchlight, no text",
+    "kinh_gate": "Photorealistic cinematic historical Vietnam, wealthy elderly caretaker gripping a cane at an ancestral courtyard gate, anxious young farmer and older village woman facing him, warm lantern shadows, no text",
+    "food_tray": "Photorealistic cinematic close-up of a chipped rice bowl and boiled sweet potato on a worn tray, trembling elderly servant hands, dark ancestral shrine corridor, no text",
+    "locked_room": "Photorealistic cinematic Vietnamese folk horror, iron padlock on a timber door behind an ancestral shrine, thin pale fingers beneath a tiny shutter, oppressive oil lamp shadows, no text",
+    "survivor": "Photorealistic cinematic portrait of an emaciated elderly Vietnamese woman inside a narrow locked chamber, rope scar around one ankle, fierce lucid eyes, young farmer holding a lamp, no text",
+    "tiger_turn": "Photorealistic cinematic Vietnamese folk horror, massive cracked earthen tiger statue turned fully toward an ancestral courtyard, empty square pedestal behind it, rigid paws gouging brick, moonlight and lanterns, no text",
+    "threshold": "Photorealistic cinematic Vietnamese folk horror, cracked clay tiger crawling toward a locked chamber doorway, terrified landlord with raised oil lamp, young farmer shielding an elderly captive, deep shadows, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "sealed_well",
+      "caption": "Viên gạch bật khỏi miệng giếng",
+      "text": "Viên gạch thầy Bảy vừa đặt bỗng bật thẳng vào ngực ông. Từ miệng giếng xây kín, năm ngón tay trồi qua lớp vữa. Tôi thấy móng chúng cào tróc từng mảng vôi còn ướt nhão. Ngoài cổng, tượng cọp nghiến răng như người nhai phải mảnh sành."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tiger_crack",
+      "caption": "Ai đang cháy trong bụng cọp?",
+      "text": "Thầy Bảy chọc que tre vào vết nứt sau gáy cọp. Một mẩu xương cổ tay rơi xuống, dính nguyên đất nung. Ai đã bị nhét vào đó trước khi người ta nhóm lửa? Tôi nghe Lộc gọi cha, còn bụng tượng phả mùi tóc cháy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ritual_mat",
+      "caption": "Bịt giếng để chôn thêm ai?",
+      "text": "Thầy Bảy hất đổ bát nước phép ngay trước mũi giày Kính. Ông hỏi tiền bịt giếng có gồm tiền chôn người sống không. Tôi kéo Lộc lùi lại, giấu mảnh đơn vào nếp áo nâu. Kính chống gậy chặn cổng, gọi hai gia nhân mang then tới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kinh_gate",
+      "caption": "Tiền công đặt cạnh trầu cau",
+      "text": "Đến lúc ấy tôi mới hiểu vì sao Bá Kính mời thầy từ huyện về, lại bắt làm trước lễ cúng đình làng Đông Hạ. Hắn đặt túi bạc cạnh đĩa trầu, bảo giếng hoang làm dân sinh bệnh, phải lấp cho yên. Tôi còn nhớ chính hắn đã cấm người trong làng bén đến sân này suốt mười bảy năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tiger_crack",
+      "caption": "Xương nằm giữa hai lớp đất nung",
+      "text": "Thầy Bảy nhặt mẩu xương, lấy móng tay gỡ lớp đất bám quanh rồi đưa sát đèn. Xương bị kẹp giữa hai lượt đất đã chín đỏ, còn sợi dây trói cháy than hằn sâu vào chỗ cổ tay. Ông nói người thợ đã bị bọc đất khi xác còn nguyên, rồi cả người lẫn tượng cùng chịu một mẻ lửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kiln_memory",
+      "caption": "Kẻ đem củi tới lò nung",
+      "text": "Nghe đến dây trói, tôi nhớ đêm ông Định mất tích, Kính từng sai chồng tôi chở củi đến lò sau vườn. Hôm ấy hắn bảo nung tượng cho cha, còn dặn nghe tiếng gì cũng cứ về. Chồng tôi mất đã lâu, lời ông kể bên mâm cháo khoai giờ bỗng rõ từng tiếng trong đầu tôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kinh_gate",
+      "caption": "Chính tay ai đã giết ông Định?",
+      "text": "Tôi hỏi Kính có phải chính tay hắn trói ông Định hay không, hắn vung gậy quật vỡ chiếc đèn dưới chân tôi. Giữa lúc tối sầm, hắn buột miệng bảo cha thằng Lộc đã chịu im thì đâu phải vào lò. Lộc chồm tới, nhưng thầy Bảy ghì vai nó, bắt nó nhớ nguyên câu vừa nghe."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ritual_mat",
+      "caption": "Người coi đình sợ gọi tên",
+      "text": "Thầy Bảy hỏi tiếp những người bị dìm dưới giếng có phải tá điền không chịu giao ruộng cho cha con hắn. Kính liếc hai gia nhân, môi giật mãi mới quát được rằng sổ làng đã ghi chúng là cướp. Tôi thấy một người hầu cúi rạp mặt, còn dưới chiếu cúng vang lên tiếng móng tay cào gạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "food_tray",
+      "caption": "Bát cơm mang về phía người chết",
+      "text": "Đúng lúc ấy, bà bếp lom khom đi ngang với bát cơm nguội và nửa củ khoai luộc. Kính đang nổi giận cũng phải quay lại nhìn mâm cơm, rồi giục bà mang ra sau từ đường. Tôi níu Nụ, bởi gian sau ấy chỉ thờ bài vị, người làng chưa từng thấy ai ngủ lại bao giờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked_room",
+      "caption": "Ba tiếng gõ đáp sau vách",
+      "text": "Thừa lúc thầy Bảy giữ Kính ngoài sân, tôi cùng hai đứa men theo lối đặt chum tương ra phía sau. Bà bếp vừa luồn bát qua ô cửa thì bên trong có ba tiếng gõ, chậm như người đếm hạt thóc. Tôi hỏi ai ăn cơm trong ấy, bà run đến rơi đũa, chỉ lắc đầu rồi bỏ chạy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "survivor",
+      "caption": "Người đàn bà biết tên cha Lộc",
+      "text": "Lộc ghé đèn vào ô cửa, một khuôn mặt đàn bà ép sát khiến tôi suýt kêu thành tiếng. Bà nhìn vết sẹo cạnh chân mày nó rồi hỏi có phải con anh Định không, giọng khàn như lâu ngày chẳng được nói. Khi Lộc gật đầu, bà bấu lấy thanh cửa, khóc mà không chảy nổi nước mắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "survivor",
+      "caption": "Người em họ bị xóa khỏi làng",
+      "text": "Bà nói mình tên Hường, em họ ông Định, người duy nhất còn thở sau đêm đám tá điền bị dìm xuống giếng. Kính kéo bà lên để hỏi chỗ giấu giấy ruộng, rồi nhốt lại vì bà đã thấy mặt hắn. Tôi cúi nhìn cổ chân bà, vết dây cũ ăn thành một vòng lõm đen quanh da."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked_room",
+      "caption": "Lời khai qua khe cửa khóa",
+      "text": "Bà Hường bảo đã nhìn qua khe vách thấy Kính đánh ông Định bằng chày gỗ, rồi cùng gia nhân khiêng người ra lò. Hắn trở vào lấy dây, vừa đi vừa chửi vì tìm không được lá đơn tố cáo chuyện cướp ruộng. Lộc đặt tay lên ngực áo tôi, nơi mảnh đơn còn dính máu đang được giấu kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked_room",
+      "caption": "Mở khóa trước khi hắn trở lại",
+      "text": "Nụ nhặt chiếc đục bỏ cạnh chân cột, luồn vào vòng sắt cho Lộc bẩy bật chốt mục. Tôi vừa đỡ được bà Hường đứng lên thì ngoài sân có tiếng vật nặng xoay trên gạch, chậm đến tê răng. Bà níu áo tôi, hỏi có phải anh Định đã quay mặt vào tìm mình rồi không."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tiger_turn",
+      "caption": "Bốn chân đất bắt đầu kéo lê",
+      "text": "Tôi nhìn qua hành lang và thấy bệ cổng trống trơn một nửa, pho cọp đã quay hẳn đầu vào sân. Bốn chân nó vẫn thẳng đơ mà cả thân cứ kéo tới, để lại những rãnh dài đỏ sẫm trên nền gạch. Mỗi lần bụng tượng nghiến xuống, tôi lại nghe một tiếng thở nghẹn bật ra từ trong đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "threshold",
+      "caption": "Cha đang đến hay đang đòi người?",
+      "text": "Kính xộc đến cửa buồng, tay cầm đèn dầu, bắt chúng tôi trả bà Hường vào trong rồi mới cho đi. Sau lưng hắn, pho cọp kéo lê qua bậc thờ, chiếc đầu nứt cúi sát ngưỡng cửa chật hẹp. Tôi ôm chặt bà Hường khi tiếng ông Định bật ra: Đưa người sống ra, kẻ giết tôi đứng lại."
+    }
+  ]
+}

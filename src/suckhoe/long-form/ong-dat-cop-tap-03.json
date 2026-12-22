@@ -1,0 +1,121 @@
+{
+  "id": "ong-dat-cop-tap-03",
+  "arc": "ong-dat-cop",
+  "arcTitle": "ÔNG ĐẤT CỌP",
+  "episode": 3,
+  "slug": "ong-dat-cop-tap-03",
+  "title": "Răng Người Sau Gáy Cọp - Lá Đơn Dính Máu",
+  "description": "Bà nội Lộc quỳ trước tượng cọp, gọi tên người con mất tích rồi thú nhận bí mật dưới giếng nhà quan. Một vết nứt sau gáy tượng hé lộ răng người và lá đơn tố cáo còn dính máu. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ong-dat-cop"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Human molars embedded inside a fresh crack in an earthen tiger's neck",
+    "A bloodstained handwritten petition protruding from a hollow clay cavity",
+    "An elderly Vietnamese woman pressing a child's faded embroidered shirt against her mouth in terror"
+  ],
+  "arcThumbAnchor": "The ghost of a gaunt Vietnamese peasant with a cracked ochre-clay face, pale human eyes, a tiger-like cleft upper lip, and black rooster feathers wedged between his teeth, wearing a mud-stained brown peasant tunic.",
+  "thumbTitle": "RĂNG TRONG TƯỢNG CỌP",
+  "scenePrompts": {
+    "crack": "Photorealistic cinematic close-up of a fresh hairline crack behind the neck of an antique earthen tiger statue, dark moisture seeping through red clay, rural Vietnam historical setting, oil lamp lighting, no text",
+    "grandmother": "Photorealistic elderly Vietnamese grandmother kneeling beside an earthen tiger statue, trembling hands covering her mouth, young Vietnamese man holding an oil lamp, historical rural courtyard, cinematic horror, no text",
+    "shirt": "Photorealistic faded child's cotton shirt with a tiny embroidered white egret near the hem, resting on a woven bamboo tray beside an elderly woman's weathered hands, warm oil lamp, cinematic detail, no text",
+    "workshop": "Photorealistic Vietnamese clay sculptor shaping a large tiger around a bamboo framework, armed household retainers watching inside an old landlord courtyard, historical rural Vietnam, cinematic realism, no text",
+    "well": "Photorealistic historical Vietnamese courtyard well partly concealed by bricks, a woman's wet scarf caught against its stone rim, oppressive lantern shadows, cinematic folk horror, no text",
+    "petition": "Photorealistic Vietnamese artisan secretly folding a handwritten petition beside a hollow unfinished clay tiger, ink brush and clay-covered fingers, historical oil lamp interior, cinematic suspense, illegible handwriting",
+    "threshold": "Photorealistic elderly Vietnamese woman sitting beside an untouched bowl of rice and a wooden doorway, staring at a pair of abandoned muddy sandals, historical rural home, cinematic grief, no text",
+    "teeth": "Photorealistic macro view of human molars embedded behind broken red clay at the neck of an earthen tiger, a corner of aged bloodstained paper caught beneath them, restrained folk horror, no text",
+    "gate": "Photorealistic haunted earthen tiger facing inward at an old Vietnamese estate gate, elderly woman and two young villagers beside an oil lamp, deep courtyard shadows, historical cinematic folk horror, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "crack",
+      "caption": "Sau gáy cọp bật ra tiếng nghiến",
+      "text": "Sau gáy cọp, một đường nứt rịn thứ nước đỏ quánh. Bà nội thằng Lộc bỗng quỳ sụp, móng tay bấu nền gạch. Trong tượng, tiếng nghiến răng ken két át tiếng chân chúng tôi. Bà chắp tay trước vết nứt, gọi đúng tên người con mất tích."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grandmother",
+      "caption": "Ai đang nghiến răng trong đất?",
+      "text": "Lộc hỏi tại sao bà nhận được cha qua tiếng nghiến răng. Bà bịt miệng nó, mắt dán chặt vào cái gáy rạn vỡ. Một tiếng ho khục khặc trồi lên giữa khối đất nung đặc. Tôi thấy dưới chân bà, nước đỏ đang chảy ngược về phía tượng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shirt",
+      "caption": "Con cò trắng trên áo trẻ con",
+      "text": "Tôi đặt chiếc áo vớt dưới giếng lên nia đan mắt cáo. Nụ vạch gấu áo, để lộ con cò thêu bằng chỉ trắng. Bà nội Lộc sờ cánh cò, rồi cắn chặt vạt khăn nâu. Ở làng Đông Trạch, bà từng thêu đúng cánh cò khuyết ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shirt",
+      "caption": "Người dưới giếng là cô ruột Lộc",
+      "text": "Bà nói chiếc áo ấy may cho Lộc hồi nó chưa đầy tuổi, còn người nhận mang về vá là cô Hường, em gái cha nó. Cô đi gánh thóc thuê vào nhà quan rồi biệt tăm, để cả nhà tưởng cô trốn theo người buôn muối. Tôi nhìn chiếc áo nhỏ, nghĩ đến bộ xương đàn bà vẫn ôm nó dưới giếng mà lạnh hết hai vai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grandmother",
+      "caption": "Tên cha nó là Tư Định",
+      "text": "Bà níu tay Lộc, bảo cha nó tên Tư Định, chính là người nặn con cọp ngoài cổng này. Bấy lâu bà chỉ nói ông đi làm ăn xa, bởi cứ nghe ai nhắc nghề nặn đất là bà lại thấy lính nhà quan đứng ngoài rào. Đêm ấy, trước mặt tôi và con Nụ, bà mới chịu kể chuyện đã nuốt xuống suốt mười bảy năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "workshop",
+      "caption": "Nặn cọp để đè tiếng người oan",
+      "text": "Thuở ấy, ông Định chuyên đắp bếp, nặn ông táo và sửa tượng cho mấy xóm ven đê. Nhà quan bắt ông vào nặn cọp giữ cổng, dặn phải quay mõm ra đường để những thứ trong sân không tìm được lối theo người sống. Bà kể đến đó thì tôi hiểu, con vật ấy được dựng lên để trấn những tá điền đã chết oan trong nhà quan."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "workshop",
+      "caption": "Đất nặn lẫn những sợi tóc dài",
+      "text": "Mỗi chiều, lính hầu lại đem đất từ cuối sân tới, không cho ông tự chọn đất ngoài bãi như lệ làm nghề. Ông nhào được một lúc thì kéo ra một búi tóc dài, bên trong mắc chiếc khuyên đồng cô Hường vẫn đeo. Tôi nghe bà kể rằng đêm về, ông rửa hai bàn tay đến bật máu mà vẫn ngửi thấy mùi bùn giếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well",
+      "caption": "Dưới giếng có người gọi anh",
+      "text": "Đêm sau, ông giả vờ quên dao sửa đất để lẻn trở vào sân, rồi nghe dưới giếng có tiếng đàn bà gọi anh Tư. Ánh đèn rọi xuống chỉ thấy chiếc khăn của Hường mắc nơi kẽ đá, cạnh một bàn tay đã không còn cử động. Khi bà kể tới chiếc khăn, tôi nhớ mẩu vải mục Nụ vừa gỡ khỏi bộ xương, đúng màu nâu non bà nói."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "petition",
+      "caption": "Những cái tên được chép lại",
+      "text": "Ông Định không dám về khóc tang em, chỉ kín đáo hỏi những nhà có người đi làm rồi mất tích. Ban đêm, ông nhờ một người biết chữ chép lời khai, tên người chết và những thửa ruộng bị ép điểm chỉ sang tay. Bà nói chính bà đã ngồi che ngọn đèn bằng cái rá, để ánh sáng khỏi lọt qua vách lúc ông dò lại từng tên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "petition",
+      "caption": "Lá đơn nằm trong bụng cọp",
+      "text": "Định chờ phiên chợ huyện để mang đơn đi trình, nhưng trước hôm ấy đã có người lục nhà tìm giấy. Ông bèn bọc đơn trong giấy dầu, giấu qua lỗ sửa khuôn dưới bụng cọp rồi trét đất non che kín. Tôi hỏi sao bà biết chỗ giấu, bà đáp ông đã dặn bà như vậy, phòng khi hết phiên chợ mà ông chưa về."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "threshold",
+      "caption": "Bữa cơm chờ suốt mười bảy năm",
+      "text": "Sáng ấy, ông ăn nửa củ khoai luộc, hẹn tối về vá lại cái cán gáo cho mẹ rồi đi. Đến khuya, ngoài cửa chỉ còn đôi dép dính đất được ai đặt ngay ngắn, quai dép vẫn cài chiếc dằm tre ông mới chẻ. Tôi đã từng ăn cơm ở nhà bà, giờ mới hiểu vì sao mâm nào bà cũng để thừa một đôi đũa sát mép phản."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "crack",
+      "caption": "Vết nứt tự há rộng thêm",
+      "text": "Bà vừa dứt lời, sau gáy cọp vang lên một tiếng tách như chén sành gặp nước sôi. Lộc đưa đèn sát lại, còn tôi giữ vai bà vì bà cứ chồm tới gọi con. Đường nứt há thêm bằng đầu ngón tay, phả ra mùi giấy ẩm lẫn mùi tanh, rồi một vật trắng đục chậm rãi lộ dưới lớp đất đỏ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "teeth",
+      "caption": "Răng người cắn mảnh đơn máu",
+      "text": "Đó là mấy chiếc răng hàm người, còn mắc trong phần tối phía sau gáy cọp, sát một góc giấy gấp đã thâm đen vì máu. Nụ soi nghiêng ngọn đèn, tôi nhận ra trên giấy có chữ đơn cùng nửa cái tên Hường nhòe mực. Lộc run tay định kéo lấy, nhưng bà nó ôm ghì cổ tay nó, bảo chỗ răng ấy có một chiếc sứt giống hệt răng cha."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gate",
+      "caption": "Đêm mai có người tới bịt giếng",
+      "text": "Tôi chưa kịp ngăn thì từ trong sân có tiếng guốc, rồi giọng người hầu báo ông Bá Kính đã cho mời thầy Bảy, đêm mai sẽ lấp giếng. Lộc giấu ngọn đèn sau lưng, còn trong vết nứt, mảnh đơn bỗng bị giữ chặt như có người cắn lại. Bấy giờ, từ sau lớp răng đất ấy, tôi nghe tiếng đàn ông thì thào rằng dưới giếng vẫn còn một người chưa chết."
+    }
+  ]
+}

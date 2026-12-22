@@ -1,0 +1,133 @@
+{
+  "id": "ong-dat-cop-tap-01",
+  "arc": "ong-dat-cop",
+  "arcTitle": "ÔNG ĐẤT CỌP",
+  "episode": 1,
+  "slug": "ong-dat-cop-tap-01",
+  "title": "Tượng Cọp Quay Vào Sân - Tiếng Cha Trong Khối Đất",
+  "description": "Chưa hết canh hai, Lộc bắt gặp tượng cọp trước cổng nhà quan tự quay mặt vào sân và liều lấy đòn tre xoay lại. Từ khối đất đặc, giọng người cha mất tích mười bảy năm cất lên, nhắc đến một người còn sống dưới giếng bị xây kín. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ong-dat-cop"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "An earthen tiger with its head twisted backward toward a courtyard, fresh wet clay tears beneath its humanlike eyes",
+    "A split bamboo lever gripped by a muddy clay hand emerging from beneath a tiger statue"
+  ],
+  "arcThumbAnchor": "The ghost of a gaunt Vietnamese peasant with a cracked ochre-clay face, pale human eyes, a tiger-like cleft upper lip, and black rooster feathers wedged between his teeth, wearing a mud-stained brown peasant tunic.",
+  "thumbTitle": "ĐỪNG QUAY CHA RA",
+  "scenePrompts": {
+    "turning_tiger": "Photorealistic cinematic Vietnamese folk horror, an old ochre earthen tiger statue rotating inward on a stone plinth beside a rural mandarin compound gate, fresh curved scrape marks, young Vietnamese peasant holding an oil lantern, late nineteenth century, no text",
+    "grandmother_warning": "Photorealistic cinematic interior of a modest historical Vietnamese village home, elderly grandmother clutching her adult grandson's wrist beside an oil lamp and a bowl of sweet potato porridge, fearful expression, woven bamboo walls, no text",
+    "gate_offering": "Photorealistic cinematic close view of an earthen tiger at a weathered Vietnamese mandarin compound gate, chipped offering bowl containing cold rice and coarse salt, incense ash, faint lantern light, historical rural setting, no text",
+    "clay_tracks": "Photorealistic cinematic close-up of a young Vietnamese man's bare feet beside curved wet clay tracks across a dry stone plinth, tiger statue paws above, lantern shadows, historical Vietnamese folk horror, no text",
+    "bamboo_lever": "Photorealistic cinematic Vietnamese folk horror, young peasant straining with a bamboo carrying pole beneath a heavy earthen tiger statue, lantern on ground, clay tiger facing a dark courtyard, period clothing, no text",
+    "father_voice": "Photorealistic cinematic close-up of an earthen tiger's closed clay jaws with moisture seeping through tiny pores, young Vietnamese man listening in terror with his ear near its cheek, amber lantern light, historical folk horror, no text",
+    "childhood_memory": "Photorealistic cinematic intimate memory of a Vietnamese artisan father tying a red cotton thread around his small son's wrist, clay-stained fingers, humble workshop with unfinished earthen vessels, warm oil light, historical setting, no text",
+    "sealed_well": "Photorealistic cinematic abandoned Vietnamese courtyard with an old circular well sealed under overlapping bricks and lime mortar, a small opening at the rim, young man illuminating it with an oil lantern, oppressive darkness, no text",
+    "neighbor_nu": "Photorealistic cinematic young Vietnamese village woman holding a small oil lamp behind a bamboo fence, terrified young man with broken carrying pole facing her, distant earthen tiger visible at compound gate, historical clothing, no text",
+    "well_knocking": "Photorealistic cinematic close-up of a sealed rural Vietnamese well, loose brick lifted by trembling hands, black opening beneath, lamp flame bending toward the hole, damp fingerprints appearing on dry mortar, historical folk horror, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "turning_tiger",
+      "caption": "Tượng vừa quay mặt vào sân",
+      "text": "Tượng cọp nghiến trên bệ đá, quay mặt thẳng vào sân nhà quan. Tôi vừa luồn đòn tre dưới bụng nó thì tiếng nghiến tắt ngấm. Hai mắt đất bỗng ướt, nước chảy qua hàng ria đắp nổi. Chưa hết canh hai, tôi đã phạm lời bà nội cấm từ nhỏ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "clay_tracks",
+      "caption": "Ai đang giữ đầu đòn tre?",
+      "text": "Đầu đòn bên kia chợt chúi xuống, như có người đang ghì chặt. Tôi buông tay, nó vẫn lơ lửng ngang đầu gối bên bệ đá. Dưới bụng cọp kín bưng, tiếng móng tay cào lên từng chặp. Ai đang nằm trong đó, khi tượng chẳng có lấy một lỗ?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grandmother_warning",
+      "caption": "Gà chưa gáy, đừng đụng tới",
+      "text": "Bà nội từng nắm cổ tay tôi, dặn ngay bên nồi cháo khoai. Gà chưa gáy thì đừng đụng tượng, dù nó quay hướng nào. Làng Vàm Dâu có người từng cạy chân nó bằng lưỡi cuốc. Sáng ra, cả mười móng tay ông ấy đều nhét đầy đất sét."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gate_offering",
+      "caption": "Chén muối không ai dám lấy",
+      "text": "Bữa ấy tôi đi phụ giã gạo, được trả công một đấu nếp, mãi khuya mới về ngang cổng nhà quan cũ. Bệ tượng nằm sát lối chung, trước chân lúc nào cũng có chén cơm muối do bà nội đem đặt mỗi chiều rằm. Bà gọi nó là ông đất cọp, dặn tôi đi ngang phải bước nhẹ, chớ để bóng mình trùm lên mặt ông."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "turning_tiger",
+      "caption": "Mặt cọp nhìn về giếng cũ",
+      "text": "Mọi bận, mõm cọp chĩa ra con đường đất dẫn xuống bến đò. Đêm ấy, tôi tận mắt thấy nó xoay từng chút, cho tới khi hai mắt hướng thẳng về góc sân có cái giếng bỏ lâu năm. Tôi nhớ lời ông giữ cổng từng quát đám trẻ: hễ ông quay vào nhà thì phải xoay ra ngay, bằng không trong nhà sẽ có người bị gọi đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo_lever",
+      "caption": "Tôi cố xoay tượng trở ra",
+      "text": "Tôi nghĩ bà nội già yếu, lỡ có tiếng gọi sang nhà thì biết làm sao, nên đánh liều lấy cây đòn gánh mang theo mà bẩy. Tượng chỉ cao tới ngực, vậy mà đè cây tre cong như cánh ná. Khi đầu đòn mắc cứng giữa khoảng không, tôi sợ quá buông ra; một lát sau, nó rơi đánh cộp xuống ngay bàn chân tôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "clay_tracks",
+      "caption": "Đất ướt trên bệ khô",
+      "text": "Tôi cúi nhặt đòn, thấy trên bệ đá có một vành đất ướt vừa miết thành vòng. Cả tuần làng không có mưa, chén cơm cúng đã khô quắt, riêng chỗ chân cọp lại nhão như bùn mới vét. Tôi lấy ngón tay quệt thử, mùi nước giếng tù bốc lên, lẫn mùi áo vải cất lâu trong rương kín."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bamboo_lever",
+      "caption": "Tiếng ho trong bụng tượng",
+      "text": "Tôi lấy vạt áo lau tay rồi chèn đòn lần nữa, bụng tính chỉ nhích mõm nó ra phía đường là chạy. Lần này tượng chịu nghiêng, nhưng từ trong bụng bỗng bật ra một tiếng ho khan. Tiếng ho bị nén lại giữa chừng, nghe y như người sợ đánh thức ai đang ngủ sát bên mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "father_voice",
+      "caption": "“Đừng quay cha ra nữa”",
+      "text": "Tôi còn đang ghì cây tre thì một giọng đàn ông cất lên ngay sau lớp má đất: “Đừng quay cha ra nữa, dưới giếng còn người sống.” Hai tay tôi rời khỏi đòn, đầu gối đập xuống bệ đau điếng. Cái giọng khàn ở cuối câu ấy, tôi đã chờ nghe lại suốt mười bảy năm trời, từ bữa cha đi làm rồi biệt tích."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "childhood_memory",
+      "caption": "Giọng cha gọi bên vành nôi",
+      "text": "Hồi cha mất tích, tôi mới lên năm, còn ngủ phải có người vỗ lưng. Cha hay gọi tôi là thằng Cò đất, bởi tôi thích ngồi nghịch đất sét dưới chân bàn ông làm việc. Bây giờ, trong bụng tượng lại có tiếng dỗ rất khẽ: “Cò đất, đứng dậy đi con, chỗ ấy lạnh chân.” Cái tên đó, từ ngày cha đi, bà nội chưa từng gọi lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "father_voice",
+      "caption": "Đất đặc, tiếng người ở đâu?",
+      "text": "Tôi áp tai lên má cọp, gọi cha đến khản cổ, nhưng chỉ nghe tiếng thở nhọc đứt từng quãng. Lớp đất dưới bàn tay đặc chắc, lạnh buốt, không có khe nào đủ để luồn một cọng rơm. Tôi hỏi cha ở đâu, có đau không; phía bên trong im hồi lâu rồi vang lên ba tiếng gõ, chậm rãi như gõ cửa xin vào nhà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed_well",
+      "caption": "Ba tiếng gõ từ giếng kín",
+      "text": "Ba tiếng gõ vừa dứt thì góc sân đáp lại đúng ba tiếng, nghe sâu và đục hơn. Tôi xách đèn lách qua cánh cổng mục, lần đến cái giếng đã bị xây kín bằng hai lượt gạch. Bà nội vẫn bảo người ta lấp nó vì nước độc, vậy mà giữa những mạch vôi khô đang rịn ra từng hạt nước, chảy ngược lên mặt gạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "neighbor_nu",
+      "caption": "Nụ cũng nghe tiếng dưới sân",
+      "text": "Tôi vừa định chạy về gọi bà thì Nụ, cô hàng xóm bán bánh ít, đưa đèn qua hàng rào gọi nhỏ. Cô nói đang gói lá cho phiên chợ sớm, bỗng nghe tiếng đàn ông gọi tên tôi từ sân nhà quan, nên mới đánh bạo ngó sang. Thấy tôi cầm cây đòn nứt, Nụ tái mặt, hỏi có phải tôi vừa đụng tới ông đất cọp hay không."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sealed_well",
+      "caption": "Đừng gọi người coi đình",
+      "text": "Tôi kể chuyện tiếng cha, Nụ không nói tôi mê ngủ, chỉ kéo tay áo cho tôi xem da cô nổi gai kín cả cánh tay. Cô vừa nghe dưới giếng có người xin nước, giọng nhỏ đến nỗi tưởng tiếng dế. Khi tôi bảo phải gọi ông Bá Kính coi đình sang, từ ngoài cổng bỗng vang lên tiếng cha gấp gáp: “Đừng gọi người ấy.”"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_knocking",
+      "caption": "Có người chờ ngay dưới gạch",
+      "text": "Nụ đặt đèn sát thành giếng, còn tôi lấy đầu đòn tre cạy thử một viên gạch ở mép ngoài. Vôi vừa bong, phía dưới có tiếng cào chạy theo đúng chỗ tay tôi đang nhấc, khiến tôi tưởng mình sắp kẹp trúng ngón ai. Tôi ghé xuống hỏi người dưới đó tên gì, nhưng chỉ nghe hơi thở rít qua một khe hẹp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_knocking",
+      "caption": "“Nhấc nữa đi, tôi còn sống”",
+      "text": "Viên gạch nhích lên chừng một đốt tay thì ngọn đèn chúi lửa vào khe, như có người hít một hơi thật dài. Từ dưới lớp gạch, một giọng đàn bà khàn đặc van: “Nhấc nữa đi, tôi còn sống.” Nụ bấu vai tôi đến đau, bởi phía sau lưng hai đứa, ngoài cổng vắng, tượng cọp vừa cất tiếng ho của cha tôi lần nữa."
+    }
+  ]
+}

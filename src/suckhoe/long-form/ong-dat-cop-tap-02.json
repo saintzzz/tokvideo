@@ -1,0 +1,134 @@
+{
+  "id": "ong-dat-cop-tap-02",
+  "arc": "ong-dat-cop",
+  "arcTitle": "ÔNG ĐẤT CỌP",
+  "episode": 2,
+  "slug": "ong-dat-cop-tap-02",
+  "title": "Xương Ôm Áo Trẻ Con - Tiếng Cứu Vọng Sau Lưng",
+  "description": "Lộc và Nụ phá miệng giếng xây kín, thấy bộ xương đàn bà ôm chiếc áo trẻ con nhưng tiếng cứu lại cất lên sau lưng. Trong những nhà từng làm lính hầu cho quan, bóng người mặt đất bắt đầu đòi lại những cái tên bị xóa khỏi sổ làng. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ong-dat-cop"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A female skeleton clutching a tiny faded indigo child's shirt against its ribs",
+    "A bedside apparition with a smooth clay face and chicken feathers stuffed between its lips",
+    "A muddy human hand pointing at a violently scraped-out name in an old village register"
+  ],
+  "arcThumbAnchor": "The ghost of a gaunt Vietnamese peasant with a cracked ochre-clay face, pale human eyes, a tiger-like cleft upper lip, and black rooster feathers wedged between his teeth, wearing a mud-stained brown peasant tunic.",
+  "thumbTitle": "AI KÊU SAU LƯNG",
+  "scenePrompts": {
+    "well_opening": "Photorealistic cinematic Vietnamese folk horror, late nineteenth century rural Vietnam, young Vietnamese man Loc and young woman Nu prying masonry from a sealed courtyard well, a tiny indigo child's sleeve trapped beneath a wet brick, oil lantern, tense close-up, no text",
+    "well_bones": "Photorealistic cinematic view down an ancient Vietnamese courtyard well, female skeleton curled on a narrow dry ledge above black water, arms wrapped around a tiny faded indigo child's shirt, lantern light, restrained non-graphic horror, no text",
+    "voice_behind": "Photorealistic cinematic Vietnamese folk horror, Loc and Nu frozen beside an opened well, behind them a damp human-shaped impression appearing on a sealed wooden ancestral hall door, lantern shadows, no text",
+    "grandmother_kitchen": "Photorealistic cinematic old Vietnamese grandmother seated beside a clay cooking hearth, young man and woman holding a muddy child's shirt, cold rice porridge and sweet potatoes, oil lamp, fearful restrained expressions, no text",
+    "servant_bed": "Photorealistic cinematic rural Vietnamese bedroom, elderly former household guard trembling on a bamboo bed, human apparition with a featureless cracked clay face and chicken feathers stuffed in its mouth standing beside the pillow, no gore, no text",
+    "village_houses": "Photorealistic cinematic rural Vietnamese village interior, muddy bare footprints crossing a dry brick threshold toward a bamboo bed, chicken feathers resting on a pillow, frightened elderly villagers at the doorway, no text",
+    "village_register": "Photorealistic cinematic close-up of an old Vietnamese village register on a wooden table, several name entries scraped through the paper, muddy finger marks beside intact entries, oil lamp, illegible historical calligraphy, no readable text",
+    "clay_witness": "Photorealistic cinematic Vietnamese folk horror, clay-faced human apparition standing inside an elderly former guard's bedroom, one muddy finger pressed against an old register, chicken feathers falling from its mouth, restrained supernatural dread, no text",
+    "courtyard_tiger": "Photorealistic cinematic ancient Vietnamese earthen tiger guardian at a mandarin mansion gate, its face turned inward toward the courtyard, fresh clay crumbs beneath its rear neck, distant sealed ancestral hall door, no text",
+    "shirt_seam": "Photorealistic cinematic macro view of an old woman's trembling fingers examining hand stitching inside a tiny faded indigo child's shirt, muddy cloth and oil lantern on a bamboo tray, emotional Vietnamese folk horror, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "well_opening",
+      "caption": "Tay áo nằm dưới viên gạch",
+      "text": "Viên gạch bật lên, kéo theo một tay áo trẻ con sũng nước. Nụ chụp cổ tay tôi, móng bấm sâu qua lần áo vải. Dưới lớp vữa, những ngón xương trắng đang giữ chặt vạt áo còn lại. Tôi vừa nhấc ngọn đèn, hàm răng dưới giếng bỗng lóe sáng sát thành rêu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "voice_behind",
+      "caption": "Ai đang kêu sau lưng?",
+      "text": "Tiếng đàn bà kêu cứu bỗng bật lên ngay sau gáy chúng tôi. Dưới giếng, bộ xương vẫn nằm im, hai tay ghì chiếc áo nhỏ. Nụ quay phắt lại, soi đèn vào cánh cửa từ đường đóng chặt. Ai vừa kêu sau cửa, khi then đồng vẫn khóa từ bên ngoài?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_bones",
+      "caption": "Bộ xương không nằm dưới nước",
+      "text": "Tôi tên Lộc, người làng Đông Sậy, mới ngoài hai mươi tuổi. Nụ ở sát nhà, từng theo cha vét giếng khắp mấy tổng. Cô buộc dây gầu ngang bụng, bắt tôi ghì chặt đầu dây. Bộ xương nằm trên gờ gạch, cao hơn mặt nước một sải tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_bones",
+      "caption": "Chiếc áo được ôm đến chết",
+      "text": "Nụ vừa chạm xuống gờ, mấy mảnh vữa đã rơi lộp bộp vào lòng giếng. Tôi dặn cô đừng động bộ xương, chỉ gỡ phần áo đang mắc dưới viên gạch chúng tôi mới cạy. Hai cánh tay người chết vòng kín lấy ngực, giữ chiếc áo nhỏ như giữ một đứa con đang ngủ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "voice_behind",
+      "caption": "Cứu tôi trước khi hắn về",
+      "text": "Kéo được Nụ lên, tôi còn chưa kịp tháo nút dây thì tiếng ấy lại cất lên: 'Cứu tôi, trước khi hắn về.' Lần này, nó vọng qua khe cửa từ đường, yếu như người nói qua một lớp chăn bông. Tôi áp tai vào ván, nghe ba tiếng gõ, rồi một tiếng kéo dài sát mặt đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "courtyard_tiger",
+      "caption": "Dấu chân dừng trước cửa khóa",
+      "text": "Nụ cúi đèn xuống chân cửa, kéo tôi nhìn vệt bùn chạy từ giếng tới đó. Vết bàn chân nhỏ, ngón cái in sâu, nhưng chỉ có chiều đi, chẳng thấy chiều trở lại. Ngoài cổng, ông đất cọp vẫn ngoảnh vào sân; dưới chân tượng, đòn tre tôi bỏ lại đã gãy làm đôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grandmother_kitchen",
+      "caption": "Bà nội nhận ra đường kim",
+      "text": "Tôi đưa Nụ về bằng ngõ sau, mang theo chiếc áo gói trong lá chuối. Bà nội đang hâm nồi cháo khoai, thấy vạt vải ló ra thì buông rơi cả muôi dừa xuống bếp. Bà không hỏi chúng tôi đi đâu, chỉ kéo ngọn đèn lại gần đường chỉ trắng chạy xiên dưới nách áo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grandmother_kitchen",
+      "caption": "Đêm ấy có nhiều nhà thức",
+      "text": "Bà giục tôi đặt áo xuống nia, cấm đem hong lửa kẻo mục đường kim. Chưa kịp hỏi thêm, ngoài ngõ đã có người đập cửa, gọi bà sang nhà lão Phước từng giữ cổng cho quan. Người ấy vừa chạy vừa khóc, bảo có khách đứng cạnh giường cha mình từ lúc tắt đèn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "servant_bed",
+      "caption": "Miệng người khách đầy lông gà",
+      "text": "Tôi theo sang, thấy lão Phước ngồi co trên chõng, hai bàn chân rút khỏi mép chiếu. Cạnh gối lão có một người mặc áo nâu, mặt kín đất nhẵn, chỉ hở đường miệng nhét đầy lông gà. Những chiếc lông rung lên từng nhịp, dù trong buồng không một hơi gió."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "clay_witness",
+      "caption": "Trả tên tôi",
+      "text": "Lão Phước úp mặt lạy xuống chiếu, miệng cứ van rằng mình chỉ cầm đuốc đêm ấy. Bóng người đưa tay móc một chiếc lông khỏi miệng, thả xuống cạnh gối lão. Từ khoảng tối sau lớp đất, tôi nghe rõ ba tiếng: 'Trả tên tôi.' Lão bật khóc, gọi vợ lấy chiếc tráp trên xà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_houses",
+      "caption": "Ba nhà cùng một lời đòi",
+      "text": "Chưa hết đêm, người nhà bác Sửu khiêng võng tới, rồi đến con trai ông Mẫn. Cả ba người già đều từng hầu nhà quan, đều thấy khách mặt đất đứng sát đầu giường. Tôi nhìn đám lông gà họ gói trong khăn, chợt nhận ra chiếc nào cũng còn dính một cục vữa đỏ ở chân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_register",
+      "caption": "Sổ làng bị cạo mất tên",
+      "text": "Trong tráp của lão Phước là cuốn sổ bọc vải điều, góc giấy ám khói đã giòn. Nụ biết chữ, lật tới trang có dấu tay bùn rồi im bặt trước mấy dòng bị cạo thủng. Chỉ một cột bên cạnh còn đọc được: người bỏ làng theo giặc cướp, ruộng giao nhà quan quản giữ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "clay_witness",
+      "caption": "Từng cái tên phải được gọi",
+      "text": "Nụ vừa đọc tới chữ giặc, bóng mặt đất đã giáng bàn tay xuống mặt sổ. Ngọn đèn tắt phụt, riêng những lỗ giấy bị cạo lại sáng lờ mờ như có than bên dưới. Tôi nghe nhiều giọng chen nhau từ miệng đầy lông ấy, mỗi giọng chỉ đòi một cái tên, chẳng giọng nào chịu gọi thay người khác."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_register",
+      "caption": "Lão Phước nhớ một cái tên",
+      "text": "Tôi giữ vai lão Phước, hỏi người dưới giếng có tên trong sổ hay không. Lão cắn môi tới bật máu, mãi mới thều thào được hai tiếng 'con Hường' rồi lấy tay che miệng. Tức thì bóng bên giường cúi xuống trang giấy, để lại dấu ngón trỏ ngay dưới một dòng bị xóa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "courtyard_tiger",
+      "caption": "Người sống vẫn đợi sau cửa",
+      "text": "Tôi cùng Nụ trở lại nhà quan khi chân trời còn đen, đem dây thừng buộc sẵn quanh lưng. Qua khe cửa từ đường, tiếng đàn bà đang đếm những nhịp mõ xa ngoài xóm, đếm sai rồi đếm lại. Tôi nhớ lời cha vọng trong tượng, bỗng hiểu người kêu cứu vẫn phải ăn, phải thở ở đâu đó trong sân này."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shirt_seam",
+      "caption": "Bà từng vá chiếc áo này",
+      "text": "Chúng tôi vừa về lấy thêm đèn thì thấy bà nội đã ngồi chờ, chiếc áo trải trên đầu gối. Bà lật đường khâu dưới nách, chỉ nút chỉ thắt ba vòng mà nhà tôi vẫn dùng để giấu mối. 'Áo này bà vá cho con Hường.' Bà nắm tay tôi, run giọng: 'Lộc, cha mày không bỏ nhà đi đâu hết.'"
+    }
+  ]
+}
