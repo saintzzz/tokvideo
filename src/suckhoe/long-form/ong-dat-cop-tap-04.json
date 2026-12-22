@@ -130,5 +130,17 @@
       "caption": "Cha đang đến hay đang đòi người?",
       "text": "Kính xộc đến cửa buồng, tay cầm đèn dầu, bắt chúng tôi trả bà Hường vào trong rồi mới cho đi. Sau lưng hắn, pho cọp kéo lê qua bậc thờ, chiếc đầu nứt cúi sát ngưỡng cửa chật hẹp. Tôi ôm chặt bà Hường khi tiếng ông Định bật ra: Đưa người sống ra, kẻ giết tôi đứng lại."
     }
-  ]
+  ],
+  "sceneImages": {
+    "sealed_well": "images/suckhoe-long/ong-dat-cop-tap-04/sealed_well.jpg",
+    "tiger_crack": "images/suckhoe-long/ong-dat-cop-tap-04/tiger_crack.jpg",
+    "ritual_mat": "images/suckhoe-long/ong-dat-cop-tap-04/ritual_mat.jpg",
+    "kiln_memory": "images/suckhoe-long/ong-dat-cop-tap-04/kiln_memory.jpg",
+    "kinh_gate": "images/suckhoe-long/ong-dat-cop-tap-04/kinh_gate.jpg",
+    "food_tray": "images/suckhoe-long/ong-dat-cop-tap-04/food_tray.jpg",
+    "locked_room": "images/suckhoe-long/ong-dat-cop-tap-04/locked_room.jpg",
+    "survivor": "images/suckhoe-long/ong-dat-cop-tap-04/survivor.jpg",
+    "tiger_turn": "images/suckhoe-long/ong-dat-cop-tap-04/tiger_turn.jpg",
+    "threshold": "images/suckhoe-long/ong-dat-cop-tap-04/threshold.jpg"
+  }
 }

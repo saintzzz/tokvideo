@@ -129,5 +129,17 @@
       "caption": "“Nhấc nữa đi, tôi còn sống”",
       "text": "Viên gạch nhích lên chừng một đốt tay thì ngọn đèn chúi lửa vào khe, như có người hít một hơi thật dài. Từ dưới lớp gạch, một giọng đàn bà khàn đặc van: “Nhấc nữa đi, tôi còn sống.” Nụ bấu vai tôi đến đau, bởi phía sau lưng hai đứa, ngoài cổng vắng, tượng cọp vừa cất tiếng ho của cha tôi lần nữa."
     }
-  ]
+  ],
+  "sceneImages": {
+    "turning_tiger": "images/suckhoe-long/ong-dat-cop-tap-01/turning_tiger.jpg",
+    "grandmother_warning": "images/suckhoe-long/ong-dat-cop-tap-01/grandmother_warning.jpg",
+    "gate_offering": "images/suckhoe-long/ong-dat-cop-tap-01/gate_offering.jpg",
+    "clay_tracks": "images/suckhoe-long/ong-dat-cop-tap-01/clay_tracks.jpg",
+    "bamboo_lever": "images/suckhoe-long/ong-dat-cop-tap-01/bamboo_lever.jpg",
+    "father_voice": "images/suckhoe-long/ong-dat-cop-tap-01/father_voice.jpg",
+    "childhood_memory": "images/suckhoe-long/ong-dat-cop-tap-01/childhood_memory.jpg",
+    "sealed_well": "images/suckhoe-long/ong-dat-cop-tap-01/sealed_well.jpg",
+    "neighbor_nu": "images/suckhoe-long/ong-dat-cop-tap-01/neighbor_nu.jpg",
+    "well_knocking": "images/suckhoe-long/ong-dat-cop-tap-01/well_knocking.jpg"
+  }
 }

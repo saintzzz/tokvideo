@@ -117,5 +117,16 @@
       "caption": "Đêm mai có người tới bịt giếng",
       "text": "Tôi chưa kịp ngăn thì từ trong sân có tiếng guốc, rồi giọng người hầu báo ông Bá Kính đã cho mời thầy Bảy, đêm mai sẽ lấp giếng. Lộc giấu ngọn đèn sau lưng, còn trong vết nứt, mảnh đơn bỗng bị giữ chặt như có người cắn lại. Bấy giờ, từ sau lớp răng đất ấy, tôi nghe tiếng đàn ông thì thào rằng dưới giếng vẫn còn một người chưa chết."
     }
-  ]
+  ],
+  "sceneImages": {
+    "crack": "images/suckhoe-long/ong-dat-cop-tap-03/crack.jpg",
+    "grandmother": "images/suckhoe-long/ong-dat-cop-tap-03/grandmother.jpg",
+    "shirt": "images/suckhoe-long/ong-dat-cop-tap-03/shirt.jpg",
+    "workshop": "images/suckhoe-long/ong-dat-cop-tap-03/workshop.jpg",
+    "well": "images/suckhoe-long/ong-dat-cop-tap-03/well.jpg",
+    "petition": "images/suckhoe-long/ong-dat-cop-tap-03/petition.jpg",
+    "threshold": "images/suckhoe-long/ong-dat-cop-tap-03/threshold.jpg",
+    "teeth": "images/suckhoe-long/ong-dat-cop-tap-03/teeth.jpg",
+    "gate": "images/suckhoe-long/ong-dat-cop-tap-03/gate.jpg"
+  }
 }

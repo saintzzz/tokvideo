@@ -130,5 +130,17 @@
       "caption": "Bà từng vá chiếc áo này",
       "text": "Chúng tôi vừa về lấy thêm đèn thì thấy bà nội đã ngồi chờ, chiếc áo trải trên đầu gối. Bà lật đường khâu dưới nách, chỉ nút chỉ thắt ba vòng mà nhà tôi vẫn dùng để giấu mối. 'Áo này bà vá cho con Hường.' Bà nắm tay tôi, run giọng: 'Lộc, cha mày không bỏ nhà đi đâu hết.'"
     }
-  ]
+  ],
+  "sceneImages": {
+    "well_opening": "images/suckhoe-long/ong-dat-cop-tap-02/well_opening.jpg",
+    "well_bones": "images/suckhoe-long/ong-dat-cop-tap-02/well_bones.jpg",
+    "voice_behind": "images/suckhoe-long/ong-dat-cop-tap-02/voice_behind.jpg",
+    "grandmother_kitchen": "images/suckhoe-long/ong-dat-cop-tap-02/grandmother_kitchen.jpg",
+    "servant_bed": "images/suckhoe-long/ong-dat-cop-tap-02/servant_bed.jpg",
+    "village_houses": "images/suckhoe-long/ong-dat-cop-tap-02/village_houses.jpg",
+    "village_register": "images/suckhoe-long/ong-dat-cop-tap-02/village_register.jpg",
+    "clay_witness": "images/suckhoe-long/ong-dat-cop-tap-02/clay_witness.jpg",
+    "courtyard_tiger": "images/suckhoe-long/ong-dat-cop-tap-02/courtyard_tiger.jpg",
+    "shirt_seam": "images/suckhoe-long/ong-dat-cop-tap-02/shirt_seam.jpg"
+  }
 }

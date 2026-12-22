@@ -130,5 +130,17 @@
       "caption": "Ngoài cổng, cha đã yên lòng",
       "text": "Lộc nhào tới, hai tay chỉ ôm được làn hơi mỏng đang tan ngoài cổng. Tôi dìu bà nội nó ngồi xuống, nghe bà khẽ bảo con trai cứ yên lòng mà đi, từ nay cháu bà có chỗ thắp nhang cho cha. Sáng ấy, tôi bưng nồi cháo sang; Lộc ăn được nửa bát rồi mới bật khóc."
     }
-  ]
+  ],
+  "sceneImages": {
+    "threshold": "images/suckhoe-long/ong-dat-cop-tap-05/threshold.jpg",
+    "witness": "images/suckhoe-long/ong-dat-cop-tap-05/witness.jpg",
+    "petition": "images/suckhoe-long/ong-dat-cop-tap-05/petition.jpg",
+    "confession": "images/suckhoe-long/ong-dat-cop-tap-05/confession.jpg",
+    "tiger": "images/suckhoe-long/ong-dat-cop-tap-05/tiger.jpg",
+    "well": "images/suckhoe-long/ong-dat-cop-tap-05/well.jpg",
+    "names": "images/suckhoe-long/ong-dat-cop-tap-05/names.jpg",
+    "burial": "images/suckhoe-long/ong-dat-cop-tap-05/burial.jpg",
+    "farewell": "images/suckhoe-long/ong-dat-cop-tap-05/farewell.jpg",
+    "morning": "images/suckhoe-long/ong-dat-cop-tap-05/morning.jpg"
+  }
 }
