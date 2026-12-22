@@ -409,17 +409,26 @@ jobs:
             fi
             echo "Backup slot: no 22:30 run exists - acting as arc-start."
           fi
-          SLUG=$(node scripts/next-long-form-slug.mjs)
+          # 2026-12-22 root-cause fix: the picker now distinguishes
+          # deliberate holds (exit 0, empty stdout — arc-start window,
+          # asset refill in flight) from genuine starvation (exit 3:
+          # 36h+ without any publish). Only starvation may turn the run
+          # red; holds are the pipeline working as designed.
+          SLUG=$(node scripts/next-long-form-slug.mjs) && PICK_RC=0 || PICK_RC=$?
           echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
-          if [ -z "$SLUG" ]; then echo "No unpublished long-form episode left."; fi
+          if [ "$PICK_RC" = "3" ]; then echo "starved=true" >> "$GITHUB_OUTPUT"; fi
+          if [ "$PICK_RC" != "0" ] && [ "$PICK_RC" != "3" ]; then echo "::error::picker crashed (exit $PICK_RC)"; exit 1; fi
+          if [ -z "$SLUG" ] && [ "$PICK_RC" = "0" ]; then echo "Picker hold/wait - green no-op by design."; fi
 
       # CR-003/CR-008: an empty queue is a pipeline outage, not a benign
       # no-op. Without this gate every publish slot stayed green for six
       # days in Dec 2026 while the writer backends were all down.
+      # 2026-12-22: narrowed to the picker's starvation signal (36h+ of
+      # silence) — deliberate holds must never fire it.
       - name: Empty queue gate
-        if: steps.pick.outputs.slug == ''
+        if: steps.pick.outputs.starved == 'true'
         run: |
-          echo "::error::No unpublished long-form episode left - story queue refill is failing"
+          echo "::error::No publish for 36h+ and nothing ready - story queue refill is failing"
           exit 1
 
       - name: Generate voiceover for this episode

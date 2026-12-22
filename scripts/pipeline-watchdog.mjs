@@ -307,8 +307,19 @@ if (quarantineDirty && !DRY) {
 // SHOULD be next, and if the last long-form upload is stale (>90min) it
 // dispatches the manual publish job itself. upload-youtube-long has a
 // ledger guard so a delayed cron picking the same slug is a no-op.
+// Picker exit 3 (true starvation, 2026-12-22 contract) makes execSync
+// throw — but for the watchdog's purpose starvation and "nothing to
+// dispatch" are the same outcome, so non-zero exits read as empty.
+const pickNextSlug = (extraEnv) => {
+  try {
+    return execSync("node scripts/next-long-form-slug.mjs", {
+      cwd: ROOT, encoding: "utf8",
+      env: extraEnv ? { ...process.env, ...extraEnv } : process.env,
+    }).trim();
+  } catch { return ""; }
+};
 try {
-  const nextSlug = execSync("node scripts/next-long-form-slug.mjs", { cwd: ROOT, encoding: "utf8" }).trim();
+  const nextSlug = pickNextSlug();
   const ledger = JSON.parse(readFileSync(path.join(ROOT, "src/suckhoe/published-long.json"), "utf8"));
   const lastUpload = lastUploadMs;
   const staleMin = (Date.now() - lastUpload) / 60000;
@@ -334,10 +345,7 @@ try {
     if (vnHour >= 9 && lastUpload < today5amVN && unpublishedSlugs().length) {
       // Reuse the picker's real candidate ordering (priority + narrator
       // filter + readiness) instead of a naive first-unpublished guess.
-      const slug = execSync("node scripts/next-long-form-slug.mjs", {
-        cwd: ROOT, encoding: "utf8",
-        env: { ...process.env, ALLOW_ARC_ANYTIME: "1" },
-      }).trim();
+      const slug = pickNextSlug({ ALLOW_ARC_ANYTIME: "1" });
       if (!slug) {
         findings.push(`- ngày trống nhưng picker (ALLOW_ARC_ANYTIME) vẫn trả rỗng - mọi candidate thiếu audio, audio-topup xử lý`);
       } else {

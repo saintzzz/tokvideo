@@ -195,15 +195,43 @@ for (const c of candidates) {
   break;
 }
 
+// Exit-code contract (2026-12-22 root-cause fix): the workflow cannot
+// tell a deliberate hold apart from a real outage when both are empty
+// stdout — so every arc-start hold and every asset-generation window
+// fired the CR-003 empty-queue gate and died red, and the watchdog then
+// misread those intentional holds as transient flakes and re-ran them,
+// multiplying the noise. Now:
+//   exit 0 + slug on stdout  -> publish this episode
+//   exit 0 + empty stdout    -> deliberate hold/wait, green no-op by design
+//   exit 3                   -> genuine starvation, loud failure is correct
+// Starvation test: nothing published for 36h+. Every benign silence is
+// shorter — the max arc-start hold is ~20h (weekday window) and asset
+// generation takes hours — so 36h without a publish means the local
+// refill chain is not delivering. That was the true CR-003 incident
+// signature; the gate keeps its teeth for exactly that case.
 if (picked) {
   console.log(picked);
-} else if (candidates.length) {
-  const holds = candidates.filter((c) => !(activeArc && arcOf(c.slug) === activeArc));
-  console.error(
-    holds.length
-      ? `Holding new arc "${arcOf(holds[0].slug)}" — arcs only start on the first daily slot (VN 05:00-08:59).`
-      : `Holding "${candidates[0].slug}" — committed audio/visuals incomplete; CI cannot synthesize.`
-  );
+} else {
+  const hoursSincePublish = latest?.publishedAt
+    ? (Date.now() - Date.parse(latest.publishedAt)) / 3600e3
+    : 999;
+  const starved = hoursSincePublish > 36;
+  if (!candidates.length) {
+    if (starved) {
+      console.error(`STARVED: ${hoursSincePublish.toFixed(0)}h since last publish and zero unpublished episodes — refill chain is not writing.`);
+      process.exit(3);
+    }
+    console.error("Queue momentarily empty — refill chain writes arcs before the buffer drains; green no-op.");
+  } else {
+    const holds = candidates.filter((c) => !(activeArc && arcOf(c.slug) === activeArc));
+    if (starved) {
+      console.error(`STARVED: ${hoursSincePublish.toFixed(0)}h since last publish and no episode is ready — refill chain is not delivering assets.`);
+      process.exit(3);
+    }
+    console.error(
+      holds.length
+        ? `Holding new arc "${arcOf(holds[0].slug)}" — arcs only start on the first daily slot (VN 05:00-08:59). Green no-op by design.`
+        : `Holding "${candidates[0].slug}" — committed audio/visuals incomplete; CI cannot synthesize. Green no-op, refill in flight.`
+    );
+  }
 }
-// Queue drained — empty stdout, callers should no-op.
-// Queue drained — empty stdout, callers should no-op.
