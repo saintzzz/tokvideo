@@ -1,8 +1,8 @@
-# Pipeline doctor — 2026-12-22
+# Pipeline doctor — 2026-12-23
 
 ## Queue
 
-Ready unpublished episodes: 13
+Ready unpublished episodes: 10
 
 ## Failed workflow runs (last 24h)
 
