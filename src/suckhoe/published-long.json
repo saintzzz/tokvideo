@@ -2067,13 +2067,15 @@
     "videoId": "yX8aIYmQR9A",
     "publishedAt": "2026-12-23T03:19:51.537Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgwXqSZaKsGXch9McZ14AaABAg"
   },
   "khuc-song-trang-tap-04": {
     "videoId": "Q3pgWwb02Ow",
     "publishedAt": "2026-12-23T03:19:40Z",
     "locale": "vi",
-    "globalEp": 139
+    "globalEp": 139,
+    "pinnedCommentId": "UgyRiiFJHpt2PlbzoJ14AaABAg"
   },
   "khuc-song-trang-tap-05-teaser": {
     "videoId": "XdvsU0gJX7Q",
