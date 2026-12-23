@@ -1,11 +1,9 @@
-# Pipeline Watchdog - 2026-12-23 02:21 VN
+# Pipeline Watchdog - 2026-12-23 08:25 VN
 
-Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **9 tập**.
+Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **13 tập**.
 
 ## Đã tự xử lý
-- run 51031223877 job pipeline-watchdog: lỗi tạm thời (TTS/mạng/asset-vừa-fix) - rerun failed jobs
-- run 50963634406 job suckhoe-long-next: lỗi tạm thời (TTS/mạng/asset-vừa-fix) - rerun failed jobs
-- tick bị drop/delay: upload mới nhất đã 979 phút trước - tự dispatch `khuc-song-trang-tap-02`
+- tick bị drop/delay: upload mới nhất đã 637 phút trước - tự dispatch `khuc-song-trang-tap-03`
 
 ## Cần người xem
-- (trống)
+- Shorts stall 11h nhưng teaser-ahead picker trả rỗng - mọi tập chưa đăng đã có teaser; cần arc mới từ queue-refill
