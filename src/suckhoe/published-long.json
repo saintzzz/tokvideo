@@ -2095,13 +2095,15 @@
     "videoId": "VxNHSGwnbuw",
     "publishedAt": "2026-12-24T01:50:50.618Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugxiaddix--GsFMlYzJ4AaABAg"
   },
   "ong-dat-cop-tap-01": {
     "videoId": "L-QmC8ajqhY",
     "publishedAt": "2026-12-24T01:50:41Z",
     "locale": "vi",
-    "globalEp": 141
+    "globalEp": 141,
+    "pinnedCommentId": "UgykpDdPxL_us1qH49p4AaABAg"
   },
   "ong-dat-cop-tap-02-teaser": {
     "videoId": "uqsdzav09As",
