@@ -124,5 +124,17 @@
       "caption": "Bóng dáng ấy vẫn đứng chờ trong sương.",
       "text": "Đến khi sương đêm tan dần, bóng người thợ trẻ vẫn đứng lặng bên miệng giếng cạn. Hàng dấu tay trên tường vẫn chỉ thẳng về phía ấy không hề đổi hướng. Sáng mai, bí mật của người thợ mất tích năm xưa sẽ lộ diện."
     }
-  ]
+  ],
+  "sceneImages": {
+    "handprint_trail_wall": "images/suckhoe-long/ban-tay-in-tap-03/handprint_trail_wall.jpg",
+    "chin_thin_divination": "images/suckhoe-long/ban-tay-in-tap-03/chin_thin_divination.jpg",
+    "dug_foundation_earth": "images/suckhoe-long/ban-tay-in-tap-03/dug_foundation_earth.jpg",
+    "gossip_courtyard_evening": "images/suckhoe-long/ban-tay-in-tap-03/gossip_courtyard_evening.jpg",
+    "wall_to_well_path": "images/suckhoe-long/ban-tay-in-tap-03/wall_to_well_path.jpg",
+    "dry_well_fog_figure": "images/suckhoe-long/ban-tay-in-tap-03/dry_well_fog_figure.jpg",
+    "lime_mortar_hand_close": "images/suckhoe-long/ban-tay-in-tap-03/lime_mortar_hand_close.jpg",
+    "rooster_dawn_yard": "images/suckhoe-long/ban-tay-in-tap-03/rooster_dawn_yard.jpg",
+    "oil_lamp_shadows_room": "images/suckhoe-long/ban-tay-in-tap-03/oil_lamp_shadows_room.jpg",
+    "foggy_well_rim_dread": "images/suckhoe-long/ban-tay-in-tap-03/foggy_well_rim_dread.jpg"
+  }
 }

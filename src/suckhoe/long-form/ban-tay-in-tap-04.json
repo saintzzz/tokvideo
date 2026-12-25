@@ -124,5 +124,17 @@
       "caption": "Dấu tay cuối cùng chờ ngày phơi bày.",
       "text": "Trên vách tường, dấu tay mới nhất vẫn còn ướt át như vừa in xong. Khi sự thật bị che giấu sắp bị phơi bày trước sân nhà, oán kết bước sang hồi quyết định. Liệu lời minh oan có kịp vang lên trước lúc bình minh trọn vẹn?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "wall_handprint_dawn": "images/suckhoe-long/ban-tay-in-tap-04/wall_handprint_dawn.jpg",
+    "ba_hai_lanh_porch": "images/suckhoe-long/ban-tay-in-tap-04/ba_hai_lanh_porch.jpg",
+    "muddy_ledger_coins": "images/suckhoe-long/ban-tay-in-tap-04/muddy_ledger_coins.jpg",
+    "flood_river_bank": "images/suckhoe-long/ban-tay-in-tap-04/flood_river_bank.jpg",
+    "bay_mui_guilty_face": "images/suckhoe-long/ban-tay-in-tap-04/bay_mui_guilty_face.jpg",
+    "tung_listening_wall": "images/suckhoe-long/ban-tay-in-tap-04/tung_listening_wall.jpg",
+    "rooster_first_crow_yard": "images/suckhoe-long/ban-tay-in-tap-04/rooster_first_crow_yard.jpg",
+    "abandoned_well_fog": "images/suckhoe-long/ban-tay-in-tap-04/abandoned_well_fog.jpg",
+    "oil_lamp_kitchen": "images/suckhoe-long/ban-tay-in-tap-04/oil_lamp_kitchen.jpg",
+    "handprint_row_growing": "images/suckhoe-long/ban-tay-in-tap-04/handprint_row_growing.jpg"
+  }
 }

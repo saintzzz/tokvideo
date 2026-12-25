@@ -118,5 +118,17 @@
       "caption": "Vết tay ẩn giấu bí mật dưới nền nhà cũ.",
       "text": "Chẳng ai dám đụng vào bức vách ấy thêm nữa khi nắng sớm bắt đầu rọi xiên qua khung cửa sổ. Từ khoảnh khắc ấy, nhà ông Bảy biết rằng thứ gõ cửa đêm qua không chỉ dừng lại ở một dấu tay."
     }
-  ]
+  ],
+  "sceneImages": {
+    "threshold_wet_plaster": "images/suckhoe-long/ban-tay-in-tap-01/threshold_wet_plaster.jpg",
+    "door_knock_pre_dawn": "images/suckhoe-long/ban-tay-in-tap-01/door_knock_pre_dawn.jpg",
+    "grey_handprint_wall": "images/suckhoe-long/ban-tay-in-tap-01/grey_handprint_wall.jpg",
+    "village_yard_evening": "images/suckhoe-long/ban-tay-in-tap-01/village_yard_evening.jpg",
+    "family_meal_lantern": "images/suckhoe-long/ban-tay-in-tap-01/family_meal_lantern.jpg",
+    "trowel_replastering": "images/suckhoe-long/ban-tay-in-tap-01/trowel_replastering.jpg",
+    "second_smaller_handprint": "images/suckhoe-long/ban-tay-in-tap-01/second_smaller_handprint.jpg",
+    "frightened_household_dawn": "images/suckhoe-long/ban-tay-in-tap-01/frightened_household_dawn.jpg",
+    "brick_wall_shadows": "images/suckhoe-long/ban-tay-in-tap-01/brick_wall_shadows.jpg",
+    "courtyard_rooster_dawn": "images/suckhoe-long/ban-tay-in-tap-01/courtyard_rooster_dawn.jpg"
+  }
 }

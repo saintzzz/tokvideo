@@ -124,5 +124,17 @@
       "caption": "Tiếng gõ lại vang lên khi sương xuống.",
       "text": "Đêm xuống sâu hơn, tiếng gõ lọc cọc trong tường vẫn chưa chịu dứt. Bóng người bên giếng sau hè dường như đang chờ ai đó bước ra khỏi ngưỡng cửa."
     }
-  ]
+  ],
+  "sceneImages": {
+    "chisel_wall_mud": "images/suckhoe-long/ban-tay-in-tap-02/chisel_wall_mud.jpg",
+    "rain_plaster_duo": "images/suckhoe-long/ban-tay-in-tap-02/rain_plaster_duo.jpg",
+    "dark_wall_echo": "images/suckhoe-long/ban-tay-in-tap-02/dark_wall_echo.jpg",
+    "rooster_dawn_yard": "images/suckhoe-long/ban-tay-in-tap-02/rooster_dawn_yard.jpg",
+    "back_well_shadow": "images/suckhoe-long/ban-tay-in-tap-02/back_well_shadow.jpg",
+    "wet_trowel_bucket": "images/suckhoe-long/ban-tay-in-tap-02/wet_trowel_bucket.jpg",
+    "muddy_footprints_path": "images/suckhoe-long/ban-tay-in-tap-02/muddy_footprints_path.jpg",
+    "tung_listening_wall": "images/suckhoe-long/ban-tay-in-tap-02/tung_listening_wall.jpg",
+    "bay_mui_frowning": "images/suckhoe-long/ban-tay-in-tap-02/bay_mui_frowning.jpg",
+    "lantern_fog_courtyard": "images/suckhoe-long/ban-tay-in-tap-02/lantern_fog_courtyard.jpg"
+  }
 }

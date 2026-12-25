@@ -118,5 +118,17 @@
       "caption": "Nắng sớm phủ kín sân nhà mới.",
       "text": "Ánh nắng ban mai chiếu xuống bức vách trắng muốt không còn một vết tay nào. Từ hôm đó, nhà ông Bảy Mùi giữ trọn lễ nghĩa, cứ rằm mùng một lại thắp hương tưởng nhớ người thợ cũ. Chuyện bàn tay in trên tường khép lại, để lại lời nhắc nhở người sống phải giữ chữ tín và lòng nhân."
     }
-  ]
+  ],
+  "sceneImages": {
+    "courtyard_confrontation": "images/suckhoe-long/ban-tay-in-tap-05/courtyard_confrontation.jpg",
+    "plaster_handprints_night": "images/suckhoe-long/ban-tay-in-tap-05/plaster_handprints_night.jpg",
+    "shaman_ritual_yard": "images/suckhoe-long/ban-tay-in-tap-05/shaman_ritual_yard.jpg",
+    "old_foundation_dig": "images/suckhoe-long/ban-tay-in-tap-05/old_foundation_dig.jpg",
+    "bảy_mùi_guilt": "images/suckhoe-long/ban-tay-in-tap-05/bảy_mùi_guilt.jpg",
+    "tùng_and_hai_lanh": "images/suckhoe-long/ban-tay-in-tap-05/tùng_and_hai_lanh.jpg",
+    "young_mason_apparition": "images/suckhoe-long/ban-tay-in-tap-05/young_mason_apparition.jpg",
+    "dawn_first_crow": "images/suckhoe-long/ban-tay-in-tap-05/dawn_first_crow.jpg",
+    "handprints_fading_dawn": "images/suckhoe-long/ban-tay-in-tap-05/handprints_fading_dawn.jpg",
+    "peaceful_morning_yard": "images/suckhoe-long/ban-tay-in-tap-05/peaceful_morning_yard.jpg"
+  }
 }
