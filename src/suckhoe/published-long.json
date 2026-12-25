@@ -2137,13 +2137,15 @@
     "videoId": "HrwCAlOYWOc",
     "publishedAt": "2026-12-25T03:23:48.434Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxcWiCAo_-G818nF0Z4AaABAg"
   },
   "ong-dat-cop-tap-04": {
     "videoId": "MEcum1MXj_o",
     "publishedAt": "2026-12-25T03:23:29Z",
     "locale": "vi",
-    "globalEp": 144
+    "globalEp": 144,
+    "pinnedCommentId": "Ugzt-DgVGouHxFiUJXd4AaABAg"
   },
   "ong-dat-cop-tap-05-teaser": {
     "videoId": "ThrhwuQPo38",
