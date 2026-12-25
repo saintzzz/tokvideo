@@ -1,0 +1,128 @@
+{
+  "id": "ban-tay-in-tap-04",
+  "arc": "ban-tay-in",
+  "arcTitle": "BÀN TAY IN",
+  "episode": 4,
+  "slug": "ban-tay-in-tap-04",
+  "title": "Nợ Công Chưa Trả - Đếm Dấu Tay Lúc Rạng Đông",
+  "description": "Lời nhắc của bà Hai Lành khơi lại món nợ tiền công xây nhà năm xưa và cái chết oan của người thợ phụ sau trận lũ lớn. Cứ mỗi lần trời hửng sáng và gà gáy canh đầu, trên vách lại hằn thêm một dấu tay xiết chặt người giấu giếm sự thật. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ban-tay-in"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Bloodstained silver coins and torn carpenter wage ledger soaked in dark river mud",
+    "Frightened elderly man gripped from behind by pale cold fingers on a plastered wall",
+    "Drowned young mason spirit with wet rags and mud streaks rising behind a misty well"
+  ],
+  "arcThumbAnchor": "Pale corpse-like face of a young village mason pressed halfway through wet lime plaster with dark ash-smudged fingertips and hollow staring eyes",
+  "thumbTitle": "NỢ MÁU ĐẾM TAY",
+  "scenePrompts": {
+    "wall_handprint_dawn": "Photorealistic cinematic shot of a freshly plastered rural Vietnamese brick wall at dawn, gray handprint sunk deep in wet mortar, dim first light, moody folk horror atmosphere, 35mm film grain",
+    "ba_hai_lanh_porch": "Photorealistic cinematic shot of an elderly Vietnamese woman in dark traditional clothes sitting on a rustic wooden porch at dusk, oil lamp flickering, tense expression, folk horror tone, 35mm lens",
+    "muddy_ledger_coins": "Photorealistic cinematic close-up of tarnished coins and a damp paper ledger covered in thick river mud on a dark wooden table, dim candlelit shadows, eerie folk realism, shallow depth of field",
+    "flood_river_bank": "Photorealistic cinematic wide shot of a swollen muddy river bank in northern Vietnam after a heavy storm, driftwood and dark water under overcast twilight sky, haunting folk horror mood",
+    "bay_mui_guilty_face": "Photorealistic cinematic medium shot of a middle-aged Vietnamese man in a sweat-stained shirt looking pale and guilty beside a plastered wall, harsh shadow on half his face, folk horror drama",
+    "tung_listening_wall": "Photorealistic cinematic shot of a young Vietnamese man pressing his ear against a gray lime-plaster wall inside a dimly lit rural house, tense shadows, eerie atmosphere, 35mm film",
+    "rooster_first_crow_yard": "Photorealistic cinematic shot of a rural Vietnamese courtyard at first light with mist rising, a dark rooster perched near a bamboo fence, cold blue morning tones, folk horror stillness",
+    "abandoned_well_fog": "Photorealistic cinematic shot of an old stone well behind a rural house wrapped in thick morning fog, damp moss and dark water reflection, eerie Vietnamese ghost story atmosphere",
+    "oil_lamp_kitchen": "Photorealistic cinematic shot of a rustic Vietnamese kitchen at night with a small flickering wick lamp, teapot and dried betel leaves on a wooden tray, heavy shadows, folk horror mood",
+    "handprint_row_growing": "Photorealistic cinematic close-up of a row of gray handprints across a lime-plaster wall, a newly formed handprint still wet at the end of the line, dim dawn light, haunting detail"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "wall_handprint_dawn",
+      "caption": "Trời vừa hửng sáng, vách lại in thêm tay.",
+      "text": "Trời vừa hửng sáng. Trên vách vữa ướt, thêm một bàn tay hằn sâu. Không ai chạm vào tường. Vết cũ chưa khô, vết mới đã đè lên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_first_crow_yard",
+      "caption": "Gà gáy canh đầu, ai đang đòi nợ?",
+      "text": "Gà trống cất tiếng gáy đầu canh. Vách nhà vang tiếng rạn nứt nhẹ. Ai đang đếm từng ngày? Ai đang siết cổ người giấu giếm?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_hai_lanh_porch",
+      "caption": "Bà Hai Lành nhắc chuyện nợ cũ.",
+      "text": "Chiều hôm đó ở xóm Gò Chua, bà Hai Lành ngồi nhai trầu bên hiên nhà. Bà nhìn sang nhà ông Bảy Mùi rồi khẽ thở dài. Món nợ tiền công cất nhà năm xưa bỗng bị lôi ra ánh sáng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy_ledger_coins",
+      "caption": "Tiền công thợ phụ còn kẹt bùn lũ.",
+      "text": "Năm ấy, ông Bảy Mùi thuê thợ phụ trẻ làm việc nặng nhọc suốt mùa nắng. Cuốn sổ ghi công nhòe mực sau trận lũ lớn. Mấy đồng bạc lẻ hứa trả sau mùa gặt vẫn nằm im trong tay chủ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "flood_river_bank",
+      "caption": "Thợ phụ mất tích sau trận lũ lớn.",
+      "text": "Trận lũ đầu thu cuộn nước đỏ ngầu đổ về bến sông làng Gò Chua. Cậu thợ phụ đi đòi tiền công giữa đêm mưa gió rồi bặt tăm. Người làng chỉ thấy chiếc áo vá sờn mắc lại gần bờ bãi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_mui_guilty_face",
+      "caption": "Ông Bảy Mùi tái mặt khi nghe nhắc.",
+      "text": "Nghe bà Hai Lành nhắc tới trận lũ và món nợ cũ, sắc mặt ông Bảy Mùi tái mét. Ông cúi gằm xuống bát nước chè nguội, ngón tay run rẩy gõ nhịp xuống mặt bàn. Từng lời bà lão nói trúng tim đen người giữ bí mật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tung_listening_wall",
+      "caption": "Thằng Tùng nghe cha thở gấp bên vách.",
+      "text": "Ở gian trong, thằng Tùng áp tai vào bức tường vữa lạnh ngắt. Nó nghe tiếng cha mình thở dốc giữa đêm khuya tĩnh mịch. Đằng sau lớp vôi xám, dường như có người đang thở cùng nhịp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "oil_lamp_kitchen",
+      "caption": "Đêm xuống, ngọn đèn dầu lay lắt.",
+      "text": "Đêm ở làng quê yên ắng đến mức nghe rõ tiếng côn trùng rỉ rả ngoài vườn cau. Trong bếp, ngọn đèn dầu leo lét hắt bóng người méo mó lên vách đất. Không ai dám bước ra sân khi sương mù phủ kín lối đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "abandoned_well_fog",
+      "caption": "Sương mù phủ kín miệng giếng sau nhà.",
+      "text": "Sau hè, miệng giếng cạn chìm trong màn sương trắng đục như khói hương tàn. Hơi lạnh bốc lên mang theo mùi bùn ao tanh nồng đặc quánh. Bóng dáng người thợ trẻ dường như đứng đợi ngay mép đá."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "handprint_row_growing",
+      "caption": "Mỗi rạng đông, dấu tay tăng thêm một.",
+      "text": "Cứ mỗi lần trời vừa hửng sáng và tiếng gà gáy vang lên, hàng dấu tay trên vách lại dài thêm. Không còn là một dấu lẻ loi như ngày đầu dọn vào ở. Từng bàn tay nối nhau xếp thành lối đi dẫn thẳng về phía trước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_mui_guilty_face",
+      "caption": "Vòng vây siết chặt người giấu chuyện.",
+      "text": "Ông Bảy Mùi càng trốn tránh thì đêm càng kéo dài đằng đẵng. Ánh mắt người trong xóm nhìn ông đầy nghi hoặc sau câu chuyện của bà Hai Lành. Món nợ chưa trả đè nặng lên vai người từng im lặng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tung_listening_wall",
+      "caption": "Vữa mới đắp vẫn không giữ được yên.",
+      "text": "Thằng Tùng đem xô vữa ra trát lại những vết nứt mới xuất hiện. Nhưng vữa vừa chạm mặt tường đã nghe tiếng gõ khẽ từ bên trong. Lớp vôi trắng như không thể che giấu oan khuất chôn vùi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy_ledger_coins",
+      "caption": "Bí mật chôn sâu đang trồi lên.",
+      "text": "Những đồng tiền công năm xưa không chỉ là nợ bạc mà là nợ mạng người. Khi bí mật xưa dần hé mở, oán khí trong nhà càng dâng cao. Mỗi tiếng gà gáy sáng lại như tiếng thúc giục đòi lại công bằng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_first_crow_yard",
+      "caption": "Canh sáng kế tiếp sắp điểm.",
+      "text": "Sương đêm bắt đầu nặng hạt trên mái ngói rêu phong. Tiếng gà trống ngoài chuồng rục rịch cựa mình chờ rạng đông. Trước sân nhà mới, cuộc đối chất không thể lùi thêm nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "handprint_row_growing",
+      "caption": "Dấu tay cuối cùng chờ ngày phơi bày.",
+      "text": "Trên vách tường, dấu tay mới nhất vẫn còn ướt át như vừa in xong. Khi sự thật bị che giấu sắp bị phơi bày trước sân nhà, oán kết bước sang hồi quyết định. Liệu lời minh oan có kịp vang lên trước lúc bình minh trọn vẹn?"
+    }
+  ]
+}

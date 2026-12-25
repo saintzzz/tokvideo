@@ -1,0 +1,122 @@
+{
+  "id": "ban-tay-in-tap-01",
+  "arc": "ban-tay-in",
+  "arcTitle": "BÀN TAY IN",
+  "episode": 1,
+  "slug": "ban-tay-in-tap-01",
+  "title": "Dấu Tay Xám Đen Trên Vữa Ướt - Tiếng Gõ Cửa Sau Gà Gáy",
+  "description": "Ông Bảy Mùi gạt phăng lời kiêng gõ cửa sau gà gáy đầu tiên rồi chết lặng trước dấu bàn tay xám đen in lún trên vách mới. Sáng ra vữa vừa trát lại, một dấu tay nhỏ hơn lại hiện ra ngay bên dưới khiến cả nhà rợn gáy. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ban-tay-in"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "dark grey handprint pressed deep into fresh wet mortar wall",
+    "smaller eerie handprint appearing right below a larger handprint on whitewashed plaster",
+    "wooden house door rattling at pre-dawn rooster crow with dark fingers near latch"
+  ],
+  "arcThumbAnchor": "Pale corpse-like face of a young village mason pressed halfway through wet lime plaster with dark ash-smudged fingertips and hollow staring eyes",
+  "thumbTitle": "TAY IN VỮA MỚI",
+  "scenePrompts": {
+    "threshold_wet_plaster": "Cinematic photorealistic night shot of a newly plastered rustic Vietnamese house threshold, wet grey mortar glistening under a warm oil lamp, moody shadows, 35mm film grain.",
+    "door_knock_pre_dawn": "Photorealistic dark pre-dawn scene of a heavy wooden Vietnamese village door trembling slightly in dim blue-grey light before sunrise, eerie quiet atmosphere, cinematic lighting.",
+    "grey_handprint_wall": "Photorealistic close-up of a dark grey human handprint sunken deep into freshly smoothed plaster wall, subtle uneven mortar ridges, dim lantern shadow, haunting atmosphere.",
+    "village_yard_evening": "Photorealistic dusk scene of a traditional northern Vietnamese rural courtyard with brick house, betel nut trees, and stacked clay tiles, warm lantern glow fading into night.",
+    "family_meal_lantern": "Photorealistic low-key indoor scene of a rustic Vietnamese family around a low wooden tray with boiled vegetables and rice under a flickering kerosene lamp, tense expressions.",
+    "trowel_replastering": "Photorealistic close-up of a metal plastering trowel smoothing fresh white-grey lime mortar over a wall at night, damp texture, dramatic side lighting.",
+    "second_smaller_handprint": "Photorealistic eerie close-up of a smaller dark handprint pressed into newly dried plaster directly beneath a larger sunken handprint, cold morning light, suspenseful mood.",
+    "frightened_household_dawn": "Photorealistic early morning scene inside a traditional Vietnamese house room as pale dawn light hits a plastered wall, tense figures standing back in fear, cinematic realism.",
+    "brick_wall_shadows": "Photorealistic moody shot of an unfinished brick and mortar wall in a rural Vietnamese house at night, long shadows stretching across damp floor, quiet dread.",
+    "courtyard_rooster_dawn": "Photorealistic misty dawn in a Vietnamese countryside yard with a rooster perched near a bamboo fence and a newly built house wall, cold mist, cinematic detail."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "door_knock_pre_dawn",
+      "caption": "Gà gáy đầu canh, cửa rung lên từng hồi.",
+      "text": "Gà gáy đầu canh. Cửa gỗ khẽ rung. Ông Bảy Mùi bước tới mở chốt. Lời dặn kiêng bị gạt phăng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grey_handprint_wall",
+      "caption": "Dấu tay xám đen lún sâu trên vách.",
+      "text": "Vách vữa ướt trước mặt lún hẳn xuống. Một bàn tay xám đen in rõ năm ngón. Ai đã ấn tay vào đó?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "threshold_wet_plaster",
+      "caption": "Ngưỡng nhà mới trát ở làng Trúc Vàng.",
+      "text": "Cái ngưỡng nhà ấy nằm ở xóm Trúc Vàng, nơi vữa vôi còn chưa kịp ráo nước. Lúc ấy tôi đang ngồi nhặt rau muống ngoài hiên, nghe tiếng chốt cửa bật mà lòng thắt lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_yard_evening",
+      "caption": "Nhà mới dựng xong, cả xóm mừng rỡ.",
+      "text": "Nhà ông Bảy Mùi dựng trên nền đất cũ mới san phẳng, vách tường vừa trát lớp vữa cuối cùng trước chạng vạng. Chiều hôm đó bà con xóm Trúc Vàng còn mang bánh chưng sang mừng nhà mới rôm rả."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "family_meal_lantern",
+      "caption": "Mâm cơm tối, ông Bảy gạt lời dặn kiêng.",
+      "text": "Bên mâm cơm cá kho tộ dưới ánh đèn dầu, mấy người lớn tuổi nhắc ông Bảy kiêng mở cửa đón khách sau tiếng gà gáy đầu tiên. Ông chỉ cười khề khà, bảo nhà mình ngay ngắn chẳng sợ ai gõ cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "door_knock_pre_dawn",
+      "caption": "Gà trống cất tiếng, cửa sau vang tiếng gõ.",
+      "text": "Gà trống trên cành tre vừa cất tiếng gáy đầu canh thì cánh cửa sau vang lên ba tiếng cộc đều đặn. Ông Bảy Mùi sải bước ra mở, chẳng thấy người ngoài ngõ chỉ thấy gió lạnh lùa qua khe ván."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grey_handprint_wall",
+      "caption": "Dấu bàn tay xám đen in lún trên vữa.",
+      "text": "Quay vào gian trong, ông Bảy sững người khi thấy dấu bàn tay xám đen in lún sâu trên bức vách trước mặt. Các ngón tay xòe rộng, mép vữa trồi lên như bị ai đè mạnh bằng cả sức nặng cơ thể."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "brick_wall_shadows",
+      "caption": "Sờ vào vữa lạnh ngắt, mùi bùn tanh thoảng qua.",
+      "text": "Tôi bước lại gần thì nghe thoang thoảng mùi bùn ao ngai ngái lẫn trong hơi vữa ẩm. Ông Bảy đưa tay chạm nhẹ vào vết lún, thấy mặt vữa lạnh buốt dù trời đầu hạ chẳng hề có gió bấc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "trowel_replastering",
+      "caption": "Đêm đó trát lại vữa phẳng lì như cũ.",
+      "text": "Không chịu để vết lạ làm xui xẻo ngày đầu dọn về, ông Bảy trộn thêm vữa trát đè lên cho thật phẳng. Tới quá nửa đêm, bức vách lại trắng bệch, mịn màng như chưa từng có chuyện gì xảy ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "courtyard_rooster_dawn",
+      "caption": "Trời vừa hửng sáng, gà gáy râm ran.",
+      "text": "Sương sớm phủ trắng mái ngói xóm Trúc Vàng, tiếng gà gáy vang lên từng chặng dồn dập. Tôi vừa bưng ấm nước nóng vào nhà thì nghe tiếng ông Bảy thở dốc, giọng lạc hẳn đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "second_smaller_handprint",
+      "caption": "Dấu tay nhỏ hơn hiện ra ngay dưới dấu cũ.",
+      "text": "Vữa vừa trát lại xong, một dấu tay nhỏ hơn lại hiện ra ngay dưới vị trí dấu cũ. Dấu mới nhỏ bằng bàn tay trẻ nhỏ hoặc người thấp bé, in đen sẫm trên lớp vữa còn vương hơi ẩm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "frightened_household_dawn",
+      "caption": "Cả nhà đứng chết lặng, ai cũng rợn gáy.",
+      "text": "Thằng Tùng đứng sau lưng cha mà chân run cầm cập, mắt dán chặt vào hai dấu tay xếp chồng lên nhau. Cả nhà đứng chết lặng giữa nền xi măng lạnh, ai nấy đều rợn gáy vì chẳng ai bước vào phòng từ đêm qua."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grey_handprint_wall",
+      "caption": "Hai dấu tay trên tường như đang chờ đợi.",
+      "text": "Dấu lớn ở trên, dấu nhỏ ở dưới nằm thẳng hàng như một lời nhắn gửi lạnh sống lưng. Càng nhìn lâu, tôi càng thấy phần vữa quanh hai bàn tay như hơi phập phồng theo từng nhịp thở."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "courtyard_rooster_dawn",
+      "caption": "Vết tay ẩn giấu bí mật dưới nền nhà cũ.",
+      "text": "Chẳng ai dám đụng vào bức vách ấy thêm nữa khi nắng sớm bắt đầu rọi xiên qua khung cửa sổ. Từ khoảnh khắc ấy, nhà ông Bảy biết rằng thứ gõ cửa đêm qua không chỉ dừng lại ở một dấu tay."
+    }
+  ]
+}

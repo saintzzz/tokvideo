@@ -1,0 +1,122 @@
+{
+  "id": "ban-tay-in-tap-05",
+  "arc": "ban-tay-in",
+  "arcTitle": "BÀN TAY IN",
+  "episode": 5,
+  "slug": "ban-tay-in-tap-05",
+  "title": "Lời Minh Oan Lúc Gà Gáy - Dấu Tay Tan Vào Vữa Trắng",
+  "description": "Đêm đối chất trước sân nhà mới buộc gia đình ông Bảy Mùi phơi bày món nợ công xưa và nơi chôn hài cốt người thợ phụ. Khi lời minh oan vang lên lúc gà gáy sáng, hàng dấu tay xám đen dần tan vào vữa trắng. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ban-tay-in"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "An unearthed rusted trowel and mud-caked ledger resting beside exposed human bones in damp earth",
+    "A glowing white lime plaster wall where dark handprints slowly dissolve into mist at dawn",
+    "A solemn spirit medium holding burning incense sticks before a shadowy figure in a courtyard"
+  ],
+  "arcThumbAnchor": "Pale corpse-like face of a young village mason pressed halfway through wet lime plaster with dark ash-smudged fingertips and hollow staring eyes",
+  "thumbTitle": "TRẢ NỢ MINH OAN",
+  "scenePrompts": {
+    "courtyard_confrontation": "Nighttime Vietnamese rural brick house courtyard, oil lamps casting long shadows, tense family confrontation, photorealistic cinematic, moody shadows, 35mm lens",
+    "plaster_handprints_night": "Close-up of white lime-plastered wall at night with multiple dark grey handprints stacked vertically, eerie cold moonlight, photorealistic cinematic, high contrast",
+    "shaman_ritual_yard": "Vietnamese folk spirit medium in traditional dark attire burning incense and ringing a small bronze bell in front of a newly built house at night, photorealistic cinematic",
+    "old_foundation_dig": "Digging damp dark soil and mud near an old house foundation and dry well at night, lantern light revealing buried tools and bones, photorealistic cinematic, gritty",
+    "bảy_mùi_guilt": "Middle-aged Vietnamese man in dark shirt sweating with fear and guilt in dim lamp light, looking toward a newly plastered wall, photorealistic cinematic, dramatic lighting",
+    "tùng_and_hai_lanh": "Young Vietnamese man and older village woman standing in a dimly lit courtyard at night, tense expressions, rustic village architecture behind them, photorealistic cinematic",
+    "young_mason_apparition": "Translucent pale figure of a young Vietnamese construction worker covered in river mud standing near a dry well in night mist, photorealistic cinematic, haunting",
+    "dawn_first_crow": "Early morning blue-hour sky over a Vietnamese village courtyard as mist rises and a rooster crows on a fence, photorealistic cinematic, quiet tension",
+    "handprints_fading_dawn": "First light of dawn hitting a whitewashed wall as dark handprints fade and dissolve into clean white lime plaster, photorealistic cinematic, serene yet eerie",
+    "peaceful_morning_yard": "Morning sunlight warming a clean whitewashed village house courtyard, calm atmosphere after a long night, incense smoke rising gently, photorealistic cinematic"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "courtyard_confrontation",
+      "caption": "Xương cốt lộ ra giữa sân đêm.",
+      "text": "Xương cốt lộ ra giữa sân đêm. Tấm ván mục nát bật tung. Ai đã giấu xác người thợ dưới nền nhà này? Đêm nay, món nợ máu phải phơi bày."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "plaster_handprints_night",
+      "caption": "Mười hai bàn tay xám đen xếp chồng.",
+      "text": "Mười hai bàn tay xám đen xếp chồng. Gà chưa gáy mà vữa đã rỉ nước. Cái bóng ngoài giếng cạn đang tiến lại. Liệu lời thú tội có kịp trước bình minh?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_ritual_yard",
+      "caption": "Thầy Chín Thìn cắm nén nhang cuối.",
+      "text": "Thầy Chín Thìn cắm nén nhang cuối. Mùi bùn ao sộc thẳng vào mũi. Cả nhà quỳ sụp trước sân. Không ai còn đường chối cãi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bảy_mùi_guilt",
+      "caption": "Ông Bảy Mùi run rẩy kể chuyện cũ.",
+      "text": "Ở xóm Giếng Cạn, mùa mưa lũ năm trước, ông Bảy Mùi thuê thằng Khoan làm phụ hồ xây nhà. Lúc nước lũ dâng ngập bờ ao, ông giữ lại tiền công để đắp đê giữ vườn cau. Thằng Khoan đi đòi tiền giữa đêm mưa to rồi trượt chân rơi xuống hố móng cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tùng_and_hai_lanh",
+      "caption": "Bà Hai Lành vạch trần sự im lặng.",
+      "text": "Bà Hai Lành đứng bên cạnh vạch trần chuyện cũ. Nghe tin thằng Khoan mất tích, ông Bảy Mùi không báo làng mà vội lấp đất san phẳng nền cũ. Thằng Tùng biết chuyện nhưng sợ mang tiếng nên nín lặng suốt bao mùa trăng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old_foundation_dig",
+      "caption": "Đào đúng góc nền móng cạnh giếng.",
+      "text": "Dưới ánh đèn dầu chập chờn, mọi người đào đúng góc nền móng cạnh giếng cạn. Chiếc bay xây han gỉ và mảnh áo rách dính bùn non hiện ra ngay dưới lớp đất sét. Vong linh thằng Khoan vẫn bám theo tiếng gà gáy vì chưa được nhận đủ công sức lẫn một nén nhang tử tế."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "young_mason_apparition",
+      "caption": "Bóng thợ trẻ đứng lặng trong sương.",
+      "text": "Giữa làn sương lạnh cuộn quanh miệng giếng cạn, bóng dáng chàng trai trẻ mặc áo thợ lấm bùn đứng im lặng. Đôi mắt anh nhìn thẳng vào ông Bảy Mùi và thằng Tùng, không gào thét mà lạnh buốt như nước ao mùa đông. Từng dấu tay trên tường dường như đang đếm ngược từng nhịp thở của cả nhà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "courtyard_confrontation",
+      "caption": "Gia đình đặt lễ vật và tiền công.",
+      "text": "Trước sân nhà mới, ông Bảy Mùi đặt xấp tiền công đủ cả gốc lẫn lãi cùng mâm lễ chay giản dị. Bên mâm lễ có bát canh rau đắng nấu nóng và nén hương thơm do chính tay thằng Tùng thắp lên. Cả nhà cúi đầu nhận lỗi trước hương hồn người thợ xấu số."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_ritual_yard",
+      "caption": "Thầy Chín Thìn đọc lời minh oan.",
+      "text": "Thầy Chín Thìn gõ nhẹ chiếc khánh đồng rồi cất giọng trầm vang khắp sân. Thầy đọc rõ tên tuổi thằng Khoan, khẳng định anh chết oan vì tai nạn chứ không hề ăn trộm gạch vữa. Món nợ tiền công năm xưa nay đã trả đủ, xin trả lại sự trong sạch cho người đã khuất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "plaster_handprints_night",
+      "caption": "Dấu tay trên tường khẽ rung lên.",
+      "text": "Vừa dứt lời khấn, hàng dấu tay xám đen trên bức vách trước mặt khẽ rung lên như hơi thở. Lớp vữa đắp dày gấp đôi từng vang tiếng gõ lọc cọc nay dịu hẳn lại. Bóng dáng ngoài giếng cạn lùi dần về phía gốc tre già."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dawn_first_crow",
+      "caption": "Tiếng gà trống đầu tiên cất lên.",
+      "text": "Chân trời phía đông hửng một vệt sáng nhạt, sương đêm bắt đầu tan trên mái ngói. Con gà trống tía trên bờ rào vỗ cánh rồi cất tiếng gáy đầu canh. Cả sân nhà nín thở chờ xem điều gì sẽ xảy ra tiếp theo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "handprints_fading_dawn",
+      "caption": "Dấu tay mờ dần vào vữa trắng.",
+      "text": "Không có dấu tay nào mọc thêm như những buổi sáng trước. Ngược lại, từng dấu tay xám đen trên tường cứ nhạt dần, nhạt dần rồi tan biến vào lớp vữa trắng tinh. Mùi bùn ao tanh nồng cũng theo gió sớm bay đi mất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "young_mason_apparition",
+      "caption": "Bóng dáng thợ trẻ mỉm cười tan biến.",
+      "text": "Trong làn sương mai nhạt dần, bóng người thợ trẻ khẽ cúi đầu rồi tan thành làn khói mỏng. Oán kết từ những ngày xây nhà trên nền móng cũ cuối cùng cũng được cởi bỏ. Vong hồn tìm được lối về yên ổn sau bao ngày lưu lạc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "peaceful_morning_yard",
+      "caption": "Nắng sớm phủ kín sân nhà mới.",
+      "text": "Ánh nắng ban mai chiếu xuống bức vách trắng muốt không còn một vết tay nào. Từ hôm đó, nhà ông Bảy Mùi giữ trọn lễ nghĩa, cứ rằm mùng một lại thắp hương tưởng nhớ người thợ cũ. Chuyện bàn tay in trên tường khép lại, để lại lời nhắc nhở người sống phải giữ chữ tín và lòng nhân."
+    }
+  ]
+}

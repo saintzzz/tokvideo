@@ -1,0 +1,128 @@
+{
+  "id": "ban-tay-in-tap-03",
+  "arc": "ban-tay-in",
+  "arcTitle": "BÀN TAY IN",
+  "episode": 3,
+  "slug": "ban-tay-in-tap-03",
+  "title": "Quẻ Gà Gáy Đầu Canh - Đường Tay Dẫn Ra Giếng Cạn",
+  "description": "Thầy cúng Chín Thìn bấm quẻ lần ra vong hồn bám tiếng gà gáy gắn với cái xác chôn vội dưới nền móng cũ. Đêm xuống, hàng dấu tay nối thẳng ra miệng giếng cạn, nơi bóng người thợ trẻ hiện lên giữa sương mù. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ban-tay-in"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A chain of damp ash-gray handprints crawling across a cracked plaster wall toward the dark rim of a dry stone well",
+    "A young male laborer ghost with mud-stained clothes standing inside thick white fog beside a dry well",
+    "Ancient brass divination coins and a flickering oil lamp casting long shadows beside a dug foundation edge"
+  ],
+  "arcThumbAnchor": "Pale corpse-like face of a young village mason pressed halfway through wet lime plaster with dark ash-smudged fingertips and hollow staring eyes",
+  "thumbTitle": "ĐƯỜNG TAY DẪN RA GIẾNG",
+  "scenePrompts": {
+    "handprint_trail_wall": "Photorealistic cinematic shot of a row of pale gray handprints extending across a rough newly plastered brick wall in dim moonlight, eerie Vietnamese folk horror atmosphere, shallow depth of field, moody shadows",
+    "chin_thin_divination": "Photorealistic cinematic scene of an elderly Vietnamese folk shaman in dark traditional attire casting old brass coins on a wooden tray by a flickering oil lamp at night, tense suspenseful lighting, high detail",
+    "dug_foundation_earth": "Photorealistic cinematic close-up of dark wet soil and old broken bricks exposed along a house foundation at night, damp mud texture, faint cold mist, ominous folk horror tone",
+    "gossip_courtyard_evening": "Photorealistic cinematic wide shot of rural Vietnamese village neighbors whispering in a dim courtyard at dusk near a newly built house, warm lantern glow clashing with cold twilight, realistic film grain",
+    "wall_to_well_path": "Photorealistic cinematic tracking view from a plastered house wall leading along wet flagstones toward a mossy stone well in thick night fog, haunting Vietnamese village setting, cinematic contrast",
+    "dry_well_fog_figure": "Photorealistic cinematic shot of a pale misty silhouette of a young man in worn work clothes standing beside a dry stone well in dense white fog at night, eerie quiet dread, realistic lighting",
+    "lime_mortar_hand_close": "Photorealistic cinematic macro shot of a fresh gray handprint sunken into damp lime mortar on a wall with fine cracks around the fingertips, cold blue-gray lighting, unsettling realism",
+    "rooster_dawn_yard": "Photorealistic cinematic shot of a rural Vietnamese courtyard at first light before sunrise, mist hanging low over wet tiles and banana leaves, quiet eerie tension, natural filmic grain",
+    "oil_lamp_shadows_room": "Photorealistic cinematic interior shot of a rustic Vietnamese room lit by a small trembling wick lamp, long shifting shadows stretching across plaster walls, tense atmosphere",
+    "foggy_well_rim_dread": "Photorealistic cinematic shot looking down into the dark hollow of an old dry stone well shrouded in swirling night mist, wet stones and creeping vines, deep shadows"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "lime_mortar_hand_close",
+      "caption": "Dấu tay xám đen in lún sâu vào vữa.",
+      "text": "Dấu tay xám đen in lún sâu vào vữa. Móng tay bấu chặt tới rạn cả lớp hồ. Đêm nay, vữa chưa kịp khô đã nối thành một vệt dài."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dug_foundation_earth",
+      "caption": "Cái gì đang nằm dưới nền móng cũ?",
+      "text": "Cái gì đang nằm dưới nền móng cũ? Vì sao vừa đục vách đã sực mùi bùn tanh? Cái xác chôn vội ấy đang chờ ai gọi tên?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chin_thin_divination",
+      "caption": "Thầy Chín Thìn gieo đồng tiền cổ.",
+      "text": "Thầy cúng Chín Thìn gieo ba đồng tiền cổ xuống chiếc mâm gỗ. Ngọn đèn dầu leo lét soi rõ gương mặt nhăn nheo của ông thầy già ở xóm Bãi. Tiếng lách tách của đồng tiền chạm gỗ nghe lạnh gáy giữa đêm khuya."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_dawn_yard",
+      "caption": "Gà trống gáy canh đầu là lúc quẻ động.",
+      "text": "Ông thầy bảo vong hồn bám theo tiếng gà trống gáy canh đầu. Cứ mỗi lần tiếng gáy xé màn sương, oán khí lại dội lên từ nền đất cũ. Bên dưới lớp gạch vỡ là một cái xác bị lấp vội vàng năm nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gossip_courtyard_evening",
+      "caption": "Xóm Bãi xì xào chuyện nền móng cũ.",
+      "text": "Người trong xóm Bãi rỉ tai nhau chuyện mảnh đất này từng là ao trũng cạn nước. Lúc đào móng cất nhà, thợ làm ẩu chỉ lo xong việc cho kịp mùa cấy. Chẳng ai ngờ dưới lớp bùn đen kia còn giấu một mạng người chưa siêu thoát."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "oil_lamp_shadows_room",
+      "caption": "Ông Bảy Mùi ngồi thừ bên ngọn đèn dầu.",
+      "text": "Ông Bảy Mùi ngồi thừ bên ngọn đèn dầu, mồ hôi vã đầy trán. Thằng Tùng đứng nép sau khung cửa, mắt dán chặt vào bức vách vừa đục thử ban chiều. Mùi bùn ao đọng lâu ngày vẫn vương vấn khắp gian nhà ẩm mốc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "handprint_trail_wall",
+      "caption": "Hàng dấu tay nối dài trên bức vách.",
+      "text": "Đêm xuống, hàng dấu tay trên tường không còn nằm im một chỗ. Từng bàn tay lớn nhỏ nối tiếp nhau bò dài dọc theo mặt vữa lạnh. Chúng xếp thành một lối đi thẳng tắp như có người dò dẫm từng bước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wall_to_well_path",
+      "caption": "Lối dấu tay dẫn thẳng ra giếng cạn.",
+      "text": "Từ chân tường, vệt dấu tay trườn qua bậc thềm rồi đâm thẳng ra miệng giếng cạn sau hè. Đường đi quanh co giữa đám cỏ dại ướt đẫm sương đêm. Ai nhìn vào cũng thấy rợn tóc gáy vì lối dẫn ấy quá rõ ràng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "foggy_well_rim_dread",
+      "caption": "Miệng giếng cạn phủ đầy sương trắng.",
+      "text": "Chiếc giếng đá cũ kỹ đã cạn nước từ lâu, lòng giếng đen ngòm như vực sâu. Sương mù cuộn lên từ đáy giếng, quấn quanh rêu xanh trơn trượt. Không một tiếng ếch nhái kêu, chỉ có gió lùa qua khe đá rì rào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry_well_fog_figure",
+      "caption": "Bóng người thợ trẻ hiện ra trong sương.",
+      "text": "Giữa làn sương mù đặc quánh, bóng dáng một người thợ trẻ từ từ hiện lên. Áo quần lấm lem bùn đất, đôi chân trần dính đầy vữa trắng. Anh ta đứng lặng bên miệng giếng, quay mặt nhìn về phía ngôi nhà mới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chin_thin_divination",
+      "caption": "Quẻ báo oán hận chưa dứt.",
+      "text": "Thầy Chín Thìn cau mày nhìn quẻ dịch lần nữa, giọng trầm xuống. Người thợ trẻ ấy chết oan uổng mà chưa một nén nhang cắm lên mộ. Tiếng gọi từ giếng cạn chính là lời đòi lại công bằng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "gossip_courtyard_evening",
+      "caption": "Dân làng ngỡ ngàng trước bóng dáng lạ.",
+      "text": "Mấy người hàng xóm đứng thập thò ngoài ngõ nhìn qua màn sương mờ. Trong làng vốn có lệ kiêng đi qua giếng hoang lúc nửa đêm. Nay thấy bóng dáng lạ đứng sững bên bờ giếng, ai nấy đều run bắn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "oil_lamp_shadows_room",
+      "caption": "Bóng đèn chao đảo như có người chạm vào.",
+      "text": "Trong nhà, ngọn đèn dầu bỗng chao đảo dữ dội dù cửa đã cài then. Bóng người thợ trẻ dường như đang bước từng bước tiến lại gần hiên. Từng dấu tay trên tường lại như vừa ướt thêm một chút."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "handprint_trail_wall",
+      "caption": "Mỗi canh gà gáy lại thêm một dấu tay.",
+      "text": "Thầy Chín Thìn dặn cả nhà phải giữ chặt tâm trí trước lúc rạng sáng. Cứ đến canh gà gáy đầu tiên, số dấu tay trên tường lại tăng thêm một cái. Bí mật chôn vùi dưới nền đất cũ sắp bị phơi bày."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry_well_fog_figure",
+      "caption": "Bóng dáng ấy vẫn đứng chờ trong sương.",
+      "text": "Đến khi sương đêm tan dần, bóng người thợ trẻ vẫn đứng lặng bên miệng giếng cạn. Hàng dấu tay trên tường vẫn chỉ thẳng về phía ấy không hề đổi hướng. Sáng mai, bí mật của người thợ mất tích năm xưa sẽ lộ diện."
+    }
+  ]
+}

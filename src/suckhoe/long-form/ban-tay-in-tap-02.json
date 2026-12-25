@@ -1,0 +1,128 @@
+{
+  "id": "ban-tay-in-tap-02",
+  "arc": "ban-tay-in",
+  "arcTitle": "BÀN TAY IN",
+  "episode": 2,
+  "slug": "ban-tay-in-tap-02",
+  "title": "Tiếng Gõ Trong Vách Mới - Bóng Người Bên Giếng Hè",
+  "description": "Đắp vữa dày gấp đôi vẫn không lấp nổi dấu tay, ông Bảy Mùi và Tùng lại nghe tiếng gõ lọc cọc vọng ra từ trong vách mỗi lúc gà gáy. Khi đục thử một góc tường, mùi bùn ao hôi tanh xộc lên kèm bóng đen lướt qua giếng nước sau hè. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ban-tay-in"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Cracked lime plaster wall with a small chisel hole leaking dark stagnant pond mud and a pale skeletal hand inside",
+    "Dark shadowy human silhouette standing beside a mossy stone well in heavy rain and mist",
+    "A bloodied iron mason trowel resting on wet gray mortar beside a fresh handprint"
+  ],
+  "arcThumbAnchor": "Pale corpse-like face of a young village mason pressed halfway through wet lime plaster with dark ash-smudged fingertips and hollow staring eyes",
+  "thumbTitle": "GÕ TRONG VÁCH",
+  "scenePrompts": {
+    "chisel_wall_mud": "Photorealistic cinematic shot of a newly plastered brick wall in a rural Vietnamese house, a small rough hole chiseled into the gray mortar leaking dark foul pond mud, dim oil lamp light, moody shadows, 35mm film grain",
+    "rain_plaster_duo": "Photorealistic cinematic shot of a middle-aged Vietnamese man and a young man in wet conical hats and raincoats troweling thick gray lime plaster onto a wall in pouring rain at dusk, somber folk horror tone, 35mm lens",
+    "dark_wall_echo": "Photorealistic cinematic wide shot of a dim interior room in an old Vietnamese village house before dawn, thick gray plaster wall looking solid yet eerie, faint lantern glow, tense atmosphere, 35mm cinema",
+    "rooster_dawn_yard": "Photorealistic cinematic shot of a dark rooster perched on a wooden fence in a wet rural courtyard just before dawn, thin mist rising from damp earth, cold blue hour light, suspenseful mood, 35mm",
+    "back_well_shadow": "Photorealistic cinematic shot of an old mossy stone well in the back yard of a Vietnamese house at night, a faint dark human figure moving past the well rim in thick fog, lantern light from afar, eerie mood, 35mm",
+    "wet_trowel_bucket": "Photorealistic cinematic close-up of a metal mason trowel and a wooden bucket of wet lime mortar on a mud floor in a dimly lit room, droplets of water, haunting folk horror lighting, 35mm",
+    "muddy_footprints_path": "Photorealistic cinematic shot of wet muddy footprints leading from a newly built wall toward a dark back courtyard in a Vietnamese village, dim dawn light, low angle, suspenseful cinema, 35mm",
+    "tung_listening_wall": "Photorealistic cinematic shot of a frightened young Vietnamese man pressing his ear close to a gray plastered wall inside a dark house at night, warm flicker of a kerosene lamp on one side, deep shadows, 35mm",
+    "bay_mui_frowning": "Photorealistic cinematic medium shot of a stern older Vietnamese man with weathered face and wet clothes standing in a dimly lit doorway looking anxiously toward a back wall, moody chiaroscuro lighting, 35mm",
+    "lantern_fog_courtyard": "Photorealistic cinematic shot of a swaying kerosene lantern illuminating swirling mist over a wet brick yard behind a rural Vietnamese house at night, dark silhouettes of banana leaves, eerie tone, 35mm"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "dark_wall_echo",
+      "caption": "Tiếng gõ lọc cọc vang lên từ vách tường.",
+      "text": "Tiếng gõ lọc cọc vang lên từ bên trong vách tường. Mặt vữa bên ngoài trơn láng. Không hề có ai đứng gần đó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rooster_dawn_yard",
+      "caption": "Ai đang gõ mỗi lúc gà trống gáy?",
+      "text": "Gà trống vừa cất tiếng gáy đầu tiên. Tiếng gõ trong tường dồn dập hơn. Cái gì đang kẹt cứng sau lớp vữa kia?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tung_listening_wall",
+      "caption": "Mồ hôi lạnh túa ra trên trán Tùng.",
+      "text": "Tùng áp tai sát vào mặt vách. Tiếng gõ như ngón tay gõ vào ván gỗ. Mồ hôi lạnh túa ra đầy trán thằng bé."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rain_plaster_duo",
+      "caption": "Hai cha con dầm mưa đắp vữa dày gấp đôi.",
+      "text": "Chiều hôm trước, ông Bảy Mùi cùng thằng con trai tên Tùng dầm mưa đắp thêm vữa dày gấp đôi. Ông tưởng đắp dày lên sẽ đè chết cái dấu bàn tay xám đen quái dị kia. Trong xóm Vũng Bèo, ai cũng biết nhà mới cất xong mà vữa trát không ăn là điềm chẳng lành."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_trowel_bucket",
+      "caption": "Bay vữa trượt mạnh, bùn lợn cợn nổi lên.",
+      "text": "Lúc trộn vữa dưới mái hiên, cái bay sắt của ông Bảy Mùi khua trúng vật gì cứng ngắc trong xô. Vớt lên chỉ thấy bùn ao đọng lâu ngày lẫn mấy cọng rễ mục nát. Hai cha con vẫn cố trát kín từng tấc tường cho kịp trước khi trời sập tối."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_mui_frowning",
+      "caption": "Ông Bảy Mùi cau mày nhìn bức vách ẩm.",
+      "text": "Trời vừa hửng sáng, tiếng gà trống trong chuồng rướn cổ gáy vang. Ngay lập tức, từ giữa bức vách dày cộp vọng ra tiếng gõ cốc cốc đều đặn như có người gọi cửa. Ông Bảy Mùi đứng chết trân bên chõng tre, mắt trợn ngược nhìn lớp vữa rung nhẹ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tung_listening_wall",
+      "caption": "Tùng run rẩy chỉ tay vào góc tường.",
+      "text": "Tùng run cầm cập cầm ngọn đèn dầu soi sát mặt vách. Lớp vữa dày gấp đôi chưa kịp ráo hẳn đã nứt chân chim thành hình năm ngón tay xòe rộng. Tiếng gõ bên trong đổi nhịp, lúc chậm rãi như dò đường, lúc gấp gáp như muốn phá tường chui ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chisel_wall_mud",
+      "caption": "Mũi đục bổ vào vách, mùi hôi tanh xộc ra.",
+      "text": "Không chịu nổi cảnh nghe tiếng động trong nhà, ông Bảy Mùi vớ lấy cây đục sắt và búa tạ bổ mạnh vào một góc vách. Vừa bung mảng vữa đầu tiên, mùi hôi tanh như bùn ao đọng lâu ngày lập tức xộc thẳng vào mũi khiến cả hai nôn khan. Lỗ đục nhỏ rỉ ra thứ nước đen ngòm đặc quánh, sền sệt như dầu nhớt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_trowel_bucket",
+      "caption": "Nước bùn đen chảy dài xuống nền gạch.",
+      "text": "Dòng nước bùn đen chảy dài xuống nền gạch, mang theo mùi tanh nồng của cá chết dưới đáy ao mùa hạn. Ở quê mình, sau bữa cơm chiều có nồi canh chua cá rô đồng và chén mắm ruốc, vậy mà mùi tanh này lại ghê rợn đến thắt ruột. Ông Bảy Mùi lùi lại một bước, tay siết chặt cán búa đến trắng bệch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "back_well_shadow",
+      "caption": "Bóng người lướt qua miệng giếng sau hè.",
+      "text": "Đúng lúc ấy, qua khe cửa sổ nhìn ra sau hè, một vệt bóng người cao gầy lướt nhanh qua miệng giếng nước. Bóng đen ấy không phát ra tiếng chân trên nền đất ướt, chỉ khẽ dừng lại bên thành giếng rêu phong. Làn nước dưới giếng bỗng sủi tăm lăn tăn dù gió chướng chưa thổi về."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern_fog_courtyard",
+      "caption": "Sương mù cuộn đặc quanh sân sau nhà.",
+      "text": "Cầm đèn dầu bước ra thềm sau, Tùng thấy sương mù trắng xóa đang cuộn lên từ đáy giếng cạn cạnh hàng cau. Trong làn sương mù ấy, bóng dáng người kia nghiêng đầu nhìn thẳng vào cửa nhà mới. Ánh lửa đèn dầu chao đảo, hắt lên vách tường một khoảng tối mù mịt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy_footprints_path",
+      "caption": "Dấu chân bùn nối dài từ vách ra giếng.",
+      "text": "Cúi xuống nhìn nền đất ẩm ven hiên, hai cha con sững sờ thấy những vệt bùn lấm tấm kéo dài từ chân vách tường thẳng ra hướng sau hè. Không ai đi ra lối ấy từ sáng đến giờ, vậy mà bùn vẫn còn ướt nhẹp. Cứ như có thứ gì vừa chui ra từ bức tường rồi đi thẳng về phía giếng nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bay_mui_frowning",
+      "caption": "Ông Bảy Mùi siết chặt cây búa tạ.",
+      "text": "Ông Bảy Mùi nghiến răng quay lại nhìn lỗ đục trên vách tường. Bên trong lỗ đục tối om, tiếng gõ lọc cọc lại vang lên lần nữa, lần này sát ngay lớp vữa ngoài cùng. Ông hiểu rằng thứ nằm sau bức tường này không hề chịu nằm yên dưới lớp vữa mới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "back_well_shadow",
+      "caption": "Bóng đen bên giếng khẽ giơ tay lên.",
+      "text": "Từ ngoài sân sau, bóng người bên giếng nước bỗng khẽ giơ một cánh tay lên cao trong màn sương mờ. Cùng lúc đó, trên vách tường trong nhà, một vết nứt mới chạy ngang qua chỗ vừa đục. Căn nhà mới xây ở xóm Vũng Bèo từ đây chẳng còn chỗ nào yên tĩnh mỗi khi gà gáy sáng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dark_wall_echo",
+      "caption": "Tiếng gõ lại vang lên khi sương xuống.",
+      "text": "Đêm xuống sâu hơn, tiếng gõ lọc cọc trong tường vẫn chưa chịu dứt. Bóng người bên giếng sau hè dường như đang chờ ai đó bước ra khỏi ngưỡng cửa."
+    }
+  ]
+}
