@@ -2165,24 +2165,28 @@
     "videoId": "xQr9aQ2IxpA",
     "publishedAt": "2026-12-26T01:21:25.944Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugz5DpuuTCr1x1afGuV4AaABAg"
   },
   "ban-tay-in-tap-01": {
     "videoId": "ZtfvWAQYb6U",
     "publishedAt": "2026-12-26T01:21:29Z",
     "locale": "vi",
-    "globalEp": 146
+    "globalEp": 146,
+    "pinnedCommentId": "Ugw3SshvJbGUFap_dRp4AaABAg"
   },
   "ban-tay-in-tap-02-teaser": {
     "videoId": "eLoh4QlmwmI",
     "publishedAt": "2026-12-26T02:57:53.123Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyccIl7vdbOzXXkBst4AaABAg"
   },
   "ban-tay-in-tap-02": {
     "videoId": "W-rMe98YN2c",
     "publishedAt": "2026-12-26T02:57:47Z",
     "locale": "vi",
-    "globalEp": 147
+    "globalEp": 147,
+    "pinnedCommentId": "UgxEDsJLc4LRa4gceC14AaABAg"
   }
 }
