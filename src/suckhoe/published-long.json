@@ -2193,13 +2193,15 @@
     "videoId": "2kU9Do2WOPo",
     "publishedAt": "2026-12-26T10:11:09.715Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyOH2Uj0FNK12J4ibl4AaABAg"
   },
   "ban-tay-in-tap-03": {
     "videoId": "IrZyyid4ABc",
     "publishedAt": "2026-12-26T10:11:06Z",
     "locale": "vi",
-    "globalEp": 148
+    "globalEp": 148,
+    "pinnedCommentId": "Ugyx9DhoOMHj9noU5Xx4AaABAg"
   },
   "ban-tay-in-tap-04-teaser": {
     "videoId": "3G3Ffr0A3ho",
