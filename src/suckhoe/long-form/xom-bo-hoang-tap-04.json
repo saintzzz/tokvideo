@@ -1,0 +1,126 @@
+{
+  "id": "xom-bo-hoang-tap-04",
+  "arc": "xom-bo-hoang",
+  "arcTitle": "XÓM BỎ HOANG",
+  "episode": 4,
+  "slug": "xom-bo-hoang-tap-04",
+  "title": "Ngôi Mộ Nông Bị Xới Tung - Bộ Lễ Phục Mục Nát Dưới Lá Khô",
+  "description": "Đoàn rước dâu tìm đường thoát khỏi xóm ven rừng lại lạc vào khu vườn sau nhà cũ, chạm trán ngôi mộ nông bị đào bới và bộ lễ phục cưới mục nát. Thầy cúng Năm nhận ra kẻ đẩy đoàn người vào chỗ chết chính là trưởng họ Đỗ với tội ác năm xưa. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "xom-bo-hoang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "shallow freshly dug earth grave with clawed mud marks",
+    "rotting silk wedding robe half-buried under dry forest leaves",
+    "old village patriarch holding a tarnished gold ingot with a guilty sneer"
+  ],
+  "arcThumbAnchor": "A pale villager corpse with sunken hollow eyes, dried mud and dead leaves tangled in matted black hair, and an unblinking white rooster perched motionless on a hunched shoulder in dim twilight",
+  "thumbTitle": "MỘ XỚI LỄ PHỤC",
+  "scenePrompts": {
+    "dug_grave_garden": "Photorealistic cinematic shot of a shallow freshly dug grave with claw-like mud marks in an overgrown backyard at night, moonlight filtering through dead branches, eerie folk horror atmosphere, 35mm film grain.",
+    "rotting_wedding_robe": "Photorealistic cinematic close-up of a rotting red and gold traditional Vietnamese wedding robe half-buried under dry leaves and damp soil at night, cold mist, unsettling horror mood.",
+    "overgrown_backyard_path": "Photorealistic cinematic wide shot of a bridal procession lost on a narrow weed-choked path behind a ruined house at night, swaying lanterns, dense dark forest edge, moody shadows.",
+    "shaman_examining_soil": "Photorealistic cinematic medium shot of an elderly Vietnamese shaman kneeling by dark damp earth in night lantern light, inspecting clues with a grim expression, suspenseful folk horror.",
+    "patriarch_gold_hoard": "Photorealistic cinematic flashback shot of a stern Vietnamese village patriarch hiding heavy gold ingots inside a wooden chest while sick villagers suffer outside in dim oil lamp light.",
+    "bride_groom_trembling": "Photorealistic cinematic shot of a young bride and groom in traditional attire trembling in a dark garden at night, pale faces lit by flickering torchlight, looming shadows.",
+    "broken_fence_ruin": "Photorealistic cinematic shot of a collapsed bamboo fence and decaying brick wall behind an old house in deep night shadows, drifting fog, haunting Vietnamese village aesthetic.",
+    "lantern_shadow_stalking": "Photorealistic cinematic shot of a tall eerie silhouette cast by a flickering oil lantern across a damp garden wall at night, tense atmosphere, photorealistic film still."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "rotting_wedding_robe",
+      "caption": "Lá khô bật lên, lộ áo cưới mục.",
+      "text": "Đất sau vườn bật tung. Áo cưới đỏ mục nát ló ra. Gió đêm thổi rạt lớp lá khô."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dug_grave_garden",
+      "caption": "Ai đào ngôi mộ nông này?",
+      "text": "Ai xới ngôi mộ nông ấy? Tay nào cào đất đến tróc móng? Mùi tanh bùn xộc thẳng lên mũi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "overgrown_backyard_path",
+      "caption": "Lạc đường sau xóm bỏ hoang.",
+      "text": "Càng quay đầu càng lún sâu. Đoàn rước dâu lọt thỏm sau nhà cũ. Lối mòn chật kín gai mây."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_examining_soil",
+      "caption": "Thầy Năm sờ đất lạnh ngắt.",
+      "text": "Sau vụ dịch tả ở xóm bỏ hoang, nhiều người nằm xuống chưa kịp làm lễ chôn cất đàng hoàng. Thầy cúng Năm quỳ xuống, lấy tay bốc nhúm đất ẩm còn hơi lạnh buốt của âm phủ. Ông nheo mắt nhìn vết cào xước trên gò đất thấp rồi khẽ rít lên một hơi dài."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rotting_wedding_robe",
+      "caption": "Bộ lễ phục của cô dâu chết oan.",
+      "text": "Bộ lễ phục mục nát kia từng là áo cưới của cô dâu xấu số năm xưa. Sợi tơ đỏ giòn rụm như xác lá, dính đầy bùn non và rễ cây mục. Lan đứng chết lặng, tay siết chặt vạt áo mình như sợ bị lôi tuột xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dug_grave_garden",
+      "caption": "Mộ nông hở miệng như chờ người.",
+      "text": "Ngôi mộ nông nằm ngay dưới gốc bưởi già cằn cỗi, miệng hố khoét sâu vừa vặn một thân người. Những người khiêng sính lễ rùng mình, chân run bần bật không dám bước thêm nửa bước. Gió rừng rít qua kẽ lá nghe như tiếng thở dài của kẻ chết chưa nhắm mắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "broken_fence_ruin",
+      "caption": "Hàng rào tre mục chắn lối ra.",
+      "text": "Bà Tư và ông Bảy dìu nhau men theo bờ tường gạch vỡ tìm đường thoát ra bìa rừng. Trước mặt chỉ toàn hàng rào tre mục nát và bụi gai um tùm che kín ánh trăng. Cứ đi một vòng, đèn lồng lại soi trúng đúng cái hố đất ẩm ướt ban nãy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern_shadow_stalking",
+      "caption": "Cái bóng lạ lướt sau lưng.",
+      "text": "Ánh đèn dầu chao đảo làm cái bóng dài ngoằng đổ nghiêng lên vách tường rêu phong. Dáng người ấy cao gầy, vai lệch hẳn sang một bên giống hệt dáng đi của người sắp gục ngã. Tiếng bước chân khẽ khàng bám sát gót đoàn rước dâu mà chẳng hề phát ra tiếng động."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bride_groom_trembling",
+      "caption": "Chú rể Minh tái mặt vì hối hận.",
+      "text": "Chú rể Minh đứng bên cạnh Lan, mặt cắt không còn giọt máu vì nhớ lại lúc đánh rơi mâm lễ. Anh hối hận vì đã nghe lời đổi đường tắt cho kịp giờ lành mà quên mất kiêng kỵ ở xóm ven rừng. Mồ hôi lạnh túa ra đẫm lưng áo lễ phục dù đêm gió thổi hun hút."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_examining_soil",
+      "caption": "Thầy Năm nhận ra kẻ giật dây.",
+      "text": "Thầy cúng Năm bất ngờ đứng dậy, ánh mắt sắc lẻm quét qua từng gương mặt hoảng loạn trong đoàn. Ông nhìn cách xếp đá chặn lối mòn và cách chọn giờ xuất hành rồi sững người nhận ra. Kẻ đứng sau xúi giục đoàn đi tắt qua xóm bỏ hoang chính là trưởng họ Đỗ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "patriarch_gold_hoard",
+      "caption": "Trưởng họ Đỗ giấu vàng mặc dân.",
+      "text": "Xưa kia khi dịch tả bùng phát, trưởng họ Đỗ giấu kín nén vàng ròng trong hòm gỗ lim rồi đóng chặt cửa. Ông ta bỏ mặc dân làng quằn quại trong cơn sốt rét, không hề mở kho thóc hay gọi thầy thuốc. Tiếng khóc van xin ngoài ngõ ngày ấy bị ông ta át đi bằng tiếng đóng đinh gỗ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "patriarch_gold_hoard",
+      "caption": "Gia đình sắp cưới gục ngã oan khuất.",
+      "text": "Gia đình có đám cưới sắp tổ chức năm xưa cũng gục ngã ngay ngưỡng cửa vì thiếu thuốc thang cứu chữa. Họ bị chôn vội vã trong khu vườn vắng mà không có lấy một nén nhang tiễn đưa hay lời khấn vái. Oán khí tích tụ qua bao mùa mưa nắng khiến lòng đất nơi đây chưa từng yên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern_shadow_stalking",
+      "caption": "Lối tắt được bày ra có chủ đích.",
+      "text": "Trưởng họ Đỗ đẩy đám cưới đi ngang xóm bỏ hoang không phải để giúp họ tiết kiệm thời gian. Ông ta muốn mượn hơi ấm hỷ sự và người sống để xoa dịu oan hồn cũ đang réo gọi. Một bước tính toán ích kỷ của kẻ có tội lại đẩy cả đoàn vào bẫy chết."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dug_grave_garden",
+      "caption": "Mặt đất rung nhẹ quanh ngôi mộ.",
+      "text": "Ngay lúc tên trưởng họ Đỗ bị vạch trần, mặt đất quanh ngôi mộ nông khẽ rung lên từng đợt. Lớp lá khô trên bộ lễ phục mục nát xào xạc như có bàn tay đang cựa quậy bên dưới. Không khí trong khu vườn đặc quánh lại, nặng trĩu mùi ẩm mốc và oán hờn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bride_groom_trembling",
+      "caption": "Đoàn người bị vây kín lối thoát.",
+      "text": "Đường ra đầu rừng đã bị bóng tối và những nhánh cây chằng chịt khép kín từ lúc nào. Cả đoàn rước dâu mắc kẹt giữa khu vườn sau nhà cũ với ánh đèn lồng sắp cạn dầu. Tiếng gọi khe khẽ vọng ra từ phía miếu hoang báo hiệu giờ quyết định sắp điểm."
+    }
+  ]
+}

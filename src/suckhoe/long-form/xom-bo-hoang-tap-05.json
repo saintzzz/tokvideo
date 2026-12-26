@@ -1,0 +1,120 @@
+{
+  "id": "xom-bo-hoang-tap-05",
+  "arc": "xom-bo-hoang",
+  "arcTitle": "XÓM BỎ HOANG",
+  "episode": 5,
+  "slug": "xom-bo-hoang-tap-05",
+  "title": "Nén Nhang Canh Ba - Trả Nợ Máu Xóm Bỏ Hoang",
+  "description": "Canh ba vang lên trước miếu hoang, oan hồn gia đình chết dịch năm xưa chặn đứng đoàn rước dâu. Sự thật về kẻ giấu vàng bỏ mặc dân làng được phơi bày để trả nợ, minh oan cho người vô tội và mở lối thoát. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "xom-bo-hoang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Three charred incense sticks burning with cold blue flame inside a cracked clay burner before a mossy shrine",
+    "A tarnished brass chest bursting with gold coins beside a torn red wedding veil on damp soil",
+    "An old shaman holding a flickering oil lamp facing a pale figure in decayed wedding attire at midnight"
+  ],
+  "arcThumbAnchor": "A pale villager corpse with sunken hollow eyes, dried mud and dead leaves tangled in matted black hair, and an unblinking white rooster perched motionless on a hunched shoulder in dim twilight",
+  "thumbTitle": "NÉN NHANG CANH BA",
+  "scenePrompts": {
+    "abandoned_shrine_midnight": "Photorealistic cinematic wide shot of a dilapidated rural Vietnamese roadside shrine overgrown with moss and wild vines at midnight, cold moonlight piercing thick mist, eerie folk horror tone, 35mm film grain.",
+    "three_incense_sticks_flame": "Photorealistic cinematic close-up of three incense sticks burning with unnatural cold bluish flame in a broken ceramic bowl on a mossy stone altar at night, dark shadows around, suspenseful atmosphere.",
+    "bride_groom_shaman_standoff": "Photorealistic cinematic medium shot of a Vietnamese bride in a mud-stained white veil, a groom, and an elderly shaman in traditional dark attire holding a small oil lamp in front of an old shrine at night, tense lighting.",
+    "spectral_family_apparition": "Photorealistic cinematic medium shot of three translucent pale figures in torn, mud-caked wedding and traditional clothes standing silently in the mist near a ruined shrine at midnight, haunting folk horror aesthetic.",
+    "elder_do_guilt_exposed": "Photorealistic cinematic close-up of a trembling elderly man in dark rural clothes illuminated by harsh lantern light and deep shadow, sweat on his brow, expression of guilt and terror in a dark forest clearing.",
+    "hidden_gold_chest_soil": "Photorealistic cinematic low-angle shot of an old wooden box and tarnished metal coins half-buried in wet dark earth and fallen leaves beside a ruined wall at night, dim lantern glow.",
+    "shaman_ritual_offering": "Photorealistic cinematic medium shot of an elderly Vietnamese shaman bowing and placing fresh incense and rice offerings on a stone slab in the night fog, warm lamp light contrasting with cold night air.",
+    "dawn_mist_clearing_path": "Photorealistic cinematic wide shot of first pale dawn light breaking through mist over a dirt path leaving a quiet forest-edge village, bamboo and wild grass, calm relief after a dark night."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "three_incense_sticks_flame",
+      "caption": "Ba nén nhang tự cháy lửa xanh lạnh",
+      "text": "Ba nén nhang tự bốc lên ngọn lửa xanh lạnh. Trước mặt miếu hoang, tro tàn rơi ngược lên trời. Ai đã châm lửa giữa canh ba?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "spectral_family_apparition",
+      "caption": "Ba bóng người đứng chắn lối đi",
+      "text": "Ba bóng người đứng chắn ngay trước mặt. Áo cưới rách bươm dính đầy bùn đen. Họ đòi ai thế mạng cho đám cưới này?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "abandoned_shrine_midnight",
+      "caption": "Gà gáy canh ba trước miếu hoang",
+      "text": "Tiếng gà gáy canh ba vọng tới từ sâu trong rừng. Làng Vạn Khê xưa nay vốn yên ả với bát canh rau tập tàng và tiếng chày giã gạo mỗi chiều. Thế nhưng đêm nay, khoảng sân trước miếu hoang của xóm bỏ hoang lại lạnh buốt như hầm mộ. Gió rừng thổi ràn rạt qua bụi tre già, cuốn theo mùi đất ẩm và mùi nhang tàn khét lẹt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bride_groom_shaman_standoff",
+      "caption": "Thầy Năm giữ đèn dầu trước oan hồn",
+      "text": "Thầy cúng Năm bước lên trước, tay nâng ngọn đèn dầu leo lét che cho cô dâu Lan và chú rể Minh đứng nép phía sau. Ông Bảy nắm chặt vạt áo tôi, hơi thở gấp gáp vì nãy giờ chạy trốn khỏi khu vườn sau nhà cũ. Trước mặt chúng tôi là oan hồn người cha, người mẹ và cô con gái sắp cưới năm xưa, đôi mắt trũng sâu nhìn chằm chằm vào đoàn rước dâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "spectral_family_apparition",
+      "caption": "Oan hồn nhắc lại đêm dịch tả",
+      "text": "Giọng oan hồn trầm đục vang lên như từ lòng đất dội ra, nhắc lại đêm dịch tả năm ấy. Khi cơn sốt nóng hầm hập quật ngã cả nhà ngay thềm cửa, họ cầu cứu từng nhà trong xóm xin chút nước gừng và nén nhang cầu an. Cửa nhà nào cũng then cài chặt, chỉ có tiếng bước chân vội vã chạy đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "elder_do_guilt_exposed",
+      "caption": "Trưởng họ Đỗ run rẩy lộ chân tướng",
+      "text": "Thầy cúng Năm quay phắt lại, ánh đèn dầu rọi thẳng vào mặt trưởng họ Đỗ đang tái mét vì sợ hãi. Chính lão đã xúi giục đoàn rước dâu đi tắt qua con đường đất này để che giấu vết tích cũ. Năm xưa, khi dịch bệnh bùng phát, lão gom hết vàng bạc của nhà người bệnh rồi khóa chặt cổng bỏ mặc họ không một nén nhang tiễn đưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hidden_gold_chest_soil",
+      "caption": "Hộp vàng chôn vội dưới lớp lá mục",
+      "text": "Dưới gốc cây sau miếu, lớp đất mới xới để lộ góc chiếc tráp cũ dính đầy bùn và lá mục. Thứ vàng bạc mà trưởng họ Đỗ giấu giếm bấy lâu nay chính là của hồi môn dành cho cô dâu xấu số năm xưa. Lão từng thề độc sẽ giữ trọn của cải ấy, không ngờ lại biến nó thành sợi dây trói chặt oan hồn gia đình kia ở lại xóm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "spectral_family_apparition",
+      "caption": "Bóng trắng tiến lại gần cô dâu Lan",
+      "text": "Oan hồn cô gái xấu số bước tới một bước, bàn tay lạnh ngắt vươn về phía chiếc khăn voan của Lan. Đám cưới của cô năm xưa chưa kịp rước dâu đã đứt gánh giữa cơn dịch, nên oán khí mới bắt chước dáng đi người đi đường để tìm người thay thế. Nếu không trả lại công bằng, đoàn rước dâu khó lòng bước qua khỏi ngưỡng cửa miếu này."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bride_groom_shaman_standoff",
+      "caption": "Minh và Lan đứng chắn trước oan hồn",
+      "text": "Chú rể Minh không lùi bước mà nắm chặt tay Lan, đứng chắn ngay trước mặt cô. Lan bình tĩnh mở lời, nhận lỗi vì Minh đã lỡ tay làm rơi mâm lễ và giẫm nát bó nhang xin lối lúc chạng vạng. Cả hai nguyện đứng ra làm chứng và giúp gia đình xấu số có một nén nhang trọn vẹn, đúng lễ nghĩa người quê."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "elder_do_guilt_exposed",
+      "caption": "Trưởng họ Đỗ quỳ xuống nhận tội",
+      "text": "Trước lời quở trách nghiêm khắc của thầy cúng Năm và ánh mắt oán hờn không thể chối cãi, trưởng họ Đỗ khuỵu gối xuống nền đất lạnh. Lão khai hết mọi chuyện từ ngày dịch tả, thừa nhận mình vì tham lam mà bỏ mặc hàng xóm rồi đẩy đoàn rước dâu vào chỗ hiểm. Từng lời thú nhận vang lên rõ mồn một giữa màn sương đêm tĩnh mịch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_ritual_offering",
+      "caption": "Thầy Năm thắp nhang xin lối cho oan hồn",
+      "text": "Thầy cúng Năm lấy bó nhang mới, châm lửa từ ngọn đèn dầu rồi cắm ngay ngắn trước miếu hoang. Ông khấn rõ tên tuổi từng người trong gia đình xấu số, xin khất lại món nợ lễ nghĩa năm xưa và minh oan cho những người dân lành vô tội. Khói nhang tỏa thẳng lên cao, không còn bị gió đêm đánh bạt như lúc nãy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "three_incense_sticks_flame",
+      "caption": "Ngọn lửa xanh dịu thành đỏ ấm",
+      "text": "Ngọn lửa xanh lạnh trên bát nhang cũ dần dịu lại, chuyển sang sắc đỏ ấm áp như ánh lửa bếp nhà những ngày đông. Tiếng thì thầm oán trách quanh gốc tre và miệng giếng cạn lặng dần, nhường chỗ cho tiếng gió thoảng nhẹ. Ba bóng người trước miếu cúi đầu một lần cuối rồi tan dần vào màn sương trắng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "abandoned_shrine_midnight",
+      "caption": "Lối mòn trước miếu mở rộng trở lại",
+      "text": "Con đường đất dẫn ra khỏi xóm bỏ hoang bỗng hiện ra rõ ràng dưới ánh trăng nhạt, không còn lớp bùn kéo chân hay bóng đen rình rập. Những người khiêng sính lễ thở phào nhẹ nhõm khi thấy mâm lễ và lễ vật vẫn nguyên vẹn bên vệ đường. Không khí nặng nề đè lên ngực suốt từ lúc chạng vạng giờ đã tan biến."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dawn_mist_clearing_path",
+      "caption": "Ánh sáng rạng đông soi lối đoàn rước dâu",
+      "text": "Ánh sáng mờ đầu ngày rọi qua rặng tre, soi rõ con đường dẫn về phía làng quê bình yên. Đoàn rước dâu của Minh và Lan bước đi vững vàng, mang theo bài học nhớ đời về chữ tình và chữ nghĩa ở chốn rừng sâu. Xóm bỏ hoang lại chìm vào tĩnh lặng, nhưng oan khuất năm xưa cuối cùng cũng đã được khép lại."
+    }
+  ]
+}

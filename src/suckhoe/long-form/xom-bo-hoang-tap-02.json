@@ -1,0 +1,128 @@
+{
+  "id": "xom-bo-hoang-tap-02",
+  "arc": "xom-bo-hoang",
+  "arcTitle": "XÓM BỎ HOANG",
+  "episode": 2,
+  "slug": "xom-bo-hoang-tap-02",
+  "title": "Bóng Trắng Sau Đám Cưới - Tiếng Gọi Từ Đáy Giếng Cạn",
+  "description": "Đêm xuống giữa xóm ven rừng bỏ hoang, bóng trắng lướt theo đoàn rước dâu và tiếng gọi tên vang lên từ đáy giếng cạn. Chiếc khăn voan của cô dâu Lan vướng bùn đất lạnh lẽo như bị bàn tay ai kéo giật từ dưới lòng đất. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "xom-bo-hoang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "mud-stained bridal veil clutched by pale soil-covered fingers rising from dark earth",
+    "deep dry stone well in darkness with ghostly white silhouette peering from the rim",
+    "ghostly white figure gliding silently behind a wedding procession on a dark dirt path"
+  ],
+  "arcThumbAnchor": "A pale villager corpse with sunken hollow eyes, dried mud and dead leaves tangled in matted black hair, and an unblinking white rooster perched motionless on a hunched shoulder in dim twilight",
+  "thumbTitle": "BÓNG TRẮNG GỌI HỒN",
+  "scenePrompts": {
+    "veil-mud": "Close up cinematic shot of a white bridal veil tangled in cold dark mud on a forest dirt path at night, faint moonlight, Vietnamese folk horror atmosphere, photorealistic, 8k",
+    "shadow-following": "Wide cinematic night shot of a traditional Vietnamese wedding procession walking along a dark earthen path through an abandoned forest village, a faint white figure gliding silently behind them, moody fog, photorealistic",
+    "dry-well": "Low angle cinematic shot of an old mossy stone dry well in a deserted village at night, dark abyss inside, eerie mist rising from the well mouth, Vietnamese horror cinema, photorealistic",
+    "bearers-walking": "Medium shot of wedding gift bearers carrying lacquered trays through tall wild grass and ruined bamboo fences at night, sweat and fear on faces, dim lantern light, photorealistic",
+    "lan-turning": "Close up of a terrified Vietnamese bride in traditional ao dai turning around in the dark, her veil catching on something behind her, dramatic chiaroscuro lighting, photorealistic",
+    "ruined-courtyard": "Cinematic night view of a crumbling brick courtyard and overgrown yard in an abandoned northern Vietnamese village, fallen leaves and broken tiles, eerie stillness, photorealistic",
+    "lantern-beam": "Oil lantern swinging in a trembling hand casting long distorted shadows across a muddy dirt road at night, dense forest trees surrounding the path, photorealistic",
+    "minh-alert": "Medium shot of a tense Vietnamese groom holding a lantern and scanning the dark treeline behind the procession at night, cold night air, photorealistic",
+    "banyan-gate": "Eerie night scene of an old banyan tree and broken gate post at the edge of a deserted village, pale mist curling around the roots, photorealistic",
+    "ending-cliffhanger": "Chilling cinematic shot of dark mud and pale fingertips gripping the edge of a bride's white veil in pitch darkness, ominous horror mood, photorealistic"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "veil-mud",
+      "caption": "Khăn voan cô dâu vướng bùn đất lạnh lẽo.",
+      "text": "Bùn đất lạnh ngắt bám đầy mép khăn voan trắng. Bàn tay nào vừa kéo giật từ dưới lòng đất? Đêm tối đặc quánh nuốt chửng tiếng bước chân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shadow-following",
+      "caption": "Bóng trắng lướt theo sau đoàn rước dâu.",
+      "text": "Ai đang lướt nhẹ sau lưng đoàn rước dâu? Không ai bước ngang hàng với chúng tôi. Cái bóng trắng ấy giữ đúng khoảng cách."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bearers-walking",
+      "caption": "Đoàn người khiêng sính lễ giữa xóm vắng.",
+      "text": "Sau khi bó nhang xin lối giẫm nát ở đầu xóm, đoàn người khiêng sính lễ cố bước nhanh qua xóm ven rừng. Gió đêm thổi qua bụi tre rỗng ruột nghe như tiếng thở dài. Ai cũng siết chặt đòn gánh để át đi nỗi lạnh sống lưng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern-beam",
+      "caption": "Ánh đèn dầu rung rinh trên lối đất.",
+      "text": "Ánh đèn dầu le lói soi rõ vệt chân trần in trên mặt đất ẩm. Chú rể Minh quay đầu nhìn lại phía sau mấy lần. Đằng sau chỉ có màn sương dày và hàng cau già đứng im lìm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shadow-following",
+      "caption": "Người khiêng lễ thấy bóng trắng phía sau.",
+      "text": "Thằng út khiêng mâm trầu cau bỗng khựng chân giữa vũng nước. Nó thì thào bảo có bóng trắng mặc áo xô lướt qua bụi dứa dại. Nhìn kỹ lại thì chẳng thấy ai đứng đó, chỉ còn ngọn cỏ rung nhè nhẹ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bearers-walking",
+      "caption": "Đoàn người nín thở bước qua sân gạch cũ.",
+      "text": "Cả đoàn nín thở đi qua mảnh sân gạch vỡ vụn của một căn nhà bỏ hoang từ lâu. Mùi ẩm mốc của rêu xanh quyện với mùi hương tàn chưa kịp cháy hết. Không ai dám cất tiếng gọi nhau sợ đánh thức thứ gì nằm im dưới đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry-well",
+      "caption": "Tiếng gọi tên vang từ đáy giếng cạn.",
+      "text": "Ngang qua miệng giếng đá cạn trơ đáy, tiếng gọi tên từng người bỗng vọng lên rõ mồn một. Giọng gọi khàn đục như phát ra từ tận đáy sâu không có ánh sáng. Người đi đầu giật bắn mình vì nghe rõ tiếng gọi tên cúng cơm của chính mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry-well",
+      "caption": "Miệng giếng tối om không một gợn nước.",
+      "text": "Tôi rọi đèn xuống lòng giếng sâu hun hút, bên dưới chỉ toàn lá rụng và đất khô nứt nẻ. Ấy vậy mà tiếng gọi vẫn nối nhau vang lên, lúc gần sát tai lúc xa hút. Mỗi lần tên ai được gọi lên, người đó lại run rẩy bước chậm lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lan-turning",
+      "caption": "Cô dâu Lan bị níu lại giữa đêm tối.",
+      "text": "Cô dâu Lan bỗng đứng sững lại khi cả đoàn đã đi quá mấy bước. Chiếc khăn voan trên đầu cô bị ghì chặt như đang mắc vào cành gai. Lan khẽ xoay người thì thấy sau lưng mình chẳng có bụi gai nào cả."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "veil-mud",
+      "caption": "Mép khăn voan dính bùn ướt lạnh buốt.",
+      "text": "Khi Minh đưa đèn soi gần, mọi người chết lặng nhìn mép khăn voan của Lan. Vạt lụa trắng muốt vướng đầy bùn đen ướt nhẹp và lạnh buốt như bùn dưới mộ. Không có vũng bùn nào trên lối đi khô ráo đoạn này."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ruined-courtyard",
+      "caption": "Dấu vết kỳ lạ quanh khu vườn hoang.",
+      "text": "Bùn bám trên khăn voan Lan còn in hằn những vệt kéo dài dọc theo sợi vải. Quanh khu vườn hoang bên cạnh, đất tơi xốp như vừa bị ai đào bới trong đêm. Càng đi sâu vào xóm, không khí càng nặng trĩu đến khó thở."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "minh-alert",
+      "caption": "Minh giữ chặt tay vợ giữa đêm sâu.",
+      "text": "Minh vội gỡ vạt khăn dính bùn rồi nắm chặt tay Lan bước tiếp. Anh dặn mọi người giữ vững đội hình, tuyệt đối không quay đầu nhìn lại. Tiếng côn trùng trong rừng bỗng tắt lịm, nhường chỗ cho tiếng gió rít qua kẽ lá."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "banyan-gate",
+      "caption": "Cổng xóm cũ hiện ra trong màn sương.",
+      "text": "Phía trước hiện ra gốc đa già cỗi chắn ngang lối rẽ vào xóm bỏ hoang. Dưới gốc cây, vài bóng mờ chập chờn như đang đứng chờ sẵn từ lâu. Đám cưới đi ngang xóm này mà thiếu nén nhang xin lối đã chạm phải điều kiêng kỵ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dry-well",
+      "caption": "Tiếng gọi tên vẫn đuổi theo sau lưng.",
+      "text": "Tiếng gọi tên từ phía giếng cạn vẫn vọng theo từng nhịp bước chân vội vã. Càng bước nhanh, người khiêng lễ càng nghe rõ tiếng thở gấp ngay sau gáy. Nỗi sợ len lỏi vào từng hơi thở khiến ai cũng thấy đường ra xa vời vợi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ending-cliffhanger",
+      "caption": "Bàn tay lạnh lẽo lần nữa tìm tới.",
+      "text": "Đêm càng về khuya, xóm bỏ hoang càng giấu kín nhiều oan khuất chưa được kể. Khi đoàn người chưa kịp tìm lối thoát, một lực kéo lạnh lẽo lại siết nhẹ vào vạt áo cưới. Liệu ai đang thực sự ẩn náu trong những ngôi nhà hoang kia?"
+    }
+  ]
+}

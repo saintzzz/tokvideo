@@ -1,0 +1,122 @@
+{
+  "id": "xom-bo-hoang-tap-03",
+  "arc": "xom-bo-hoang",
+  "arcTitle": "XÓM BỎ HOANG",
+  "episode": 3,
+  "slug": "xom-bo-hoang-tap-03",
+  "title": "Bóng Người Bắt Chước Bước Chân - Đám Cưới Chôn Vội Năm Xưa",
+  "description": "Bà Tư và ông Bảy dò hỏi người giữ đình đầu rừng mới hay xưa kia xóm này từng chôn vội người chết dịch tả không làm lễ, trong đó có một gia đình sắp cưới cũng gục ngã ngay ngưỡng cửa. Những cái bóng trong xóm bắt đầu bắt chước dáng đi của đoàn rước dâu, đòi mang đủ người thế mạng cho đám cưới dang dở. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "xom-bo-hoang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Mimicking shadow silhouette copying a wedding procession posture beside a muddy forest path at night",
+    "Shallow unmarked cholera grave with torn wedding cloth protruding from dark earth",
+    "Hollow-eyed spirit standing motionless on a decayed wooden threshold in moonlight"
+  ],
+  "arcThumbAnchor": "A pale villager corpse with sunken hollow eyes, dried mud and dead leaves tangled in matted black hair, and an unblinking white rooster perched motionless on a hunched shoulder in dim twilight",
+  "thumbTitle": "BÓNG BẮT CHƯỚC DÁNG ĐI",
+  "scenePrompts": {
+    "shadow_mimic_path": "Photorealistic cinematic wide shot at night in a dense Vietnamese forest village, a dark uncanny shadow figure mimicking the posture of a wedding guest on a wet dirt path, dim oil lantern light, moody fog, shallow depth of field, 35mm film grain",
+    "communal_house_veranda": "Photorealistic cinematic medium shot of an old weathered Vietnamese communal house veranda at night, flickering brass oil lamp, dark timber columns, damp stone steps, tense atmosphere, natural shadows, 35mm lens",
+    "elder_keeper_face": "Photorealistic cinematic close-up of an elderly Vietnamese temple keeper with weathered skin and worried eyes holding a dim lantern in darkness, subtle mist, dramatic low-key lighting, authentic film texture",
+    "abandoned_threshold": "Photorealistic cinematic medium-wide shot of a dilapidated wooden house threshold in an abandoned Vietnamese village at night, overgrown weeds, pale eerie figure standing silently by the doorframe, cold moonlight, 35mm cinema",
+    "cholera_burial_mound": "Photorealistic cinematic low-angle shot of uneven dark mud mounds in a misty forest clearing at night, dry fallen leaves, sense of hurried unmarked graves, dim moonlight, somber atmosphere, 35mm film",
+    "procession_tense_halt": "Photorealistic cinematic wide shot of a small Vietnamese wedding procession frozen on a narrow dirt road between dark trees at night, red and gold wedding trays dim in lantern light, mist rising from damp ground, 35mm cinema",
+    "ba_tu_ong_bay_whisper": "Photorealistic cinematic medium shot of an older Vietnamese woman and an older man speaking quietly by a dim lantern along a forest edge at night, anxious expressions, dark foliage behind them, natural lighting, 35mm film",
+    "lan_and_minh_alert": "Photorealistic cinematic medium shot of a Vietnamese bride in a veil and groom looking back anxiously along a dark village lane at night, faint pale shapes behind them in the mist, moody lighting, 35mm cinema",
+    "treacherous_forest_bend": "Photorealistic cinematic shot of a winding dirt path deep inside a dark Vietnamese forest at night, gnarled tree roots, dense fog blocking the way back, dim lantern glow, suspenseful atmosphere, 35mm film",
+    "night_mist_closing": "Photorealistic cinematic wide shot of thick white night mist rolling across a deserted Vietnamese hamlet and dirt road, eerie stillness, faint silhouettes in the distance, 35mm film grain"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "shadow_mimic_path",
+      "caption": "Cái bóng nhấc chân y hệt người đi đường.",
+      "text": "Cái bóng bên lề đường nhấc chân trái. Chú rể Minh nhấc chân trái, cái bóng cũng nhấc. Không có gió, cũng chẳng ai cầm đèn rọi. Nó đứng sừng sững, bắt chước từng nhịp bước của đoàn người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "procession_tense_halt",
+      "caption": "Cái bóng đòi ai thế mạng?",
+      "text": "Nó đang nhái dáng ai trong đoàn rước dâu? Vì sao nó bám riết từ lúc nãy tới giờ? Chỉ cần một người sảy chân, liệu có bị kéo đi thế mạng ngay trên đường?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "communal_house_veranda",
+      "caption": "Đình đầu rừng Xóm Rừng Vắng.",
+      "text": "Đoàn người kẹt lại gần đình đầu rừng Xóm Rừng Vắng, nơi xưa kia trồng toàn mận chua và chè xanh. Tối hôm ấy, tôi với ông Bảy len lỏi sang hiên đình tìm người giữ đình dò hỏi. Mùi nhang ẩm và đất mục xộc thẳng vào mũi khiến ai cũng rợn gáy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "elder_keeper_face",
+      "caption": "Ông giữ đình kể chuyện dịch tả năm xưa.",
+      "text": "Ông giữ đình nheo đôi mắt đục mờ dưới ánh đèn dầu leo lét, giọng khàn đặc như sỏi cọ vào nhau. Ông bảo xóm này từng hứng trận dịch tả kinh hoàng, người ngã xuống không kịp đóng hòm. Nhiều xác bị chôn vội ngay trong đêm, chẳng có lấy một nén nhang làm lễ tiễn đưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "abandoned_threshold",
+      "caption": "Gia đình sắp cưới gục ngay ngưỡng cửa.",
+      "text": "Tay ông run run chỉ về dãy nhà sàn mục nát cuối xóm. Ông kể năm đó có một gia đình sắp làm đám cưới, trầu cau đã bày sẵn trên mâm. Cả nhà chưa kịp đón dâu thì dịch ập tới, gục ngã ngay ngưỡng cửa giữa tiếng khóc nghẹn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cholera_burial_mound",
+      "caption": "Chôn vội không lễ, oán khí chưa tan.",
+      "text": "Người sống hoảng loạn chôn vội họ xuống đám đất trũng gần rừng, không khấn vái, không chôn kèm đồ lễ. Đám cưới dang dở hóa thành nỗi uất nghẹn chôn chặt dưới bùn. Đến nay, oán khí vẫn quẩn quanh từng gốc cây, chờ người lấp cho đủ chỗ trống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ba_tu_ong_bay_whisper",
+      "caption": "Ông Bảy bàn bạc tìm đường tránh nạn.",
+      "text": "Nghe xong, mặt ông Bảy tái xanh, bàn tay nắm chặt cán đèn bão đến trắng bệch. Tôi ghé tai ông nói nhỏ chuyện đoàn rước dâu lỡ làm rơi mâm lễ và giẫm nát bó nhang xin lối. Cả hai hiểu rằng lời khinh suất đầu xóm đã đánh thức thứ không nên đánh thức."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lan_and_minh_alert",
+      "caption": "Lan và Minh nhận ra sự kỳ lạ sau lưng.",
+      "text": "Quay lại phía đoàn người, tôi thấy cô dâu Lan siết chặt tay chú rể Minh, ánh mắt hoảng loạn nhìn về phía sau. Những người khiêng mâm trầu cau, mâm bánh cốm bước đi cứng đờ như sợ làm động tới màn sương. Không ai dám quay đầu nhìn thẳng vào khoảng tối."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shadow_mimic_path",
+      "caption": "Bóng ma xếp hàng theo sau từng người.",
+      "text": "Thế nhưng càng đi, phía sau đoàn rước dâu lại lù lù thêm nhiều cái bóng đen kịt. Chúng xếp thành hàng dọc, nghiêng đầu và bước khập khiễng y hệt từng người đang khiêng lễ. Mỗi bước chân của chúng vang lên trầm đục, lệch hẳn nửa nhịp so với tiếng dép của người sống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "abandoned_threshold",
+      "caption": "Cánh cửa gỗ mục tự mở hé trong đêm.",
+      "text": " ngang qua một ngôi nhà bỏ hoang, cánh cửa gỗ mục tự hé mở mà không hề có gió lùa. Bên trong tối đen như mực, chỉ lấp ló sắc đỏ nhạt của dải lụa cưới cũ kỹ treo vắt ngang xà nhà. Tiếng gọi tên khe khẽ vang lên, giống hệt giọng người thân đang đứng ngay cạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "procession_tense_halt",
+      "caption": "Đoàn người đứng khựng giữa đường đất.",
+      "text": "Một người khiêng lễ suýt đánh rơi mâm bánh phu thê vì giật mình khi nghe tiếng gọi sau gáy. Ông Bảy quát khẽ bắt mọi người giữ vững nhịp thở, tuyệt đối không trả lời tiếng gọi lạ. Mồ hôi lạnh túa ra trên trán từng người giữa sương đêm buốt giá."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "treacherous_forest_bend",
+      "caption": "Con đường đất ngoằn ngoèo khó lối quay ra.",
+      "text": "Chúng tôi tính quay đầu đi ngược ra đường cái lớn, nhưng lối rẽ quen thuộc bỗng bị cây rừng đổ chắn ngang. Bùn đất dưới chân sụt lún từng mảng, kéo theo mùi tanh ngai ngái của rễ cây mục. Càng bước tới, tiếng xào xạc hai bên đường càng dày đặc như có hàng chục người vây quanh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cholera_burial_mound",
+      "caption": "Đám cưới dang dở đòi đủ người thế mạng.",
+      "text": "Ông giữ đình lắc đầu ngao ngán, bảo rằng đám ma chôn vội năm xưa thiếu người dự lễ trọn vẹn. Những cái bóng kia đang gom đủ số người để dựng lại một đám cưới quỷ quái giữa đêm. Ai lọt vào tầm mắt chúng thì khó lòng giữ được hồn vía nguyên vẹn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_mist_closing",
+      "caption": "Sương dày phủ kín lối về đầu xóm.",
+      "text": "Sương đêm đặc quánh kéo tới, nuốt chửng ánh đèn dầu yếu ớt của cả đoàn. Phía trước là khu vườn sau nhà cũ với những mô đất lạ, còn phía sau là những cái bóng đang tiến lại gần hơn. Đêm nay, đám cưới này còn chưa biết tìm đường nào thoát ra khỏi xóm bỏ hoang."
+    }
+  ]
+}

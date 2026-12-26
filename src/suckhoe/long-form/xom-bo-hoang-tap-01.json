@@ -1,0 +1,127 @@
+{
+  "id": "xom-bo-hoang-tap-01",
+  "arc": "xom-bo-hoang",
+  "arcTitle": "XÓM BỎ HOANG",
+  "episode": 1,
+  "slug": "xom-bo-hoang-tap-01",
+  "title": "Nhang Xin Lối Gãy Đôi - Tiếng Gà Gáy Lạc Giọng Sau Rào Tre Mục",
+  "description": "Đoàn rước dâu đi tắt qua xóm ven rừng bỏ hoang lúc chạng vạng thì mâm lễ rơi vỡ và bó nhang xin lối bị giẫm nát. Tiếng gà trống gáy lạc giọng vang lên từ mái nhà đổ, kéo theo bóng người lặng lẽ bước ra sau hàng rào tre mục. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "xom-bo-hoang"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Crushed red incense sticks and spilled wedding offerings trampled into dark mud on a forest dirt path",
+    "A tattered bridal veil and broken ceramic ritual tray half-buried in wet red clay at dusk",
+    "A gaunt pale figure standing motionless behind a decayed bamboo fence beside a collapsed village roof"
+  ],
+  "arcThumbAnchor": "A pale villager corpse with sunken hollow eyes, dried mud and dead leaves tangled in matted black hair, and an unblinking white rooster perched motionless on a hunched shoulder in dim twilight",
+  "thumbTitle": "GIẪM NÁT NHANG XIN LỐI",
+  "scenePrompts": {
+    "trampled_incense_path": "Close-up cinematic photorealistic shot of crushed red incense sticks and spilled wedding offerings trampled into dark mud on a narrow dirt road in a dense Vietnamese forest at twilight, cold mist, moody folk horror lighting",
+    "twilight_wedding_procession": "Wide cinematic photorealistic view of a hurried traditional Vietnamese wedding procession with red silk banners and trays walking fast along a muddy forest trail at dusk, tall trees casting long shadows, dim eerie light",
+    "collapsed_thatch_roof": "Cinematic photorealistic shot of a collapsed thatched roof and broken clay tiles in an abandoned Vietnamese forest hamlet at dusk, dense fog curling through rotting timber, cold twilight tones",
+    "rotting_bamboo_fence": "Cinematic photorealistic shot of an old rotting bamboo fence bordering an overgrown yard in an abandoned Vietnamese village at twilight, pale mist creeping over weeds, eerie quiet atmosphere",
+    "groom_spilled_tray": "Medium cinematic photorealistic shot of a young Vietnamese groom in dark formal attire looking down in shock at a tipped ceremonial tray on a muddy forest path at dusk, cold twilight shadows",
+    "bride_anxious_gaze": "Medium cinematic photorealistic shot of a young Vietnamese bride wearing a traditional red ao dai and veil glancing anxiously backward along a misty forest path at dusk, dim cold light",
+    "old_village_well": "Cinematic photorealistic shot of a mossy stone well with a cracked curb inside a deserted Vietnamese forest hamlet at dusk, curling ground mist, haunting folk horror atmosphere",
+    "overgrown_courtyard": "Cinematic photorealistic shot of an abandoned brick courtyard covered in wild weeds and fallen leaves behind a decaying bamboo gate in a Vietnamese forest hamlet at dusk, cold mist",
+    "forest_edge_dusk": "Cinematic photorealistic shot of dense old-growth forest trees looming over a narrow earthen path at twilight in northern Vietnam, heavy fog, eerie silence, low-key lighting"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "trampled_incense_path",
+      "caption": "Bó nhang xin lối bị giẫm nát bùn.",
+      "text": "Bó nhang xin lối vừa rơi xuống đất. Gót giày chú rể giẫm nát từng que nhang đỏ. Mùi trầm khét lẫn với bùn ướt lạnh ngắt. Chưa ai kịp châm lửa thắp lên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "groom_spilled_tray",
+      "caption": "Mâm lễ lật úp giữa đường rừng.",
+      "text": "Mâm trầu cau và bánh cốm lật úp giữa vũng bùn. Ai đã đẩy khuỷu tay chú rể lúc này? Quãng đường này cấm kỵ đi ngang mà không thắp hương. Cái gì đang đợi phía trước?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "twilight_wedding_procession",
+      "caption": "Đoàn rước dâu đi tắt lúc chạng vạng.",
+      "text": "Chạng vạng phủ kín rặng tre già. Đoàn rước dâu vội vã đi tắt qua xóm bỏ hoang ven rừng. Chuyện xảy ra ở xóm Rộc, mảnh đất bỏ không từ vụ dịch tả năm xưa. Ai cũng muốn đi nhanh cho kịp giờ lành."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "forest_edge_dusk",
+      "caption": "Đường đất hẹp nối rừng sâu với xóm cũ.",
+      "text": "Con đường đất đỏ hẹp chạy luồn giữa tán cây rậm rạp. Gió chiều thổi qua kẽ lá nghe rào rào như tiếng người thở dốc. Bà con dặn nhau đi đường rừng chạng vạng phải giữ miệng giữ chân, đừng làm động đất động cát."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "groom_spilled_tray",
+      "caption": "Minh sững người khi mâm lễ đổ.",
+      "text": "Thằng Minh đi đầu, tay bưng mâm lễ cưới cho nhà gái. Chân nó vấp phải rễ cây khô nhô lên mặt đất trơn trượt. Mâm lễ nghiêng hẳn về một bên, cau xanh và nếp trắng văng tung tóe khắp lối đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "trampled_incense_path",
+      "caption": "Nhang xin lối gãy vụn dưới bùn.",
+      "text": "Bó nhang xin lối vốn cài sẵn trên mâm lễ rơi tuột xuống trước tiên. Minh lùi lại một bước, gót giày nện thẳng lên bó nhang mỏng manh. Từng cây nhang gãy gập, đầu thuốc đen sẫm vùi sâu vào lớp bùn lạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "twilight_wedding_procession",
+      "caption": "Cả đoàn rước dâu khựng bước im phăng phắc.",
+      "text": "Tiếng lạch cạch của mâm lễ đổ làm cả đoàn rước dâu khựng lại. Không ai bảo ai, tiếng cười nói rôm rả tắt ngúm chỉ trong tích tắc. Những chiếc mâm quả trên tay người khiêng bỗng nặng trĩu như đeo đá."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "collapsed_thatch_roof",
+      "caption": "Tiếng gà trống gáy lạc giọng giữa xóm hoang.",
+      "text": "Đúng lúc ấy, một tiếng gà trống gáy vang lên từ mái nhà đổ nát. Tiếng gáy khàn đục, lạc giọng như bị bóp nghẹt trong cổ họng. Giữa lúc chạng vạng sắp tắt hẳn, gà trống xóm bỏ hoang lại cất tiếng gọi kỳ lạ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bride_anxious_gaze",
+      "caption": "Cô dâu Lan giật mình nghe tiếng gáy lạ.",
+      "text": "Lan ngồi sau đoàn rước, chiếc khăn voan mỏng rung nhẹ theo cơn gió lạnh. Nghe tiếng gà gáy lạc giọng dội từ vách tường sụp, cổ cô bỗng rờn rợn. Cả xóm này bao năm nay đâu còn tiếng gà gáy canh chiều."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rotting_bamboo_fence",
+      "caption": "Bóng người hiện ra sau hàng rào tre mục.",
+      "text": "Từ phía sau hàng rào tre mục bên vệ đường, một bóng người lặng lẽ bước ra. Dáng người gầy gò, quần áo cũ kỹ xám xịt hòa lẫn vào sương chiều. Bóng ấy đứng im, không phát ra một tiếng động nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "overgrown_courtyard",
+      "caption": "Sân gạch hoang đầy cỏ dại và lá mục.",
+      "text": "Sau hàng rào tre mục là khoảng sân gạch vỡ nát chìm trong cỏ dại. Năm xưa dịch tả tràn về, nhiều ngôi nhà trong xóm đóng cửa im ỉm rồi bỏ hoang từ đó. Cỏ dại mọc trùm lên cả bậc thềm cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old_village_well",
+      "caption": "Giếng đá cũ nằm im lìm giữa sương.",
+      "text": "Cách hàng rào không xa là miệng giếng đá rêu phong nằm trơ trọi. Sương chạng vạng quấn quanh thành giếng sứt mẻ, hơi ẩm bốc lên lành lạnh. Những chuyện kiêng kỵ cũ của xóm Rộc bắt đầu hiện rõ trước mắt mọi người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rotting_bamboo_fence",
+      "caption": "Bóng người sau rào tre dõi theo đoàn cưới.",
+      "text": "Bóng người sau hàng rào tre mục vẫn hướng thẳng về phía đoàn rước dâu. Đôi mắt trũng sâu dường như đang nhìn chằm chằm vào mâm lễ đổ và bó nhang nát. Không khí quanh con đường đất đặc quánh lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "twilight_wedding_procession",
+      "caption": "Đoàn người cố bước nhanh qua đoạn đường hẹp.",
+      "text": "Người lớn trong đoàn ra hiệu cho nhau im lặng và bước nhanh hơn nữa. Minh vội vã cúi nhặt lại mâm lễ, bàn tay run run vì vừa phạm điều kiêng kỵ. Đằng sau họ, bóng người bên rào tre vẫn chưa rời đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "forest_edge_dusk",
+      "caption": "Bóng tối nuốt chửng lối mòn giữa rừng.",
+      "text": "Ánh sáng cuối ngày tắt hẳn, bóng tối trùm xuống lối mòn ven rừng. Đám cưới mới đi được một đoạn của xóm bỏ hoang mà rắc rối đã ập tới. Khi màn đêm buông xuống hẳn, điều gì sẽ theo sau đoàn người?"
+    }
+  ]
+}
