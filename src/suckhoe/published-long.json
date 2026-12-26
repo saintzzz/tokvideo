@@ -2166,5 +2166,11 @@
     "publishedAt": "2026-12-26T01:21:25.944Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "ban-tay-in-tap-01": {
+    "videoId": "ZtfvWAQYb6U",
+    "publishedAt": "2026-12-26T01:21:29Z",
+    "locale": "vi",
+    "globalEp": 146
   }
 }
