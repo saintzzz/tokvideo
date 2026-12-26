@@ -124,5 +124,17 @@
       "caption": "Bàn tay lạnh lẽo lần nữa tìm tới.",
       "text": "Đêm càng về khuya, xóm bỏ hoang càng giấu kín nhiều oan khuất chưa được kể. Khi đoàn người chưa kịp tìm lối thoát, một lực kéo lạnh lẽo lại siết nhẹ vào vạt áo cưới. Liệu ai đang thực sự ẩn náu trong những ngôi nhà hoang kia?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "veil-mud": "images/suckhoe-long/xom-bo-hoang-tap-02/veil-mud.jpg",
+    "shadow-following": "images/suckhoe-long/xom-bo-hoang-tap-02/shadow-following.jpg",
+    "dry-well": "images/suckhoe-long/xom-bo-hoang-tap-02/dry-well.jpg",
+    "bearers-walking": "images/suckhoe-long/xom-bo-hoang-tap-02/bearers-walking.jpg",
+    "lan-turning": "images/suckhoe-long/xom-bo-hoang-tap-02/lan-turning.jpg",
+    "ruined-courtyard": "images/suckhoe-long/xom-bo-hoang-tap-02/ruined-courtyard.jpg",
+    "lantern-beam": "images/suckhoe-long/xom-bo-hoang-tap-02/lantern-beam.jpg",
+    "minh-alert": "images/suckhoe-long/xom-bo-hoang-tap-02/minh-alert.jpg",
+    "banyan-gate": "images/suckhoe-long/xom-bo-hoang-tap-02/banyan-gate.jpg",
+    "ending-cliffhanger": "images/suckhoe-long/xom-bo-hoang-tap-02/ending-cliffhanger.jpg"
+  }
 }

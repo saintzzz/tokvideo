@@ -118,5 +118,17 @@
       "caption": "Sương dày phủ kín lối về đầu xóm.",
       "text": "Sương đêm đặc quánh kéo tới, nuốt chửng ánh đèn dầu yếu ớt của cả đoàn. Phía trước là khu vườn sau nhà cũ với những mô đất lạ, còn phía sau là những cái bóng đang tiến lại gần hơn. Đêm nay, đám cưới này còn chưa biết tìm đường nào thoát ra khỏi xóm bỏ hoang."
     }
-  ]
+  ],
+  "sceneImages": {
+    "shadow_mimic_path": "images/suckhoe-long/xom-bo-hoang-tap-03/shadow_mimic_path.jpg",
+    "communal_house_veranda": "images/suckhoe-long/xom-bo-hoang-tap-03/communal_house_veranda.jpg",
+    "elder_keeper_face": "images/suckhoe-long/xom-bo-hoang-tap-03/elder_keeper_face.jpg",
+    "abandoned_threshold": "images/suckhoe-long/xom-bo-hoang-tap-03/abandoned_threshold.jpg",
+    "cholera_burial_mound": "images/suckhoe-long/xom-bo-hoang-tap-03/cholera_burial_mound.jpg",
+    "procession_tense_halt": "images/suckhoe-long/xom-bo-hoang-tap-03/procession_tense_halt.jpg",
+    "ba_tu_ong_bay_whisper": "images/suckhoe-long/xom-bo-hoang-tap-03/ba_tu_ong_bay_whisper.jpg",
+    "lan_and_minh_alert": "images/suckhoe-long/xom-bo-hoang-tap-03/lan_and_minh_alert.jpg",
+    "treacherous_forest_bend": "images/suckhoe-long/xom-bo-hoang-tap-03/treacherous_forest_bend.jpg",
+    "night_mist_closing": "images/suckhoe-long/xom-bo-hoang-tap-03/night_mist_closing.jpg"
+  }
 }

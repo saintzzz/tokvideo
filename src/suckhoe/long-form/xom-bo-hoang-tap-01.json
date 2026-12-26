@@ -123,5 +123,16 @@
       "caption": "Bóng tối nuốt chửng lối mòn giữa rừng.",
       "text": "Ánh sáng cuối ngày tắt hẳn, bóng tối trùm xuống lối mòn ven rừng. Đám cưới mới đi được một đoạn của xóm bỏ hoang mà rắc rối đã ập tới. Khi màn đêm buông xuống hẳn, điều gì sẽ theo sau đoàn người?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "trampled_incense_path": "images/suckhoe-long/xom-bo-hoang-tap-01/trampled_incense_path.jpg",
+    "twilight_wedding_procession": "images/suckhoe-long/xom-bo-hoang-tap-01/twilight_wedding_procession.jpg",
+    "collapsed_thatch_roof": "images/suckhoe-long/xom-bo-hoang-tap-01/collapsed_thatch_roof.jpg",
+    "rotting_bamboo_fence": "images/suckhoe-long/xom-bo-hoang-tap-01/rotting_bamboo_fence.jpg",
+    "groom_spilled_tray": "images/suckhoe-long/xom-bo-hoang-tap-01/groom_spilled_tray.jpg",
+    "bride_anxious_gaze": "images/suckhoe-long/xom-bo-hoang-tap-01/bride_anxious_gaze.jpg",
+    "old_village_well": "images/suckhoe-long/xom-bo-hoang-tap-01/old_village_well.jpg",
+    "overgrown_courtyard": "images/suckhoe-long/xom-bo-hoang-tap-01/overgrown_courtyard.jpg",
+    "forest_edge_dusk": "images/suckhoe-long/xom-bo-hoang-tap-01/forest_edge_dusk.jpg"
+  }
 }
