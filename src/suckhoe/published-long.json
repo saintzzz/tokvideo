@@ -2207,12 +2207,14 @@
     "videoId": "3G3Ffr0A3ho",
     "publishedAt": "2026-12-26T16:00:51.158Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyujdtLaDXmcP76SOR4AaABAg"
   },
   "ban-tay-in-tap-04": {
     "videoId": "qCpECs8t6KA",
     "publishedAt": "2026-12-26T16:00:39Z",
     "locale": "vi",
-    "globalEp": 149
+    "globalEp": 149,
+    "pinnedCommentId": "UgyvsH3fbI4vHw2s1Vd4AaABAg"
   }
 }
