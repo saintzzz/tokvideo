@@ -116,5 +116,15 @@
       "caption": "Ánh sáng rạng đông soi lối đoàn rước dâu",
       "text": "Ánh sáng mờ đầu ngày rọi qua rặng tre, soi rõ con đường dẫn về phía làng quê bình yên. Đoàn rước dâu của Minh và Lan bước đi vững vàng, mang theo bài học nhớ đời về chữ tình và chữ nghĩa ở chốn rừng sâu. Xóm bỏ hoang lại chìm vào tĩnh lặng, nhưng oan khuất năm xưa cuối cùng cũng đã được khép lại."
     }
-  ]
+  ],
+  "sceneImages": {
+    "abandoned_shrine_midnight": "images/suckhoe-long/xom-bo-hoang-tap-05/abandoned_shrine_midnight.jpg",
+    "three_incense_sticks_flame": "images/suckhoe-long/xom-bo-hoang-tap-05/three_incense_sticks_flame.jpg",
+    "bride_groom_shaman_standoff": "images/suckhoe-long/xom-bo-hoang-tap-05/bride_groom_shaman_standoff.jpg",
+    "spectral_family_apparition": "images/suckhoe-long/xom-bo-hoang-tap-05/spectral_family_apparition.jpg",
+    "elder_do_guilt_exposed": "images/suckhoe-long/xom-bo-hoang-tap-05/elder_do_guilt_exposed.jpg",
+    "hidden_gold_chest_soil": "images/suckhoe-long/xom-bo-hoang-tap-05/hidden_gold_chest_soil.jpg",
+    "shaman_ritual_offering": "images/suckhoe-long/xom-bo-hoang-tap-05/shaman_ritual_offering.jpg",
+    "dawn_mist_clearing_path": "images/suckhoe-long/xom-bo-hoang-tap-05/dawn_mist_clearing_path.jpg"
+  }
 }

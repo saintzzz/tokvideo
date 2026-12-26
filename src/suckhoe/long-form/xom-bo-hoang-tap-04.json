@@ -122,5 +122,15 @@
       "caption": "Đoàn người bị vây kín lối thoát.",
       "text": "Đường ra đầu rừng đã bị bóng tối và những nhánh cây chằng chịt khép kín từ lúc nào. Cả đoàn rước dâu mắc kẹt giữa khu vườn sau nhà cũ với ánh đèn lồng sắp cạn dầu. Tiếng gọi khe khẽ vọng ra từ phía miếu hoang báo hiệu giờ quyết định sắp điểm."
     }
-  ]
+  ],
+  "sceneImages": {
+    "dug_grave_garden": "images/suckhoe-long/xom-bo-hoang-tap-04/dug_grave_garden.jpg",
+    "rotting_wedding_robe": "images/suckhoe-long/xom-bo-hoang-tap-04/rotting_wedding_robe.jpg",
+    "overgrown_backyard_path": "images/suckhoe-long/xom-bo-hoang-tap-04/overgrown_backyard_path.jpg",
+    "shaman_examining_soil": "images/suckhoe-long/xom-bo-hoang-tap-04/shaman_examining_soil.jpg",
+    "patriarch_gold_hoard": "images/suckhoe-long/xom-bo-hoang-tap-04/patriarch_gold_hoard.jpg",
+    "bride_groom_trembling": "images/suckhoe-long/xom-bo-hoang-tap-04/bride_groom_trembling.jpg",
+    "broken_fence_ruin": "images/suckhoe-long/xom-bo-hoang-tap-04/broken_fence_ruin.jpg",
+    "lantern_shadow_stalking": "images/suckhoe-long/xom-bo-hoang-tap-04/lantern_shadow_stalking.jpg"
+  }
 }
