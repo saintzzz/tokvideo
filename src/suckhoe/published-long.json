@@ -2221,13 +2221,15 @@
     "videoId": "oRVHTWgCYfg",
     "publishedAt": "2026-12-26T22:04:01.407Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxMDFVLaOgHUCtilPl4AaABAg"
   },
   "ban-tay-in-tap-05": {
     "videoId": "hseQKhAGkls",
     "publishedAt": "2026-12-26T22:03:54Z",
     "locale": "vi",
-    "globalEp": 150
+    "globalEp": 150,
+    "pinnedCommentId": "Ugzd8eEs7zdDVhbIZXt4AaABAg"
   },
   "thap-tram-nam-tap-01-teaser": {
     "videoId": "IfaaOkq1Ih8",
