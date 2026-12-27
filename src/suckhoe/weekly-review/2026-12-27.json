@@ -1,0 +1,278 @@
+{
+  "week": "2026-12-27",
+  "ranking": [
+    {
+      "arc": "hu-ma-ga",
+      "teaserViews": 354,
+      "longViews": 0.4,
+      "teaserLikes": 7.4,
+      "longComments": 11,
+      "episodes": 5
+    },
+    {
+      "arc": "den-dau-xanh",
+      "teaserViews": 342.4,
+      "longViews": 4.4,
+      "teaserLikes": 12.2,
+      "longComments": 1.2,
+      "episodes": 5
+    },
+    {
+      "arc": "ao-sen",
+      "teaserViews": 289.4,
+      "longViews": 11.4,
+      "teaserLikes": 2,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "buc-vai-do",
+      "teaserViews": 275,
+      "longViews": 15.8,
+      "teaserLikes": 2.8,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "ghe-mua-lu",
+      "teaserViews": 273,
+      "longViews": 4.2,
+      "teaserLikes": 3.2,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "nguoi-di-dan-mua",
+      "teaserViews": 262.6,
+      "longViews": 2,
+      "teaserLikes": 5.8,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "chiec-khan-trang",
+      "teaserViews": 256.6,
+      "longViews": 5,
+      "teaserLikes": 5,
+      "longComments": 2.4,
+      "episodes": 5
+    },
+    {
+      "arc": "ban-tay-in",
+      "teaserViews": 252,
+      "longViews": 5.2,
+      "teaserLikes": 4.6,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "ngo-mo-co",
+      "teaserViews": 250.8,
+      "longViews": 3.8,
+      "teaserLikes": 5.8,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "cau-khi",
+      "teaserViews": 249.8,
+      "longViews": 8.8,
+      "teaserLikes": 6.4,
+      "longComments": 3.8,
+      "episodes": 5
+    },
+    {
+      "arc": "chuong-chua",
+      "teaserViews": 233.33333333333334,
+      "longViews": 24.6,
+      "teaserLikes": 3.5,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "ong-tho-duc",
+      "teaserViews": 199.8,
+      "longViews": 7.8,
+      "teaserLikes": 1.8,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "loi-nguyen-gieng-cu",
+      "teaserViews": 190.2,
+      "longViews": 5.4,
+      "teaserLikes": 4,
+      "longComments": 11,
+      "episodes": 5
+    },
+    {
+      "arc": "cay-da",
+      "teaserViews": 150.8,
+      "longViews": 8.8,
+      "teaserLikes": 5.2,
+      "longComments": 2.4,
+      "episodes": 5
+    },
+    {
+      "arc": "ong-dat-cop",
+      "teaserViews": 111.8,
+      "longViews": 7.2,
+      "teaserLikes": 1.4,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "tieng-khan-phat",
+      "teaserViews": 79.8,
+      "longViews": 5.8,
+      "teaserLikes": 3,
+      "longComments": 1.2,
+      "episodes": 5
+    },
+    {
+      "arc": "quan-tai-troi",
+      "teaserViews": 76.8,
+      "longViews": 20,
+      "teaserLikes": 2.2,
+      "longComments": 2.6,
+      "episodes": 5
+    },
+    {
+      "arc": "dan-oc-den",
+      "teaserViews": 76.8,
+      "longViews": 3.6,
+      "teaserLikes": 2.4,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "hom-go-so",
+      "teaserViews": 70.8,
+      "longViews": 11,
+      "teaserLikes": 1.8,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "hon-ma",
+      "teaserViews": 57.8,
+      "longViews": 3.6,
+      "teaserLikes": 2.4,
+      "longComments": 8.8,
+      "episodes": 5
+    },
+    {
+      "arc": "khuc-song-trang",
+      "teaserViews": 57.6,
+      "longViews": 4,
+      "teaserLikes": 0.6,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "can-nha-rong",
+      "teaserViews": 48,
+      "longViews": 4.6,
+      "teaserLikes": 0.6,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "cai-guong-tho",
+      "teaserViews": 44.8,
+      "longViews": 11.6,
+      "teaserLikes": 1.2,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "xac-song",
+      "teaserViews": 39.2,
+      "longViews": 2.8,
+      "teaserLikes": 1,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "ben-do-cu",
+      "teaserViews": 33,
+      "longViews": 8.2,
+      "teaserLikes": 0.4,
+      "longComments": 1.2,
+      "episodes": 5
+    },
+    {
+      "arc": "dam-cuoi-do",
+      "teaserViews": 23.2,
+      "longViews": 4.8,
+      "teaserLikes": 0.4,
+      "longComments": 1,
+      "episodes": 5
+    },
+    {
+      "arc": "thap-tram-nam",
+      "teaserViews": 9.666666666666666,
+      "longViews": 13,
+      "teaserLikes": 0.3333333333333333,
+      "longComments": 0.3333333333333333,
+      "episodes": 3
+    },
+    {
+      "arc": "mieu-hoang",
+      "teaserViews": 7.2,
+      "longViews": 5.6,
+      "teaserLikes": 1,
+      "longComments": 8,
+      "episodes": 5
+    },
+    {
+      "arc": "dung-tra-loi",
+      "teaserViews": 2,
+      "longViews": 0.8,
+      "teaserLikes": 1,
+      "longComments": 11,
+      "episodes": 5
+    },
+    {
+      "arc": "chuyen-do-dem",
+      "teaserViews": 1.4,
+      "longViews": 2.4,
+      "teaserLikes": 1,
+      "longComments": 10,
+      "episodes": 5
+    },
+    {
+      "arc": "dem-kham-liem",
+      "teaserViews": 0.4,
+      "longViews": 0,
+      "teaserLikes": 1,
+      "longComments": 10.8,
+      "episodes": 5
+    }
+  ],
+  "directives": {
+    "generatedAt": "2026-12-27T18:23:32.500Z",
+    "preferMotifs": [
+      "hu-ma-ga",
+      "den-dau-xanh",
+      "ao-sen"
+    ],
+    "avoidMotifs": [
+      "dung-tra-loi",
+      "chuyen-do-dem",
+      "dem-kham-liem"
+    ],
+    "motifHints": [
+      "vong",
+      "bóng",
+      "thầy",
+      "sông"
+    ],
+    "gapHints": [],
+    "notes": [
+      "Top motif: hu-ma-ga (354 avg teaser views)",
+      "Avoid: dung-tra-loi, chuyen-do-dem, dem-kham-liem - teasers averaging under 5 views",
+      "Market hints (3w VN \"truyện ma\" meta): vong, bóng, thầy, sông"
+    ]
+  }
+}
