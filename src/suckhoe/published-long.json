@@ -2235,13 +2235,15 @@
     "videoId": "IfaaOkq1Ih8",
     "publishedAt": "2026-12-27T02:19:15.362Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugy2Q7vBu_2u0q87lRN4AaABAg"
   },
   "thap-tram-nam-tap-01": {
     "videoId": "OQLy7R5Elqk",
     "publishedAt": "2026-12-27T02:19:06Z",
     "locale": "vi",
-    "globalEp": 151
+    "globalEp": 151,
+    "pinnedCommentId": "UgwsPt4z2Ev3Px_kmm54AaABAg"
   },
   "thap-tram-nam-tap-02-teaser": {
     "videoId": "GoH-Ys15LRw",
