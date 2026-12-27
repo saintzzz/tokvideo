@@ -2249,24 +2249,28 @@
     "videoId": "GoH-Ys15LRw",
     "publishedAt": "2026-12-27T09:31:03.379Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugy9cIfWAVutHLZ_-Ud4AaABAg"
   },
   "thap-tram-nam-tap-02": {
     "videoId": "RYiUpr4SahA",
     "publishedAt": "2026-12-27T09:31:19Z",
     "locale": "vi",
-    "globalEp": 152
+    "globalEp": 152,
+    "pinnedCommentId": "Ugxa8NaNikvHw_HrscF4AaABAg"
   },
   "thap-tram-nam-tap-03-teaser": {
     "videoId": "3jPO0dKZyVs",
     "publishedAt": "2026-12-27T14:04:46.383Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugz8rh40171Qk7RScwJ4AaABAg"
   },
   "thap-tram-nam-tap-03": {
     "videoId": "MdaI2Gh9mAY",
     "publishedAt": "2026-12-27T14:04:42Z",
     "locale": "vi",
-    "globalEp": 153
+    "globalEp": 153,
+    "pinnedCommentId": "Ugy__dHQJzi4pCKKhsp4AaABAg"
   }
 }
