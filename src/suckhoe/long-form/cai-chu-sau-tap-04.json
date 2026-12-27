@@ -1,0 +1,122 @@
+{
+  "id": "cai-chu-sau-tap-04",
+  "arc": "cai-chu-sau",
+  "arcTitle": "CÁI CHÙ SÂU",
+  "episode": 4,
+  "slug": "cai-chu-sau-tap-04",
+  "title": "Nợ Ruộng Đòi Nửa Thân - Bóng Lệch Kéo Lê Trên Gạch Lạnh",
+  "description": "Lời nguyền cái chù sâu lan sang kẻ từng hưởng lợi từ món nợ ruộng cũ, khiến nửa người kia co rút đau đớn mỗi lúc nghe tiếng quẫy nước dưới giếng và tiếng gà gáy canh khuya. Vong hồn nửa thân lệch hiện hình rõ nét hơn trong phòng thờ để kéo lê chân đòi lại phần đời bị cướp. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-chu-sau"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Half-bodied shadow entity dragging a stiff leg across cold dark floor tiles near an ancient altar cabinet",
+    "Twisted cramped hand and pale stiff shoulder showing dark bruise marks beside an iron latch in dim candlelight",
+    "Dark water ripples inside a stone village well reflecting a tilted half-human silhouette at midnight"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese corpse-like ghost with half a paralyzed stiffened face and dead eyes staring from shadow, one half of its body crooked and dragging as if half-paralyzed, eerie rural candlelight on wet skin.",
+  "thumbTitle": "NỢ NỬA THÂN",
+  "scenePrompts": {
+    "khuon_mat_co_rut": "Close-up cinematic shot of an elderly Vietnamese man in a traditional dark shirt lying on a wooden bed at night, face contorted in agonizing muscle spasm on one side, sweat glistening under dim oil lamp light, gritty photorealistic horror film style",
+    "cua_so_dem_khuya": "Cinematic night shot looking through weathered wooden window slats into a dark Vietnamese courtyard, faint mist, eerie shadows, moody low-key lighting, photorealistic film grain",
+    "san_gieng_dem": "Dark atmospheric shot of an old moss-covered stone well in a rural Vietnamese village at midnight, black water surface with subtle ripples, faint lantern glow in distance, photorealistic horror cinema",
+    "phong_tho_toi": "Dimly lit traditional Vietnamese ancestral worship room at night, carved dark wood altar cabinet, brass incense burner with thin smoke, cold brick floor tiles, oppressive shadows, photorealistic",
+    "bong_ma_lech": "Terrifying cinematic silhouette of a lopsided half-bodied ghost dragging a rigid leg across cold dark square brick tiles in a dimly lit ancestral hall, eerie rim light, photorealistic horror",
+    "canh_tu_go_cu": "Close-up of an old dark wood cabinet door and iron latch in a dimly lit altar room, faint damp mud stain near the base, tense suspenseful lighting, photorealistic",
+    "ban_tay_co_rut": "Close-up of a man's trembling hand gripping a woven sedge mat tightly during a painful cramp, dark veins and pale skin under dim yellow light, photorealistic",
+    "thang_co_tren_giuong": "A young Vietnamese boy lying stiffly on a wooden bed in a dim room, half his body rigid and motionless, worried expression, quiet tense atmosphere, photorealistic",
+    "ong_thay_cung_dem": "An elderly Vietnamese ritual master with a serious grave expression holding a small brass bell and incense in a dimly lit room, shadow on the wall, photorealistic",
+    "ruong_dat_dem_suong": "Dark rural Vietnamese rice paddies under night mist and pale moonlight, quiet eerie atmosphere, low-key cinematic photography"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "khuon_mat_co_rut",
+      "caption": "Nửa mặt ông bá giật ngược giữa đêm",
+      "text": "Nửa mặt ông bá giật ngược. Vai phải co rút sái cổ. Miệng méo xệch không bật nổi tiếng kêu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cua_so_dem_khuya",
+      "caption": "Ai gọi tên ông ngoài sân đêm?",
+      "text": "Ai gọi ông giữa canh khuya? Vì sao lời nguyền cái chù sâu lại quật ngã người chưa từng chạm tủ?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "san_gieng_dem",
+      "caption": "Tiếng quẫy nước dưới giếng vang lên",
+      "text": "Dưới giếng có tiếng quẫy nước. Gà canh ba gáy rát cổ. Máu dồn lên nửa người ông bá lạnh buốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thang_co_tren_giuong",
+      "caption": "Nửa người thằng Cò vẫn cứng đờ",
+      "text": "Ở buồng bên, thằng Cò vẫn nằm cứng đờ nửa người từ hôm mở cái chù sâu sau bàn cổ. Tới canh khuya hôm nay, tiếng ằng hặc đau đớn của ông bá vọng sang khiến mồ hôi vã ra ướt đẫm chiếu cói."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ruong_dat_dem_suong",
+      "caption": "Mảnh ruộng hai sào lấy từ nợ cũ",
+      "text": "Dân làng xóm Bến ai cũng biết ông bá từng siết hai sào ruộng bờ ao của người thợ mộc năm xưa. Ruộng cấy mấy vụ lúa đỏ au hạt gạo, giờ lại thành sợi dây trói chặt nửa thân ông vào cơn đau xé thịt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ban_tay_co_rut",
+      "caption": "Gân tay ông bá nổi cuộn vì đau",
+      "text": "Mỗi lần tiếng nước vỗ bồm bộp dưới đáy giếng làng dội lên, bắp chân và cánh tay ông bá lại vặn xoắn như bị bẻ gập. Ông bấu chặt mép chiếu, móng tay cắm sâu vào sợi cói mà không dám gọi con cháu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "san_gieng_dem",
+      "caption": "Nước giếng xao động đúng giờ gà gáy",
+      "text": "Con gà trống già trong chuồng vỗ cánh gáy một tiếng chát chúa rồi im bặt. Mặt nước giếng làng ngoài ngõ bỗng sủi bọt lăn tăn, y như có bàn tay lạnh ngắt đang vùng vẫy dưới lớp bùn đen."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phong_tho_toi",
+      "caption": "Gian thờ tỏa hơi lạnh tanh bùn",
+      "text": "Trong căn nhà thờ cổ, nén nhang trên bàn cổ cháy sém một bên, khói quẩn thành vòng tròn rồi tắt ngấm. Hơi lạnh tanh mùi bùn ao len qua khe vách, thấm thấu vào từng viên gạch đỏ đã cũ mòn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bong_ma_lech",
+      "caption": "Bóng lệch kéo chân trên gạch lạnh",
+      "text": "Từ góc khuất sau tủ thờ, một bóng hình nửa thân lệch nghiêng hiện ra rõ mồn một giữa ánh sáng mờ đục. Nó kéo lê một bên chân cứng đờ trên nền gạch lạnh, phát ra tiếng sột soạt khô khốc nghe rợn sống lưng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "canh_tu_go_cu",
+      "caption": "Cái chù sâu rung nhẹ sau cánh tủ",
+      "text": "Cánh tủ gỗ cũ khẽ rùng mình dù gió ngoài sân đã lặng. Cái chù sâu nằm im sau bàn cổ dường như đang nhả ra từng luồng oán khí bám riết lấy kẻ từng hưởng lợi từ tờ giấy nhường ruộng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ong_thay_cung_dem",
+      "caption": "Thầy cúng nhận ra nợ máu chưa trả",
+      "text": "Ông thầy cúng bản làng lắc đầu thở dài khi nhìn quẻ dịch đổ nghiêng về thủy và thổ. Ông bảo phần đời bị cướp mất của người thợ mộc oan khuất đang đòi lại từng tấc thịt, từng sào đất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bong_ma_lech",
+      "caption": "Bóng ma dừng lại trước cửa buồng",
+      "text": "Bóng đen nửa thân lệch dừng khựng trước ngưỡng cửa buồng ông bá, nửa vai xệ xuống như mang gánh nặng ngàn cân. Tiếng kéo chân trên nền gạch lạnh bỗng ngừng bặt, nhường chỗ cho tiếng thở dốc khò khè."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "khuon_mat_co_rut",
+      "caption": "Ông bá lắp bắp hé lộ kẻ đứng sau",
+      "text": "Giữa cơn co giật điên dại, ông bá ú ớ bật ra mấy tiếng rời rạc nhắc tới người đứng đầu dòng họ. Hóa ra tờ giấy nhường ruộng năm xưa không chỉ có lợi cho mình ông mà còn có kẻ cầm trịch đứng giật dây."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "san_gieng_dem",
+      "caption": "Miệng giếng làng gọi tên kẻ chủ mưu",
+      "text": "Tiếng quẫy nước dưới giếng lại dội lên dồn dập, từng đợt sóng nhỏ đập vào thành đá rêu phong. Vong hồn nửa thân lệch đã chỉ thẳng mặt kẻ chủ mưu thực sự, chờ đến đêm đối chất để đòi lại công bằng."
+    }
+  ]
+}

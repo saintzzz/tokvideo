@@ -1,0 +1,122 @@
+{
+  "id": "cai-chu-sau-tap-01",
+  "arc": "cai-chu-sau",
+  "arcTitle": "CÁI CHÙ SÂU",
+  "episode": 1,
+  "slug": "cai-chu-sau-tap-01",
+  "title": "Chạm Chù Sâu Lạnh Ngắt - Nửa Người Cứng Đờ Canh Ba",
+  "description": "Đêm cúng giỗ vắng người, thằng Cò lén mở cánh tủ gỗ cũ sau bàn cổ ở gian thờ làng. Ngón tay vừa chạm vào cái chù sâu lạnh ngắt thì nửa người bên trái đột ngột cứng đờ đúng lúc gà gáy canh ba. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-chu-sau"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "an icy dark antique brass drawer pull on weathered dark wood with a faint purplish finger bruise mark",
+    "a pale stiffened left hand and shoulder frozen beside a dark carved ancestral altar cabinet in shadows",
+    "a bruised purplish five-finger grip mark on pale skin under dim oil lamp light"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese corpse-like ghost with half a paralyzed stiffened face and dead eyes staring from shadow, one half of its body crooked and dragging as if half-paralyzed, eerie rural candlelight on wet skin.",
+  "thumbTitle": "LIỆT NỬA NGƯỜI",
+  "scenePrompts": {
+    "altar_cabinet_night": "Photorealistic cinematic shot inside an old Vietnamese ancestral hall at night, dark carved wooden altar table in foreground, old wooden cabinet behind it slightly ajar, warm flickering oil lamp casting deep shadows, moody film grain, 35mm lens",
+    "icy_drawer_pull": "Photorealistic cinematic close-up of a cold weathered dark metal drawer pull on an ancient wooden cabinet inside a dim Vietnamese shrine room, condensation and eerie shadow, dramatic chiaroscuro lighting, shallow depth of field",
+    "co_frozen_hand": "Photorealistic cinematic medium close-up of a young Vietnamese man in dark traditional linen clothes frozen stiff on his left side beside a dark wooden cabinet in a dim room, tense expression, cold blue-green rim light mixed with warm candle glow",
+    "midnight_rooster_lane": "Photorealistic cinematic night scene along a narrow muddy Vietnamese village lane outside an old wall, thick mist, dim lantern light in distance, eerie quiet atmosphere, moody dark tones, cinematic film look",
+    "ancestral_hall_offering": "Photorealistic cinematic wide shot of a quiet traditional Vietnamese clan hall after a memorial feast, plates of boiled chicken, sticky rice and incense smoke on a wooden altar, dim shadows in corners, realistic textures",
+    "co_bedroom_lamp": "Photorealistic cinematic interior shot of a rustic Vietnamese village bedroom at night, mosquito net, wooden bed, small oil lamp on a low table, heavy tense atmosphere, shadows stretching across the wall",
+    "morning_bruised_shoulder": "Photorealistic cinematic close-up of a young Vietnamese man's bare left shoulder in early morning daylight filtering through wooden shutters, distinct dark purplish bruise marks shaped like tight fingers gripping the skin, realistic skin texture",
+    "family_whispering_hall": "Photorealistic cinematic medium shot of older Vietnamese family members whispering anxiously near a dark wooden altar cabinet in a dim ancestral hall, tense expressions, hushed mood, natural film shadows",
+    "locked_cabinet_door": "Photorealistic cinematic shot of an old dark wooden cabinet door shut tightly behind a carved altar table in a dimly lit Vietnamese ancestral room, incense curling upward, heavy foreboding mood, 35mm photography",
+    "village_courtyard_dawn": "Photorealistic cinematic early morning scene in a quiet northern Vietnamese village courtyard, wet brick ground, old tiled roof eaves, pale mist lifting, somber quiet atmosphere"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "icy_drawer_pull",
+      "caption": "Ngón tay chạm cái chù sâu lạnh ngắt",
+      "text": "Ngón tay vừa chạm vào cái chù sâu lạnh ngắt. Nửa người bên trái lập tức cứng đờ. Thằng Cò không rút tay ra được."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_frozen_hand",
+      "caption": "Cái gì đang giữ chặt nửa thân nó?",
+      "text": "Cái gì đang giữ chặt nửa thân nó? Cánh tủ gỗ cũ khép hờ. Thứ lạnh buốt kia không phải sắt nguội."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midnight_rooster_lane",
+      "caption": "Gà gáy canh ba ngoài ngõ làng Vải",
+      "text": "Gà gáy canh ba vang lên ngoài ngõ làng Vải. Tiếng gáy nghe như tiếng gọi vong giữa đêm khuya. Tối nay là đêm cúng giỗ vắng người trong nhà thờ cổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ancestral_hall_offering",
+      "caption": "Cỗ cúng giỗ tàn, hương sắp lụi",
+      "text": "Chiều hôm đó, nhà thờ họ ở làng Vải làm giỗ chạp xong sớm. Mâm xôi gà luộc và đĩa bánh chưng đã dọn bớt, chỉ còn vài nén hương tàn nghi ngút khói. Bà con lục tục ra về vì sợ sương đêm xuống lạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_cabinet_night",
+      "caption": "Cò lén mở tủ sau bàn cổ",
+      "text": "Thằng Cò ở lại dọn dẹp muộn rồi nảy lòng tò mò. Nó rón rén bước qua bàn cổ, lén mở cánh tủ gỗ cũ kê sát vách sau. Tủ thờ vốn dĩ cấm trẻ con động tới, nhất là vào giờ khuya khoắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "icy_drawer_pull",
+      "caption": "Chù sâu bám rít da thịt",
+      "text": "Vừa kéo nhẹ ngăn tủ, ngón trỏ của Cò chạm trúng cái chù sâu gắn trên mép gỗ. Hơi lạnh từ cái chù sâu bốc lên buốt tận xương tủy, bám rít lấy da thịt. Cò định giật tay lại thì vai trái và chân trái nặng trịch như đổ chì."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_frozen_hand",
+      "caption": "Nửa người trái cứng như gỗ mục",
+      "text": "Nửa người bên phải của thằng Cò vẫn run bần bật, còn nửa bên trái im phăng phắc như khúc gỗ mục. Miệng nó mấp máy định gọi nhưng cổ họng nghẹn ứ, không bật nổi một tiếng. Ánh đèn dầu hắt lên mặt nó trắng bệch dưới bóng tối gian thờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midnight_rooster_lane",
+      "caption": "Tiếng gà canh ba dội vào ngõ vắng",
+      "text": "Đúng lúc ấy, tiếng gà trống gáy canh ba dội thẳng từ đầu ngõ vào sân nhà thờ. Tiếng gáy kéo dài, lạc giọng như người đang gọi hồn ai ngoài cổng. Cò cảm giác có luồng gió lùa qua vách gỗ, lướt sượt ngang vai trái tê dại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_bedroom_lamp",
+      "caption": "Cố lê nửa thân về buồng ngủ",
+      "text": "Bằng chút sức tàn của nửa thân lành lặn, Cò lê từng bước khỏi gian thờ. Chân trái nó quệt nặng nề trên nền gạch đỏ, phát ra tiếng sột soạt rợn người. Về tới buồng ngủ cạnh ngọn đèn dầu nhỏ, nó ngã vật xuống giường mà chân tay bên trái không thể co duỗi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_courtyard_dawn",
+      "caption": "Sáng bạch, nửa người vẫn tê liệt",
+      "text": "Tới sáng bạch, sương mù phủ kín sân gạch làng Vải. Người nhà gọi Cò dậy ăn cháo trắng dưa cà nhưng nó nằm bất động. Nửa người bên trái của nó vẫn cứng đờ, mất hết cảm giác khi bị véo mạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "morning_bruised_shoulder",
+      "caption": "Vết bầm dấu ngón tay kẹp chặt",
+      "text": "Khi kéo vạt áo sơ mi xô lệch ra, cả nhà chết lặng. Trên vai trái tê liệt của Cò nổi rõ vệt bầm tím sẫm màu. Vết bầm in hằn từng dấu ngón tay kẹp chặt như thể có bàn tay vô hình bóp giữ suốt đêm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "family_whispering_hall",
+      "caption": "Cả nhà giấu kín chuyện phạm kỵ",
+      "text": "Nhìn vết bầm hình ngón tay kẹp trên vai con, cha mẹ Cò tái mặt vì hiểu ngay chuyện phạm kỵ. Ở làng này, đụng vào đồ kỵ trong gian thờ ngày giỗ mà sinh tai ương là điều cực kỳ xấu hổ. Cả nhà vội đóng kín cửa buồng, dặn nhau giấu kín chuyện này, tuyệt đối không để hàng xóm hay họ hàng hay biết."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "locked_cabinet_door",
+      "caption": "Cánh tủ sau bàn cổ vẫn khép kín",
+      "text": "Ban ngày, nhà thờ họ vẫn im ắng dưới làn khói hương nhang vòng. Cánh tủ gỗ cũ sau bàn cổ đã được cài chốt lại, nhìn bề ngoài chẳng có gì lạ. Nhưng từ sau đêm ấy, nửa người liệt của Cò cứ lạnh dần như nước giếng sâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "midnight_rooster_lane",
+      "caption": "Đêm xuống, nỗi ám ảnh bắt đầu",
+      "text": "Chuyện giấu kín càng làm không khí trong nhà nặng trĩu qua từng canh giờ. Cứ đến lúc trời sập tối, cái lạnh trên vai trái Cò lại lan xuống hông và bắp chân. Đêm đầu tiên mới chỉ là lời cảnh báo cho những ngày kinh hoàng sắp tới."
+    }
+  ]
+}

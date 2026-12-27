@@ -1,0 +1,121 @@
+{
+  "id": "cai-chu-sau-tap-02",
+  "arc": "cai-chu-sau",
+  "arcTitle": "CÁI CHÙ SÂU",
+  "episode": 2,
+  "slug": "cai-chu-sau-tap-02",
+  "title": "Bóng Nửa Thân Bên Giếng Đá - Mùi Tanh Dưới Gầm Bàn Cổ",
+  "description": "Nửa người thằng Cò dần mất cảm giác lạnh buốt, còn ngoài sân giếng lại có bóng đen nửa thân lệch nghiêng lướt qua mỗi rạng sáng. Ông thầy cúng bản làng vào cuộc xem quẻ và ngửi thấy mùi tanh bùn dưới gầm bàn cổ cùng dấu vết kẻ chết oan giấu sau vách tủ thờ. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-chu-sau"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A lopsided half-shadow figure leaning over a mossy stone village well at dawn beside a fallen white rooster",
+    "A half-paralyzed pale hand with dark fingertip bruises gripping a cold wooden altar latch",
+    "Muddy fish-like stench and damp straw marks behind a dark wooden altar cabinet"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese corpse-like ghost with half a paralyzed stiffened face and dead eyes staring from shadow, one half of its body crooked and dragging as if half-paralyzed, eerie rural candlelight on wet skin.",
+  "thumbTitle": "BÓNG LỆCH BỜ GIẾNG",
+  "scenePrompts": {
+    "co_bed_morning": "Photorealistic cinematic Vietnamese village bedroom at dawn, young boy lying stiff on a woven bamboo mat with left side frozen, dim morning light through wooden shutters, moody folk horror",
+    "well_yard_dawn": "Photorealistic cinematic old northern Vietnamese stone village well at early dawn, wet mossy bricks, fallen white rooster on damp flagstone, eerie mist, folk horror lighting",
+    "half_shadow_well": "Photorealistic cinematic dark lopsided half-body shadow figure slinking across a wet stone well yard before sunrise, distorted silhouette, moody low-key Vietnamese ghost atmosphere",
+    "ancestral_hall_day": "Photorealistic cinematic ancient Vietnamese ancestral worship hall, dark carved wooden altar table, old lacquered cabinet behind it, incense smoke, somber atmospheric lighting",
+    "under_altar_mud": "Photorealistic cinematic close-up under a low wooden altar table in an old Vietnamese house, damp dark earth with faint muddy streaks, shadows, eerie folk horror detail",
+    "cabinet_back_wall": "Photorealistic cinematic gap behind an old wooden altar cabinet in a dim Vietnamese room, dusty wooden wall planks, faint damp scratch marks and old reed mat fibers, suspenseful lighting",
+    "shaman_ritual_table": "Photorealistic cinematic Vietnamese folk shaman sitting by a low wooden table with betel leaves, brass bowl, and burning incense sticks, dim room, serious ritual atmosphere",
+    "kitchen_porridge_pot": "Photorealistic cinematic rustic Vietnamese village kitchen at dusk, clay pot over glowing wood embers, bowl of plain rice porridge and pickled mustard greens, warm dim light",
+    "village_lane_night": "Photorealistic cinematic narrow muddy Vietnamese village lane late at night, dark bamboo hedges, dim moonlight, quiet eerie stillness, folk horror cinematography"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "well_yard_dawn",
+      "caption": "Con gà gáy đầu đàn gục chết bên giếng.",
+      "text": "Con gà trống tía gáy đầu đàn gục chết ngay trên bờ giếng đá. Mỏ nó còn hé mở giữa vũng rêu ướt. Máu không chảy ra ngoài."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "half_shadow_well",
+      "caption": "Bóng đen nửa thân lệch lướt qua giếng.",
+      "text": "Ai đã kéo lê nửa thân người lệch nghiêng qua sân giếng lúc gà gáy sớm? Cái bóng ấy chỉ có một bên vai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_bed_morning",
+      "caption": "Nửa người thằng Cò dần mất cảm giác.",
+      "text": "Trong buồng, thằng Cò nằm im trên chiếu cói. Nửa người bên trái của nó không còn biết đau khi tôi véo mạnh. Da thịt lạnh ngắt như đá dưới đáy giếng. Vết bầm tím hình ngón tay trên vai vẫn hằn rõ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen_porridge_pot",
+      "caption": "Bát cháo loãng và dưa muối ngày liệt.",
+      "text": "Sáng hôm sau, nhà tôi chẳng dám mổ gà cúng ồn ào vì sợ làng xóm dị nghị. Tôi nấu nồi cháo trắng loãng trên bếp củi, dọn thêm đĩa dưa cải muối chua cho cả nhà ăn lót dạ. Tay trái thằng Cò đặt trên đùi cứ trơ ra như khúc gỗ mục."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_bed_morning",
+      "caption": "Chân trái thằng Cò không nhấc nổi.",
+      "text": "Đến trưa, tôi đỡ thằng Cò ngồi dậy thử bước xuống nền đất. Chân phải nó còn trụ được, nhưng chân trái sụm xuống ngay. Nó nhìn tôi bằng đôi mắt trũng sâu, giọng khàn đặc như nghẹn bùn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_lane_night",
+      "caption": "Đêm xuống, bóng lệch lại qua ngõ.",
+      "text": "Chạng vạng ở xóm Đoài, gió thổi xào xạc qua lũy tre già. Cứ đến lúc gà trống cất tiếng gáy canh sớm, ngoài sân giếng lại vang lên tiếng sột soạt kỳ lạ. Cái bóng nửa thân lệch nghiêng lại trườn qua mặt nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_yard_dawn",
+      "caption": "Xác gà trống nằm lạnh trên rêu ướt.",
+      "text": "Sáng tinh mơ, tôi ra sân giếng thì thấy xác con gà trống tía nằm cứng đờ bên thành đá. Lông cổ nó xù lên, mắt trợn trắng dã nhìn thẳng lên trời. Chẳng có vết cắn nào của chồn cáo hay chó dữ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ancestral_hall_day",
+      "caption": "Mời thầy cúng về gian thờ cổ.",
+      "text": "Biết chuyện chẳng lành, tôi giấu kỹ chuyện thằng Cò chạm vào cái chù sâu trong tủ thờ. Tôi lén sang đầu xóm mời ông thầy cúng cả làng về xem quẻ. Gian thờ cổ hôm ấy hương khói trầm mặc đến rợn người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_ritual_table",
+      "caption": "Ông thầy cúng gieo quẻ xem điềm.",
+      "text": "Ông thầy cúng ngồi trước án thư nhỏ, đặt lá trầu, chén nước và nén nhang đang cháy dở. Ông nhắm mắt nhẩm kinh, ngón tay gõ nhịp đều trên mặt gỗ. Một lúc lâu, ông mở mắt nhìn thẳng vào chiếc bàn cổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "under_altar_mud",
+      "caption": "Mùi tanh bùn bốc lên dưới gầm bàn.",
+      "text": "Ông thầy cúng cúi sát xuống gầm bàn cổ rồi hít nhẹ một hơi. Mùi tanh bùn sền sệt bốc lên giữa gian nhà khô ráo, lẫn với hơi ẩm của nước ao tù. Dưới lớp gạch lát có vệt bùn đen kéo dài về phía sau."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cabinet_back_wall",
+      "caption": "Dấu vết người chết oan sau vách tủ.",
+      "text": "Soi đèn dầu vào khe hẹp sau vách tủ thờ, chúng tôi thấy những vệt cào xước mờ trên gỗ cũ. Có sợi chiếu mục vướng lại cùng vết bùn khô bám chặt. Dường như từng có người bị liệt nửa người nằm giấu ở đây trước khi chết oan."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ancestral_hall_day",
+      "caption": "Vách tủ thờ giữ bí mật máu bùn.",
+      "text": "Gian thờ làng vốn thờ tổ tiên bao đời, cớ sao sau tủ lại có dấu bùn tanh của kẻ chết oan? Ông thầy cúng vuốt râu im lặng, ánh mắt đăm chiêu nhìn cánh cửa tủ gỗ. Lời nguyền cái chù sâu dường như gắn chặt với xác người xưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_bed_morning",
+      "caption": "Cơn tê buốt lan thêm lên ngực.",
+      "text": "Chiều hôm đó, thằng Cò kêu lạnh buốt chạy dọc từ hông lên tới bả vai. Nửa người bên trái của nó cứng đờ hơn buổi sáng, tiếng thở nặng nề từng nhịp. Tôi ngồi bên cạnh mà lòng thắt lại vì lo sợ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well_yard_dawn",
+      "caption": "Nước giếng xao động giữa đêm khuya.",
+      "text": "Đêm xuống, mặt giếng làng im phăng phắc dưới ánh trăng mờ. Bỗng nước dưới đáy giếng khẽ động như có vật nặng cựa quậy. Rồi bóng nửa thân lệch lại hiện ra bên bờ đá, chờ ngày mai đào sâu tìm cốt."
+    }
+  ]
+}

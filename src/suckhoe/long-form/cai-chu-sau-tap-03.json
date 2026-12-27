@@ -1,0 +1,128 @@
+{
+  "id": "cai-chu-sau-tap-03",
+  "arc": "cai-chu-sau",
+  "arcTitle": "CÁI CHÙ SÂU",
+  "episode": 3,
+  "slug": "cai-chu-sau-tap-03",
+  "title": "Hài Cốt Sau Tủ Thờ - Giấy Nhường Ruộng Nhuốm Bùn",
+  "description": "Đào nền sau tủ thờ để trấn yểm, dân làng lật mở bộ hài cốt quấn chiếu rách mang nửa xương sườn gãy gập. Món nợ ruộng đất năm xưa dần lộ mặt khi kẻ đứng đầu dòng họ tái mét vì nỗi sợ bị đòi nợ. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-chu-sau"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A skeletal human ribcage half-crushed and bent sharply inside a torn woven sedge mat dug from dark damp soil",
+    "An old yellowed land-transfer deed stained with black pond mud and faint thumbprint marks beside a cold iron pestel",
+    "A trembling elderly clan patriarch recoiling in terror in front of a wooden altar cabinet with damp mud seeping underneath"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese corpse-like ghost with half a paralyzed stiffened face and dead eyes staring from shadow, one half of its body crooked and dragging as if half-paralyzed, eerie rural candlelight on wet skin.",
+  "thumbTitle": "HÀI CỐT SAU TỦ",
+  "scenePrompts": {
+    "excavated_pit_altar": "Photorealistic cinematic shot inside a dim Vietnamese ancestral hall at night, a freshly dug earthen pit behind a dark wooden altar cabinet, oil lamp casting harsh shadows on wet soil and brick edges, eerie atmosphere, 35mm film grain",
+    "torn_mat_bones": "Close-up photorealistic cinematic shot of a torn old woven sedge mat partially buried in dark wet earth, human bones and half-bent fractured ribs visible through the rotting weave, dim flickering lantern light, haunting rural mood",
+    "shaman_chanting": "Photorealistic cinematic shot of an elderly Vietnamese folk shaman in traditional dark attire kneeling by a dug hole near an altar, holding brass bells and incense smoke curling in dim candlelight, tense superstitious atmosphere",
+    "patriarch_panic": "Photorealistic cinematic medium shot of an old Vietnamese clan patriarch in dark tunic standing near a wooden cabinet, pale face sweating with fear and guilt, harsh chiaroscuro lighting from a flickering oil lamp",
+    "muddy_deed_closeup": "Photorealistic cinematic close-up of an aged handwritten Vietnamese land deed smeared with dark mud and old stains resting on damp wooden planks beside an old iron pestle, dim moody lighting",
+    "village_well_night": "Photorealistic cinematic night shot of an ancient stone village well in northern Vietnam shrouded in mist, dark water surface reflecting dim light, quiet eerie rural courtyard, realistic shadows",
+    "altar_cabinet_shadow": "Photorealistic cinematic shot of a dark carved wooden altar cabinet in a quiet ancestral room, faint damp mud trail along the base and an eerie lopsided shadow stretching across the floor tiles",
+    "co_paralyzed_bed": "Photorealistic cinematic shot of a young Vietnamese villager lying stiffly on a wooden bed in a dimly lit rural room, left side rigid with a dark bruise on the shoulder, oil lamp glowing softly",
+    "incense_smoke_ritual": "Photorealistic cinematic shot of thick incense smoke rising before an ancestral tablet and wooden cabinet in a dark hall, glowing embers and deep shadows, solemn haunting atmosphere",
+    "dawn_courtyard_mist": "Photorealistic cinematic early morning shot of a quiet Vietnamese brick courtyard and tiled roof eaves in pale mist, faint rooster silhouette in the distance, cool pre-dawn light"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "torn_mat_bones",
+      "caption": "Xẻng chạm manh chiếu rách dưới nền đất.",
+      "text": "Lưỡi xẻng khua keng trúng vật cứng. Đất đen bết lại như bùn giếng. Một góc chiếu rách lòi ra. Bên dưới là nửa khung xương sườn gãy gập."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "excavated_pit_altar",
+      "caption": "Ai chôn xác người dưới nền nhà thờ?",
+      "text": "Ai giấu bộ hài cốt ngay sau tủ thờ? Vì sao nửa xương sườn lại gãy gập? Người nằm dưới đất ấy chết oan thế nào?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_chanting",
+      "caption": "Đêm đào đất trấn yểm sau tủ thờ làng.",
+      "text": "Đó là đêm thứ ba ở làng Bến Nứa. Thầy cúng Năm đào sâu nền sau tủ thờ để trấn yểm cho thằng Cò. Mùi bùn tanh sộc lên nồng nặc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_paralyzed_bed",
+      "caption": "Nửa người thằng Cò cứng đờ trên giường.",
+      "text": "Ở buồng trong, thằng Cò nằm im như khúc gỗ. Bên trái của nó cứng đờ, vệt bầm dấu tay trên vai sẫm đen hơn mỗi canh. Nó rên khẽ từng tiếng đứt quãng khi nghe tiếng cuốc đào vọng vào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "torn_mat_bones",
+      "caption": "Hài cốt quấn chiếu lòi nửa xương sườn.",
+      "text": "Dưới ánh đèn dầu leo lét, mảnh chiếu mục nát rách bươm quanh bộ hài cốt. Nửa lồng ngực bị bẻ gập xuống, khớp xương lệch hẳn sang một bên. Thầy Năm khựng tay xẻng, sắc mặt biến hẳn khi ngửi thấy mùi rêu giếng bám chặt từng đốt xương."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_night",
+      "caption": "Món nợ ruộng đất và vụ dìm giếng xưa.",
+      "text": "Chuyện cũ ở làng Bến Nứa lại dội về lạnh sống lưng. Mùa nước nổi năm xưa, có người mất tích gần giếng làng sau vụ tranh chấp mảnh ruộng cấy. Người ta từng kháo nhau chuyện dìm xác xuống giếng sâu rồi lấp bùn cho mất dấu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "patriarch_panic",
+      "caption": "Cụ trưởng tộc tái mặt khi thấy xương cốt.",
+      "text": "Cụ Ba, người đứng đầu dòng họ giữ chiếc tủ thờ, đứng nép sau cột gỗ. Ngọn đèn hắt lên gương mặt cụ xám ngoét, mồ hôi lấm tấm trên trán. Đôi tay run rẩy của cụ bấu chặt vào vạt áo nâu khi nhìn xuống hố đào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "muddy_deed_closeup",
+      "caption": "Tờ giấy nhường ruộng gắn với nỗi oan xưa.",
+      "text": "Xưa kia chính cụ Ba ép nạn nhân ký giấy nhường mảnh ruộng bờ ao. Ngay sau hôm ký giấy, người đó đột ngột liệt nửa người rồi bặt vô âm tín. Không ai hay biết phần thân gãy gập ấy bị kéo về giấu dưới nền nhà thờ từ lúc nào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense_smoke_ritual",
+      "caption": "Khói hương cuộn đặc giữa gian thờ lạnh.",
+      "text": "Thầy Năm vốc nhúm gạo nếp rắc quanh hố đào, miệng lẩm nhẩm khấn vái. Khói nén hương vòng bốc lên thẳng đứng rồi tạt ngang về phía tủ thờ. Từng làn khói đặc quánh quấn lấy chân tủ gỗ như đang níu giữ linh hồn người khuất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_cabinet_shadow",
+      "caption": "Bóng lệch nghiêng hiện ra sau tủ gỗ.",
+      "text": "Dưới gầm tủ thờ, vệt bùn đen rỉ ra loang trên gạch hoa. Một cái bóng lệch hẳn một bên trườn ra từ khe tối, lê đi nặng nề. Tiếng quẫy nước nhẹ như ai vốc bùn vang lên ngay cạnh chân cụ Ba."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "patriarch_panic",
+      "caption": "Cụ Ba lùi lại, hơi thở gấp gáp vì sợ.",
+      "text": "Cụ Ba lùi nửa bước, va lưng vào thành tủ gỗ kêu cộp một tiếng. Cụ cố giữ vẻ điềm tĩnh của người trưởng tộc, nhưng giọng nói lắp bắp khi trả lời câu hỏi của thầy Năm. Ánh mắt cụ đảo liên tục giữa hố hài cốt và chiếc chù sâu lạnh ngắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_paralyzed_bed",
+      "caption": "Cò co giật nhẹ theo từng nhịp gọi.",
+      "text": "Trong buồng, thằng Cò bỗng bật lên tiếng nấc nghẹn dù miệng vẫn cứng đờ. Nửa thân bên trái của nó giật nhẹ theo từng nhịp đèn chao. Có vẻ khí lạnh từ bộ hài cốt vừa chạm thẳng vào phần cơ thể đang tê liệt của nó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_night",
+      "caption": "Giếng làng vang tiếng động lạ giữa đêm.",
+      "text": "Ngoài sân sau, mặt nước giếng làng khẽ xao động dù gió đã lặng. Bầy vịt đàn trong chuồng bỗng xôn xao vỗ cánh dồn về một góc. Không khí đêm khuya nặng trịch như đang đè lên từng mái ngói rêu phong."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_chanting",
+      "caption": "Hài cốt chưa thể động vào khi chưa rõ oan.",
+      "text": "Thầy Năm ra hiệu dừng tay cuốc xẻng, dặn dân làng không được bốc bừa bộn. Chưa làm rõ món nợ ruộng đất và cái chết năm xưa, động vào xương cốt chỉ càng chọc giận oán khí. Căn nhà thờ cổ từ lúc này càng thêm ngột ngạt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dawn_courtyard_mist",
+      "caption": "Gà gáy canh tàn, mối nguy lan rộng.",
+      "text": "Gà trong xóm gáy dồn từng hồi khi sương sớm phủ trắng sân gạch. Vụ hài cốt sau tủ thờ mới chỉ mở ra một góc bí mật. Kẻ từng hưởng lợi từ mảnh ruộng năm xưa sắp phải đối mặt với cơn thịnh nộ thật sự."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "cai-chu-sau-tap-05",
+  "arc": "cai-chu-sau",
+  "arcTitle": "CÁI CHÙ SÂU",
+  "episode": 5,
+  "slug": "cai-chu-sau-tap-05",
+  "title": "Nợ Máu Trả Trước Bàn Cổ - Vong Thợ Mộc Minh Oan Lúc Rạng Đông",
+  "description": "Đêm đối chất trước bàn cổ và miệng giếng làng lật mở chân tướng cái chù sâu giữ oán khí người thợ mộc bị vu oan. Khi oan khuất được minh oan và nợ cũ được trả sòng phẳng, nửa người Cò mới dần cử động lại lúc gà gáy sáng. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-chu-sau"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A bloodstained wooden carpenter chisel and broken altar brass ornament resting on wet stone",
+    "A half-paralyzed ghostly silhouette dragging its leg beside a dark village well at night",
+    "A pale ghostly hand gripping the edge of a carved wooden ancestral table in dim candlelight"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese corpse-like ghost with half a paralyzed stiffened face and dead eyes staring from shadow, one half of its body crooked and dragging as if half-paralyzed, eerie rural candlelight on wet skin.",
+  "thumbTitle": "TRẢ NỢ MÁU",
+  "scenePrompts": {
+    "chisel_blood_stone": "Photorealistic cinematic close-up of an old rusty carpenter chisel and cracked brass altar piece with dark dried blood stains on wet brick at night, moody dim oil lamp light, Vietnamese folk horror atmosphere, shallow depth of field.",
+    "altar_room_confrontation": "Photorealistic cinematic wide shot inside a dark traditional Vietnamese ancestral worship hall at night, carved dark wood altar table and cabinet, flickering oil lamp casting long shadows, tense villagers gathered in gloom, folk horror film grain.",
+    "village_well_midnight": "Photorealistic cinematic night shot of an ancient moss-covered stone well in a quiet Vietnamese village courtyard, dark water reflection, mist rising above damp bricks, eerie lantern light, folk horror cinematography.",
+    "co_paralyzed_limb": "Photorealistic cinematic close-up of a young Vietnamese man's left arm and shoulder stiff and bruised with dark finger marks in dim candlelight, tense expression, dark wooden room background, grounded folk horror realism.",
+    "patriarch_guilty_face": "Photorealistic cinematic medium shot of an elderly Vietnamese patriarch sweating profusely in dim lantern light, eyes wide with guilt and fear inside a dark wooden house, heavy shadows, realistic film grain.",
+    "ghost_half_body_hall": "Photorealistic cinematic shot of a haunting pale half-twisted spectral figure with hollow eyes standing beside a dark wooden altar cabinet in a dim Vietnamese hall, faint mist, cold blue and warm lamp contrast, folk horror style.",
+    "incense_smoke_altar": "Photorealistic cinematic close-up of burning incense sticks on a dark carved wooden altar table with thick wisps of white smoke rising in dim light, brass censers and offerings, solemn Vietnamese ritual mood.",
+    "carpenter_tools_memory": "Photorealistic cinematic still life of worn wooden planes, a carved mortise chisel, and a torn straw mat in dim shadowy light, solemn folk horror flashback tone, high detail textures.",
+    "dawn_rooster_courtyard": "Photorealistic cinematic early dawn shot of a traditional Vietnamese village courtyard as first pale light breaks over tiled roofs and a stone well, morning mist fading, quiet solemn atmosphere."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "chisel_blood_stone",
+      "caption": "Cây đục sắt dính máu khô trồi lên.",
+      "text": "Cây đục sắt dính máu khô trồi lên. Đầu lưỡi đục sứt mẻ nằm chơ vơ giữa nền gạch ẩm. Ai đã giấu món đồ nghề này sau vách tủ thờ?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chisel_blood_stone",
+      "caption": "Vết máu kia là của ai?",
+      "text": "Vết máu đen sẫm kia là của ai? Nếu đúng là đồ thợ mộc, vì sao nó nằm chung chỗ với bộ hài cốt?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_room_confrontation",
+      "caption": "Đêm đối chất trước bàn cổ làng Đoài.",
+      "text": "Đêm ấy ở làng Đoài, ngọn đèn dầu trước bàn cổ rung bần bật. Dân làng quây kín gian thờ nhà họ Đinh, mắt đổ dồn vào cụ tộc trưởng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "patriarch_guilty_face",
+      "caption": "Cụ tộc trưởng run bần bật trước án thờ.",
+      "text": "Cụ tộc trưởng mồ hôi vã như tắm, hai tay bấu chặt mép bàn cổ. Cụ từng ép người ta ký giấy nhường ruộng, rồi đổ vấy tội ăn cắp đồ thờ cho người thợ mộc hiền lành."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "carpenter_tools_memory",
+      "caption": "Bác thợ mộc bị đánh gãy nửa người.",
+      "text": "Năm xưa, bác thợ mộc sửa cái chù sâu cho tủ phòng thờ. Bị vu oan trộm đồ cổ, bác bị đánh gãy nửa sườn, liệt nửa thân rồi quăng xuống giếng làng bịt miệng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost_half_body_hall",
+      "caption": "Bóng vong lệch người đứng sát vách tủ.",
+      "text": "Trong gian thờ tối om, bóng vong nửa thân lệch nghiêng hiện rõ bên cánh tủ gỗ. Đôi mắt trũng sâu nhìn thẳng vào kẻ chủ mưu, hơi lạnh tỏa ra làm tắt ngóm mấy nén nhang."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_paralyzed_limb",
+      "caption": "Nửa người thằng Cò giật cứng đau đớn.",
+      "text": "Bên góc nhà, thằng Cò cắn chặt môi chịu đau. Nửa người bên trái của nó co giật từng cơn mỗi khi bóng vong kéo lê chân qua nền gạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_midnight",
+      "caption": "Tiếng nước quẫy mạnh dưới miệng giếng.",
+      "text": "Ngoài sân giếng làng, mặt nước đen ngòm sủi bọt rồi quẫy mạnh như có bàn tay đẩy nắp đá. Gió đêm thổi rít qua rặng tre, mang theo mùi bùn tanh ngòm xộc thẳng vào nhà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_room_confrontation",
+      "caption": "Sự thật bị phơi bày trước hương khói.",
+      "text": "Ông thầy cúng đặt cây đục nhuốm máu cùng tờ giấy nhường ruộng cũ lên chiếu giữa nhà. Trước mặt bao người chứng kiến, cụ tộc trưởng không còn đường chối cãi khi từng lời gian dối bị lật tẩy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "patriarch_guilty_face",
+      "caption": "Kẻ hưởng lợi phải quỳ nhận tội ác.",
+      "text": "Cụ tộc trưởng khuỵu gối xuống nền gạch lạnh, khai hết chuyện chiếm ruộng và đánh chết người thợ mộc. Kẻ cùng chia phần ruộng năm xưa cũng tái mét mặt mày, cúi gằm nhận lỗi trước họ hàng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense_smoke_altar",
+      "caption": "Lời khấn minh oan dâng lên bàn cổ.",
+      "text": "Ông thầy cúng châm bó hương mới, đọc lớn lời minh oan cho bác thợ mộc trước bàn cổ tổ tiên. Khói hương trắng đục cuộn tròn, tỏa đều khắp gian thờ như rửa sạch vết nhơ bao năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_well_midnight",
+      "caption": "Món nợ máu được trả sòng phẳng.",
+      "text": "Phần ruộng chiếm đoạt được làm giấy trả lại cho gia đình người thợ mộc, kèm lễ vật tạ lỗi đủ đầy bên miệng giếng. Món nợ máu năm xưa nay được trả sòng phẳng, không còn giấu giếm sau những cái gật đầu im lặng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost_half_body_hall",
+      "caption": "Bóng vong bớt nghiêng, mắt dịu lại.",
+      "text": "Trước bàn cổ nghi ngút khói, thân hình lệch nghiêng của vong linh dần duỗi thẳng hơn. Ánh nhìn oán hận dịu xuống khi tên tuổi bác thợ mộc được gọi lên với lòng kính trọng thật sự."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "co_paralyzed_limb",
+      "caption": "Ngón tay thằng Cò khẽ nhúc nhích lại.",
+      "text": "Hơi lạnh buốt giá trên vai thằng Cò tan dần như sương gặp nắng. Ngón tay trái cứng đờ suốt mấy ngày bỗng khẽ cựa quậy, rồi cánh tay nó nhấc lên được một đoạn ngắn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dawn_rooster_courtyard",
+      "caption": "Tiếng gà gáy sáng vang lên rộn rã.",
+      "text": "Tiếng gà trống gáy vang khắp xóm làng khi rạng đông vừa ló dạng. Khác hẳn tiếng gà gáy canh ba rợn người trước đó, tiếng gáy sáng nay trong trẻo và đánh thức cả sân đình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dawn_rooster_courtyard",
+      "caption": "Cái chù sâu yên lặng dưới nắng mai.",
+      "text": "Bóng vong tan biến theo làn sương sớm, để lại cái chù sâu nằm im lìm trên cánh tủ gỗ cũ. Từ hôm ấy, gian thờ làng Đoài mới thật sự yên ả, còn chuyện cái chù sâu thì thành bài học cảnh tỉnh cho người sống."
+    }
+  ]
+}
