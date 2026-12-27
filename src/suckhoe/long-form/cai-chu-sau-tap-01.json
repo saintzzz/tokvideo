@@ -118,5 +118,17 @@
       "caption": "Đêm xuống, nỗi ám ảnh bắt đầu",
       "text": "Chuyện giấu kín càng làm không khí trong nhà nặng trĩu qua từng canh giờ. Cứ đến lúc trời sập tối, cái lạnh trên vai trái Cò lại lan xuống hông và bắp chân. Đêm đầu tiên mới chỉ là lời cảnh báo cho những ngày kinh hoàng sắp tới."
     }
-  ]
+  ],
+  "sceneImages": {
+    "altar_cabinet_night": "images/suckhoe-long/cai-chu-sau-tap-01/altar_cabinet_night.jpg",
+    "icy_drawer_pull": "images/suckhoe-long/cai-chu-sau-tap-01/icy_drawer_pull.jpg",
+    "co_frozen_hand": "images/suckhoe-long/cai-chu-sau-tap-01/co_frozen_hand.jpg",
+    "midnight_rooster_lane": "images/suckhoe-long/cai-chu-sau-tap-01/midnight_rooster_lane.jpg",
+    "ancestral_hall_offering": "images/suckhoe-long/cai-chu-sau-tap-01/ancestral_hall_offering.jpg",
+    "co_bedroom_lamp": "images/suckhoe-long/cai-chu-sau-tap-01/co_bedroom_lamp.jpg",
+    "morning_bruised_shoulder": "images/suckhoe-long/cai-chu-sau-tap-01/morning_bruised_shoulder.jpg",
+    "family_whispering_hall": "images/suckhoe-long/cai-chu-sau-tap-01/family_whispering_hall.jpg",
+    "locked_cabinet_door": "images/suckhoe-long/cai-chu-sau-tap-01/locked_cabinet_door.jpg",
+    "village_courtyard_dawn": "images/suckhoe-long/cai-chu-sau-tap-01/village_courtyard_dawn.jpg"
+  }
 }
