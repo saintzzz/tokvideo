@@ -129,5 +129,16 @@
       "caption": "Cái chù sâu yên lặng dưới nắng mai.",
       "text": "Bóng vong tan biến theo làn sương sớm, để lại cái chù sâu nằm im lìm trên cánh tủ gỗ cũ. Từ hôm ấy, gian thờ làng Đoài mới thật sự yên ả, còn chuyện cái chù sâu thì thành bài học cảnh tỉnh cho người sống."
     }
-  ]
+  ],
+  "sceneImages": {
+    "chisel_blood_stone": "images/suckhoe-long/cai-chu-sau-tap-05/chisel_blood_stone.jpg",
+    "altar_room_confrontation": "images/suckhoe-long/cai-chu-sau-tap-05/altar_room_confrontation.jpg",
+    "village_well_midnight": "images/suckhoe-long/cai-chu-sau-tap-05/village_well_midnight.jpg",
+    "co_paralyzed_limb": "images/suckhoe-long/cai-chu-sau-tap-05/co_paralyzed_limb.jpg",
+    "patriarch_guilty_face": "images/suckhoe-long/cai-chu-sau-tap-05/patriarch_guilty_face.jpg",
+    "ghost_half_body_hall": "images/suckhoe-long/cai-chu-sau-tap-05/ghost_half_body_hall.jpg",
+    "incense_smoke_altar": "images/suckhoe-long/cai-chu-sau-tap-05/incense_smoke_altar.jpg",
+    "carpenter_tools_memory": "images/suckhoe-long/cai-chu-sau-tap-05/carpenter_tools_memory.jpg",
+    "dawn_rooster_courtyard": "images/suckhoe-long/cai-chu-sau-tap-05/dawn_rooster_courtyard.jpg"
+  }
 }

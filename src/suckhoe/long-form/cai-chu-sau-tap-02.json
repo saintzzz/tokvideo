@@ -117,5 +117,16 @@
       "caption": "Nước giếng xao động giữa đêm khuya.",
       "text": "Đêm xuống, mặt giếng làng im phăng phắc dưới ánh trăng mờ. Bỗng nước dưới đáy giếng khẽ động như có vật nặng cựa quậy. Rồi bóng nửa thân lệch lại hiện ra bên bờ đá, chờ ngày mai đào sâu tìm cốt."
     }
-  ]
+  ],
+  "sceneImages": {
+    "co_bed_morning": "images/suckhoe-long/cai-chu-sau-tap-02/co_bed_morning.jpg",
+    "well_yard_dawn": "images/suckhoe-long/cai-chu-sau-tap-02/well_yard_dawn.jpg",
+    "half_shadow_well": "images/suckhoe-long/cai-chu-sau-tap-02/half_shadow_well.jpg",
+    "ancestral_hall_day": "images/suckhoe-long/cai-chu-sau-tap-02/ancestral_hall_day.jpg",
+    "under_altar_mud": "images/suckhoe-long/cai-chu-sau-tap-02/under_altar_mud.jpg",
+    "cabinet_back_wall": "images/suckhoe-long/cai-chu-sau-tap-02/cabinet_back_wall.jpg",
+    "shaman_ritual_table": "images/suckhoe-long/cai-chu-sau-tap-02/shaman_ritual_table.jpg",
+    "kitchen_porridge_pot": "images/suckhoe-long/cai-chu-sau-tap-02/kitchen_porridge_pot.jpg",
+    "village_lane_night": "images/suckhoe-long/cai-chu-sau-tap-02/village_lane_night.jpg"
+  }
 }

@@ -124,5 +124,17 @@
       "caption": "Gà gáy canh tàn, mối nguy lan rộng.",
       "text": "Gà trong xóm gáy dồn từng hồi khi sương sớm phủ trắng sân gạch. Vụ hài cốt sau tủ thờ mới chỉ mở ra một góc bí mật. Kẻ từng hưởng lợi từ mảnh ruộng năm xưa sắp phải đối mặt với cơn thịnh nộ thật sự."
     }
-  ]
+  ],
+  "sceneImages": {
+    "excavated_pit_altar": "images/suckhoe-long/cai-chu-sau-tap-03/excavated_pit_altar.jpg",
+    "torn_mat_bones": "images/suckhoe-long/cai-chu-sau-tap-03/torn_mat_bones.jpg",
+    "shaman_chanting": "images/suckhoe-long/cai-chu-sau-tap-03/shaman_chanting.jpg",
+    "patriarch_panic": "images/suckhoe-long/cai-chu-sau-tap-03/patriarch_panic.jpg",
+    "muddy_deed_closeup": "images/suckhoe-long/cai-chu-sau-tap-03/muddy_deed_closeup.jpg",
+    "village_well_night": "images/suckhoe-long/cai-chu-sau-tap-03/village_well_night.jpg",
+    "altar_cabinet_shadow": "images/suckhoe-long/cai-chu-sau-tap-03/altar_cabinet_shadow.jpg",
+    "co_paralyzed_bed": "images/suckhoe-long/cai-chu-sau-tap-03/co_paralyzed_bed.jpg",
+    "incense_smoke_ritual": "images/suckhoe-long/cai-chu-sau-tap-03/incense_smoke_ritual.jpg",
+    "dawn_courtyard_mist": "images/suckhoe-long/cai-chu-sau-tap-03/dawn_courtyard_mist.jpg"
+  }
 }

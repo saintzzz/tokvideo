@@ -118,5 +118,17 @@
       "caption": "Miệng giếng làng gọi tên kẻ chủ mưu",
       "text": "Tiếng quẫy nước dưới giếng lại dội lên dồn dập, từng đợt sóng nhỏ đập vào thành đá rêu phong. Vong hồn nửa thân lệch đã chỉ thẳng mặt kẻ chủ mưu thực sự, chờ đến đêm đối chất để đòi lại công bằng."
     }
-  ]
+  ],
+  "sceneImages": {
+    "khuon_mat_co_rut": "images/suckhoe-long/cai-chu-sau-tap-04/khuon_mat_co_rut.jpg",
+    "cua_so_dem_khuya": "images/suckhoe-long/cai-chu-sau-tap-04/cua_so_dem_khuya.jpg",
+    "san_gieng_dem": "images/suckhoe-long/cai-chu-sau-tap-04/san_gieng_dem.jpg",
+    "phong_tho_toi": "images/suckhoe-long/cai-chu-sau-tap-04/phong_tho_toi.jpg",
+    "bong_ma_lech": "images/suckhoe-long/cai-chu-sau-tap-04/bong_ma_lech.jpg",
+    "canh_tu_go_cu": "images/suckhoe-long/cai-chu-sau-tap-04/canh_tu_go_cu.jpg",
+    "ban_tay_co_rut": "images/suckhoe-long/cai-chu-sau-tap-04/ban_tay_co_rut.jpg",
+    "thang_co_tren_giuong": "images/suckhoe-long/cai-chu-sau-tap-04/thang_co_tren_giuong.jpg",
+    "ong_thay_cung_dem": "images/suckhoe-long/cai-chu-sau-tap-04/ong_thay_cung_dem.jpg",
+    "ruong_dat_dem_suong": "images/suckhoe-long/cai-chu-sau-tap-04/ruong_dat_dem_suong.jpg"
+  }
 }
