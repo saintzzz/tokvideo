@@ -76,6 +76,8 @@ const ARC_SUBJECT = {
     "a waterlogged ghost woman floating upright in black river water at night, swollen grey rotting face, hollow black eyes, a cracked silver bracelet on her muddy wrist, wet hair over half her face",
   "tieng-khan-phat":
     "a kneeling Vietnamese ghost woman in a torn white mourning robe praying at a stained wall shrine at night, rotting face turned over her shoulder to the camera, hollow black eyes, clasped pale hands, a dead yellow hen at her feet",
+  "khuc-song-trang":
+    "a drowned Vietnamese ghost woman lying face-up in shallow river water over a white sandbar at night, swollen pale rotting face staring straight up with hollow black eyes, wet black hair fanning out, wrists bound to a heavy stone slab",
 };
 
 // 2026-12-06: reach data shows two thumbs shipped with model-hallucinated
@@ -85,8 +87,12 @@ const ARC_SUBJECT = {
 // still convert <1% (can-nha-rong-tap-05 re-roll 296 imp @0.34) while
 // saturated red/amber thumbs run 2.4-3.2% — the style must force the
 // palette, not just the subject.
+// 2026-12-27: a whole arc shipped anime-styled faces (khuc-song-trang
+// taps 02/03/04, 0-0.35% CTR on 128-572 imp) — nothing in the style
+// forced photorealism, so the model drifted to illustration. Lead with
+// photograph/actor language and name the banned styles explicitly.
 const THUMB_STYLE =
-  "horror movie thumbnail art, extreme close-up filling the frame, blood-red rim lighting, vivid saturated deep-red and amber palette, thin fog, pitch black background, hyper-detailed skin texture, cinematic horror film poster, high contrast, terrifying, unsettling, no text, no letters, no subtitles, no watermark, no user interface elements";
+  "photorealistic horror film still, photograph of a real Vietnamese actor in ghost makeup, extreme close-up filling the frame, blood-red rim lighting, vivid saturated deep-red and amber palette, thin fog, pitch black background, hyper-detailed skin texture, cinematic horror film photograph, high contrast, terrifying, unsettling, no text, no letters, no subtitles, no watermark, no user interface elements, no anime, no cartoon, no illustration, no painting, no 3d render";
 
 const MODEL_CHAIN = (process.env.POLLINATIONS_MODELS ?? "flux,zimage,klein").split(",");
 const pollinationsUrl = (prompt, seed, model, w, h) =>

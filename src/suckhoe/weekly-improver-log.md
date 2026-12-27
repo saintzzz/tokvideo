@@ -408,3 +408,97 @@ arcs; this week's work is the catalog tail generated before it.
 - channel-review cron lag: fourth occurrence, but no full week missed;
   report covers funnel+reach. Noted again per the escalation rule.
 - Ledgers, quarantine, thumb-sync.json: untouched (watchdog owns sync).
+
+## 2026-12-27 (eighth run)
+
+**Data seen:**
+- channel-report-vi (28d): 6637 views (was 10615), 984 watch-min (was
+  1768), +15 net subs (was +28), 331 subs. Third consecutive down week
+  and the steepest drop yet - teaser spikes are landing less often
+  (this week's best: 726, 511, 334 vs prior weeks' ~950s), and longs
+  still pull 0-25 views each.
+- channel-review.md dated 2026-12-20 - a week stale at run time (same
+  Sunday cron lag, fifth occurrence; the 12-20 review did land ~4.5h
+  late, so still no full week missed). Decisions rest on the fresh
+  report committed today.
+- Retention: 4/10 under 15% avg but every weak row is a 0-7-view noise
+  sample; the only real sample (129 views) holds 88.7%. No hook action.
+- Structural thumb fix verified working: every arc written after
+  2026-12-13 carries arcThumbAnchor, and visual audit confirms all
+  audited thumbs now bear figures. The failure mode moved upstream:
+  this week's weak cluster is STYLE drift, not missing anchors -
+  khuc-song-trang taps 02/03/04 generated anime-illustration faces
+  (0.00-0.35% CTR on 128-572 imp), ong-dat-cop taps 04/05 came out
+  sepia-mud (1.04% on the week's biggest recent block 1250 imp, 0.00%
+  on 226). All generated after the 12-13 saturated-palette fix, so the
+  style string still under-constrains the model: nothing forced
+  photorealism, Flux drifted to illustration on face prompts.
+- Also confirmed on inspection: khuc-song-trang-tap-01 shipped a rooster
+  prop (788 imp @1.52) - the writer's anchor fragment "rooster feather
+  tangled in wet hair" let the bird win the frame over the ghost.
+- cai-guong-tho carries the channel's biggest live impression blocks:
+  tap-02 2154 @1.02 (visual: plain pale face, weak horror read),
+  tap-05 1354 @1.26 (striking red eyes - keep), tap-01 673 @2.67
+  (good). One weak sibling on the largest inventory is worth a re-roll.
+- Last week's re-roll verdicts: xac-song-tap-01 66 imp @0.00 (pushed;
+  sample too small to convict - hold), ben-do-cu-tap-01 and ao-sen taps
+  02/03/04 all fell below the 20-imp floor - unmeasurable this window,
+  not failed.
+- Audit friction hit this run: every per-video table prints raw
+  videoIds, so the thumb audit required a manual published-long.json
+  lookup per row. Recurring weekly cost.
+
+**Decision:** one theme - thumbnail CTR round 3. Force photorealism in
+the style string (kill the anime/illustration drift), pin a ghost-led
+ARC_SUBJECT for khuc-song-trang so the prop can't win the frame again,
+re-roll the six confirmed-weak thumbs sitting on real impression
+inventory. Plus one review-quality fix: slug columns in the report so
+next week's audit starts mapped.
+
+**Changes:**
+- `scripts/gen-thumb-visuals.mjs`: THUMB_STYLE now leads with
+  "photorealistic horror film still, photograph of a real Vietnamese
+  actor in ghost makeup" and bans anime/cartoon/illustration/painting/
+  3d render explicitly. Added ARC_SUBJECT for khuc-song-trang (drowned
+  ghost woman face-up on the sandbar, bound to a stone slab - matches
+  the arc's actual imagery).
+- `scripts/channel-report.mjs`: vidToSlug map built once from
+  published-long.json; Episode column added to the funnel, Shorts->Long
+  and reach tables. The funnel block now derives longIds from the same
+  map instead of re-reading the ledger.
+- Re-rolled thumb.jpg + thumb-composed.jpg (FORCE, SEED_OFFSET=97,
+  Pollinations 402 backoff needed multi-attempt retries on 4/6 - all
+  landed via the model chain; all 6 visually verified photoreal with
+  legible figures): khuc-song-trang-tap-02 (anime girl -> real woman
+  half-drowned), khuc-song-trang-tap-03 (anime murk -> face breaking
+  green water), khuc-song-trang-tap-04 (dark murk -> corpse floating
+  face-up), ong-dat-cop-tap-04 (back-of-head -> clay-faced man),
+  ong-dat-cop-tap-05 (sepia blob -> staring man in forest mist),
+  cai-guong-tho-tap-02 (plain pale face -> scratched face beside the
+  mirror). Watchdog fix-thumbnails md5-diff pushes them next ticks
+  (6 = push cap, all land in one tick).
+- `node --check` both edited scripts: OK.
+
+**Not changed, and why:**
+- Hooks/queue-refill: weak retention rows are 0-7-view noise; real
+  samples hold 54-88%. No evidence.
+- Titles: CTR spread is still explained by thumbnail content (same
+  title format, 0.35 vs 2.67% across sibling taps). Fifth week
+  deferred - but the defensible window is closing; if next week's
+  re-rolls don't lift these blocks above ~1.5%, title order becomes
+  the remaining variable.
+- Cadence/render.yml: three down weeks is a volume signal, not a slot
+  signal - teasers still spike 726, subs still +15, no upload-limit
+  errors, watchdog self-healed its one dropped tick
+  (thap-tram-nam-tap-02). No change.
+- khuc-song-trang-tap-01 (rooster prop @1.52 on 788 imp): over the
+  weak band and thematically correct for a "ga gay lac giong"
+  episode; the new ARC_SUBJECT covers any future re-roll. Watch next
+  week.
+- xac-song-tap-01: already re-rolled once, 66-imp sample - third roll
+  blind is churn. Watch.
+- channel-review cron lag: fifth occurrence, no full week missed per
+  the standing escalation rule; moving the cron earlier only narrows
+  the lag window probabilistically - not worth churning render.yml on
+  a guess while channel-report covers decisions.
+- Ledgers, quarantine, thumb-sync.json: untouched (watchdog owns sync).

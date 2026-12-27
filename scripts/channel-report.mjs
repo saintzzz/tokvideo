@@ -172,6 +172,22 @@ async function main() {
       .map((item) => item.id.videoId)
       .filter(Boolean);
 
+    // Reverse-map videoId -> episode slug from the publish ledger once —
+    // every per-video table below prints it, so weekly audits no longer
+    // map opaque IDs by hand (2026-12-27 weekly-improver).
+    const vidToSlug = new Map();
+    try {
+      const ledgerAll = JSON.parse(
+        await readFile(
+          path.join(import.meta.dirname, "..", "src", "suckhoe", "published-long.json"),
+          "utf8"
+        )
+      );
+      for (const [k, e] of Object.entries(ledgerAll)) {
+        if (e?.videoId) vidToSlug.set(e.videoId, k);
+      }
+    } catch {}
+
     // Impressions + CTR + retention per video — splits "YouTube is not
     // showing the video" (impressions ~0) from "shown but not clicked"
     // (impressions ok, CTR < ~4%) from "clicked but abandoned"
@@ -192,11 +208,11 @@ async function main() {
         if (rows.length > 0) {
           lines.push(`## Funnel per video (last 28 days)`);
           lines.push("");
-          lines.push("| videoId | Views | WatchMin | AvgView(s) | AvgView% | Subs+ |");
-          lines.push("|---|---|---|---|---|---|");
+          lines.push("| videoId | Episode | Views | WatchMin | AvgView(s) | AvgView% | Subs+ |");
+          lines.push("|---|---|---|---|---|---|---|");
           for (const r of rows) {
             lines.push(
-              `| ${r[0]} | ${r[1]} | ${(+r[2]).toFixed(1)} | ${Math.round(r[3])} | ${(+r[4]).toFixed(1)} | ${r[5]} |`
+              `| ${r[0]} | ${vidToSlug.get(r[0]) ?? ""} | ${r[1]} | ${(+r[2]).toFixed(1)} | ${Math.round(r[3])} | ${(+r[4]).toFixed(1)} | ${r[5]} |`
             );
           }
           lines.push("");
@@ -221,16 +237,10 @@ async function main() {
       // data (2026-11-22) shows longs DO get browse/suggested impressions
       // - the per-source breakdown below shows where views actually enter.
       try {
-        const ledger = JSON.parse(
-          await readFile(
-            path.join(import.meta.dirname, "..", "src", "suckhoe", "published-long.json"),
-            "utf8"
-          )
-        );
         const longIds = new Set(
-          Object.entries(ledger)
-            .filter(([k, e]) => !isTeaserKey(k) && !k.endsWith("-fb") && e?.videoId)
-            .map(([, e]) => e.videoId)
+          [...vidToSlug.entries()]
+            .filter(([, k]) => !isTeaserKey(k) && !k.endsWith("-fb"))
+            .map(([vid]) => vid)
         );
         const targets = videoIds.filter((id) => longIds.has(id));
         if (targets.length > 0) {
@@ -257,8 +267,8 @@ async function main() {
           if (vids.length > 0) {
             lines.push(`## Shorts -> Long funnel (last 28 days)`);
             lines.push("");
-            lines.push("| videoId | Total views | From Shorts | Funnel % | Top sources |");
-            lines.push("|---|---|---|---|---|");
+            lines.push("| videoId | Episode | Total views | From Shorts | Funnel % | Top sources |");
+            lines.push("|---|---|---|---|---|---|");
             let tViews = 0, tShorts = 0;
             for (const vid of vids) {
               const b = byVideo[vid];
@@ -270,7 +280,7 @@ async function main() {
                 .slice(0, 3)
                 .map(([s, v]) => `${s} ${b.total > 0 ? ((v / b.total) * 100).toFixed(0) : 0}%`)
                 .join(", ");
-              lines.push(`| ${vid} | ${b.total} | ${b.shorts} | ${pct}% | ${top} |`);
+              lines.push(`| ${vid} | ${vidToSlug.get(vid) ?? ""} | ${b.total} | ${b.shorts} | ${pct}% | ${top} |`);
             }
             lines.push("");
             const pct = tViews > 0 ? ((tShorts / tViews) * 100).toFixed(1) : "0.0";
@@ -371,12 +381,12 @@ async function main() {
         if (agg.length === 0) {
           lines.push(`(no reach rows yet for the recent uploads)`);
         } else {
-          lines.push("| videoId | Impressions | CTR% |");
-          lines.push("|---|---|---|");
+          lines.push("| videoId | Episode | Impressions | CTR% |");
+          lines.push("|---|---|---|---|");
           for (const [vid, a] of agg) {
             const mark = recent.has(vid) ? "" : " *";
             lines.push(
-              `| ${vid}${mark} | ${a.imp} | ${a.imp ? ((a.ctrW / a.imp) * 100).toFixed(2) : "0"} |`
+              `| ${vid}${mark} | ${vidToSlug.get(vid) ?? ""} | ${a.imp} | ${a.imp ? ((a.ctrW / a.imp) * 100).toFixed(2) : "0"} |`
             );
           }
           lines.push("");
