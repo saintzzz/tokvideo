@@ -1,8 +1,8 @@
-# Channel report — 2026-12-27
+# Channel report — 2026-12-28
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
-Total views: 38
+Total views: 39
 Total videos: 14
 
 ## Last 28 days (channel-wide)
@@ -20,27 +20,27 @@ Watch hours 365d: 1/4000 — chưa đủ tốc độ (0.0 giờ/ngày)
 
 ## Funnel per video (last 28 days)
 
-| videoId | Views | WatchMin | AvgView(s) | AvgView% | Subs+ |
-|---|---|---|---|---|---|
-| dN9w4Ixoqes | 3 | 0.0 | 0 | 0.0 | 0 |
-| 1ook5C5HtBs | 2 | 0.0 | 0 | 0.0 | 0 |
-| e1PQlrGSovM | 1 | 0.0 | 0 | 0.0 | 0 |
+| videoId | Episode | Views | WatchMin | AvgView(s) | AvgView% | Subs+ |
+|---|---|---|---|---|---|---|
+| dN9w4Ixoqes |  | 3 | 0.0 | 0 | 0.0 | 0 |
+| 1ook5C5HtBs |  | 2 | 0.0 | 0 | 0.0 | 0 |
+| e1PQlrGSovM |  | 1 | 0.0 | 0 | 0.0 | 0 |
 
 Videos under 15% avg retention: 3/3 — low % means viewers abandon early (hook problem), not a click problem.
 
 ## Reach per video (impressions/CTR)
 
-| videoId | Impressions | CTR% |
-|---|---|---|
-| W2b3hBVNfic | 14 | 0.00 |
-| 1ook5C5HtBs | 12 | 0.00 |
-| 3dcnsv3-Aas | 11 | 0.00 |
-| dN9w4Ixoqes | 10 | 0.00 |
-| hU3zmJBJ3UM | 4 | 0.00 |
-| e1PQlrGSovM | 4 | 0.00 |
-| HiJsHfuE6o4 | 2 | 0.00 |
-| Vf361_VAlJc | 2 | 0.00 |
-| pHDtvbWUM-Q | 1 | 0.00 |
+| videoId | Episode | Impressions | CTR% |
+|---|---|---|---|
+| W2b3hBVNfic |  | 15 | 0.00 |
+| 1ook5C5HtBs |  | 13 | 0.00 |
+| dN9w4Ixoqes |  | 12 | 0.00 |
+| 3dcnsv3-Aas |  | 7 | 0.00 |
+| e1PQlrGSovM |  | 4 | 0.00 |
+| hU3zmJBJ3UM |  | 4 | 0.00 |
+| HiJsHfuE6o4 |  | 2 | 0.00 |
+| Vf361_VAlJc |  | 2 | 0.00 |
+| pHDtvbWUM-Q |  | 1 | 0.00 |
 
 Videos with zero impressions: 0/9 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
 
@@ -53,7 +53,7 @@ Videos with zero impressions: 0/9 recent uploads — 0 means YouTube never surfa
 | The Silver Bridge fell at rush hour - 46 people died - was it a warning? - Part 2 #Shorts | 1 | 0 | 0 | 2026-10-10 |
 | Point Pleasant 1966 - the red-eyed thing that warned the town - Part 1 #Shorts | 0 | 0 | 0 | 2026-10-10 |
 | Vasilisa outsmarts Baba Yaga - the skull-lanterns burn - Part 2 #Shorts | 9 | 0 | 0 | 2026-10-09 |
-| The hut on chicken legs - the real Baba Yaga story - Part 1 #Shorts | 7 | 0 | 0 | 2026-10-09 |
+| The hut on chicken legs - the real Baba Yaga story - Part 1 #Shorts | 8 | 0 | 0 | 2026-10-09 |
 | The photograph on the mantel that explains everything - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | The girl in the pale dress on the lonely road - Part 1 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | They met in the middle of the field, each with a sack on his shoulder - Part 2 #Shorts | 10 | 0 | 0 | 2026-09-28 |
