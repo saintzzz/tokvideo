@@ -2306,5 +2306,13 @@
     "publishedAt": "2026-12-28T22:33:25.836Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "cai-chu-sau-tap-01": {
+    "videoId": "fyghI9SIVXU",
+    "publishedAt": "2026-12-28T22:43:56.464Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 156,
+    "thumbnailPending": false
   }
 }
