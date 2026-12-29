@@ -130,5 +130,17 @@
       "caption": "Anh Tín nằm sau lò",
       "text": "Tôi vừa trở vào, con Na bỗng gọi đúng giọng thằng bé năm xưa: “Bà Tư, má con lạnh lắm.” Bàn tay nó mở ra, giữa lòng tay là một cục bùn đen lẫn tro, dù nãy giờ Hậu vẫn ôm ghì nó. Rồi nó chỉ về cuối xóm: “Bà ra sau lò, kêu má đào con lên.”"
     }
-  ]
+  ],
+  "sceneImages": {
+    "hanging": "images/suckhoe-long/den-long-do-tap-01/hanging.jpg",
+    "sleeping": "images/suckhoe-long/den-long-do-tap-01/sleeping.jpg",
+    "chickens": "images/suckhoe-long/den-long-do-tap-01/chickens.jpg",
+    "door": "images/suckhoe-long/den-long-do-tap-01/door.jpg",
+    "altar": "images/suckhoe-long/den-long-do-tap-01/altar.jpg",
+    "cord": "images/suckhoe-long/den-long-do-tap-01/cord.jpg",
+    "bedside": "images/suckhoe-long/den-long-do-tap-01/bedside.jpg",
+    "footprints": "images/suckhoe-long/den-long-do-tap-01/footprints.jpg",
+    "window": "images/suckhoe-long/den-long-do-tap-01/window.jpg",
+    "oldkiln": "images/suckhoe-long/den-long-do-tap-01/oldkiln.jpg"
+  }
 }

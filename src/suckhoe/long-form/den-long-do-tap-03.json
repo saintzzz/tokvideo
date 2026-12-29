@@ -130,5 +130,17 @@
       "caption": "Đem sổ tới hỏi ông Phúc",
       "text": "Hậu bọc sổ vào vạt áo, bảo phải gặp ông Phúc trước khi trời sáng để hỏi cha nó đã chở những ai. Tôi theo sau, chiếc vòng trong tay lạnh buốt, còn bóng chị Lụa lặng lẽ bước cùng chúng tôi tới đầu hẻm. Cửa nhà Phúc đã mở sẵn, và ông đứng bên chậu than đang đỏ, hỏi ngay: Hai người lấy được cuốn sổ rồi à?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "bracelet": "images/suckhoe-long/den-long-do-tap-03/bracelet.jpg",
+    "recognition": "images/suckhoe-long/den-long-do-tap-03/recognition.jpg",
+    "accusation": "images/suckhoe-long/den-long-do-tap-03/accusation.jpg",
+    "bedside": "images/suckhoe-long/den-long-do-tap-03/bedside.jpg",
+    "old_master": "images/suckhoe-long/den-long-do-tap-03/old_master.jpg",
+    "shrine": "images/suckhoe-long/den-long-do-tap-03/shrine.jpg",
+    "statue": "images/suckhoe-long/den-long-do-tap-03/statue.jpg",
+    "ledger": "images/suckhoe-long/den-long-do-tap-03/ledger.jpg",
+    "boatman": "images/suckhoe-long/den-long-do-tap-03/boatman.jpg",
+    "departure": "images/suckhoe-long/den-long-do-tap-03/departure.jpg"
+  }
 }

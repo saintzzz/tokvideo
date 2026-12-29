@@ -130,5 +130,17 @@
       "caption": "Tôi biết chiếc vòng này",
       "text": "Hậu giữ lấy khuỷu tay tôi, hỏi vì sao một chiếc vòng trẻ con lại làm tôi sợ hơn cả bộ xương. Tôi nhìn bàn tay người chết vẫn ôm khư khư món bạc, nhớ tiếng một người đàn bà van xin ngoài sân miếu năm xưa. Dưới hố đất, nước bỗng dâng qua những ngón xương, rồi có tiếng hỏi: Chị Tư, con em đâu?"
     }
-  ]
+  ],
+  "sceneImages": {
+    "under-bed": "images/suckhoe-long/den-long-do-tap-02/under-bed.jpg",
+    "doorstep-lanterns": "images/suckhoe-long/den-long-do-tap-02/doorstep-lanterns.jpg",
+    "sleeping-children": "images/suckhoe-long/den-long-do-tap-02/sleeping-children.jpg",
+    "na-bedside": "images/suckhoe-long/den-long-do-tap-02/na-bedside.jpg",
+    "mud-trail": "images/suckhoe-long/den-long-do-tap-02/mud-trail.jpg",
+    "chicken-boundary": "images/suckhoe-long/den-long-do-tap-02/chicken-boundary.jpg",
+    "kiln-wall": "images/suckhoe-long/den-long-do-tap-02/kiln-wall.jpg",
+    "digging": "images/suckhoe-long/den-long-do-tap-02/digging.jpg",
+    "remains": "images/suckhoe-long/den-long-do-tap-02/remains.jpg",
+    "silver-bracelet": "images/suckhoe-long/den-long-do-tap-02/silver-bracelet.jpg"
+  }
 }

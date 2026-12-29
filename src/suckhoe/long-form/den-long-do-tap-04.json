@@ -118,5 +118,17 @@
       "caption": "Phải ra lò trước khi đèn tắt",
       "text": "Ngoài hẻm, một chiếc đèn đỏ chợt lụi, bé Na trong tay mẹ lập tức ngừng thở một nhịp dài. Hậu gọi người giữ Phúc lại, rồi nắm tay tôi hỏi chỗ chôn đồ của đám nhỏ dưới nền lò. Tôi cầm lấy đèn dầu, bước theo bàn chân ướt của chị Lụa, trong khi những ngọn đỏ còn lại bắt đầu nhỏ dần."
     }
-  ]
+  ],
+  "sceneImages": {
+    "burning-ledger": "images/suckhoe-long/den-long-do-tap-04/burning-ledger.jpg",
+    "bruised-back": "images/suckhoe-long/den-long-do-tap-04/bruised-back.jpg",
+    "shrine-warning": "images/suckhoe-long/den-long-do-tap-04/shrine-warning.jpg",
+    "ash-basin": "images/suckhoe-long/den-long-do-tap-04/ash-basin.jpg",
+    "tu-confession": "images/suckhoe-long/den-long-do-tap-04/tu-confession.jpg",
+    "lantern-sewing": "images/suckhoe-long/den-long-do-tap-04/lantern-sewing.jpg",
+    "secret-boat": "images/suckhoe-long/den-long-do-tap-04/secret-boat.jpg",
+    "lua-doorway": "images/suckhoe-long/den-long-do-tap-04/lua-doorway.jpg",
+    "bedside-ghost": "images/suckhoe-long/den-long-do-tap-04/bedside-ghost.jpg",
+    "dawn-deadline": "images/suckhoe-long/den-long-do-tap-04/dawn-deadline.jpg"
+  }
 }

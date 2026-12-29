@@ -130,5 +130,17 @@
       "caption": "Món nợ phải trả bằng cả đời",
       "text": "Sau đó Hậu bán đất đúng lời, các nhà hoàn tiền và theo hồ sơ khai báo tìm dấu những đứa trẻ năm xưa. Có người tìm được người thân đã bạc tóc, có nhà vẫn chờ, chẳng ai dám bảo trả tiền là hết nợ. Mỗi rằm tôi đem chén chè đậu trắng tới mộ mẹ con Lụa, đọc đủ hai cái tên trước khi về."
     }
-  ]
+  ],
+  "sceneImages": {
+    "dying_lantern": "images/suckhoe-long/den-long-do-tap-05/dying_lantern.jpg",
+    "child_bed": "images/suckhoe-long/den-long-do-tap-05/child_bed.jpg",
+    "temple_gate": "images/suckhoe-long/den-long-do-tap-05/temple_gate.jpg",
+    "kiln_crowd": "images/suckhoe-long/den-long-do-tap-05/kiln_crowd.jpg",
+    "buried_keepsakes": "images/suckhoe-long/den-long-do-tap-05/buried_keepsakes.jpg",
+    "public_confession": "images/suckhoe-long/den-long-do-tap-05/public_confession.jpg",
+    "ghost_blouse": "images/suckhoe-long/den-long-do-tap-05/ghost_blouse.jpg",
+    "land_deed": "images/suckhoe-long/den-long-do-tap-05/land_deed.jpg",
+    "mother_child_grave": "images/suckhoe-long/den-long-do-tap-05/mother_child_grave.jpg",
+    "first_rooster": "images/suckhoe-long/den-long-do-tap-05/first_rooster.jpg"
+  }
 }
