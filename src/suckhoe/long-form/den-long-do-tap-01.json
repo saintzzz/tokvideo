@@ -1,0 +1,134 @@
+{
+  "id": "den-long-do-tap-01",
+  "arc": "den-long-do",
+  "arcTitle": "ĐÈN LỒNG ĐỎ",
+  "episode": 1,
+  "slug": "den-long-do-tap-01",
+  "title": "Vừa Treo Đèn Đỏ, Con Đã Ngủ Không Tỉnh",
+  "description": "Bà Tư vừa cất lời ngăn thì Hậu đã treo chiếc đèn đỏ lên đầu hẻm, khiến bé Na ngủ lịm ngay trong nhà. Khi người đàn bà tóc ướt xuất hiện ngoài cửa, đứa nhỏ bắt đầu gọi một cái tên đã bị chôn kín nhiều năm. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "den-long-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A red silk lantern with river water pouring from its severed hanging cord",
+    "A sleeping Vietnamese girl's face with wet adult fingerprints around her closed eyelids",
+    "A drowned woman's pale eye peering through a wooden door crack beneath dripping black hair"
+  ],
+  "arcThumbAnchor": "The ghost of a drowned Vietnamese village mother, her swollen pale face framed by dripping black hair, a red cord embedded around her neck, muddy water leaking from her mouth, and tiny childlike handprints bruising both cheeks; one cheek glows crimson as she stares upward with milky eyes.",
+  "thumbTitle": "CON CHƯA THỨC",
+  "scenePrompts": {
+    "hanging": "Photorealistic cinematic rural southern Vietnam, a young Vietnamese father hooking a handmade red silk lantern onto an alley pole, an elderly woman reaching toward him in terror, full moon, practical red lighting, vertical composition, no text.",
+    "sleeping": "Photorealistic cinematic interior of a modest Vietnamese rural home, a little girl suddenly unconscious beside an overturned bowl of sweet rice soup on a woven mat, father kneeling nearby, dim oil lamp, no text.",
+    "chickens": "Photorealistic cinematic close view of frightened chickens striking a woven bamboo kitchen partition simultaneously, scattered feathers, overturned rice basket, eerie red light, no gore, no text.",
+    "door": "Photorealistic cinematic close-up of a wet pale Vietnamese woman bending to peer through a narrow wooden door crack, dripping black hair, one hollow eye visible, muddy water on threshold, no text.",
+    "altar": "Photorealistic cinematic rural Vietnamese ancestral altar, elderly woman's trembling hand beside a faded portrait of a deceased ferryman, incense and a plate of sticky rice, red reflection across portrait glass, no text.",
+    "cord": "Photorealistic cinematic macro of an elderly Vietnamese woman's wrinkled hand holding a freshly severed red lantern cord, dark river water dripping between her fingers into a clay basin, no text.",
+    "bedside": "Photorealistic cinematic bedside scene, unconscious Vietnamese girl on a wooden bed, wet adult fingerprints surrounding closed eyelids, terrified father and elderly woman under an oil lamp, no text.",
+    "footprints": "Photorealistic cinematic low angle of wet barefoot prints crossing dry brick flooring toward a child's wooden bed, prints ending against the bed frame, rural Vietnamese home, no text.",
+    "window": "Photorealistic cinematic view from inside a rural Vietnamese bedroom, a drowned woman's long black hair hanging outside wooden window slats while a red lantern lies unlit in the courtyard, no text.",
+    "oldkiln": "Photorealistic cinematic abandoned Vietnamese lantern workshop, collapsed brick kiln and rotting bamboo frames, a narrow fresh trail of river mud stopping at a sealed rear foundation, moonlight, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "hanging",
+      "caption": "Đừng treo, con mày chưa thức!",
+      "text": "Tôi hét: “Đừng treo, con mày chưa thức!”, nhưng Hậu đã móc đèn lên. Chiếc đèn đỏ giật mạnh, kéo bàn tay nó đập vào cột tre. Trong nhà, con Na gục xuống bên chén chè đậu trắng còn nóng. Dưới bếp, cả đàn gà đồng loạt đập đầu vào phên nghe bình bịch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "door",
+      "caption": "Ai đang cúi ngoài khe cửa?",
+      "text": "Ai đang cúi nhìn con Na qua khe cửa chỉ rộng hai ngón? Tóc người đó nhỏ nước xuống cái ngạch gỗ cao ngang đầu gối. Hậu lay con đến đỏ cả vai, hai mắt nó vẫn khép chặt. Tôi vừa che khe cửa, tiếng móng tay đã cào ngay bên kia."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sleeping",
+      "caption": "Nó ngủ mà vẫn nuốt nước",
+      "text": "Tôi áp tai vào ngực con nhỏ, nghe tiếng nước óc ách bên trong. Hậu quỳ trên chiếc chiếu cói, cứ gọi con bằng giọng muốn đứt hơi. Ngoài hẻm xóm Cồn Dâu, tiếng tụng rằm vẫn vọng từ nhà bên. Chỉ riêng con Na đang nuốt từng ngụm, dù miệng chẳng hề hé mở."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hanging",
+      "caption": "Chiếc đèn nằm sẵn trước cổng",
+      "text": "Hồi chạng vạng, Hậu thấy chiếc đèn bọc trong tờ giấy dầu trước cổng, tưởng quà ai cho con nhỏ chơi rằm. Vợ nó đang phụ nấu chè bên ngoại, nhà chỉ có hai cha con. Tôi bưng qua đĩa xôi đậu, vừa thấy cái tua chỉ thắt ba nút đã đánh rơi cả đĩa xuống sân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar",
+      "caption": "Ba nút chỉ tôi từng biết",
+      "text": "Hậu hỏi sao tôi biết con nó chưa thức khi còn chưa bước vào nhà. Tôi nhìn qua bàn thờ cha nó, cổ họng cứng lại, chẳng đáp nổi một lời. Cái lối thắt ba nút ấy, tôi đã thấy từ hồi lò đèn cuối xóm còn đỏ lửa, trước khi người ta xây kín lối xuống bến."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chickens",
+      "caption": "Đàn gà né một khoảng nền",
+      "text": "Tiếng phên tre muốn bung khiến Hậu chạy xuống bếp, tôi cũng chống gối theo sau. Bảy con gà dồn vào góc cạnh lu gạo, con nào cũng rướn cổ nhìn một khoảng nền trống trước cửa hậu. Nó mở cả tấm phên cho chúng chạy, vậy mà không con nào chịu bước qua khoảng ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "door",
+      "caption": "Mái tóc chui qua khe gỗ",
+      "text": "Tôi quay lại thì mái tóc ngoài cửa đã luồn qua khe gỗ, từng sợi bết vào mặt trong như rễ lục bình. Một bàn tay trắng nhợt đặt xuống ngạch, ngón áp út còn vướng sợi chỉ đỏ. Tôi kéo Hậu lùi lại, dặn nó cứ nhìn chân tôi mà đi, đừng cúi tìm mặt người kia."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hanging",
+      "caption": "Cắt dây trước khi đèn quay",
+      "text": "Tôi bảo Hậu lấy cây kéo cắt lá trầu trên bàn thờ, ra hạ đèn xuống ngay. Nó vòng qua cửa bếp, còn tôi đứng chặn trước chỗ con Na nằm, nghe cái bóng ngoài cửa thở khò khè. Chiếc đèn đầu hẻm bắt đầu quay, dù lá chuối cạnh cột tre không hề động."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "cord",
+      "caption": "Dây đèn rỉ nước sông",
+      "text": "Hậu vừa bấm kéo, sợi dây đứt phựt và quấn ngay quanh cổ tay nó. Nước từ đầu dây chảy thành dòng, tanh mùi bùn dưới đáy sông, thấm đen cả vạt áo khô. Nó mang vào cho tôi xem, trong từng thớ chỉ còn mắc những mảnh bèo non bị vò nát."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sleeping",
+      "caption": "Hạ đèn rồi, con vẫn mê",
+      "text": "Đèn đã nằm dưới sân, con Na vẫn không tỉnh, hơi thở mỗi lúc một thưa. Tôi bảo Hậu nhờ hàng xóm gọi xe đưa nó lên trạm xá, còn mình lấy khăn khô lau mặt cho cháu. Khăn vừa chạm mí mắt, năm dấu ngón tay ướt hiện ra, lớn hơn bàn tay tôi gần gấp rưỡi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "footprints",
+      "caption": "Dấu chân chỉ có chiều vào",
+      "text": "Từ ngạch cửa tới chân giường xuất hiện một hàng dấu chân trần, bùn còn sủi những bọt nhỏ li ti. Tôi soi đèn dầu sát nền gạch, thấy các ngón chân đều hướng về phía con Na, tuyệt nhiên không có dấu quay ra. Hậu bế con lên thì nước dưới gầm giường khẽ vỗ một tiếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bedside",
+      "caption": "Na gọi một cái tên lạ",
+      "text": "Con Na bỗng níu cổ áo cha, mắt vẫn nhắm mà miệng mấp máy: “Anh Tín ơi, đợi em, đừng xuống một mình.” Hậu cúi sát hỏi Tín nào, con nhỏ chỉ đưa tay quờ xuống gầm giường. Tôi nghe cái tên ấy thì phải vịn lấy thành giường, đầu gối mềm như vừa lội khỏi ruộng sâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar",
+      "caption": "Tên ấy có từ đời cha Hậu",
+      "text": "Hậu nhìn tôi, hỏi có phải thằng Tín bán cá ngoài chợ huyện hay không. Tôi lắc đầu, mắt cứ mắc vào tấm hình cha nó trên bàn thờ: thằng Tín này mất tích đã mấy chục năm, hồi ông còn chèo đò dưới bến. Khi ấy Hậu chưa ra đời, còn con Na chưa từng nghe ai nhắc tên nó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "window",
+      "caption": "Ngoài song có người đợi",
+      "text": "Cửa trước bỗng vang tiếng bác Bảy tới phụ đưa cháu đi, vậy mà Hậu ôm con không nhấc chân nổi khỏi nền. Ngoài song cửa sau, mái tóc ướt lại buông xuống, che kín khe nhìn ra sân. Con Na cười rất khẽ trong ngực cha rồi nói: “Anh Tín bảo còn thiếu đèn nhà bên cạnh.”"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "oldkiln",
+      "caption": "Bùn dẫn về phía lò đèn",
+      "text": "Tôi nhờ bác Bảy đỡ lấy Hậu, còn mình lần ra cửa hậu xem thứ gì níu chân nó. Một vệt bùn kéo từ ngạch ra tận ngõ nhỏ phía lò đèn cũ, chỗ đã bịt kín hơn hai chục năm. Đàn gà đứng chật trên chạn bếp, cùng ngoảnh đầu về phía ấy, im re đến rợn người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bedside",
+      "caption": "Anh Tín nằm sau lò",
+      "text": "Tôi vừa trở vào, con Na bỗng gọi đúng giọng thằng bé năm xưa: “Bà Tư, má con lạnh lắm.” Bàn tay nó mở ra, giữa lòng tay là một cục bùn đen lẫn tro, dù nãy giờ Hậu vẫn ôm ghì nó. Rồi nó chỉ về cuối xóm: “Bà ra sau lò, kêu má đào con lên.”"
+    }
+  ]
+}

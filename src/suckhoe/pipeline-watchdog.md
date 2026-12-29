@@ -1,10 +1,10 @@
-# Pipeline Watchdog - 2026-12-29 05:29 VN
+# Pipeline Watchdog - 2026-12-29 14:08 VN
 
-Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **10 tập**.
+Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **8 tập**.
 
 ## Đã tự xử lý
-- tick bị drop/delay: upload mới nhất đã 1201 phút trước - tự dispatch `cai-chu-sau-tap-01`
-- Shorts stall 20h: tự dispatch teaser-ahead cho `cai-chu-sau-tap-01` (cron teaser bị drop)
+- run 52399143609 job pipeline-watchdog: lỗi tạm thời (TTS/mạng/asset-vừa-fix) - rerun failed jobs
+- tick bị drop/delay: upload mới nhất đã 150 phút trước - tự dispatch `cai-chu-sau-tap-03`
 
 ## Cần người xem
-- **STALL 20h**: còn 10 tập chưa đăng mà upload mới nhất đã 20h trước - auto-heal không cứu được, cần người xem
+- (trống)

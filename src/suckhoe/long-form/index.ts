@@ -171,6 +171,11 @@ import CaiChuSauTap02 from "./cai-chu-sau-tap-02.json";
 import CaiChuSauTap03 from "./cai-chu-sau-tap-03.json";
 import CaiChuSauTap04 from "./cai-chu-sau-tap-04.json";
 import CaiChuSauTap05 from "./cai-chu-sau-tap-05.json";
+import DenLongDoTap01 from "./den-long-do-tap-01.json";
+import DenLongDoTap02 from "./den-long-do-tap-02.json";
+import DenLongDoTap03 from "./den-long-do-tap-03.json";
+import DenLongDoTap04 from "./den-long-do-tap-04.json";
+import DenLongDoTap05 from "./den-long-do-tap-05.json";
 export const LONG_FORM_EPISODES: LongFormEpisode[] = [
   baNgayTruocDamCuoi,
   threeDaysBeforeTheWedding,
@@ -391,4 +396,9 @@ export const LONG_FORM_EPISODES: LongFormEpisode[] = [
   CaiChuSauTap03,
   CaiChuSauTap04,
   CaiChuSauTap05,
+  DenLongDoTap01,
+  DenLongDoTap02,
+  DenLongDoTap03,
+  DenLongDoTap04,
+  DenLongDoTap05,
 ] as LongFormEpisode[];

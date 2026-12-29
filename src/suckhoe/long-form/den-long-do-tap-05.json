@@ -1,0 +1,134 @@
+{
+  "id": "den-long-do-tap-05",
+  "arc": "den-long-do",
+  "arcTitle": "ĐÈN LỒNG ĐỎ",
+  "episode": 5,
+  "slug": "den-long-do-tap-05",
+  "title": "Chiếc Áo Bịt Miệng Người Chết - Tiếng Gà Gọi Trẻ Về",
+  "description": "Trước lúc đèn đỏ tắt, Hậu buộc những người mang nợ phải ra nền lò nhận tội trước dân làng. Chiếc áo trong tay hồn ma phơi bày kẻ giết Lụa, nhưng muốn gọi đám trẻ tỉnh lại, người sống còn phải trả món nợ đã chôn suốt bao năm. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "den-long-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A small faded yellow girl's blouse clenched in a wet ghost mother's hands, its torn sleeve twisted into a gag",
+    "An elderly Vietnamese man's terrified face reflected in a silver child's bracelet filled with black river water",
+    "A mud-covered wooden child's sandal exposed beneath broken kiln bricks beside tiny silver anklets"
+  ],
+  "arcThumbAnchor": "The ghost of a drowned Vietnamese village mother, her swollen pale face framed by dripping black hair, a red cord embedded around her neck, muddy water leaking from her mouth, and tiny childlike handprints bruising both cheeks; one cheek glows crimson as she stares upward with milky eyes.",
+  "thumbTitle": "ÁO TRONG TAY MA",
+  "scenePrompts": {
+    "dying_lantern": "Photorealistic cinematic close-up of a Vietnamese red silk lantern collapsing inward above an old alley, black water dripping from its bamboo ribs, an elderly woman's trembling hand below, predawn darkness, rural Vietnam, no text",
+    "child_bed": "Photorealistic cinematic interior of a rural Vietnamese bedroom, a little girl lying motionless beneath a thin cotton blanket, faint bruised lettering across her upper back, her father kneeling beside her, dim oil lamp, no text",
+    "temple_gate": "Photorealistic cinematic scene of a young Vietnamese father blocking an older kiln owner's escape at a riverside shrine gate, villagers holding kerosene lamps behind them, tense faces, rural Vietnam, no text",
+    "kiln_crowd": "Photorealistic cinematic abandoned Vietnamese lantern kiln foundation crowded with frightened villagers carrying oil lamps, elderly woman standing beside a young father, broken bricks and damp earth, predawn atmosphere, no text",
+    "buried_keepsakes": "Photorealistic cinematic close-up of elderly muddy hands uncovering a cracked earthenware jar beneath old kiln bricks, tiny wooden sandals and a child's indigo cloth pouch inside, lantern lighting, no text",
+    "public_confession": "Photorealistic cinematic portrait of an elderly Vietnamese woman confessing before villagers at a ruined kiln, tearful weathered face, needle scars on her fingers, red lantern light, no text",
+    "ghost_blouse": "Photorealistic cinematic apparition of a drowned Vietnamese mother at a ruined kiln doorway, wet hair and ligature mark, holding a faded yellow girl's blouse with a twisted torn sleeve, terrified older man facing her, no gore, no text",
+    "land_deed": "Photorealistic cinematic close-up of a young Vietnamese man pressing his thumb beside handwritten land papers on a rough wooden table, family elders witnessing, warm oil lamp, no legible text",
+    "mother_child_grave": "Photorealistic cinematic respectful Vietnamese village reburial, two small covered ceramic ossuaries beside one open grave, white chrysanthemums and a silver child's bracelet on a cloth, villagers bowing, first dawn light, no visible remains, no text",
+    "first_rooster": "Photorealistic cinematic rural Vietnamese doorway at sunrise, a little girl opening her eyes in her father's arms, elderly woman crying quietly nearby, a rooster on the threshold and extinguished red lantern outside, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "dying_lantern",
+      "caption": "Chiếc đèn cuối đang tóp lại",
+      "text": "Chiếc đèn trước cửa Na bỗng tóp lại như một cái miệng móm. Từng giọt nước đen rơi trúng bàn tay tôi đang run bần bật. Trong buồng, con bé cắn chặt chiếc lưỡi đã tím gần hết rồi. Hậu chụp cây kéo, nhưng bóng Lụa lắc đầu ngay ngoài song cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "child_bed",
+      "caption": "Đèn tắt, con còn thở không?",
+      "text": "Nếu đèn tắt, ai giữ được hơi thở cho con Na nữa đây? Tôi áp tai xuống ngực nó, chỉ nghe tiếng mái chèo khua nước. Dưới giường, tiếng trẻ đếm lùi từng nhịp, nhỏ như hơi người hấp hối. Hậu đứng bật dậy, nắm cổ tay tôi kéo thẳng ra ngoài cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "temple_gate",
+      "caption": "Hậu chặn Phúc trước cổng miếu",
+      "text": "Phúc đang ôm bọc tiền lách qua cánh cổng sau ngôi miếu làng. Hậu giằng chiếc đòn gánh, chặn ngang ngực lão giữa lối gạch rêu. Tôi nhận ra bọc vải ấy, thứ vải từng gói tiền bán trẻ. Sau lưng chúng tôi, dân xóm Bến Dâu kéo tới cùng đèn dầu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "temple_gate",
+      "caption": "Những nhà nhận tiền phải ra",
+      "text": "Hậu gọi đích danh từng nhà có tên trong cuốn sổ đã cháy, những tên nó kịp đọc trước lúc Phúc châm lửa. Nó bảo ai còn giấu mặt thì cứ về nhìn lưng con mình. Tôi bước ra nhận phần trước, rồi dẫn họ tới nền lò, nơi dưới mỗi bước chân đều có tiếng nước óc ách."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kiln_crowd",
+      "caption": "Tôi chỉ viên gạch có dấu kim",
+      "text": "Tới bức vách đổ, đầu gối tôi khuỵu xuống đúng chỗ từng ngồi khâu đèn. Tôi chỉ viên gạch có ba vết kim châm, bảo Hậu bẩy lên, đào xuống bằng bàn tay kẻo làm vỡ đồ bên dưới. Phúc lao tới đạp đất lấp lại, nhưng mấy người cha đã giữ chặt hai cánh tay lão."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "buried_keepsakes",
+      "caption": "Chiếc guốc vẫn còn dây buộc",
+      "text": "Dưới lớp tro là cái vò sứt miệng, chứa những đôi guốc nhỏ buộc thành cặp. Một bà cụ trong đám đông nhận chiếc túi chàm mình may cho thằng cháu, ngồi bệt xuống ôm vào ngực. Tôi lấy ra mảnh vải thêu tên từng đứa, thứ Phúc bắt giữ lại để chúng khỏi được nhận ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "public_confession",
+      "caption": "Đèn đỏ là dấu gọi thuyền",
+      "text": "Tôi kể hết chuyện khâu đèn đỏ treo đầu hẻm làm dấu cho thuyền cập bến. Phúc đưa tiền, bảo chỉ gửi trẻ lên tỉnh học nghề, nhưng tới khi nghe tiếng khóc trong kho, tôi vẫn cúi đầu khâu tiếp. Tôi sợ mất phần gạo nuôi thân, rồi lấy cái sợ ấy che miệng mình suốt mấy chục năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "public_confession",
+      "caption": "Lụa chưa từng bán một đứa nào",
+      "text": "Chị Lụa tìm tới vì con mình cũng bị nhốt trong kho ấy. Tôi trông thấy Phúc kéo chị ra sau lò, rồi nghe tiếng chân đạp phên yếu dần, vậy mà vẫn làm chứng chị bỏ trốn. Họ chôn chị sau nền lò, thả áo xuống sông, dựng chuyện chị bắt trẻ rồi trầm mình để cả xóm cùng tin."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost_blouse",
+      "caption": "Chị ôm chiếc áo vàng đã mục",
+      "text": "Phúc vừa quát tôi vu oan thì từ cửa lò bước ra một bóng người sũng nước. Lụa ôm chiếc áo vàng nhỏ xíu, tay áo bị xoắn cứng như sợi thừng, chỗ đường nách còn miếng vá hình lá trầu. Tôi nhớ chiếc áo ấy của con gái Phúc, từng phơi trên hàng rào nhà lão."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost_blouse",
+      "caption": "Chính miệng Phúc nhận tội",
+      "text": "Lụa nâng tay áo lên ngang miệng, Phúc liền rú rằng lão chỉ định bịt cho chị đừng kêu. Rồi lão nói mình đã siết cổ chị vì chị nhận mặt được người mua trẻ. Chẳng ai hỏi thêm, lão vẫn lắp bắp kể chỗ giấu tiền và tên chuyến đò, còn Hậu đứng nghe mà hai hàm răng nghiến chặt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kiln_crowd",
+      "caption": "Cha tôi cũng phải được gọi tên",
+      "text": "Khi người làng giữ Phúc giao cho công an xã, một người định gạt tên cha Hậu khỏi chuyện vì ông đã chết. Hậu gạt tay ông ấy, nói chính cha mình chèo chuyến đò đó, con không được nhận đất rồi chối món nợ. Nó xin ghi từng lời khai, từng món đồ, để thân nhân còn có đường đi tìm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "land_deed",
+      "caption": "Tờ đất đặt dưới ngọn đèn",
+      "text": "Hậu mang giấy đất cha để lại đặt trước mặt những nhà nhận tiền. Nó hẹn bán phần đất ấy để hoàn trả cho thân nhân, rồi buộc từng người nhận rõ phần mình trước dân làng. Tôi tháo đôi bông tai mua bằng tiền khâu đèn, đặt xuống bàn mà chẳng dám ngẩng mặt nhìn ai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "buried_keepsakes",
+      "caption": "Vòng bạc tìm đúng người đeo",
+      "text": "Trong đáy vò còn tờ giấy ghi chỗ chôn đứa con Lụa, chết sốt trước khi chuyến thuyền rời bến. Chiếc vòng bạc chị nắm khi chết khớp với nửa khóa tìm được dưới nấm đất sau kho. Tôi nhớ ra tên con bé là Hường, cái tên người ta từng cấm mẹ nó gọi giữa sân lò."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother_child_grave",
+      "caption": "Trả tên cho hai mẹ con",
+      "text": "Trước rạng sáng, người làng đưa hai mẹ con về cùng một huyệt bên gò cao, có người coi việc cải táng chứng kiến. Tấm bia miếu ghi lời buộc tội Lụa được hạ xuống, mặt sau viết lời nhận sai của xóm. Tôi quỳ đọc tên chị và bé Hường, lần đầu chẳng nuốt mất tiếng nào vì sợ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "first_rooster",
+      "caption": "Na gọi ba, gà vừa cất tiếng",
+      "text": "Tên Hường vừa dứt, chiếc đèn trên tay Hậu tắt phụt, chỉ còn mùi tre khô. Từ đầu hẻm có tiếng Na gọi ba, rồi những nhà khác bật lên tiếng trẻ khóc đòi nước. Con gà trống im suốt mấy đêm nhảy lên ngạch cửa gáy một hơi dài, còn vạt áo ướt bên tôi lặng lẽ rời đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother_child_grave",
+      "caption": "Món nợ phải trả bằng cả đời",
+      "text": "Sau đó Hậu bán đất đúng lời, các nhà hoàn tiền và theo hồ sơ khai báo tìm dấu những đứa trẻ năm xưa. Có người tìm được người thân đã bạc tóc, có nhà vẫn chờ, chẳng ai dám bảo trả tiền là hết nợ. Mỗi rằm tôi đem chén chè đậu trắng tới mộ mẹ con Lụa, đọc đủ hai cái tên trước khi về."
+    }
+  ]
+}

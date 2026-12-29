@@ -1,0 +1,122 @@
+{
+  "id": "den-long-do-tap-04",
+  "arc": "den-long-do",
+  "arcTitle": "ĐÈN LỒNG ĐỎ",
+  "episode": 4,
+  "slug": "den-long-do-tap-04",
+  "title": "Cuốn Sổ Cháy Thành Tên Trên Lưng Trẻ",
+  "description": "Phúc ném cuốn sổ vào lửa, nhưng tên những kẻ nhận tiền lại nổi trên lưng đám trẻ ngủ mê. Khi bóng chị Lụa bước tới, tôi không còn giấu nổi chuyện những chiếc đèn mình từng khâu. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "den-long-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "An open ledger burning in a bronze incense basin, handwritten names remaining intact inside blackened paper",
+    "A sleeping Vietnamese child's back bearing dark purple handwritten names beneath the skin",
+    "An elderly woman's trembling fingers pierced by a sewing needle threaded with wet red silk"
+  ],
+  "arcThumbAnchor": "The ghost of a drowned Vietnamese village mother, her swollen pale face framed by dripping black hair, a red cord embedded around her neck, muddy water leaking from her mouth, and tiny childlike handprints bruising both cheeks; one cheek glows crimson as she stares upward with milky eyes.",
+  "thumbTitle": "TÊN HẰN TRÊN LƯNG",
+  "scenePrompts": {
+    "burning-ledger": "Photorealistic cinematic close-up inside an old Vietnamese riverside shrine, an elderly man's hand forcing a handwritten ledger into a bronze incense basin, curling burning pages, frightened witnesses, practical firelight, no readable text.",
+    "bruised-back": "Photorealistic cinematic scene in a modest rural Vietnamese bedroom, a father lifting the cotton shirt of his sleeping daughter, dark purple handwriting-like bruises emerging on her upper back, oil lamp light, non-graphic.",
+    "shrine-warning": "Photorealistic cinematic medium shot of a stern elderly Vietnamese shrine keeper gripping an elderly woman's wrist beside a soot-stained altar, tense young father watching, dim incense smoke.",
+    "ash-basin": "Photorealistic cinematic macro shot of black ledger ashes floating in water inside a bronze incense basin, ash fragments resembling handwritten strokes, wet fingerprints along the rim, unsettling realism.",
+    "tu-confession": "Photorealistic cinematic portrait of an elderly rural Vietnamese woman confessing at a wooden table, trembling hands beside cold rice porridge, tearful weathered face, single oil lamp.",
+    "lantern-sewing": "Photorealistic cinematic historical flashback, younger Vietnamese woman sewing red silk lantern covers in a traditional lantern workshop, rough bamboo frames, punctured fingertip, shadowed doorway, muted colors.",
+    "secret-boat": "Photorealistic cinematic historical flashback at a rural Vietnamese river landing, frightened children sitting close together inside a wooden boat, boatman holding an oar, a red lantern signaling from shore, restrained dread.",
+    "lua-doorway": "Photorealistic cinematic drowned Vietnamese woman standing in a lantern workshop doorway, soaked brown blouse, wet hair, ligature mark on her neck, clutching a small faded floral child's shirt, non-graphic.",
+    "bedside-ghost": "Photorealistic cinematic elderly Vietnamese woman sitting rigid on a bamboo bed, drowned mother standing at its foot with one pale hand extended, puddle beneath bare feet, red lantern glow.",
+    "dawn-deadline": "Photorealistic cinematic rural Vietnamese alley at night, red lantern flames shrinking behind silk shades, young father supporting an elderly woman, villagers gathered with oil lamps, distant abandoned kiln entrance."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "burning-ledger",
+      "caption": "Phúc dúi cuốn sổ vào lửa",
+      "text": "Phúc dúi cuốn sổ vào lửa ngay trước bàn tay đang chới với của tôi. Những trang ghi tên người nhận tiền co quắp như bàn tay trẻ chết đuối. Hậu chụp lấy gáy sổ, da ngón tay phồng lên dưới ánh than hồng. Trong lòng bát nhang, tiếng trẻ khóc bật ra sau từng trang giấy cháy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bruised-back",
+      "caption": "Tên ai nổi trên lưng con?",
+      "text": "Ngoài cửa miếu, vợ Hậu chạy tới, ôm bé Na mềm oặt trong tay. Chị kéo áo con lên, để lộ những nét bầm đang nối thành chữ. Sao tên cha Hậu lại nổi trên lưng đứa cháu đang nằm ngủ mê? Phúc lùi sát bàn thờ, còn trong bát nhang, lửa bỗng cháy xanh lè."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine-warning",
+      "caption": "Ông ta bắt tôi nuốt lời",
+      "text": "Phúc bóp cổ tay tôi, chỗ chiếc vòng bạc vừa cấn thành vệt đỏ. Ông ta ghé tai, nhắc đúng tên đứa con tôi chôn ngoài đồng. Tôi nghe tiếng răng mình va nhau, ngay giữa miếu làng Cồn Sậy. Hậu đứng chắn trước mẹ con Na, chờ tôi nói về người chèo đò."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ash-basin",
+      "caption": "Tro giấy không chịu tan",
+      "text": "Tôi giằng tay ra, múc nước trong chum chữa cháy đổ xuống bát nhang. Giấy đã thành tro hết, riêng những nét mực cứ nổi lềnh bềnh, quấn lấy nhau như đỉa đói. Phúc lấy chân đạp đổ cả bát, nhưng dưới nền gạch, nước đen chảy ngược về phía bé Na."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bruised-back",
+      "caption": "Cả hẻm cùng mang vết bầm",
+      "text": "Chưa tàn một cây nhang, người trong hẻm đã bồng con kéo đến chật sân. Tôi vén áo từng đứa, thấy những cái tên khác nhau nằm tím dưới da, đúng những tên Hậu vừa đọc trong sổ. Đứa cháu nhà bà Sáu còn mang cả con số tiền, nhỏ bằng hạt gạo, nổi dọc theo xương sống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tu-confession",
+      "caption": "Tôi biết vì sao chị đợi",
+      "text": "Hậu đưa mẹ con Na về rồi kéo tôi sang căn bếp cạnh miếu, đặt trước mặt chén cháo trắng đã đóng màng. Nó hỏi tôi còn định để bao nhiêu đứa nhỏ nằm thay người lớn nữa. Tôi nhìn bàn tay từng khâu đèn của mình, biết chị Lụa đã chờ câu ấy mấy chục năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern-sewing",
+      "caption": "Đèn đỏ là dấu gọi thuyền",
+      "text": "Tôi bảo Hậu, những chiếc đèn ấy vốn do Phúc đặt tôi khâu, mỗi chiếc trả thêm một đấu gạo. Ông ta dặn cứ rằm thì treo ở đầu hẻm, quay đường chỉ giáp mí ra phía sông. Ban đầu tôi tưởng dấu đón hàng giấy dó, sau mới biết thuyền chỉ cập khi thấy đúng đường chỉ ấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "secret-boat",
+      "caption": "Tôi đã nghe tiếng trẻ gọi",
+      "text": "Đêm đó tôi mang rổ bánh ít ra trả người dưới bến, nghe tiếng một đứa gọi má trong khoang. Cha Hậu ngồi giữ mái chèo, còn Phúc đứng đếm tiền bên mũi thuyền. Tôi đã thấy bàn tay nhỏ luồn qua tấm liếp mà vẫn quay về, ôm đấu gạo sát bụng, không dám ngoái đầu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "tu-confession",
+      "caption": "Biết rồi, tôi vẫn khâu",
+      "text": "Hậu hỏi sau bữa đó tôi có khâu nữa không, giọng nó nhỏ đến mức còn đau hơn tiếng quát. Tôi gật đầu, thú rằng mình đã khâu thêm ba chiếc, vì Phúc dọa khai tôi nhận tiền chung. Chén cháo trước mặt nghiêng xuống đất, tôi chẳng cúi nhặt, chỉ nghe tiếng muỗng cứ rung trên gạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lua-doorway",
+      "caption": "Lụa tìm con tới lò đèn",
+      "text": "Chị Lụa tìm tới lò sau chuyến thuyền cuối, tay cầm chiếc dép con nhặt được ở bến. Tôi đứng sau vách phơi giấy, nghe chị đòi Phúc trả con rồi dọa lên huyện trình quan. Phúc đóng cửa, chộp sợi dây buộc nan tre siết cổ chị, còn tôi bịt miệng mình thay vì kêu cứu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lantern-sewing",
+      "caption": "Chiếc áo bị giấu trong chum",
+      "text": "Trước khi siết dây, Phúc đã nhét một chiếc áo hoa nhỏ vào miệng chị để chặn tiếng kêu. Tôi nhận ra áo con gái ông ta, vì chính tay tôi từng vá miếng nách bằng chỉ vàng. Sau đó ông ta giấu áo trong chum hồ phía sau lò, bắt tôi rửa vệt chân dưới nền cho sạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bedside-ghost",
+      "caption": "Đêm nào chị cũng chờ tôi",
+      "text": "Từ bữa đào được xương chị, đêm nào tôi mở mắt cũng thấy Lụa đứng cuối giường, chìa bàn tay ướt về phía mình. Chị không bóp cổ, chẳng đòi mạng, chỉ quay mặt về lò đèn rồi đứng đợi. Tôi cứ giả nhắm mắt, bởi bước theo chị nghĩa là phải nói hết những điều vừa kể với Hậu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lua-doorway",
+      "caption": "Có người đang nghe ngoài cửa",
+      "text": "Tôi vừa dứt lời thì ngoài cửa bếp có tiếng chân trượt trên nền ướt. Phúc đứng đó từ bao giờ, tay cầm cây khều than, nhưng mắt ông ta nhìn trân trân qua vai tôi. Tôi quay lại, thấy Lụa sát bên chum nước, hai cánh tay ôm chiếc áo hoa còn nguyên miếng vá chỉ vàng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dawn-deadline",
+      "caption": "Phải ra lò trước khi đèn tắt",
+      "text": "Ngoài hẻm, một chiếc đèn đỏ chợt lụi, bé Na trong tay mẹ lập tức ngừng thở một nhịp dài. Hậu gọi người giữ Phúc lại, rồi nắm tay tôi hỏi chỗ chôn đồ của đám nhỏ dưới nền lò. Tôi cầm lấy đèn dầu, bước theo bàn chân ướt của chị Lụa, trong khi những ngọn đỏ còn lại bắt đầu nhỏ dần."
+    }
+  ]
+}

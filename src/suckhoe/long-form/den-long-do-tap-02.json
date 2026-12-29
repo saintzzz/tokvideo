@@ -1,0 +1,134 @@
+{
+  "id": "den-long-do-tap-02",
+  "arc": "den-long-do",
+  "arcTitle": "ĐÈN LỒNG ĐỎ",
+  "episode": 2,
+  "slug": "den-long-do-tap-02",
+  "title": "Tiếng Trẻ Dưới Gầm Giường - Chiếc Vòng Trong Tay Người Chết",
+  "description": "Đêm thứ hai, những chiếc đèn đỏ xuất hiện trước từng nhà, kéo theo giấc ngủ không ai đánh thức nổi của đám trẻ. Tôi cùng Hậu lần theo dấu bùn và đàn gà hoảng loạn, tìm đến thứ bị vùi sau lò đèn cũ. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "den-long-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A tiny mud-covered child's hand reaching from beneath a wooden bed",
+    "A buried woman's skeletal hand tightly enclosing a tarnished child's silver bracelet",
+    "A frayed black ligature still knotted around exposed female neck bones"
+  ],
+  "arcThumbAnchor": "The ghost of a drowned Vietnamese village mother, her swollen pale face framed by dripping black hair, a red cord embedded around her neck, muddy water leaking from her mouth, and tiny childlike handprints bruising both cheeks; one cheek glows crimson as she stares upward with milky eyes.",
+  "thumbTitle": "AI DƯỚI GẦM GIƯỜNG",
+  "scenePrompts": {
+    "under-bed": "Photorealistic Vietnamese folk horror, low angle beneath an old wooden bed, wet tiny handprints across packed earth, deep darkness suggesting a crouching child, sleeping child visible above, dim oil lamp, cinematic practical lighting, no text",
+    "doorstep-lanterns": "Photorealistic rural southern Vietnamese alley at night, identical red silk lanterns left on wooden doorsteps, frightened villagers holding oil lamps, one lantern hanging beneath an eave, intimate cinematic folk horror, no text",
+    "sleeping-children": "Photorealistic Vietnamese mother desperately trying to wake her young son on a woven mat, elderly woman in brown traditional blouse beside the bed, red lantern glow through bamboo shutters, cinematic folk horror, no text",
+    "na-bedside": "Photorealistic young Vietnamese father beside his unconscious daughter under a thin cotton blanket, muddy water dripping from beneath the wooden bed, elderly Vietnamese woman listening closely, oil lamp lighting, no text",
+    "mud-trail": "Photorealistic close view of small wet muddy footprints crossing dry brick paving in a rural Vietnamese courtyard, barefoot young father and elderly woman following with an oil lamp, cinematic suspense, no text",
+    "chicken-boundary": "Photorealistic frightened village chickens crowding against a bamboo fence, refusing to cross a narrow strip of wet black earth, abandoned brick lantern kiln behind them, elderly Vietnamese woman watching, cinematic night lighting, no text",
+    "kiln-wall": "Photorealistic abandoned Vietnamese lantern workshop, broken bamboo lantern frames, soot-stained brick kiln, collapsed rear wall, young Vietnamese man holding a hoe beside an elderly woman with an oil lamp, cinematic folk horror, no text",
+    "digging": "Photorealistic young Vietnamese man digging wet clay behind an abandoned brick kiln at night, elderly woman holding a trembling oil lamp, rotten woven mat emerging from soil, restrained archaeological horror, no text",
+    "remains": "Photorealistic respectful close view of old human skeletal remains partly wrapped in a decayed woven mat in wet clay, black cord knotted around neck bones, elderly woman's hand holding an oil lamp nearby, cinematic folk horror, no gore, no text",
+    "silver-bracelet": "Photorealistic extreme close view of a tarnished small child's silver bracelet with one flattened lotus charm enclosed by a buried skeletal hand, wet clay and decayed brown cloth, trembling warm lamplight, cinematic folk horror, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "under-bed",
+      "caption": "Dưới giường có đứa đòi ra sông",
+      "text": "Dưới giường thằng Tí, tiếng trẻ nằng nặc đòi ra sông. Trên giường, miệng nó khép chặt, hai hàm răng nghiến cứng. Tôi cúi xuống, thấy năm ngón tay bé xíu bấu đất. Bàn tay ấy rụt vào bóng tối, để lại vệt nước đen."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "sleeping-children",
+      "caption": "Ai đang nằm dưới đó?",
+      "text": "Má thằng Tí thò tay xuống, tôi chụp cổ tay chị. Từ dưới đó, tiếng con chị gọi đúng tên cúng cơm. Vậy đứa nằm bất động trên giường là ai hở trời? Ngoài cửa, chiếc đèn đỏ vừa treo bỗng phồng căng như bụng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "doorstep-lanterns",
+      "caption": "Mỗi cửa một chiếc đèn đỏ",
+      "text": "Đó là đêm thứ hai, sau bữa rằm ở xóm Cồn Dâu. Từng nhà thấy đèn đỏ đặt ngay ngắn trên thềm cửa. Chị Sáu tưởng quà cúng miếu, đem treo cạnh buồng thằng Tí. Chưa tàn chân nhang, con chị đã ngủ mê không tỉnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "doorstep-lanterns",
+      "caption": "Đừng ai móc đèn lên nữa",
+      "text": "Tôi chạy dọc hẻm, vừa chạy vừa kêu đừng ai móc đèn lên nữa, nhưng nhà chú Bảy đã đóng cửa dỗ cháu ngủ. Bên trong vọng ra tiếng tát nước, rồi bà vợ chú gào lên gọi hàng xóm. Hậu ôm con Na đứng chết ngoài ngõ, mặt nó trắng như bột gạo, bởi tiếng gọi dưới giường nhà chú Bảy giống hệt tiếng con mình."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "na-bedside",
+      "caption": "Con Na nghe tiếng ai gọi",
+      "text": "Tôi bắt Hậu đưa Na về chõng, đặt nghiêng đầu con nhỏ rồi ghé tai nghe ngực nó. Tim vẫn đập, hơi vẫn ra, chỉ hai bàn chân lạnh ngắt như vừa ngâm dưới bến. Hậu bưng chén cháo trắng đã nguội, hỏi tôi còn cách nào không; dưới gầm chõng, một giọng con nít đáp rằng phải đưa nó ra sông."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "under-bed",
+      "caption": "Không được đáp lời dưới giường",
+      "text": "Tôi kéo Hậu lùi lại, dặn có nghe gọi cha cũng đừng đáp, rồi nhờ chị Sáu sang ngồi trông Na. Tiếng dưới chõng chuyển thành tiếng khóc tức tưởi, nghe như đứa nhỏ bị người lớn bỏ quên ngoài chợ. Tấm chiếu dưới chân tôi bỗng thấm nước, trong khi mái lá trên đầu khô nguyên, chẳng thủng lấy một lỗ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud-trail",
+      "caption": "Dấu chân đi ngược khỏi nhà",
+      "text": "Hậu nâng ngọn đèn dầu sát đất, soi ra một hàng dấu chân nhỏ dẫn từ gầm chõng ra cửa sau. Mỗi dấu đều đầy bùn đen, nhưng không có dấu nào bước vào nhà. Tôi nhìn lớp bùn lẫn những sợi cói mục mà lạnh bụng, vì thứ bùn ấy chỉ có ở con mương bị lấp sau lò đèn cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud-trail",
+      "caption": "Bùn dẫn về lò đèn bỏ hoang",
+      "text": "Chúng tôi theo vết nước qua sân nhà chú Bảy, nơi nồi chè đậu trắng cúng rằm còn nằm chỏng chơ bên bếp. Dấu chân từ những nhà có trẻ ngủ mê nhập lại trước một hàng rào dâm bụt. Hậu định gọi người đi cùng, nhưng vừa mở miệng thì sau lưng nó vang tiếng Na xin cha đừng quay đầu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chicken-boundary",
+      "caption": "Đàn gà không chịu bước qua",
+      "text": "Qua hàng rào là đàn gà nhà Hậu, con nào cũng dồn cổ vào phên, đứng chen đến rụng cả lông. Nó rải nắm thóc mang theo xuống đất mà chẳng con nào chịu bước tới mổ. Có con trống vừa đặt chân qua vệt bùn ngang sân liền giãy ngược, đập cánh quàng quạc như bị ai nắm lấy cần cổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kiln-wall",
+      "caption": "Sau bức vách có tiếng cào",
+      "text": "Tôi nhờ Hậu soi theo vệt bùn, thấy nó chạy vòng tới phía sau nền lò, chui dưới đống gạch cháy đen. Chỗ ấy ngày trước người ta phơi nan tre, tôi từng ngồi khâu đèn suốt mấy mùa trung thu. Tôi còn đang nhìn thì trong nền đất bật lên ba tiếng cào, chậm rãi như móng tay kéo dọc lòng một chiếc lu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kiln-wall",
+      "caption": "Ai vừa gọi tôi là chị Tư?",
+      "text": "Hậu hỏi sao tôi run dữ vậy, tôi bảo chắc tại bụng đói, nhưng nó biết tôi nói dối. Từ sau vách lò vừa có người gọi khẽ một tiếng chị Tư, cái cách gọi đã mấy chục năm tôi không nghe lại. Tôi giục Hậu về lấy cuốc, còn mình đứng giữ đèn, mắt cứ tránh mảnh áo nâu nhô khỏi khe gạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "digging",
+      "caption": "Cuốc chạm vào tấm chiếu mục",
+      "text": "Nhát cuốc đầu bổ xuống, đất khô bên trên vỡ ra mà bên dưới lại nhão nhoẹt nước tanh. Hậu đào chừng nửa cánh tay thì lưỡi cuốc móc lên một góc chiếu cói, vừa chạm đã rã thành từng sợi. Tôi bảo nó bỏ cuốc, dùng hai tay gạt đất, bởi sát mép chiếu đã lộ một hàng răng người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "remains",
+      "caption": "Sợi dây vẫn siết ngang cổ",
+      "text": "Người nằm đó co nghiêng, đầu ngoẹo sát vai, mảnh áo bà ba nâu còn bết trên những đốt xương sườn. Một sợi dây đen quấn hai vòng quanh cổ, nút thắt nằm tận phía sau gáy. Tôi từng phụ liệm người chết đuối, nhưng chưa bao giờ thấy người trầm mình lại tự trói cổ chặt đến vậy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "remains",
+      "caption": "Bà ấy đã bị chôn ở đây",
+      "text": "Hậu ngồi phịch xuống, đất bùn dính đầy hai bàn tay, hỏi có phải người đàn bà nhìn qua khe cửa nhà nó không. Tôi chưa dám đáp, chỉ lấy khăn che phần đầu người chết rồi bảo nó đừng động vào sợi dây. Ngay lúc ấy, từ hướng mấy căn nhà vọng tới tiếng trẻ đồng thanh đòi mẹ mở cửa cho ra sông."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet",
+      "caption": "Chiếc vòng trong bàn tay chết",
+      "text": "Hậu cúi soi phía bụng bộ hài cốt, nơi một bàn tay quặp chặt vào vật gì lấp dưới bùn. Nó lấy que tre khều nhẹ lớp đất, để lộ chiếc vòng bạc nhỏ có mặt sen bị móp một cánh. Tôi nhận ra ngay vết móp ấy, cổ họng nghẹn cứng, còn ngọn đèn dầu trong tay chao đến suýt tắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "silver-bracelet",
+      "caption": "Tôi biết chiếc vòng này",
+      "text": "Hậu giữ lấy khuỷu tay tôi, hỏi vì sao một chiếc vòng trẻ con lại làm tôi sợ hơn cả bộ xương. Tôi nhìn bàn tay người chết vẫn ôm khư khư món bạc, nhớ tiếng một người đàn bà van xin ngoài sân miếu năm xưa. Dưới hố đất, nước bỗng dâng qua những ngón xương, rồi có tiếng hỏi: Chị Tư, con em đâu?"
+    }
+  ]
+}

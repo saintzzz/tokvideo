@@ -1,0 +1,134 @@
+{
+  "id": "den-long-do-tap-03",
+  "arc": "den-long-do",
+  "arcTitle": "ĐÈN LỒNG ĐỎ",
+  "episode": 3,
+  "slug": "den-long-do-tap-03",
+  "title": "Cuốn Sổ Trong Bụng Tượng Ghi Tên Cha Hậu",
+  "description": "Chiếc vòng bạc trong tay người chết buộc bà Tư gọi lại cái tên bị cả xóm nguyền rủa. Trong bụng pho tượng ở miếu bến sông, Hậu tìm thấy cuốn sổ ghi tiền chia chác và một dòng chữ về chính cha mình. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "den-long-do"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A tiny tarnished silver child's bracelet clenched around a muddy human finger bone",
+    "A cracked clay guardian statue with a handwritten ledger protruding from its hollow abdomen",
+    "A decayed ledger showing a boatman's name beside a small wet child's handprint"
+  ],
+  "arcThumbAnchor": "The ghost of a drowned Vietnamese village mother, her swollen pale face framed by dripping black hair, a red cord embedded around her neck, muddy water leaking from her mouth, and tiny childlike handprints bruising both cheeks; one cheek glows crimson as she stares upward with milky eyes.",
+  "thumbTitle": "TÊN CHA TRONG SỔ",
+  "scenePrompts": {
+    "bracelet": "Photorealistic cinematic close-up of a tiny tarnished silver bracelet clenched in skeletal fingers inside an excavated Vietnamese lantern kiln, elderly woman's trembling hands, oil lamp illumination, restrained horror, no gore, no text",
+    "recognition": "Photorealistic cinematic elderly southern Vietnamese woman recognizing a child's silver bracelet, young Vietnamese father beside her, muddy excavation, haunted eyes, intimate low light, no text",
+    "accusation": "Photorealistic cinematic historical Vietnamese village memory, frightened woman restrained by villagers beside a lantern workshop, grieving expression, muted sepia palette, no gore, no text",
+    "bedside": "Photorealistic cinematic Vietnamese child unconscious beneath a mosquito net, tiny muddy fingerprints appearing on a wooden bed frame, red lantern light through shutters, no text",
+    "old_master": "Photorealistic cinematic historical Vietnamese ritual practitioner secretly placing an oilcloth bundle inside a hollow clay guardian statue, riverside shrine, candlelight, no text",
+    "shrine": "Photorealistic cinematic elderly Vietnamese woman and young father entering a neglected riverside shrine carrying an oil lamp, damp floor with small wet footprints, oppressive shadows, no text",
+    "statue": "Photorealistic cinematic close-up of cracked clay guardian statue abdomen opening to reveal an oilcloth wrapped ledger, wet pale fingers visible behind the statue, no text",
+    "ledger": "Photorealistic cinematic overhead close-up of a decayed handwritten Vietnamese ledger, columns of old ink and payment marks, silver bracelet beside it, trembling hands, oil lamp, illegible writing",
+    "boatman": "Photorealistic cinematic historical Vietnamese boatman seen from behind on a wooden ferry, concealed small passengers beneath a woven mat canopy, red lantern reflection, sorrowful ominous atmosphere, no text",
+    "departure": "Photorealistic cinematic young Vietnamese father gripping a wrapped ledger at a shrine doorway, elderly woman watching a drowned female silhouette behind him, distant red lantern glow, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "bracelet",
+      "caption": "Chiếc vòng tự siết",
+      "text": "Chiếc vòng bạc bỗng siết quanh đốt xương ngón tay người chết. Tôi vừa chạm tới, cái chuông nhỏ đã rịn ra nước đen. Hậu giật ngọn đèn lại gần, soi rõ vết răng trên bạc. Đúng ba dấu răng cửa, nằm sát cái móc tôi từng sửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "recognition",
+      "caption": "Ai đang đòi lại chiếc vòng?",
+      "text": "Dưới nền lò, tiếng con nít bật lên ngay sát đầu gối. Nó đòi chiếc vòng, rồi gọi đúng tên cúng cơm của Na. Hậu chụp cổ tay tôi, hỏi sao người chết biết tên con. Tôi chưa đáp, bàn tay xương đã nhấc khỏi lớp bùn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "recognition",
+      "caption": "Tôi phải gọi tên chị",
+      "text": "Tôi quỳ xuống, gọi chị Lụa bằng giọng gần như tắt hẳn. Bàn tay kia rơi xuống, chiếc vòng nằm gọn giữa lòng tay. Hậu nhìn tôi, môi run bần bật dưới ánh ngọn đèn dầu. Tôi nhận ra chị nhờ ba dấu răng của con chị."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "accusation",
+      "caption": "Cái tên bị cả xóm nguyền",
+      "text": "Hồi đó, ở xóm Cồn Dâu, chị Lụa chuyên nhận vá áo, ai trả nắm gạo chị cũng cười. Con chị hay ngậm chiếc vòng lúc mọc răng, thành thử mặt bạc mới lõm ba dấu ấy. Sau chuyến đò mất trẻ, cả xóm kéo tới nhà chị, bảo chị nhận giữ con người ta rồi lén bán đi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "accusation",
+      "caption": "Lời vu trôi theo xác",
+      "text": "Người ta trói chị vào cột lò, hỏi lũ nhỏ đang ở đâu, còn chị chỉ xin được tìm con. Ba hôm sau có xác đàn bà nổi dưới bến, áo quần giống chị, mặt chẳng còn nhìn rõ. Cả xóm bảo chị trầm sông trốn tội, tôi cũng ngậm miệng nghe, để cái tiếng ấy theo chị suốt mấy chục năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bracelet",
+      "caption": "Vậy xác dưới bến là ai?",
+      "text": "Hậu chỉ bộ xương sau nền lò, hỏi nếu Lụa trầm sông thì người nằm đây là ai. Tôi nhìn đoạn dây còn mắc sát đốt cổ, không dám nhắc lại lời cả xóm từng tin nữa. Chiếc vòng nằm trong tay chị là thứ tôi nhận chắc, còn cái xác dưới bến năm ấy, chính tôi chưa từng được tới gần."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bedside",
+      "caption": "Na chỉ còn thở rất khẽ",
+      "text": "Vợ Hậu chạy tới, tay còn dính cháo đậu xanh, bảo Na thở nhẹ tới mức sợi bông trước mũi gần như đứng yên. Dưới gầm giường có tiếng đếm từng đứa, đếm hết lại hỏi sao còn thiếu người chèo đò. Hậu đứng bật dậy, nhưng chiếc vòng trong tay tôi lại rung chuông về phía miếu bến."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old_master",
+      "caption": "Lời dặn của thầy Nghi",
+      "text": "Tôi sực nhớ thầy Nghi, người coi việc vớt cái xác năm ấy, từng tìm tôi trước lúc bỏ làng. Thầy nói sổ gửi trẻ của lò đèn đã được bọc vải dầu, giấu trong bụng ông tượng đất bên trái miếu. Thầy dặn khi nào có người chịu khai chuyện bến đò thì hãy lấy, còn tôi đã im tới tận đêm nay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shrine",
+      "caption": "Dấu chân đi vào miếu",
+      "text": "Tôi nhờ vợ Hậu về giữ Na, dặn cứ gọi tên con, rồi chống gậy dẫn Hậu xuống bến. Miếu còn đĩa bánh ít cúng rằm, kiến bu quanh mà chẳng con nào bò qua ngạch cửa. Trên nền gạch có những dấu chân nhỏ ướt sũng, tất cả đều đi vào, riêng một vệt kéo dài tới chân ông tượng bên trái."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "statue",
+      "caption": "Có tiếng gõ trong bụng tượng",
+      "text": "Hậu áp tai vào bụng tượng, lập tức lùi lại vì bên trong có tiếng móng tay gõ ba cái. Tôi đưa chiếc vòng tới, chỗ đất trám dưới vạt áo tượng bỗng nứt, để lộ đầu gói vải dầu. Khi Hậu kéo gói ra, một bàn tay trắng bệch hiện phía sau pho tượng, chỉ xuống nút buộc rồi mất hút."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Trang đầu còn tên lũ trẻ",
+      "text": "Cuốn sổ nồng mùi dầu chai, mép giấy thâm đen nhưng những dòng bên trong vẫn đọc được. Mấy trang đầu ghi tên trẻ, tuổi, tên cha mẹ cùng số ngày gửi ở lò, cạnh mỗi dòng có một dấu nhận. Tôi thấy tên con chị Lụa nằm gần cuối trang, chỗ ghi người đón bị gạch mạnh đến rách giấy."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Tiền chia sau chuyến đò",
+      "text": "Qua tờ sau, chữ gửi trẻ mất hẳn, thay bằng khoản tiền giao cho từng nhà sau chuyến đò mười sáu. Hậu đọc tên nhà bác Thìn, nhà dì Bảy, rồi khựng lại vì con những nhà ấy đều đang ngủ mê. Mỗi khoản đều có chữ nhận hoặc dấu ngón tay, bên lề ghi rõ tiền công dẫn trẻ xuống bến."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Tôi nhận ra dấu tay ấy",
+      "text": "Tôi bảo Hậu đối từng tên với những nhà đã treo đèn, đừng bỏ sót cả người chết lẫn người còn. Càng dò, mặt nó càng xám, bởi không một nhà có trẻ mê man nào nằm ngoài danh sách nhận tiền. Tới cuối trang, nó đặt ngón tay lên một cái tên quen, rồi quay sang nhìn tôi như chờ tôi bảo mình đọc nhầm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "boatman",
+      "caption": "Cha Hậu là người chèo đò",
+      "text": "Dòng ấy ghi tên ông Định, cha Hậu, nhận hai đồng công chèo đò đưa trẻ qua bến Vàm Sau. Tôi còn nhớ bàn tay ông cụt nửa ngón út, và dấu bàn tay lấm mực dưới dòng tiền cũng thiếu đúng chỗ đó. Hậu lắc đầu, nói cha từng kể chuyến ấy chỉ chở cau khô, rồi nó cúi xuống đọc lại từng chữ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "departure",
+      "caption": "Tên người giao tiền còn sống",
+      "text": "Sau lưng Hậu, bóng chị Lụa đứng sát cửa miếu, tóc nhỏ nước lên đôi bàn chân trần tím tái. Tôi nghe tiếng Na gọi cha từ phía bến, trong khi con bé vẫn nằm tận nhà, khiến Hậu ôm cuốn sổ lao ra. Tôi níu nó lại, chỉ dòng người giao tiền phía trên: Phúc, chủ lò đèn, người đang giữ chìa khóa miếu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "departure",
+      "caption": "Đem sổ tới hỏi ông Phúc",
+      "text": "Hậu bọc sổ vào vạt áo, bảo phải gặp ông Phúc trước khi trời sáng để hỏi cha nó đã chở những ai. Tôi theo sau, chiếc vòng trong tay lạnh buốt, còn bóng chị Lụa lặng lẽ bước cùng chúng tôi tới đầu hẻm. Cửa nhà Phúc đã mở sẵn, và ông đứng bên chậu than đang đỏ, hỏi ngay: Hai người lấy được cuốn sổ rồi à?"
+    }
+  ]
+}
