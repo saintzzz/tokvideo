@@ -2335,13 +2335,15 @@
     "videoId": "ON8Xo_3a5a8",
     "publishedAt": "2026-12-29T07:25:04.980Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgxTblHMDGrMFl_iiBF4AaABAg"
   },
   "cai-chu-sau-tap-03": {
     "videoId": "zUYFyWmXamM",
     "publishedAt": "2026-12-29T07:24:49Z",
     "locale": "vi",
-    "globalEp": 158
+    "globalEp": 158,
+    "pinnedCommentId": "UgyZCgNBLrQl11zUxip4AaABAg"
   },
   "cai-chu-sau-tap-04-teaser": {
     "videoId": "D3EEkR6g5ec",

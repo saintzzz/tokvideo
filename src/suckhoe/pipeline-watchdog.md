@@ -1,10 +1,9 @@
-# Pipeline Watchdog - 2026-12-29 14:08 VN
+# Pipeline Watchdog - 2026-12-30 00:17 VN
 
-Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **8 tập**.
+Tự động quét mỗi 3h bởi job `pipeline-watchdog`. Queue chưa đăng: **12 tập**.
 
 ## Đã tự xử lý
-- run 52399143609 job pipeline-watchdog: lỗi tạm thời (TTS/mạng/asset-vừa-fix) - rerun failed jobs
-- tick bị drop/delay: upload mới nhất đã 150 phút trước - tự dispatch `cai-chu-sau-tap-03`
+- tick bị drop/delay: upload mới nhất đã 593 phút trước - tự dispatch `cai-chu-sau-tap-04`
 
 ## Cần người xem
 - (trống)
