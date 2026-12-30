@@ -2378,5 +2378,13 @@
     "publishedAt": "2026-12-30T21:33:57.571Z",
     "locale": "vi",
     "privacyStatus": "public"
+  },
+  "den-long-do-tap-01": {
+    "videoId": "OBjSzs8ZzR4",
+    "publishedAt": "2026-12-30T23:55:45.515Z",
+    "locale": "vi",
+    "privacyStatus": "public",
+    "globalEp": 161,
+    "thumbnailPending": false
   }
 }
