@@ -2421,12 +2421,14 @@
     "videoId": "X4Kw1E-yBAg",
     "publishedAt": "2026-12-31T15:03:08.048Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyMLWSzUfKCOPzaAZ94AaABAg"
   },
   "den-long-do-tap-04": {
     "videoId": "aQg-EsgKPbE",
     "publishedAt": "2026-12-31T15:03:13Z",
     "locale": "vi",
-    "globalEp": 164
+    "globalEp": 164,
+    "pinnedCommentId": "UgzlWueco_lcabAHI2l4AaABAg"
   }
 }
