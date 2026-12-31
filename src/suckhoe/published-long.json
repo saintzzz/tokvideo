@@ -2377,7 +2377,8 @@
     "videoId": "F4QxB-A1vQc",
     "publishedAt": "2026-12-30T21:33:57.571Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyS6t-EjaCYU1RNN-V4AaABAg"
   },
   "den-long-do-tap-01": {
     "videoId": "OBjSzs8ZzR4",
@@ -2385,18 +2386,21 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 161,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "Ugyv52YiBqRGTNecCSh4AaABAg"
   },
   "den-long-do-tap-02-teaser": {
     "videoId": "sV-8tVM4yzg",
     "publishedAt": "2026-12-31T03:12:18.328Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgzZzHHXtWtcgQcRvK94AaABAg"
   },
   "den-long-do-tap-02": {
     "videoId": "V0u03vomcSI",
     "publishedAt": "2026-12-31T03:12:15Z",
     "locale": "vi",
-    "globalEp": 162
+    "globalEp": 162,
+    "pinnedCommentId": "Ugxupult3qaECDhepZx4AaABAg"
   }
 }
