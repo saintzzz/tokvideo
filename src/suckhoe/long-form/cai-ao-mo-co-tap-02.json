@@ -130,5 +130,17 @@
       "caption": "Thầy Thìn quyết tâm soi đáy ao",
       "text": "Thầy Thìn siết chặt cây gậy trúc, quyết định đêm nay sẽ đốt hương soi thẳng xuống mặt ao. Ông muốn biết thứ gì đang nằm im dưới lớp bùn đen kia, và tại sao dấu chân lại dẫn tới nhà trưởng thôn. Bí mật của gò mộ không bia sắp sửa bị phơi bày."
     }
-  ]
+  ],
+  "sceneImages": {
+    "torn_cloth_pondweed": "images/suckhoe-long/cai-ao-mo-co-tap-02/torn_cloth_pondweed.jpg",
+    "unmarked_mound_dawn": "images/suckhoe-long/cai-ao-mo-co-tap-02/unmarked_mound_dawn.jpg",
+    "village_tea_stall": "images/suckhoe-long/cai-ao-mo-co-tap-02/village_tea_stall.jpg",
+    "black_pond_surface": "images/suckhoe-long/cai-ao-mo-co-tap-02/black_pond_surface.jpg",
+    "night_shadow_bank": "images/suckhoe-long/cai-ao-mo-co-tap-02/night_shadow_bank.jpg",
+    "wet_footprints_path": "images/suckhoe-long/cai-ao-mo-co-tap-02/wet_footprints_path.jpg",
+    "headman_gate_night": "images/suckhoe-long/cai-ao-mo-co-tap-02/headman_gate_night.jpg",
+    "shaman_thinh_inspect": "images/suckhoe-long/cai-ao-mo-co-tap-02/shaman_thinh_inspect.jpg",
+    "ti_and_mother_home": "images/suckhoe-long/cai-ao-mo-co-tap-02/ti_and_mother_home.jpg",
+    "dusk_pond_ominous": "images/suckhoe-long/cai-ao-mo-co-tap-02/dusk_pond_ominous.jpg"
+  }
 }

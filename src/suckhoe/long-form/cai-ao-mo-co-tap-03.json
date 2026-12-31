@@ -124,5 +124,17 @@
       "caption": "Oán khí dồn nén chờ ngày đối mặt.",
       "text": "Hình hài dưới lớp bùn đen vẫn chưa chịu tan đi, cứ lặng lẽ trôi theo dòng nước ngầm. Khi chiếc nhẫn đồng đã lộ diện trước mắt người giấu giếm, cơn sóng dữ sắp tới sẽ dữ dội đến mức nào? Mời bà con cùng nghe tiếp diễn biến ở tập sau."
     }
-  ]
+  ],
+  "sceneImages": {
+    "black-water-incense": "images/suckhoe-long/cai-ao-mo-co-tap-03/black-water-incense.jpg",
+    "submerged-corpse-mud": "images/suckhoe-long/cai-ao-mo-co-tap-03/submerged-corpse-mud.jpg",
+    "pond-bank-mist": "images/suckhoe-long/cai-ao-mo-co-tap-03/pond-bank-mist.jpg",
+    "unmarked-grave-mound": "images/suckhoe-long/cai-ao-mo-co-tap-03/unmarked-grave-mound.jpg",
+    "shaman-thinh-ritual": "images/suckhoe-long/cai-ao-mo-co-tap-03/shaman-thinh-ritual.jpg",
+    "village-courtyard-night": "images/suckhoe-long/cai-ao-mo-co-tap-03/village-courtyard-night.jpg",
+    "headman-house-veranda": "images/suckhoe-long/cai-ao-mo-co-tap-03/headman-house-veranda.jpg",
+    "old-wooden-chest": "images/suckhoe-long/cai-ao-mo-co-tap-03/old-wooden-chest.jpg",
+    "bronze-ring-clue": "images/suckhoe-long/cai-ao-mo-co-tap-03/bronze-ring-clue.jpg",
+    "headman-uneasy-gaze": "images/suckhoe-long/cai-ao-mo-co-tap-03/headman-uneasy-gaze.jpg"
+  }
 }

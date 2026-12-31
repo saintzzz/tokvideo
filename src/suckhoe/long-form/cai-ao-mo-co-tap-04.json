@@ -116,5 +116,15 @@
       "caption": "Đêm rằm kế tiếp đang tới gần",
       "text": "Trời rạng sáng nhưng nỗi sợ vẫn đè nặng lên từng mái ngói làng Voi. Kẻ từng giấu giếm biết mình không thể trốn mãi sau cánh cửa đóng kín. Đêm rằm kế tiếp đã cận kề, nơi mọi món nợ sẽ phải đối mặt trực diện."
     }
-  ]
+  ],
+  "sceneImages": {
+    "pond_black_foam": "images/suckhoe-long/cai-ao-mo-co-tap-04/pond_black_foam.jpg",
+    "temple_bell_midnight": "images/suckhoe-long/cai-ao-mo-co-tap-04/temple_bell_midnight.jpg",
+    "footsteps_behind_dark": "images/suckhoe-long/cai-ao-mo-co-tap-04/footsteps_behind_dark.jpg",
+    "mud_blocked_spring": "images/suckhoe-long/cai-ao-mo-co-tap-04/mud_blocked_spring.jpg",
+    "thay_thin_lantern": "images/suckhoe-long/cai-ao-mo-co-tap-04/thay_thin_lantern.jpg",
+    "old_wooden_chest": "images/suckhoe-long/cai-ao-mo-co-tap-04/old_wooden_chest.jpg",
+    "pond_edge_unmarked_grave": "images/suckhoe-long/cai-ao-mo-co-tap-04/pond_edge_unmarked_grave.jpg",
+    "village_courtyard_night": "images/suckhoe-long/cai-ao-mo-co-tap-04/village_courtyard_night.jpg"
+  }
 }

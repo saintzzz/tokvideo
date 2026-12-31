@@ -118,5 +118,17 @@
       "caption": "Khói hương tan dần khi rạng sáng tới",
       "text": "Ánh sáng mờ nhạt của buổi sớm bắt đầu rọi qua rặng tre đầu làng Chiêm. Cái ao cạnh gò mộ cô hồn không còn tiếng gọi tên rờn rợn nữa. Từ đêm rằm ấy, dân làng mới thực sự ngủ yên giấc."
     }
-  ]
+  ],
+  "sceneImages": {
+    "ghost_rising_pond": "images/suckhoe-long/cai-ao-mo-co-tap-05/ghost_rising_pond.jpg",
+    "headman_confronted": "images/suckhoe-long/cai-ao-mo-co-tap-05/headman_confronted.jpg",
+    "shaman_thinh_ritual": "images/suckhoe-long/cai-ao-mo-co-tap-05/shaman_thinh_ritual.jpg",
+    "copper_ring_evidence": "images/suckhoe-long/cai-ao-mo-co-tap-05/copper_ring_evidence.jpg",
+    "unmarked_mound_moon": "images/suckhoe-long/cai-ao-mo-co-tap-05/unmarked_mound_moon.jpg",
+    "family_witnesses_bank": "images/suckhoe-long/cai-ao-mo-co-tap-05/family_witnesses_bank.jpg",
+    "black_water_churning": "images/suckhoe-long/cai-ao-mo-co-tap-05/black_water_churning.jpg",
+    "incense_smoke_clearing": "images/suckhoe-long/cai-ao-mo-co-tap-05/incense_smoke_clearing.jpg",
+    "village_courtyard_offering": "images/suckhoe-long/cai-ao-mo-co-tap-05/village_courtyard_offering.jpg",
+    "pond_water_calming": "images/suckhoe-long/cai-ao-mo-co-tap-05/pond_water_calming.jpg"
+  }
 }

@@ -117,5 +117,16 @@
       "caption": "Gò mộ cô hồn im lìm sau mặt ao.",
       "text": "Tôi dìu thằng Tí lùi xa mép nước, tim đập thình thịch khi nhìn sang gò mộ cô hồn nằm ngay cạnh đó. Gò đất ấy chôn ai từ bao giờ mà đêm rằm lại khiến nước ao dâng lên đòi người như vậy. Và khi bình minh vừa ló dạng, nước ao rút bớt để lộ ra một thứ khiến cả làng Vườn Voi phải rúng động."
     }
-  ]
+  ],
+  "sceneImages": {
+    "stone_steps_night": "images/suckhoe-long/cai-ao-mo-co-tap-01/stone_steps_night.jpg",
+    "black_pond_foaming": "images/suckhoe-long/cai-ao-mo-co-tap-01/black_pond_foaming.jpg",
+    "unmarked_mound_beside_pond": "images/suckhoe-long/cai-ao-mo-co-tap-01/unmarked_mound_beside_pond.jpg",
+    "pale_figure_rising": "images/suckhoe-long/cai-ao-mo-co-tap-01/pale_figure_rising.jpg",
+    "ankle_gripped_water": "images/suckhoe-long/cai-ao-mo-co-tap-01/ankle_gripped_water.jpg",
+    "crab_trap_pulled": "images/suckhoe-long/cai-ao-mo-co-tap-01/crab_trap_pulled.jpg",
+    "village_kitchen_lamp": "images/suckhoe-long/cai-ao-mo-co-tap-01/village_kitchen_lamp.jpg",
+    "water_slapping_shore": "images/suckhoe-long/cai-ao-mo-co-tap-01/water_slapping_shore.jpg",
+    "boy_terrified_edge": "images/suckhoe-long/cai-ao-mo-co-tap-01/boy_terrified_edge.jpg"
+  }
 }
