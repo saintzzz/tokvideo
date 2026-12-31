@@ -2386,5 +2386,11 @@
     "privacyStatus": "public",
     "globalEp": 161,
     "thumbnailPending": false
+  },
+  "den-long-do-tap-02-teaser": {
+    "videoId": "sV-8tVM4yzg",
+    "publishedAt": "2026-12-31T03:12:18.328Z",
+    "locale": "vi",
+    "privacyStatus": "public"
   }
 }
