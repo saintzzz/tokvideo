@@ -1,4 +1,4 @@
-# Channel report — 2026-12-30
+# Channel report — 2026-12-31
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
@@ -7,7 +7,7 @@ Total videos: 14
 
 ## Last 28 days (channel-wide)
 
-Views: 7
+Views: 6
 Watch time (minutes): 0
 Subscribers gained: 0
 Subscribers lost: 0
@@ -23,7 +23,7 @@ Watch hours 365d: 1/4000 — chưa đủ tốc độ (0.0 giờ/ngày)
 | videoId | Episode | Views | WatchMin | AvgView(s) | AvgView% | Subs+ |
 |---|---|---|---|---|---|---|
 | 1ook5C5HtBs |  | 3 | 0.0 | 0 | 0.0 | 0 |
-| dN9w4Ixoqes |  | 3 | 0.0 | 0 | 0.0 | 0 |
+| dN9w4Ixoqes |  | 2 | 0.0 | 0 | 0.0 | 0 |
 | e1PQlrGSovM |  | 1 | 0.0 | 0 | 0.0 | 0 |
 
 Videos under 15% avg retention: 3/3 — low % means viewers abandon early (hook problem), not a click problem.
@@ -32,17 +32,18 @@ Videos under 15% avg retention: 3/3 — low % means viewers abandon early (hook 
 
 | videoId | Episode | Impressions | CTR% |
 |---|---|---|---|
-| W2b3hBVNfic |  | 17 | 0.00 |
+| W2b3hBVNfic |  | 15 | 0.00 |
 | 1ook5C5HtBs |  | 15 | 0.00 |
-| dN9w4Ixoqes |  | 12 | 0.00 |
-| 3dcnsv3-Aas |  | 9 | 0.00 |
-| e1PQlrGSovM |  | 8 | 0.00 |
+| dN9w4Ixoqes |  | 10 | 0.00 |
+| 3dcnsv3-Aas |  | 7 | 0.00 |
+| e1PQlrGSovM |  | 6 | 0.00 |
 | hU3zmJBJ3UM |  | 2 | 0.00 |
 | HiJsHfuE6o4 |  | 2 | 0.00 |
 | Vf361_VAlJc |  | 2 | 0.00 |
+| A85bT7_67XM |  | 1 | 0.00 |
 | pHDtvbWUM-Q |  | 1 | 0.00 |
 
-Videos with zero impressions: 0/9 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
+Videos with zero impressions: 0/10 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
 
 ## Most recent 14 videos
 
@@ -52,7 +53,7 @@ Videos with zero impressions: 0/9 recent uploads — 0 means YouTube never surfa
 | Sleepy Hollow, 1820 - the teacher who rode home at midnight and never arrived - Part 1 #Shorts | 4 | 0 | 0 | 2026-11-09 |
 | The Silver Bridge fell at rush hour - 46 people died - was it a warning? - Part 2 #Shorts | 1 | 0 | 0 | 2026-10-10 |
 | Point Pleasant 1966 - the red-eyed thing that warned the town - Part 1 #Shorts | 0 | 0 | 0 | 2026-10-10 |
-| Vasilisa outsmarts Baba Yaga - the skull-lanterns burn - Part 2 #Shorts | 9 | 0 | 0 | 2026-10-09 |
+| Vasilisa outsmarts Baba Yaga - the skull-lanterns burn - Part 2 #Shorts | 10 | 0 | 0 | 2026-10-09 |
 | The hut on chicken legs - the real Baba Yaga story - Part 1 #Shorts | 8 | 0 | 0 | 2026-10-09 |
 | The photograph on the mantel that explains everything - Part 2 #Shorts | 0 | 0 | 0 | 2026-09-29 |
 | The girl in the pale dress on the lonely road - Part 1 #Shorts | 0 | 0 | 0 | 2026-09-29 |
