@@ -1,0 +1,128 @@
+{
+  "id": "cai-ao-mo-co-tap-03",
+  "arc": "cai-ao-mo-co",
+  "arcTitle": "CÁI AO MỘ CÔ",
+  "episode": 3,
+  "slug": "cai-ao-mo-co-tap-03",
+  "title": "Xác Trôi Dưới Bùn Đen - Chiếc Nhẫn Đồng Trong Hòm Gỗ",
+  "description": "Thầy Thìn đốt hương soi mặt nước đen đặc thì thấy hình hài xác chết trôi dạt dưới đáy bùn, nghe tiếng vong hồn kể món nợ ruộng đất năm xưa. Bí mật càng rợn gáy khi chiếc nhẫn đồng của người mất lộ diện trong hòm gỗ nhà trưởng thôn. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-ao-mo-co"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A pale drowned corpse silhouette submerged beneath thick black pond mud with swirling incense smoke",
+    "A tarnished old bronze ring resting inside a dark wooden chest beside dried mud stains",
+    "A ghostly pale hand reaching up from black bubbling water toward a glowing incense stick"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese wandering ghost woman rising from pitch-black pond water at night, wet tangled hair over hollow dark eyes, pale drowned skin, damp tattered traditional linen clothing, eerie dim moonlight",
+  "thumbTitle": "XÁC CHẾT DƯỚI BÙN",
+  "scenePrompts": {
+    "black-water-incense": "Cinematic photorealistic night shot of pitch-black pond water in a rural Vietnamese village, a single glowing red incense stick held close to the dark surface, faint smoke curling over ripples, eerie shadows, 35mm film grain.",
+    "submerged-corpse-mud": "Photorealistic eerie underwater and mud-layer view beneath dark murky pond water, pale outlines of a drowned body tangled in roots and black silt, dim ghostly glow, haunting atmosphere, cinematic lighting.",
+    "pond-bank-mist": "Photorealistic night scene of a quiet Vietnamese village pond edge with wild weeds, dark water surface, low mist rising over the bank, warm flickering oil lantern in the distance, moody shadows.",
+    "unmarked-grave-mound": "Photorealistic night shot of an old overgrown earth mound without a tombstone beside a dark village pond, wild grass swaying in night breeze, dim lantern light casting long shadows, folk horror mood.",
+    "shaman-thinh-ritual": "Photorealistic portrait of an elderly Vietnamese folk ritual master in dark traditional attire holding burning incense sticks beside dark water at night, focused solemn expression, warm ember light against deep shadows.",
+    "village-courtyard-night": "Photorealistic wide night shot of an old northern Vietnamese village lane and brick courtyard under dark sky, faint oil lamp glow from windows, quiet eerie stillness, filmic shadows.",
+    "headman-house-veranda": "Photorealistic night shot of a traditional Vietnamese village headman wooden house porch and dark doorway, heavy timber columns, dim lamp light inside, tense ominous mood.",
+    "old-wooden-chest": "Photorealistic close-up of an antique dark lacquered wooden chest half-open at night, warm lamp light illuminating old folded cloth and dust inside, suspenseful folk horror detail.",
+    "bronze-ring-clue": "Photorealistic macro shot of a worn old bronze ring with mud smudges lying on dark wood inside an old chest, dim warm light from an oil lamp, sharp focus, eerie quiet tension.",
+    "headman-uneasy-gaze": "Photorealistic medium shot of a middle-aged Vietnamese village headman in dark clothes standing in a dimly lit room at night, uneasy worried expression, shadows across his face, cinematic realism."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "black-water-incense",
+      "caption": "Nén hương đỏ soi mặt nước đen đặc.",
+      "text": "Nén hương đỏ soi sát mặt nước đen đặc. Khói hương quấn lấy bọt nước lạnh ngắt. Dưới lớp bùn kia đang giấu thứ gì?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "submerged-corpse-mud",
+      "caption": "Hình hài người chết hiện ra dưới bùn.",
+      "text": "Một hình hài tái nhợt nổi lờ đờ dưới đáy bùn. Đôi mắt trũng sâu nhìn thẳng lên bờ. Ai đã dìm người này xuống nước?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black-water-incense",
+      "caption": "Tiếng gọi đứt quãng vọng từ đáy ao.",
+      "text": "Mặt nước khẽ rung lên từng đợt nhỏ. Tiếng rên đứt quãng vọng lên từ bùn sâu. Chuyện cũ năm nào đang đòi trả giá?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman-thinh-ritual",
+      "caption": "Thầy Thìn giữ chặt nén hương bên ao.",
+      "text": "Hôm ấy là đêm sau ngày rằm tháng bảy ở làng Vực Sâu, gió đồng thổi rát mặt. Thầy Thìn đứng im bên mép ao, tay cầm ba nén hương đỏ rực soi xuống vùng nước tối sẫm. Bà con trong xóm ai cũng sợ hãi nép sau bụi tre, không dám tiến lại gần vì nhớ tới những lời đồn rợn người mấy hôm trước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "submerged-corpse-mud",
+      "caption": "Bóng người trôi dạt lộ rõ trong bùn.",
+      "text": "Khi tàn hương rụng xuống gần mặt nước, lớp bùn đặc dưới đáy bỗng cựa quậy. Hình dáng một người nằm trôi dạt hiện ra rõ dần, tà áo sô ướt sũng quấn quanh thân gầy. Tiếng gọi thều thào bật lên từ làn nước lạnh buốt, nhắc tới mảnh ruộng cày và số tiền bạc mất trắng năm xưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "unmarked-grave-mound",
+      "caption": "Gò mộ không bia lặng lẽ bên bờ.",
+      "text": "Ngay cạnh bờ ao là gò mộ đất chẳng có lấy một tấm bia khắc tên. Gió đêm lướt qua đám cỏ dại khiến ngọn đèn dầu chao đảo liên hồi. Thầy Thìn lẩm bẩm khấn vái, ghi nhớ từng lời đứt quãng của vong hồn về một vụ tranh chấp đất đai đầy uất ức."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond-bank-mist",
+      "caption": "Sương đêm phủ dày mặt ao làng Vực Sâu.",
+      "text": "Làng Vực Sâu vốn nổi tiếng với những thửa ruộng chiêm trũng và mùa gặt rộn tiếng cười. Thế mà từ lúc cái ao cạnh gò mộ nổi sóng ngầm, cả xóm chỉ nghe tiếng côn trùng rỉ rả và tiếng nước vỗ ì oạp. Không khí nặng trĩu như có tảng đá đè lên ngực từng người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-courtyard-night",
+      "caption": "Dấu vết lần theo ngõ tối trong làng.",
+      "text": "Sau khi tàn nhang tắt hẳn, thầy Thìn không về nhà ngay mà lần theo lối mòn ven ao. Dưới ánh đèn dầu hắt yếu ớt, những vệt bùn nhão vẫn còn in dấu dọc bờ cỏ. Dấu chân ấy rẽ ngoặt vào con ngõ nhỏ dẫn thẳng tới khu nhà gạch của trưởng thôn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "headman-house-veranda",
+      "caption": "Căn nhà trưởng thôn im ắng giữa đêm.",
+      "text": "Nhà trưởng thôn nằm lùi sâu sau hàng cau, cửa gỗ khép hờ trong màn đêm tĩnh mịch. Ban ngày ông ta vẫn tỏ ra điềm đạm, hay ngồi nhấp chén trà xanh bàn chuyện ruộng nương với dân làng. Nhưng đêm nay, sau lớp cửa tối om lại vang lên tiếng động lục đục rất khẽ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old-wooden-chest",
+      "caption": "Chiếc hòm gỗ cũ bật mở trong góc tối.",
+      "text": "Qua khe cửa hé mở, chiếc hòm gỗ lim cũ kỹ nằm im trong góc buồng tối. Nắp hòm bật nhẹ lên, để lộ mấy lớp vải sẫm màu và những xấp giấy tờ cũ đã ố vàng theo năm tháng. Mùi ẩm mốc hòa lẫn mùi bùn đất phảng phất lan ra ngoài hiên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bronze-ring-clue",
+      "caption": "Chiếc nhẫn đồng dính bùn nằm trong hòm.",
+      "text": "Giữa đống đồ cũ trong hòm gỗ lóe lên ánh kim loại xỉn màu của một chiếc nhẫn đồng. Vành nhẫn méo nhẹ ở một góc và còn bám vệt bùn sẫm giống hệt bùn dưới đáy ao. Đó chính là chiếc nhẫn của người mất tích năm xưa mà bà con từng nhắc tới trong bữa cơm chiều."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "headman-uneasy-gaze",
+      "caption": "Ánh mắt lộ vẻ bất an của trưởng thôn.",
+      "text": "Trưởng thôn cúi nhìn chiếc nhẫn đồng một lúc lâu mà không dám chạm tay vào. Gương mặt ông ta tái đi dưới ánh đèn dầu, đôi mắt đảo liên tục ra phía ngoài sân. Dường như ông ta lo sợ có kẻ nào đó đang đứng rình ngay sau bức tường."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond-bank-mist",
+      "caption": "Mặt nước ao vẫn âm ỉ chuyển động.",
+      "text": "Ở ngoài bờ ao, mặt nước lại gợn lên những vòng tròn tăm tối dù gió đã lặng. Thầy Thìn đứng lặng lẽ nhìn về phía ngôi nhà lớn, lòng biết rõ bí mật chôn giấu bao năm sắp bung ra. Chiếc nhẫn đồng kia chỉ là manh mối đầu tiên kéo theo oán nghiệp nặng nề."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black-water-incense",
+      "caption": "Bóng đen dưới nước chực chờ trỗi dậy.",
+      "text": "Mỗi lần nhắc tới món nợ ruộng đất và tiền bạc năm xưa, mặt nước ao lại dâng lên một đợt lạnh buốt. Người sống tưởng đã khép lại quá khứ bằng sự im lặng, nào hay vong hồn vẫn đếm từng ngày chờ đợi. Chuyện đêm nay mới chỉ mở ra một góc nhỏ của sự thật."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "submerged-corpse-mud",
+      "caption": "Oán khí dồn nén chờ ngày đối mặt.",
+      "text": "Hình hài dưới lớp bùn đen vẫn chưa chịu tan đi, cứ lặng lẽ trôi theo dòng nước ngầm. Khi chiếc nhẫn đồng đã lộ diện trước mắt người giấu giếm, cơn sóng dữ sắp tới sẽ dữ dội đến mức nào? Mời bà con cùng nghe tiếp diễn biến ở tập sau."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "cai-ao-mo-co-tap-04",
+  "arc": "cai-ao-mo-co",
+  "arcTitle": "CÁI AO MỘ CÔ",
+  "episode": 4,
+  "slug": "cai-ao-mo-co-tap-04",
+  "title": "Bọt Nước Đen Gọi Tên - Mạch Ngầm Bị Lấp Kín",
+  "description": "Mỗi khi chuông chùa điểm canh khuya, mặt nước ao dâng cao sủi bọt đen kèm tiếng gọi tên sau lưng kẻ giấu tội. Thầy cúng Thìn lần ra mạch nước ngầm bị lấp kín để chôn vùi chứng cứ, khiến oán khí dồn nén ngày càng dữ dội trước đêm rằm đối chất. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-ao-mo-co"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Pitch-black pond water churning with thick black foam right beside a weathered temple bell at midnight",
+    "A hand thrusting mud and stones over a hidden underground spring pipe in dark wet soil",
+    "A ghostly pale hand reaching up from black bubbling water toward an ankle in the dark"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese wandering ghost woman rising from pitch-black pond water at night, wet tangled hair over hollow dark eyes, pale drowned skin, damp tattered traditional linen clothing, eerie dim moonlight",
+  "thumbTitle": "BỌT ĐEN GỌI TÊN",
+  "scenePrompts": {
+    "pond_black_foam": "Photorealistic cinematic wide shot of a dark village pond at midnight, surface churning with thick black foam and rising ripples, mist hovering over dark water, eerie moonlight, 35mm film grain.",
+    "temple_bell_midnight": "Photorealistic cinematic close-up of an ancient weathered bronze Vietnamese temple bell swinging slightly at midnight, dark shadows, damp moss, moody low-key lighting, film grain.",
+    "footsteps_behind_dark": "Photorealistic cinematic medium shot of a nervous rural man walking alone along a dark earthen path at night, looking back over his shoulder into deep shadows, faint lantern light, suspenseful atmosphere.",
+    "mud_blocked_spring": "Photorealistic cinematic shot of muddy earth, packed clay, and heavy stones blocking a dark underground water channel near a pond bank at night, dim oil lantern glow, gritty textures.",
+    "thay_thin_lantern": "Photorealistic cinematic medium shot of an elderly Vietnamese ritualist with a dim oil lantern inspecting wet ground and dark water edge at night, serious expression, moody shadows.",
+    "old_wooden_chest": "Photorealistic cinematic close-up of an old carved wooden chest sitting on a dim earthen floor in a rural house, faint shadow cast across the lid, quiet dread, film grain.",
+    "pond_edge_unmarked_grave": "Photorealistic cinematic shot of a neglected earthen grave mound without a headstone right beside a dark still pond at dusk, tall wild grass, somber mood.",
+    "village_courtyard_night": "Photorealistic cinematic shot of a quiet northern Vietnamese village courtyard at night, brick walls, banana leaves in breeze, dim warm light from a single window, eerie stillness."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "pond_black_foam",
+      "caption": "Bọt đen trào dâng lúc chuông khuya",
+      "text": "Tiếng chuông chùa vừa ngân canh ba, mặt nước ao đã dâng cao sủi bọt đen. Bọt đặc quánh trào lên lạnh buốt. Tiếng gọi tên vang lên ngay sau lưng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "footsteps_behind_dark",
+      "caption": "Ai đang gọi tên giữa đêm tối?",
+      "text": "Kẻ giấu giếm giật thót quay đầu lại. Phía sau chỉ có bóng tối đặc quánh. Ai đang gọi đúng tên thật của hắn?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond_edge_unmarked_grave",
+      "caption": "Gò mộ cô hồn bên ao làng Voi",
+      "text": "Chuyện xảy ra ở làng Voi, quanh cái ao cạnh gò mộ cô hồn không bia. Từ hôm chiếc nhẫn đồng lộ ra trong hòm gỗ cũ, mặt ao không còn yên một đêm nào. Oán khí dồn nén từng ngày như nước sắp vỡ bờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "temple_bell_midnight",
+      "caption": "Mỗi tiếng chuông là một lần dâng nước",
+      "text": "Cứ đúng lúc chuông chùa điểm canh khuya, nước ao lại dâng lên ngầu bọt đen. Những bong bóng vỡ ra mùi bùn tanh nồng nặc. Người trong nhà trưởng thôn trằn trọc không ai chợp mắt nổi vì tiếng động lạ ngoài sân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "footsteps_behind_dark",
+      "caption": "Tiếng gọi vang lên sát gáy",
+      "text": "Hắn bước vội qua ngõ tối để về nhà mà bước chân nặng trĩu. Ngay sau gáy vang lên tiếng gọi khàn đục như người chìm dưới nước. Hắn siết chặt vạt áo, mồ hôi lạnh túa ra ướt đẫm lưng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud_blocked_spring",
+      "caption": "Thầy Thìn phát hiện mạch ngầm bị lấp",
+      "text": "Sáng hôm sau, thầy cúng Thìn lần theo vệt bùn mới đào dọc bờ ao. Dưới lớp đất nén chặt và đá hộc, thầy phát hiện một phần mạch nước ngầm đã bị lấp kín. Người gây nghiệp năm xưa đã cố tình chặn dòng chảy để chôn vùi chứng cứ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thay_thin_lantern",
+      "caption": "Nước bị chặn thì oán càng dồn",
+      "text": "Thầy Thìn cầm que tre dò sâu vào lớp bùn nhão dưới mép ao. Nước ngầm bị bịt lại khiến dòng chảy ngầm cuộn xoáy dữ dội bên dưới. Thầy lắc đầu bảo rằng chặn nước không chặn được oan khuất, chỉ làm oán khí dồn nén thêm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond_black_foam",
+      "caption": "Mặt ao sủi bọt đen đặc sệt",
+      "text": "Chiều xuống, nước ao đen ngòm như mực tàu đổ xuống chảo gang. Bọt đen nổi từng mảng dày, sủi lên lách tách giữa đám bèo già. Ai đứng gần mép ao cũng nghe rõ tiếng ùng ục vọng lên từ đáy sâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "old_wooden_chest",
+      "caption": "Chiếc hòm gỗ chứa bí mật cũ",
+      "text": "Trong căn buồng tối của nhà trưởng thôn, chiếc hòm gỗ cũ vẫn khóa chặt. Từ ngày món nợ ruộng đất và tiền bạc năm xưa bị khơi lại, không khí trong nhà nặng nề như đeo đá. Mỗi lần gió thổi qua khe cửa, tiếng gọi tên lại vọng vào."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_courtyard_night",
+      "caption": "Cả xóm nghe tiếng gọi lúc nửa đêm",
+      "text": "Đêm ấy, nồi cháo hành giải cảm bà con nấu gửi sang cũng nguội ngắt trên bàn. Ngoài sân gạch, tiếng gọi tên vang lên rõ mồn một giữa làn sương lạnh. Kẻ gây nghiệp run bắn người khi nghe giọng gọi giống hệt người đã khuất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mud_blocked_spring",
+      "caption": "Chứng cứ chôn vùi dưới lớp đất lấp",
+      "text": "Thầy Thìn chỉ cho người nhà thấy lớp đất lấp mạch ngầm đã sụt lún. Những mảnh vụn gỗ mục và dấu vết đào bới cũ vẫn còn nằm lẫn trong bùn. Càng giấu giếm, mặt nước ao càng dâng cao như muốn đẩy hết mọi thứ lên trên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "thay_thin_lantern",
+      "caption": "Oán khí dồn nén chờ ngày bùng phát",
+      "text": "Thầy Thìn dặn dò mọi người tuyệt đối không được tự ý ra bờ ao một mình. Mạch nước ngầm bị lấp khiến dòng chảy ngầm bị bẻ gãy, oán khí tích tụ ngày một lớn. Từng nhịp thở của cái ao lúc này nặng như tảng đá đè lên ngực."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond_black_foam",
+      "caption": "Nước dâng cao sát bờ cỏ dại",
+      "text": "Gần sáng, mực nước ao dâng cao hơn hẳn mọi ngày, liếm sát gốc cỏ dại. Bọt đen cuộn tròn rồi tan ra để lộ ánh nhìn lạnh lẽo dưới mặt nước. Tiếng gọi tên vang lên một lần nữa rồi tắt lịm theo tiếng gà gáy đầu tiên."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_courtyard_night",
+      "caption": "Đêm rằm kế tiếp đang tới gần",
+      "text": "Trời rạng sáng nhưng nỗi sợ vẫn đè nặng lên từng mái ngói làng Voi. Kẻ từng giấu giếm biết mình không thể trốn mãi sau cánh cửa đóng kín. Đêm rằm kế tiếp đã cận kề, nơi mọi món nợ sẽ phải đối mặt trực diện."
+    }
+  ]
+}

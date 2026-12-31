@@ -1,0 +1,134 @@
+{
+  "id": "cai-ao-mo-co-tap-02",
+  "arc": "cai-ao-mo-co",
+  "arcTitle": "CÁI AO MỘ CÔ",
+  "episode": 2,
+  "slug": "cai-ao-mo-co-tap-02",
+  "title": "Mảnh Áo Sô Dưới Rễ Bèo - Dấu Chân Ướt Sũng Đêm Khuya",
+  "description": "Nước ao rạng sáng rút bớt để lộ mảnh áo sô rách nát kẹt giữa rễ bèo già sát gò mộ không bia. Tiếng xì xào của dân làng dấy lên khi những dấu chân ướt sũng dẫn thẳng về nhà trưởng thôn. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-ao-mo-co"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "Torn coarse mourning hemp cloth tangled in dark pondweed roots at the water edge",
+    "Row of wet muddy bare footprints leading across damp earth toward a dark wooden house gate",
+    "Unmarked weathered earthen grave mound beside murky black water at dawn"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese wandering ghost woman rising from pitch-black pond water at night, wet tangled hair over hollow dark eyes, pale drowned skin, damp tattered traditional linen clothing, eerie dim moonlight",
+  "thumbTitle": "ÁO SÔ DƯỚI BÈO",
+  "scenePrompts": {
+    "torn_cloth_pondweed": "Close-up cinematic photorealistic shot of torn rough white-grey mourning hemp cloth caught in dark tangled water hyacinth roots near black pond water at dawn, mist rising, moody Vietnamese folk horror lighting",
+    "unmarked_mound_dawn": "Photorealistic cinematic shot of an old unmarked earthen grave mound beside a dark stagnant village pond under pale morning fog in northern Vietnam, damp grass, eerie quiet atmosphere",
+    "village_tea_stall": "Photorealistic cinematic shot of a small rustic Vietnamese village roadside tea stall with clay teapot and low wooden stools in morning mist, villagers whispering anxiously in background, moody folk cinema",
+    "black_pond_surface": "Photorealistic cinematic shot looking down at pitch-black pond water with faint ripples and floating duckweed at twilight, dark submerged shapes barely visible beneath surface, eerie horror tone",
+    "night_shadow_bank": "Photorealistic cinematic shot of a dim blurred human silhouette gliding silently along a dark muddy pond bank under faint moonlight, tall reeds swaying, Vietnamese ghost story atmosphere",
+    "wet_footprints_path": "Photorealistic cinematic shot of dark wet bare footprints pressed into damp clay soil leading along a narrow village path in dim lantern light, suspenseful folk horror framing",
+    "headman_gate_night": "Photorealistic cinematic shot of a traditional dark wooden courtyard gate and brick wall of a wealthy Vietnamese village headman house at night, faint oil lamp glow inside, ominous shadow",
+    "shaman_thinh_inspect": "Photorealistic cinematic shot of an elderly Vietnamese ritual master with graying hair crouching by a muddy path holding a small oil lamp and examining wet footprints in the dirt, moody chiaroscuro lighting",
+    "ti_and_mother_home": "Photorealistic cinematic shot inside a dim rustic Vietnamese brick house at dawn, a pale young boy sitting on a wooden bed while his worried mother checks his ankle by a small oil lamp, tense atmosphere",
+    "dusk_pond_ominous": "Photorealistic cinematic shot of a dark village pond at dusk with low gray clouds and black water reflecting pale sky, quiet foreboding atmosphere before nightfall"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "torn_cloth_pondweed",
+      "caption": "Mảnh áo sô kẹt rễ bèo già",
+      "text": "Mảnh áo sô rách bươm kẹt cứng dưới rễ bèo già. Vải trắng đục ngấm bùn đen, rỉ nước tanh ngòm. Sáng bạch ra mới lòi mặt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "unmarked_mound_dawn",
+      "caption": "Mảnh vải ấy của ai mặc?",
+      "text": "Mảnh vải tang ấy của ai mặc giữa đêm rằm? Gò mộ không bia nằm trơ trơ ngay mép ao. Ai dám bén mảng đào bới khi nước vừa rút?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ti_and_mother_home",
+      "caption": "Thằng Tí sưng bầm cổ chân",
+      "text": "Đêm qua thằng Tí suýt mất mạng vì lội vớt cua. Cổ chân nó tím bầm năm vệt ngón tay lạnh buốt. Mẹ nó ôm con khóc rưng rức bên ngọn đèn dầu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_tea_stall",
+      "caption": "Quán nước bà Hai xôn xao",
+      "text": "Ở làng Chiêm quê tôi, chuyện ao cạnh gò mộ vô chủ ai cũng kiêng cữ từ đời cụ kỵ. Sáng sớm, quán nước vối đầu ngõ của bà Hai đã đông nghẹt người xì xào. Chén nước chè xanh bốc khói nghi ngút mà chẳng ai buồn nhấp môi. Ai cũng dồn mắt nhìn xuống vũng nước đen ngòm cuối xóm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "unmarked_mound_dawn",
+      "caption": "Gò mộ vô danh bên bờ ao",
+      "text": "Gò mộ đất ấy nằm chênh vênh sát bờ ao, cỏ dại mọc um tùm, chẳng có lấy một tấm bia khắc tên. Người già bảo từ thuở lập làng đã thấy gò đất ấy nằm im lìm bên mặt nước sâu thăm thẳm. Mỗi lần mưa dầm hay gió chướng thổi qua, đất quanh mộ lại lở nhẹ xuống mép ao."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "torn_cloth_pondweed",
+      "caption": "Sợi chỉ tang vương bùn đen",
+      "text": "Nước ao đêm qua dâng cao rồi sáng nay rút bớt, để hở ra nửa mảnh áo sô sờn rách. Từng đường kim mũi chỉ thô ráp dính đầy bùn non và rễ bèo mục nát. Nhìn kỹ, góc áo có vết cháy sém nhỏ như bị tàn nhang rơi trúng từ lâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_tea_stall",
+      "caption": "Bà Hai kể chuyện bóng đêm",
+      "text": "Bà Hai hạ giọng, tay run run gạt gáo nước: đêm nào bà dọn hàng muộn cũng thấy một cái bóng lướt êm ru dọc bờ ao. Bóng người ấy không phát ra tiếng bước chân, chỉ có mặt nước khẽ gợn sóng lăn tăn theo sau. Hễ ngọn đèn dầu lay mạnh là cái bóng lại dừng khựng ngay chỗ gò mộ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "night_shadow_bank",
+      "caption": "Bóng đen lướt dọc bờ ao",
+      "text": "Dân làng nghe bà Hai nói thì rùng mình, kẻ bảo ma cô hồn đòi nợ, người lại nghi có kẻ lén vứt đồ tang vào ao phi tang. Không ai dám bước chân xuống mép nước để kéo mảnh áo sô lên xem cho rõ. Cả xóm chìm trong nỗi thấp thỏm chờ trời tối."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_thinh_inspect",
+      "caption": "Ông thầy cúng Thìn xuất hiện",
+      "text": "Giữa lúc mọi người còn bàn tán xôn xao, ông thầy cúng Thìn chống gậy trúc bước tới bên bờ ao. Ông im lặng quan sát vệt bùn nhão nhoẹt và đám cỏ bị dẫm nát gần gò mộ không bia. Ánh mắt ông nheo lại khi nhìn thấy những dấu chân còn vương nước đọng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_footprints_path",
+      "caption": "Dấu chân ướt sũng trên đất",
+      "text": "Thầy Thìn cúi thấp người, rọi ánh sáng le lói xuống nền đất ẩm ướt ven đường mòn. Từng dấu chân trần ướt sũng nối tiếp nhau, in rõ gót và ngón chân trên lớp bùn non. Nước từ dấu chân vẫn còn rỉ ra chậm rãi, chứng tỏ người đi vừa qua chưa lâu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "wet_footprints_path",
+      "caption": "Dấu chân không hướng ra ao",
+      "text": "Điều khiến thầy Thìn cau mày là hàng dấu chân ấy không chỉ quanh quẩn ở mép ao. Chúng rẽ ngoặt vào lối nhỏ rợp bóng tre, băng qua khoảng sân đất trống rồi men theo bờ tường gạch. Mỗi bước chân đều nặng trịch như đang mang theo vật gì rất nặng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "headman_gate_night",
+      "caption": "Lối đi dẫn tới nhà trưởng thôn",
+      "text": "Lần theo dấu vết đến cuối con ngõ, thầy Thìn dừng lại trước cổng gỗ lim nhà trưởng thôn. Hàng dấu chân ướt sũng dừng ngay trước bậc cửa ra vào, rồi biến mất sau cánh cổng khép hờ. Phía trong sân, một ánh đèn dầu vẫn le lói hắt lên tường vôi cũ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "headman_gate_night",
+      "caption": "Bí mật sau cánh cổng đóng kín",
+      "text": "Thầy Thìn đứng lặng hồi lâu, tai lắng nghe từng tiếng động khẽ khàng vọng ra từ bên trong. Trong nhà trưởng thôn vang lên tiếng ho khan đứt quãng cùng tiếng kéo hòm gỗ nặng nề. Nỗi nghi hoặc trong lòng ông thầy cúng ngày một lớn dần."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "dusk_pond_ominous",
+      "caption": "Chiều xuống mặt ao sẫm màu",
+      "text": "Đến chập tối, mặt ao làng Chiêm lại chuyển sang màu đen đặc như mực tàu. Gió từ đồng ruộng thổi về mang theo hơi lạnh buốt giá khiến rặng tre rì rào không ngớt. Dân làng vội vã đóng chặt cửa then cài, chẳng ai dám ra khỏi ngõ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black_pond_surface",
+      "caption": "Nước ao gợn sóng chờ canh khuya",
+      "text": "Dưới mặt nước đen ngòm, vài bọt khí nhỏ li ti bắt đầu nổi lên rồi vỡ tan lặng lẽ. Mảnh áo sô vẫn mắc kẹt nơi rễ bèo già, lay nhẹ theo từng nhịp sóng ngầm. Một màn đêm nặng nề nữa đang mở ra ngay trên mặt ao."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_thinh_inspect",
+      "caption": "Thầy Thìn quyết tâm soi đáy ao",
+      "text": "Thầy Thìn siết chặt cây gậy trúc, quyết định đêm nay sẽ đốt hương soi thẳng xuống mặt ao. Ông muốn biết thứ gì đang nằm im dưới lớp bùn đen kia, và tại sao dấu chân lại dẫn tới nhà trưởng thôn. Bí mật của gò mộ không bia sắp sửa bị phơi bày."
+    }
+  ]
+}

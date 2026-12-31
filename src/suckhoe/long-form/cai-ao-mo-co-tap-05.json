@@ -1,0 +1,122 @@
+{
+  "id": "cai-ao-mo-co-tap-05",
+  "arc": "cai-ao-mo-co",
+  "arcTitle": "CÁI AO MỘ CÔ",
+  "episode": 5,
+  "slug": "cai-ao-mo-co-tap-05",
+  "title": "Vong Hồn Trồi Lên Đòi Nợ - Minh Oan Bên Ao Đen",
+  "description": "Đêm rằm kế tiếp, vong hồn trồi lên giữa mặt nước đen ngòm đối chất trực diện với kẻ gây nghiệp trước mặt thầy Thìn và người thân. Món nợ ruộng đất năm xưa được phơi bày sòng phẳng, oan khuất được minh oan và mặt nước ao dần lắng dịu. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-ao-mo-co"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "spectral drowned man rising chest-deep out of black water pointing accusatory finger",
+    "old tarnished copper ring resting beside flickering oil lamp and incense ash",
+    "terrified village headman frozen at dark pond edge bathed in cold moonlight"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese wandering ghost woman rising from pitch-black pond water at night, wet tangled hair over hollow dark eyes, pale drowned skin, damp tattered traditional linen clothing, eerie dim moonlight",
+  "thumbTitle": "ĐÒI NỢ GIỮA AO ĐEN",
+  "scenePrompts": {
+    "ghost_rising_pond": "Cinematic photorealistic night shot of a pale spectral figure in a wet tattered hemp shirt rising out of pitch-black foaming pond water, cold silver moonlight, high contrast folk horror.",
+    "headman_confronted": "Cinematic photorealistic night scene of a trembling middle-aged Vietnamese village headman in dark clothes standing near a pond edge, pale sweat-soaked face lit by flickering oil lamp.",
+    "shaman_thinh_ritual": "Cinematic photorealistic night portrait of an elderly Vietnamese shaman holding burning incense sticks and a brass bell by dark water, wisps of smoke curling in cold air.",
+    "copper_ring_evidence": "Cinematic photorealistic close-up of a tarnished old copper ring and a small wooden box on a rough mat beside glowing incense embers at night, moody shadows.",
+    "unmarked_mound_moon": "Cinematic photorealistic wide shot of an old unmarked grave mound overgrown with wild grass next to a dark still pond under a full moon in northern Vietnam countryside.",
+    "family_witnesses_bank": "Cinematic photorealistic night view of anxious Vietnamese villagers and family members standing back along a mossy stone pond bank holding dim lanterns.",
+    "black_water_churning": "Cinematic photorealistic close-up of pitch-black pond water churning with dark bubbles and ripples reflecting pale moonlight, eerie folk horror atmosphere.",
+    "incense_smoke_clearing": "Cinematic photorealistic night shot of fragrant white incense smoke rising gently over a calm dark pond as pale dawn light touches the horizon.",
+    "village_courtyard_offering": "Cinematic photorealistic evening shot of a traditional Vietnamese rustic courtyard with a simple offering tray of boiled chicken, sticky rice, and tea under warm lantern light.",
+    "pond_water_calming": "Cinematic photorealistic wide shot of a quiet dark village pond at night where violent ripples smooth out into still reflection under full moonlight."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "ghost_rising_pond",
+      "caption": "Bóng trắng nhô lên giữa ao đen",
+      "text": "Bóng trắng nhô lên giữa mặt nước đen ngòm. Đôi mắt trũng sâu nhìn thẳng vào kẻ đứng bờ. Nước ao sủi bọt lạnh buốt quanh ngực."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "headman_confronted",
+      "caption": "Trưởng thôn đứng chết lặng bên mép ao",
+      "text": "Chân trưởng thôn chôn chặt xuống đất. Tại sao vong hồn gọi đúng tên ông ta giữa đêm? Máu trên mặt ông ta tái mét."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_thinh_ritual",
+      "caption": "Thầy Thìn rung chuông đồng giữa đêm rằm",
+      "text": "Tiếng chuông đồng vang rền khắp bờ ao. Đêm rằm tháng bảy đã tới. Ở làng Chiêm quê tôi, nợ máu phải trả sòng phẳng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "unmarked_mound_moon",
+      "caption": "Gò mộ không bia nằm cạnh mặt ao",
+      "text": "Gò mộ vô danh nằm sát mép nước từ bao năm nay. Ai cũng sợ bước qua lúc nửa đêm. Hôm nay người nhà nạn nhân đứng đủ mặt quanh bờ ao, nhìn chăm chăm xuống mặt nước đen đặc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black_water_churning",
+      "caption": "Nước ao cuộn sóng đen ngòm dữ dội",
+      "text": "Mặt nước đen ngòm cuộn lên từng vòng sóng dữ. Tiếng nước vỗ ì oạp nghe như tiếng người thở dốc. Dù mâm cúng có xôi trắng, gà luộc và chén nước chè xanh, vong hồn vẫn chưa chịu nguôi giận."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "copper_ring_evidence",
+      "caption": "Chiếc nhẫn đồng đặt trước ánh đèn dầu",
+      "text": "Thầy Thìn đặt chiếc nhẫn đồng cũ lên chiếc chiếu rách cạnh đèn dầu. Vật này lấy từ hòm gỗ khóa kín trong nhà trưởng thôn. Dưới ánh lửa lập lòe, nét khắc mờ trên vành nhẫn hiện rõ trước mắt mọi người."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost_rising_pond",
+      "caption": "Vong hồn cất tiếng kể nợ ruộng đất",
+      "text": "Giọng nói trầm đục vọng lên từ mặt nước đen ngòm. Vong hồn nhắc lại từng thửa ruộng màu mỡ bị cướp trắng năm xưa. Tiền bạc vay mượn chưa kịp trả hết thì người chủ đất đã mất mạng oan uổng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "headman_confronted",
+      "caption": "Trưởng thôn ấp úng chối tội trước đám đông",
+      "text": "Trưởng thôn cố giữ vẻ điềm tĩnh nhưng mồ hôi chảy ròng ròng. Ông ta biện minh rằng mình chỉ mua lại đất hợp tình hợp lý. Lời ngụy biện vừa dứt, mặt nước lại sủi bọt đen kịt vỗ mạnh vào bờ đá."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "family_witnesses_bank",
+      "caption": "Người thân nghẹn ngào nghe lời kể oan khuất",
+      "text": "Người em ruột của người quá cố ôm mặt khóc nức nở bên bờ ao. Bao năm qua gia đình tưởng anh mất tích vì trượt chân xuống nước. Hóa ra mạch ngầm bị lấp đã giấu kín uẩn khúc suốt ngần ấy mùa rằm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "shaman_thinh_ritual",
+      "caption": "Thầy Thìn khấn vái đòi lại công bằng",
+      "text": "Thầy Thìn cầm nén hương cháy đỏ chỉ thẳng xuống mặt nước. Ông vạch trần chuyện lấp mạch nước ngầm hòng xóa dấu vết cũ. Từng lời khấn vang lên rõ mồn một giữa tiếng ếch nhái im bặt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "headman_confronted",
+      "caption": "Trưởng thôn gục xuống nhận hết tội lỗi",
+      "text": "Trước ánh mắt dồn nén của cả họ tộc và tiếng gọi tên vang vọng sau lưng, trưởng thôn khuỵu gối. Ông ta thú nhận đã giấu chiếc nhẫn và lấp dòng nước ngầm để bịt đầu mối. Đôi tay run rẩy hứa trả đủ ruộng đất và tiền bạc cho gia đình nạn nhân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_courtyard_offering",
+      "caption": "Lễ tạ lỗi và trả nợ diễn ra ngay đêm rằm",
+      "text": "Giấy tờ trả ruộng và nén bạc trắng được đặt lên mâm lễ trước sự chứng kiến của làng xóm. Người thân nhận lại phần tài sản chính đáng của người đã khuất. Hương trầm tỏa đều làm dịu bớt không khí nặng nề quanh bờ ao."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pond_water_calming",
+      "caption": "Mặt nước đen ngòm dần lắng dịu trở lại",
+      "text": "Sau lời hứa trả nợ sòng phẳng, mặt nước đen ngòm ngừng sủi bọt. Những con sóng dữ dần hạ xuống, chỉ còn gợn nhẹ như hơi thở êm. Oan khuất năm xưa được giải tỏa, bóng trắng cũng từ từ chìm sâu vào làn nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense_smoke_clearing",
+      "caption": "Khói hương tan dần khi rạng sáng tới",
+      "text": "Ánh sáng mờ nhạt của buổi sớm bắt đầu rọi qua rặng tre đầu làng Chiêm. Cái ao cạnh gò mộ cô hồn không còn tiếng gọi tên rờn rợn nữa. Từ đêm rằm ấy, dân làng mới thực sự ngủ yên giấc."
+    }
+  ]
+}

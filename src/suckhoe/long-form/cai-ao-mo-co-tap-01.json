@@ -1,0 +1,121 @@
+{
+  "id": "cai-ao-mo-co-tap-01",
+  "arc": "cai-ao-mo-co",
+  "arcTitle": "CÁI AO MỘ CÔ",
+  "episode": 1,
+  "slug": "cai-ao-mo-co-tap-01",
+  "title": "Bóng Trắng Dưới Ao Đêm Rằm - Giỏ Cua Bị Giật Ngược",
+  "description": "Đêm rằm tháng bảy, thằng Tí trốn mẹ xuống bậc đá ao cạnh gò mộ cô hồn vớt giỏ cua. Mặt nước đen ngòm bỗng trào bọt lạnh buốt và một bóng trắng nhô lên ghì chặt chân nó. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "cai-ao-mo-co"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "child ankle gripped tightly by a pale hand beneath dark bubbling water",
+    "torn bamboo crab trap violently pulled into black pond ripples",
+    "flickering oil lamp casting long shadows over wet stone steps"
+  ],
+  "arcThumbAnchor": "A pale Vietnamese wandering ghost woman rising from pitch-black pond water at night, wet tangled hair over hollow dark eyes, pale drowned skin, damp tattered traditional linen clothing, eerie dim moonlight",
+  "thumbTitle": "AO ĐEN KÉO CHÂN",
+  "scenePrompts": {
+    "stone_steps_night": "Photorealistic cinematic shot of wet mossy stone steps descending into a dark rural pond at night, flickering kerosene oil lamp nearby, moody shadows, Vietnamese village folklore atmosphere, 35mm film grain.",
+    "black_pond_foaming": "Photorealistic cinematic close-up of pitch-black pond water bubbling and swelling upward at night, cold mist rising over dark ripples, eerie stillness, dramatic low-key lighting.",
+    "unmarked_mound_beside_pond": "Photorealistic cinematic shot of an old overgrown unmarked earth grave mound right beside a dark still pond under moonlight, wild reeds swaying, haunting Vietnamese countryside setting.",
+    "pale_figure_rising": "Photorealistic cinematic shot of a pale shadowy human-like figure slowly rising from dark pond water at the water's edge, wet hair and cloth clinging, dim lantern glow, terrifying suspense.",
+    "ankle_gripped_water": "Photorealistic cinematic low-angle shot of a boy's bare ankle tightly grabbed by a cold pale hand just below black rippling water on wet stone steps, dramatic rim light.",
+    "crab_trap_pulled": "Photorealistic cinematic shot of a woven bamboo crab trap yanked sharply toward dark churning pond water, splashing droplets frozen in motion, dim oil light.",
+    "village_kitchen_lamp": "Photorealistic cinematic interior of a rustic northern Vietnamese clay-tile house at night, warm flickering oil lamp on wooden table, mother looking worried toward dark doorway.",
+    "water_slapping_shore": "Photorealistic cinematic shot of dark pond water slapping heavily against mossy bank and sunken roots in the dead of night, fog drifting low over water surface.",
+    "boy_terrified_edge": "Photorealistic cinematic medium shot of a frightened young village boy frozen on wet stone steps beside a dark pond at night, trembling in dim amber light."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "stone_steps_night",
+      "caption": "Thằng Tí bước xuống bậc đá đêm rằm.",
+      "text": "Đêm rằm tháng bảy, thằng Tí lén bước xuống bậc đá. Đèn dầu lập lòe hắt bóng dài. Mẹ nó đã dặn kỹ rồi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black_pond_foaming",
+      "caption": "Nước đen sủi bọt trào lên lạnh buốt.",
+      "text": "Mặt nước đen ngòm bắt đầu sủi bọt. Hơi lạnh bốc lên buốt giá. Thứ gì đang trồi lên dưới kia?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "unmarked_mound_beside_pond",
+      "caption": "Bậc đá sát gò mộ cô hồn không bia.",
+      "text": "Cái ao nằm sát gò mộ cô hồn. Gò đất không bia, cỏ dại mọc um. Giỏ cua vẫn nằm im dưới nước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_kitchen_lamp",
+      "caption": "Làng Vườn Voi kiêng ra ao đêm rằm.",
+      "text": "Ở làng Vườn Voi quê tôi, cứ đến rằm tháng bảy là nhà nào cũng đóng cửa sớm. Người lớn bày mâm cúng cháo trắng, bỏng ngô cho vong linh lang thang, dặn con cháu tuyệt đối không bén mảng ra mặt ao cạnh gò mộ vô chủ. Thằng Tí mới mười một tuổi, ham mấy con cua đồng béo múp nên giấu mẹ xách đèn dầu đi vớt nốt giỏ cua đặt từ chiều."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "stone_steps_night",
+      "caption": "Gấu quần ướt lạnh chạm mặt nước đen.",
+      "text": "Thằng Tí xắn cao ống quần vải thô, dò từng bước chân lên bậc đá trơn nhẫy rêu xanh. Ngọn đèn dầu đặt trên tảng đá bằng rung rinh theo từng cơn gió đồng thổi qua. Vừa chạm mũi chân xuống nước, nó đã rùng mình vì mặt nước ao không hề ấm như ban ngày mà lạnh ngắt như nước giếng sâu giữa mùa đông."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "black_pond_foaming",
+      "caption": "Mặt nước dâng cao, bọt đen sủi đặc.",
+      "text": "Chỉ trong tích tắc, mặt nước đen ngòm trước mặt thằng Tí dâng cao hơn hẳn mọi khi. Những chùm bọt nhỏ li ti sủi lên đặc quánh, vỡ tách tách nghe rợn cả sống lưng. Nước cứ thế trào dâng từng đợt, liếm ướt cả hàng bậc đá trên cao dù chẳng có lấy một gợn gió lớn nào quật vào mặt ao."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "crab_trap_pulled",
+      "caption": "Giỏ cua bị kéo phăng xuống lòng ao.",
+      "text": "Thằng Tí vừa cúi người định nhấc sợi dây buộc giỏ cua thì dây căng phựt một cái. Chiếc giỏ tre bị kéo phăng đi mạnh đến mức làm nước bắn tung tóe lên mặt nó. Cậu bé cố níu chặt tay nhưng lực kéo dưới đáy ao khỏe lạ thường, giật phắt giỏ cua chìm sâu vào vùng nước tối om."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "pale_figure_rising",
+      "caption": "Bóng trắng lầm lũi nhô lên mép ao.",
+      "text": "Ngay lúc chiếc giỏ biến mất, một bóng trắng lầm lũi nhô lên ngay mép ao. Bóng người ấy không phát ra tiếng động nào, nước chảy ròng ròng trên vạt áo trắng bệch nhợt nhạt. Dưới ánh đèn dầu leo lét, khuôn mặt khuất sau mái tóc ướt bết hướng thẳng về phía thằng Tí đang đứng khựng lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ankle_gripped_water",
+      "caption": "Bàn tay lạnh ngắt ghì chặt cổ chân.",
+      "text": "Chưa kịp quay người bỏ chạy, thằng Tí cảm thấy cổ chân mình bị ghì chặt cứng ngắc. Một bàn tay lạnh buốt như đá tảng siết quanh mắt cá chân nó, kéo giật xuống phía bậc đá ướt át. Đau điếng và hoảng loạn, nó gào lên gọi mẹ giữa vùng ao vắng lặng chỉ có tiếng nước vỗ ì oạp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "water_slapping_shore",
+      "caption": "Tiếng nước vỗ ì oạp dồn dập quanh bờ.",
+      "text": "Tiếng nước vỗ ì oạp dội vào bờ đất ngày một dồn dập như tiếng nhịp thở nặng nề. Mặt ao đen kịt rung chuyển từng vòng sóng lan rộng, nuốt chửng vệt sáng yếu ớt từ ngọn đèn dầu. Gò mộ cô hồn bên cạnh im phăng phắc, chỉ có bụi lau sậy khẽ xào xạc như đang chứng kiến cảnh tượng rùng rợn."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "boy_terrified_edge",
+      "caption": "Thằng Tí giằng co giữa làn nước đen.",
+      "text": "Thằng Tí đạp mạnh chân kia, bấu ngón tay vào kẽ đá trơn trượt để cố thoát khỏi lực ghì. Mỗi lần nó giãy giụa, nước lại dâng cao thêm một chút, lạnh tê tái thấm vào da thịt. Cổ chân nó đau nhói như bị kẹp trong gọng kìm sắt giữa đêm rằm tháng bảy âm u."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village_kitchen_lamp",
+      "caption": "Bà Tư nghe tiếng gọi thất thanh từ ao.",
+      "text": "Trong căn nhà ngói cuối xóm, tôi đang dọn lại mâm cúng rằm thì nghe tiếng gọi mẹ thất thanh vọng từ phía ao. linh tính chẳng lành khiến tôi vội vã quơ chiếc đèn bão chạy băng qua ngõ tối. Tiếng bước chân gấp gáp hòa cùng tiếng ếch nhái bặt hẳn đột ngột càng làm lòng tôi thêm thắt lại."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "stone_steps_night",
+      "caption": "Ánh đèn bão rọi tới bậc đá ao.",
+      "text": "Khi tôi chạy tới bờ ao, ánh đèn bão vừa rọi xuống bậc đá thì lực ghì ở chân thằng Tí chợt buông lỏng. Cậu bé ngã khuỵu trên bậc đá, thở dốc từng hơi đứt quãng, hai mắt mở trừng trừng nhìn chằm chằm xuống mặt nước. Chiếc giỏ cua đã mất hút, chỉ còn vệt bùn nhão nhoẹt và dấu tay ướt lạnh in hằn trên da."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "unmarked_mound_beside_pond",
+      "caption": "Gò mộ cô hồn im lìm sau mặt ao.",
+      "text": "Tôi dìu thằng Tí lùi xa mép nước, tim đập thình thịch khi nhìn sang gò mộ cô hồn nằm ngay cạnh đó. Gò đất ấy chôn ai từ bao giờ mà đêm rằm lại khiến nước ao dâng lên đòi người như vậy. Và khi bình minh vừa ló dạng, nước ao rút bớt để lộ ra một thứ khiến cả làng Vườn Voi phải rúng động."
+    }
+  ]
+}
