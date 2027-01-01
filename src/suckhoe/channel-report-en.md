@@ -1,8 +1,8 @@
-# Channel report — 2026-12-31
+# Channel report — 2027-01-01
 
 Channel: Grandma's Home Remedies
 Subscribers: 0
-Total views: 39
+Total views: 40
 Total videos: 14
 
 ## Last 28 days (channel-wide)
@@ -32,15 +32,15 @@ Videos under 15% avg retention: 3/3 — low % means viewers abandon early (hook 
 
 | videoId | Episode | Impressions | CTR% |
 |---|---|---|---|
-| W2b3hBVNfic |  | 15 | 0.00 |
+| dN9w4Ixoqes |  | 16 | 0.00 |
 | 1ook5C5HtBs |  | 15 | 0.00 |
-| dN9w4Ixoqes |  | 10 | 0.00 |
+| W2b3hBVNfic |  | 9 | 0.00 |
+| e1PQlrGSovM |  | 9 | 0.00 |
 | 3dcnsv3-Aas |  | 7 | 0.00 |
-| e1PQlrGSovM |  | 6 | 0.00 |
 | hU3zmJBJ3UM |  | 2 | 0.00 |
-| HiJsHfuE6o4 |  | 2 | 0.00 |
 | Vf361_VAlJc |  | 2 | 0.00 |
 | A85bT7_67XM |  | 1 | 0.00 |
+| HiJsHfuE6o4 |  | 1 | 0.00 |
 | pHDtvbWUM-Q |  | 1 | 0.00 |
 
 Videos with zero impressions: 0/10 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.

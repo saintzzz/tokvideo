@@ -1,111 +1,117 @@
-# Channel report — 2026-12-31
+# Channel report — 2027-01-01
 
 Channel: Truyện Ma Dài Kỳ
 Subscribers: 335
-Total views: 23269
-Total videos: 357
+Total views: 23278
+Total videos: 361
 
 ## Last 28 days (channel-wide)
 
-Views: 6033
-Watch time (minutes): 968
-Subscribers gained: 19
+Views: 6081
+Watch time (minutes): 984
+Subscribers gained: 21
 Subscribers lost: 1
-Net subscriber change: 18
+Net subscriber change: 20
 
 ## YPP monetization tracker
 
-Subscribers: 335/1000 — ~1035 ngày (net 0.64/ngày)
-Watch hours 365d: 96/4000 — ~6775 ngày (0.6 giờ/ngày)
+Subscribers: 335/1000 — ~931 ngày (net 0.71/ngày)
+Watch hours 365d: 95/4000 — ~6668 ngày (0.6 giờ/ngày)
 
 ## Funnel per video (last 28 days)
 
 | videoId | Episode | Views | WatchMin | AvgView(s) | AvgView% | Subs+ |
 |---|---|---|---|---|---|---|
-| GoH-Ys15LRw | thap-tram-nam-tap-02-teaser | 24 | 1.0 | 11 | 21.6 | 0 |
+| fyghI9SIVXU | cai-chu-sau-tap-01 | 26 | 10.0 | 21 | 11.7 | 0 |
+| EvxCsbSOECc | cai-chu-sau-tap-02-teaser | 20 | 2.0 | 10 | 20.8 | 2 |
 | 3jPO0dKZyVs | thap-tram-nam-tap-03-teaser | 18 | 7.0 | 69 | 136.0 | 0 |
-| IfaaOkq1Ih8 | thap-tram-nam-tap-01-teaser | 9 | 0.0 | 10 | 19.9 | 1 |
 | 4CJFsE1oPSk | thap-tram-nam-tap-04 | 7 | 11.0 | 110 | 51.3 | 0 |
+| J8lmacAEnoA | cai-chu-sau-tap-02 | 7 | 2.0 | 21 | 12.6 | 0 |
+| ON8Xo_3a5a8 | cai-chu-sau-tap-03-teaser | 7 | 0.0 | 6 | 13.5 | 0 |
 | 9Oer9nDqgak | thap-tram-nam-tap-04-teaser | 6 | 0.0 | 4 | 8.1 | 0 |
-| RYiUpr4SahA | thap-tram-nam-tap-02 | 5 | 1.0 | 20 | 10.8 | 0 |
+| zUYFyWmXamM | cai-chu-sau-tap-03 | 6 | 8.0 | 63 | 33.7 | 0 |
 | aKRfL40vPeo | thap-tram-nam-tap-05 | 5 | 0.0 | 12 | 6.0 | 0 |
-| fyghI9SIVXU | cai-chu-sau-tap-01 | 4 | 2.0 | 32 | 17.9 | 0 |
-| MdaI2Gh9mAY | thap-tram-nam-tap-03 | 2 | 3.0 | 197 | 99.8 | 0 |
-| J8lmacAEnoA | cai-chu-sau-tap-02 | 1 | 0.0 | 17 | 10.3 | 0 |
+| D3EEkR6g5ec | cai-chu-sau-tap-04-teaser | 3 | 0.0 | 0 | 0.0 | 0 |
+| rDgfMh4m_yo | cai-chu-sau-tap-01-teaser | 2 | 0.0 | 8 | 17.4 | 0 |
+| 7BU2Bgjyhik | cai-chu-sau-tap-04 | 1 | 0.0 | 0 | 0.0 | 0 |
 | VWYnmRAYWGc | thap-tram-nam-tap-05-teaser | 1 | 0.0 | 0 | 0.0 | 0 |
-| rDgfMh4m_yo | cai-chu-sau-tap-01-teaser | 1 | 0.0 | 0 | 0.0 | 0 |
-| EvxCsbSOECc | cai-chu-sau-tap-02-teaser | 0 | 0.0 | 0 | 0.0 | 0 |
+| gG35Fo_9NZQ | cai-chu-sau-tap-05-teaser | 1 | 0.0 | 0 | 0.0 | 0 |
+| 039yvz5Oho0 | cai-chu-sau-tap-05 | 0 | 0.0 | 0 | 0.0 | 0 |
 
-Videos under 15% avg retention: 7/13 — low % means viewers abandon early (hook problem), not a click problem.
+Videos under 15% avg retention: 10/15 — low % means viewers abandon early (hook problem), not a click problem.
 
 ## Shorts -> Long funnel (last 28 days)
 
 | videoId | Episode | Total views | From Shorts | Funnel % | Top sources |
 |---|---|---|---|---|---|
-| J8lmacAEnoA | cai-chu-sau-tap-02 | 1 | 0 | 0.0% | NOTIFICATION 100%, NO_LINK_OTHER 0% |
-| fyghI9SIVXU | cai-chu-sau-tap-01 | 4 | 0 | 0.0% | RELATED_VIDEO 100%, NO_LINK_OTHER 0% |
+| 039yvz5Oho0 | cai-chu-sau-tap-05 | 0 | 0 | 0.0% | NO_LINK_OTHER 0% |
+| 7BU2Bgjyhik | cai-chu-sau-tap-04 | 1 | 0 | 0.0% | RELATED_VIDEO 100%, NO_LINK_OTHER 0% |
+| zUYFyWmXamM | cai-chu-sau-tap-03 | 6 | 0 | 0.0% | RELATED_VIDEO 100%, NO_LINK_OTHER 0% |
+| J8lmacAEnoA | cai-chu-sau-tap-02 | 7 | 0 | 0.0% | RELATED_VIDEO 86%, NOTIFICATION 14%, NO_LINK_OTHER 0% |
+| fyghI9SIVXU | cai-chu-sau-tap-01 | 26 | 0 | 0.0% | RELATED_VIDEO 92%, NO_LINK_OTHER 8% |
 | aKRfL40vPeo | thap-tram-nam-tap-05 | 5 | 0 | 0.0% | RELATED_VIDEO 80%, NO_LINK_OTHER 20% |
 | 4CJFsE1oPSk | thap-tram-nam-tap-04 | 7 | 0 | 0.0% | RELATED_VIDEO 100%, NO_LINK_OTHER 0% |
-| MdaI2Gh9mAY | thap-tram-nam-tap-03 | 2 | 0 | 0.0% | RELATED_VIDEO 100%, NO_LINK_OTHER 0% |
-| RYiUpr4SahA | thap-tram-nam-tap-02 | 5 | 0 | 0.0% | RELATED_VIDEO 100%, NO_LINK_OTHER 0% |
 
-Funnel total: 0/24 (0.0%) of long-video views arrived via the Shorts feed. Pinned-comment and description-link taps land under other source types, so watch the Top sources column - not this number - to see whether the teaser bridge pulls anyone across.
+Funnel total: 0/52 (0.0%) of long-video views arrived via the Shorts feed. Pinned-comment and description-link taps land under other source types, so watch the Top sources column - not this number - to see whether the teaser bridge pulls anyone across.
 
 ## Reach per video (impressions/CTR)
 
 | videoId | Episode | Impressions | CTR% |
 |---|---|---|---|
-| MEcum1MXj_o * | ong-dat-cop-tap-04 | 3406 | 1.06 |
-| OQLy7R5Elqk * | thap-tram-nam-tap-01 | 3357 | 0.60 |
-| W-rMe98YN2c * | ban-tay-in-tap-02 | 2625 | 0.91 |
-| r0LHLtCKIi0 * | cai-guong-tho-tap-05 | 1834 | 1.15 |
-| 3ZDHWrAde0Y * | cai-guong-tho-tap-02 | 1414 | 0.71 |
-| 3tN1QIzDcEY * | khuc-song-trang-tap-02 | 791 | 0.51 |
-| Zqc2s9uQiOg * | khuc-song-trang-tap-01 | 751 | 1.60 |
-| fyghI9SIVXU | cai-chu-sau-tap-01 | 688 | 2.91 |
-| 4CJFsE1oPSk | thap-tram-nam-tap-04 | 499 | 0.40 |
+| OQLy7R5Elqk * | thap-tram-nam-tap-01 | 5498 | 0.60 |
+| MEcum1MXj_o * | ong-dat-cop-tap-04 | 3491 | 1.03 |
+| W-rMe98YN2c * | ban-tay-in-tap-02 | 2686 | 0.93 |
+| r0LHLtCKIi0 * | cai-guong-tho-tap-05 | 1412 | 1.27 |
+| 4CJFsE1oPSk | thap-tram-nam-tap-04 | 1003 | 0.40 |
+| fyghI9SIVXU | cai-chu-sau-tap-01 | 950 | 3.16 |
+| 039yvz5Oho0 | cai-chu-sau-tap-05 | 902 | 1.44 |
+| 3ZDHWrAde0Y * | cai-guong-tho-tap-02 | 901 | 0.44 |
+| 3tN1QIzDcEY * | khuc-song-trang-tap-02 | 604 | 0.66 |
+| RYiUpr4SahA * | thap-tram-nam-tap-02 | 477 | 0.84 |
 | HJfLAkOqs_E * | ong-dat-cop-tap-05 | 451 | 0.00 |
-| J8lmacAEnoA | cai-chu-sau-tap-02 | 411 | 0.73 |
-| zUYFyWmXamM | cai-chu-sau-tap-03 | 381 | 1.05 |
-| aKRfL40vPeo | thap-tram-nam-tap-05 | 271 | 0.37 |
-| RYiUpr4SahA | thap-tram-nam-tap-02 | 266 | 0.75 |
-| E0dA6szTVkc * | ong-dat-cop-tap-03-teaser | 263 | 0.00 |
+| J8lmacAEnoA | cai-chu-sau-tap-02 | 431 | 0.70 |
+| zUYFyWmXamM | cai-chu-sau-tap-03 | 423 | 0.95 |
+| Zqc2s9uQiOg * | khuc-song-trang-tap-01 | 361 | 1.66 |
+| aKRfL40vPeo | thap-tram-nam-tap-05 | 312 | 0.64 |
+| E0dA6szTVkc * | ong-dat-cop-tap-03-teaser | 282 | 0.00 |
+| 7BU2Bgjyhik | cai-chu-sau-tap-04 | 263 | 0.00 |
 | uqsdzav09As * | ong-dat-cop-tap-02-teaser | 233 | 2.58 |
-| ZtfvWAQYb6U * | ban-tay-in-tap-01 | 222 | 0.00 |
-| 7BU2Bgjyhik | cai-chu-sau-tap-04 | 215 | 0.00 |
-| VxNHSGwnbuw * | ong-dat-cop-tap-01-teaser | 189 | 1.06 |
-| 0dKzJQYKlHQ * | ong-dat-cop-tap-02 | 152 | 1.32 |
-| twgSjG1yxf4 * | khuc-song-trang-tap-03 | 149 | 0.00 |
-| HrwCAlOYWOc * | ong-dat-cop-tap-04-teaser | 144 | 0.69 |
-| MdaI2Gh9mAY | thap-tram-nam-tap-03 | 109 | 0.00 |
-| 039yvz5Oho0 | cai-chu-sau-tap-05 | 38 | 0.00 |
-| GoH-Ys15LRw | thap-tram-nam-tap-02-teaser | 27 | 0.00 |
-| IfaaOkq1Ih8 | thap-tram-nam-tap-01-teaser | 25 | 0.00 |
-| 9Oer9nDqgak | thap-tram-nam-tap-04-teaser | 20 | 0.00 |
-| VWYnmRAYWGc | thap-tram-nam-tap-05-teaser | 16 | 0.00 |
-| ON8Xo_3a5a8 | cai-chu-sau-tap-03-teaser | 10 | 0.00 |
+| ZtfvWAQYb6U * | ban-tay-in-tap-01 | 232 | 0.00 |
+| MdaI2Gh9mAY * | thap-tram-nam-tap-03 | 218 | 0.00 |
+| VxNHSGwnbuw * | ong-dat-cop-tap-01-teaser | 191 | 1.05 |
+| HrwCAlOYWOc * | ong-dat-cop-tap-04-teaser | 152 | 0.66 |
+| V0u03vomcSI | den-long-do-tap-02 | 92 | 0.00 |
+| OBjSzs8ZzR4 | den-long-do-tap-01 | 61 | 1.64 |
+| 9Oer9nDqgak | thap-tram-nam-tap-04-teaser | 25 | 0.00 |
+| VWYnmRAYWGc | thap-tram-nam-tap-05-teaser | 19 | 0.00 |
+| ON8Xo_3a5a8 | cai-chu-sau-tap-03-teaser | 18 | 0.00 |
+| 3jPO0dKZyVs | thap-tram-nam-tap-03-teaser | 6 | 0.00 |
 | rDgfMh4m_yo | cai-chu-sau-tap-01-teaser | 6 | 0.00 |
-| 3jPO0dKZyVs | thap-tram-nam-tap-03-teaser | 5 | 0.00 |
-| EvxCsbSOECc | cai-chu-sau-tap-02-teaser | 1 | 0.00 |
+| EvxCsbSOECc | cai-chu-sau-tap-02-teaser | 5 | 0.00 |
+| D3EEkR6g5ec | cai-chu-sau-tap-04-teaser | 2 | 0.00 |
 
 \* older catalog video still getting >=20 impressions (outside the recent-25 list).
 
-Videos with zero impressions: 0/17 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
+Videos with zero impressions: 0/16 recent uploads — 0 means YouTube never surfaced it (distribution problem), not a click problem.
 
 ## Most recent 25 videos
 
 | Title | Views | Likes | Comments | Published |
 |---|---|---|---|---|
-| Cuốn Sổ Trong Bụng Tượng Ghi Tên Cha Hậu | Đèn Lồng Đỏ #3 (xem trước) #Shorts | 0 | 0 | 0 | 2026-12-31 |
-| Truyện Ma Có Thật Tập 163 | Đèn Lồng Đỏ #3: Cuốn Sổ Trong Bụng Tượng Ghi Tên Cha Hậu | 0 | 0 | 0 | 2026-12-31 |
-| Tiếng Trẻ Dưới Gầm Giường - Chiếc Vòng Trong Tay Người Chết | Đèn Lồng Đỏ #2 (xem trước) #Shorts | 0 | 0 | 1 | 2026-12-31 |
-| Truyện Ma Có Thật Tập 162 | Đèn Lồng Đỏ #2: Tiếng Trẻ Dưới Gầm Giường - Chiếc Vòng Trong Tay Người … | 1 | 0 | 1 | 2026-12-31 |
+| Chiếc Áo Bịt Miệng Người Chết - Tiếng Gà Gọi Trẻ Về | Đèn Lồng Đỏ #5 (xem trước) #Shorts | 0 | 0 | 1 | 2027-01-01 |
+| Truyện Ma Có Thật Tập 165 | Đèn Lồng Đỏ #5: Chiếc Áo Bịt Miệng Người Chết - Tiếng Gà Gọi Trẻ Về | 0 | 0 | 1 | 2027-01-01 |
+| Cuốn Sổ Cháy Thành Tên Trên Lưng Trẻ | Đèn Lồng Đỏ #4 (xem trước) #Shorts | 0 | 0 | 1 | 2026-12-31 |
+| Truyện Ma Có Thật Tập 164 | Đèn Lồng Đỏ #4: Cuốn Sổ Cháy Thành Tên Trên Lưng Trẻ | 2 | 0 | 1 | 2026-12-31 |
+| Cuốn Sổ Trong Bụng Tượng Ghi Tên Cha Hậu | Đèn Lồng Đỏ #3 (xem trước) #Shorts | 7 | 0 | 1 | 2026-12-31 |
+| Truyện Ma Có Thật Tập 163 | Đèn Lồng Đỏ #3: Cuốn Sổ Trong Bụng Tượng Ghi Tên Cha Hậu | 13 | 0 | 1 | 2026-12-31 |
+| Tiếng Trẻ Dưới Gầm Giường - Chiếc Vòng Trong Tay Người Chết | Đèn Lồng Đỏ #2 (xem trước) #Shorts | 5 | 0 | 1 | 2026-12-31 |
+| Truyện Ma Có Thật Tập 162 | Đèn Lồng Đỏ #2: Tiếng Trẻ Dưới Gầm Giường - Chiếc Vòng Trong Tay Người … | 12 | 0 | 1 | 2026-12-31 |
 | Truyện Ma Có Thật Tập 161 | Đèn Lồng Đỏ #1: Vừa Treo Đèn Đỏ, Con Đã Ngủ Không Tỉnh | 1 | 0 | 1 | 2026-12-30 |
-| Vừa Treo Đèn Đỏ, Con Đã Ngủ Không Tỉnh | Đèn Lồng Đỏ #1 (xem trước) #Shorts | 0 | 0 | 1 | 2026-12-30 |
-| Nợ Máu Trả Trước Bàn Cổ - Vong Thợ Mộc Minh Oan Lúc Rạng Đông | Cái Chù Sâu #5 (xem trước) #Shorts | 1 | 2 | 1 | 2026-12-29 |
-| Truyện Ma Có Thật Tập 160 | Cái Chù Sâu #5: Nợ Máu Trả Trước Bàn Cổ - Vong Thợ Mộc Minh Oan Lúc Rạn… | 20 | 0 | 1 | 2026-12-29 |
-| Nợ Ruộng Đòi Nửa Thân - Bóng Lệch Kéo Lê Trên Gạch Lạnh | Cái Chù Sâu #4 (xem trước) #Shorts | 25 | 1 | 1 | 2026-12-29 |
-| Truyện Ma Có Thật Tập 159 | Cái Chù Sâu #4: Nợ Ruộng Đòi Nửa Thân - Bóng Lệch Kéo Lê Trên Gạch Lạnh | 1 | 0 | 1 | 2026-12-29 |
+| Vừa Treo Đèn Đỏ, Con Đã Ngủ Không Tỉnh | Đèn Lồng Đỏ #1 (xem trước) #Shorts | 2 | 0 | 1 | 2026-12-30 |
+| Nợ Máu Trả Trước Bàn Cổ - Vong Thợ Mộc Minh Oan Lúc Rạng Đông | Cái Chù Sâu #5 (xem trước) #Shorts | 3 | 3 | 1 | 2026-12-29 |
+| Truyện Ma Có Thật Tập 160 | Cái Chù Sâu #5: Nợ Máu Trả Trước Bàn Cổ - Vong Thợ Mộc Minh Oan Lúc Rạn… | 18 | 0 | 1 | 2026-12-29 |
+| Nợ Ruộng Đòi Nửa Thân - Bóng Lệch Kéo Lê Trên Gạch Lạnh | Cái Chù Sâu #4 (xem trước) #Shorts | 29 | 2 | 1 | 2026-12-29 |
+| Truyện Ma Có Thật Tập 159 | Cái Chù Sâu #4: Nợ Ruộng Đòi Nửa Thân - Bóng Lệch Kéo Lê Trên Gạch Lạnh | 2 | 0 | 1 | 2026-12-29 |
 | Hài Cốt Sau Tủ Thờ - Giấy Nhường Ruộng Nhuốm Bùn | Cái Chù Sâu #3 (xem trước) #Shorts | 7 | 1 | 1 | 2026-12-29 |
 | Truyện Ma Có Thật Tập 158 | Cái Chù Sâu #3: Hài Cốt Sau Tủ Thờ - Giấy Nhường Ruộng Nhuốm Bùn | 6 | 0 | 1 | 2026-12-29 |
 | Bóng Nửa Thân Bên Giếng Đá - Mùi Tanh Dưới Gầm Bàn Cổ | Cái Chù Sâu #2 (xem trước) #Shorts | 22 | 6 | 1 | 2026-12-29 |
@@ -115,10 +121,6 @@ Videos with zero impressions: 0/17 recent uploads — 0 means YouTube never surf
 | Nợ Máu Giữa Sân Miếu - Gà Gáy Gọi Hồn Đòi Mạng | Thạp Trăm Năm #5 (xem trước) #Shorts | 1 | 0 | 1 | 2026-12-28 |
 | Truyện Ma Có Thật Tập 155 | Thạp Trăm Năm #5: Nợ Máu Giữa Sân Miếu - Gà Gáy Gọi Hồn Đòi Mạng | 5 | 0 | 1 | 2026-12-28 |
 | Giam Sống Yểm Của - Khuôn Mặt Bùn Đất Trước Ngõ | Thạp Trăm Năm #4 (xem trước) #Shorts | 6 | 0 | 1 | 2026-12-27 |
-| Truyện Ma Có Thật Tập 154 | Thạp Trăm Năm #4: Giam Sống Yểm Của - Khuôn Mặt Bùn Đất Trước Ngõ | 7 | 0 | 1 | 2026-12-27 |
+| Truyện Ma Có Thật Tập 154 | Thạp Trăm Năm #4: Giam Sống Yểm Của - Khuôn Mặt Bùn Đất Trước Ngõ | 12 | 0 | 1 | 2026-12-27 |
 | Vết Siết Trên Cổ Tay Thìn Cò - Chiếc Vòng Bạc Mùa Mất Mùa | Thạp Trăm Năm #3 (xem trước) #Shorts | 18 | 2 | 1 | 2026-12-27 |
-| Truyện Ma Có Thật Tập 153 | Thạp Trăm Năm #3: Vết Siết Trên Cổ Tay Thìn Cò - Chiếc Vòng Bạc Mùa Mất… | 2 | 0 | 1 | 2026-12-27 |
-| Búi Tóc Quấn Xương Sườn - Tiếng Gà Gáy Lạc Giọng | Thạp Trăm Năm #2 (xem trước) #Shorts | 24 | 0 | 1 | 2026-12-27 |
-| Truyện Ma Có Thật Tập 152 | Thạp Trăm Năm #2: Búi Tóc Quấn Xương Sườn - Tiếng Gà Gáy Lạc Giọng | 5 | 0 | 1 | 2026-12-27 |
-| Lưỡi Cuốc Chạm Nắp Thạp Cổ - Tóc Đen Trườn Ra Canh Ba | Thạp Trăm Năm #1 (xem trước) #Shorts | 9 | 1 | 1 | 2026-12-27 |
 
