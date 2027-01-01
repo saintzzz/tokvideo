@@ -2435,12 +2435,14 @@
     "videoId": "SF1VpEvrbG4",
     "publishedAt": "2027-01-01T00:00:16.622Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyXOzXqnCZp_YwRQe54AaABAg"
   },
   "den-long-do-tap-05": {
     "videoId": "Jx91fIsOfKs",
     "publishedAt": "2027-01-01T00:00:02Z",
     "locale": "vi",
-    "globalEp": 165
+    "globalEp": 165,
+    "pinnedCommentId": "Ugz9Pkhq6lY2tgKAob54AaABAg"
   }
 }
