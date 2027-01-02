@@ -1,0 +1,135 @@
+{
+  "id": "ngoi-am-tren-nui-tap-04",
+  "arc": "ngoi-am-tren-nui",
+  "arcTitle": "NGÔI AM TRÊN NÚI",
+  "episode": 4,
+  "slug": "ngoi-am-tren-nui-tap-04",
+  "title": "Miệng Người Sống Tụng Lời Người Chết",
+  "description": "Ông Phúc sai con trai mang dầu lên đốt am, nhưng tiếng tụng giữa mưa lại cất bằng giọng những kẻ từng bắt bà Từ. Trước hố chôn người, Bảy Lực khai ra sợi dây chuông năm ấy và nơi mẹ Hậu giấu lá thư nhận tội. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ngoi-am-tren-nui"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A terrified Vietnamese ritual master's throat encircled by an invisible rope indentation",
+    "A frayed bronze bell rope tightening around a muddy human hand",
+    "An old Vietnamese woman's burial blouse with a folded confession hidden inside its stitched lining"
+  ],
+  "arcThumbAnchor": "The ghost of a gaunt elderly Vietnamese female Buddhist devotee, her rain-soaked brown robe clinging to her body, a crooked neck bearing a dark ligature mark, clouded white eyes and torn lips frozen mid-chant, wet gray hair plastered across one sunken cheek.",
+  "thumbTitle": "DÂY CHUÔNG SIẾT CỔ",
+  "scenePrompts": {
+    "burning_hand": "Photorealistic cinematic close-up of a Vietnamese man's muddy hand holding a burning oil-soaked rag against an old wooden shrine door, rain striking the flame, rural Vietnam, oppressive darkness, no text",
+    "oil_threshold": "Photorealistic cinematic shot of a dented kerosene can spilling across an ancient mountain shrine threshold, bare muddy footprints crossing the oil toward the interior, storm at night, no text",
+    "phuc_house": "Photorealistic cinematic interior of a rural Vietnamese village elder's house, elderly man beside an untouched bowl of sweet potato porridge, a young man holding a kerosene can, dim oil lamp, no text",
+    "chanting_courtyard": "Photorealistic cinematic rural Vietnamese courtyard in heavy night rain, elderly villagers covering their mouths in terror while facing a small ancestral altar, muted earth tones, no text",
+    "bell_shadow": "Photorealistic cinematic abandoned Vietnamese mountain shrine interior, a bronze bell without its rope, an impossible hanging rope shadow cast on a damp wall, oil lamp lighting, no text",
+    "seven_luc": "Photorealistic cinematic portrait of an elderly Vietnamese ritual master in a soaked black tunic, deep circular pressure mark around his throat, terrified eyes, rain dripping from gray eyebrows, no text",
+    "ghost_pit": "Photorealistic cinematic elderly Vietnamese female ghost in a faded brown robe with her neck bent sideways, standing beside an excavated burial pit beneath broken shrine floorboards, no gore, no text",
+    "confession": "Photorealistic cinematic elderly Vietnamese ritual master kneeling beside a disturbed burial pit, young Vietnamese man gripping his shoulders, young woman holding a cloth-wrapped ledger, trembling lamplight, no text",
+    "bronze_bracelet": "Photorealistic cinematic close-up of an aged bronze bracelet on white mourning cloth, elderly muddy fingers pointing toward it, warm oil lamp against cold storm light, no text",
+    "burial_blouse": "Photorealistic cinematic memory of a dying rural Vietnamese mother secretly sewing folded paper into the inner hem of her dark burial blouse, bamboo bed and weak oil lamp, no text",
+    "grave_dawn": "Photorealistic cinematic Vietnamese family grave behind a village bamboo hedge before dawn, young man kneeling with an unlit incense bundle while an elderly woman and young woman stand nearby, wet earth, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "burning_hand",
+      "caption": "Bàn tay trong lửa",
+      "text": "Bàn tay cầm giẻ lửa bỗng mắc cứng giữa khe cửa am. Năm vết ngón tay bùn nổi dần trên cổ tay nó. Thằng con ông Phúc rú lên, giật mãi chẳng rút được. Sau cánh cửa, tiếng tụng bật ra bằng giọng cha nó."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "oil_threshold",
+      "caption": "Ai đang giữ nó?",
+      "text": "Ai giữ nó, khi sau cánh cửa chỉ còn nền gạch trống? Can dầu đổ nghiêng, chảy tới sát đôi chân tôi đứng. Một dấu chân trần hiện lên ngay giữa vũng dầu ấy. Rồi tiếng ông Phúc gằn xuống: Đổ nữa, phải cháy hết đêm nay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burning_hand",
+      "caption": "Lửa bò ngược vào tay",
+      "text": "Hậu vung cây tre, hất giẻ lửa khỏi tay thằng nhỏ. Lửa rơi xuống dầu, bò ngược về phía cửa am đóng. Tôi kéo Liên lùi, ôm cuốn sổ vào sát bụng mình. Trong khói, bà áo nâu nghiêng đầu nhìn đứa cầm can."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "phuc_house",
+      "caption": "Lệnh đốt am",
+      "text": "Mãi sau tôi mới biết, ông Phúc sai con lên lúc xóm Cồn vừa ăn cơm tối. Ông đẩy bát cháo khoai sang bên, bảo trên am còn giấy cũ dễ sinh chuyện, phải đốt sạch trước sáng. Thằng nhỏ nhận can dầu, cứ ngỡ cha nhờ dọn chỗ thờ đã hoang phế."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "oil_threshold",
+      "caption": "Cửa mở vào bóng tối",
+      "text": "Mưa tạt qua mái thủng, dập ngọn lửa vừa bén vào chân cửa, còn khói dầu làm chúng tôi cay xè mắt. Hậu quấn áo quanh tay thằng nhỏ rồi kéo mạnh; bàn tay bùn mới chịu buông ra. Nó vừa thoát thì hai cánh cửa mở vào trong, để lộ ngọn đèn đang cháy trên bệ thờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chanting_courtyard",
+      "caption": "Tiếng thú ngoài sân",
+      "text": "Dưới xóm, bà Năm bán nhang đang che mâm bánh ít thì nghe giọng chồng mình ngoài sân. Ông ngồi ngay bên bếp, miệng vẫn nhai trầu, mà ngoài mưa lại có tiếng ông nhận đã giữ hai chân bà Từ. Bà Năm chạy ra, chỉ thấy nước chảy qua đôi dép ông bỏ dưới thềm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "chanting_courtyard",
+      "caption": "Bịt miệng vẫn nghe",
+      "text": "Rồi nhà ông Đắc, nhà bà Mận cũng bật lên những giọng quen như vậy. Người nhận cầm đuốc, người nhận chèn cửa, kẻ thú đã nghe bà Từ kêu oan mà vẫn đứng nhìn. Họ bịt miệng nhau, nhưng lời thú cứ chen trong tiếng tụng vọng từ hướng núi xuống tận đầu ngõ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "seven_luc",
+      "caption": "Vết siết tìm người",
+      "text": "Bảy Lực tới chân am khi tôi đang xé vạt áo băng tay cho thằng nhỏ. Cổ ông hằn một vòng tím, hai ngón tay cào vào chỗ không hề có dây. Ông nhìn qua vai tôi rồi quỳ sụp, lạy liên hồi; sau lưng tôi có tiếng gót chân trần vừa dừng trên gạch."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bell_shadow",
+      "caption": "Dây chuông trên vách",
+      "text": "Tôi quay lại, thấy bà áo nâu đứng dưới quả chuông đã mất dây từ lâu. Trên vách, bóng một sợi dây vẫn đung đưa, mỗi lần chạm bóng cổ Bảy Lực là ông nấc lên. Hậu định đỡ ông dậy, nhưng ông bò tuột khỏi tay nó, lần theo nền gạch tới hố chôn vừa mở."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ghost_pit",
+      "caption": "Bà chờ bên hố cũ",
+      "text": "Bà Từ đã đứng bên kia hố, chiếc cổ ngoẹo sát vai như đêm Hậu phá khóa. Bảy Lực bò lùi thì sau lưng vang tiếng chuông khô khốc; bò sang bên, ông lại thấy vạt áo nâu chắn lối. Tôi đặt đèn xuống mép hố, bảo ông còn hơi thì nói cho hết chuyện năm xưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Ai cầm dây chuông?",
+      "text": "Bảy Lực ôm cổ, khai chính ông đã dẫn dân lên bắt bà Từ sau trận lũ. Họ lục không ra cuốn sổ nên ông Phúc bắt mọi người ra ngoài, chỉ giữ Bảy Lực ở lại ghì tay bà. Ông nói tới đó thì ọe khan, mắt dán vào quả chuông treo phía trên đầu chúng tôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Ông Phúc đã siết dây",
+      "text": "Ông Phúc tháo dây chuông, vòng qua cổ bà Từ rồi kéo từ phía sau, Bảy Lực nói, từng tiếng đứt quãng. Bà còn giãy dưới tay ông, gót chân cào bật một viên gạch cạnh bệ thờ. Tôi nhìn xuống hố; đúng chỗ ấy vẫn còn viên gạch sứt nằm nghiêng bên lớp đất vàng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bronze_bracelet",
+      "caption": "Chiếc vòng ép giữ",
+      "text": "Hậu rút chiếc vòng đồng bọc trong khăn ra, hỏi vì sao đồ của mẹ lại nằm cạnh hài cốt. Bảy Lực bảo ông Phúc đã ép bà giữ vòng, bắt khai đó là của bà Từ đem đổi lấy sự im lặng. Trước khi am bị khóa, mẹ Hậu đã lén trả nó qua khe ván ngay trên chỗ giấu xác."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "burial_blouse",
+      "caption": "Lá thư theo người chết",
+      "text": "Bảy Lực nói trước lúc mất, mẹ Hậu từng gọi ông tới xin chứng cho một lá thư nhận tội. Ông sợ liên lụy, nhất quyết không nhận; bà liền tự khâu thư vào nẹp áo liệm. Tôi nghe tới đó lạnh cả gáy, vì chính tay tôi đã mặc chiếc áo ấy cho bà, rồi vuốt phẳng đường nẹp dày cộm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Đừng để ông ấy chạy",
+      "text": "Liên siết bọc sổ, bắt Bảy Lực nhắc lại từng việc trước mặt thằng con ông Phúc. Nó ngồi tựa cửa, cổ tay còn in dấu bùn, nghe đến tên cha thì cúi gằm xuống. Tôi dặn nó dẫn người xuống báo công an xã; Hậu giữ Bảy Lực ở lại, còn tôi đi cùng Liên về báo họ hàng chuyện lá thư."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grave_dawn",
+      "caption": "Đường chỉ trong áo liệm",
+      "text": "Gần sáng, chúng tôi gặp lại nhau bên mộ mẹ Hậu sau lũy tre. Nó đặt bó nhang chưa châm lên bia, xin mẹ cho tìm lại tờ giấy đã mang theo, rồi nhờ tôi gọi bác trưởng họ tới chứng kiến. Giữa lúc ấy, ba tiếng gõ khe khẽ vọng dưới đất lên, đúng ngay phía đầu áo quan."
+    }
+  ]
+}

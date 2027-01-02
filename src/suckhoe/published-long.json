@@ -2449,7 +2449,8 @@
     "videoId": "kUHJncYh-0A",
     "publishedAt": "2027-01-01T21:49:02.791Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "UgyIhlw-XeTpsKZ42wN4AaABAg"
   },
   "cai-ao-mo-co-tap-01": {
     "videoId": "IpMI4PwJyfw",
@@ -2457,19 +2458,22 @@
     "locale": "vi",
     "privacyStatus": "public",
     "globalEp": 166,
-    "thumbnailPending": false
+    "thumbnailPending": false,
+    "pinnedCommentId": "UgwgvQWptpbnzudoyA94AaABAg"
   },
   "cai-ao-mo-co-tap-02-teaser": {
     "videoId": "8s5BWIIiIZA",
     "publishedAt": "2027-01-02T03:05:01.162Z",
     "locale": "vi",
-    "privacyStatus": "public"
+    "privacyStatus": "public",
+    "pinnedCommentId": "Ugy7u5alT2AWAtSuDZd4AaABAg"
   },
   "cai-ao-mo-co-tap-02": {
     "videoId": "5rUMUqbOz4s",
     "publishedAt": "2027-01-02T03:04:55Z",
     "locale": "vi",
-    "globalEp": 167
+    "globalEp": 167,
+    "pinnedCommentId": "Ugyd7dvXAoiTtSB3Y8B4AaABAg"
   },
   "cai-ao-mo-co-tap-03-teaser": {
     "videoId": "g9QL78pHJ8g",

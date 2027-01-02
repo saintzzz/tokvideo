@@ -1,0 +1,134 @@
+{
+  "id": "ngoi-am-tren-nui-tap-05",
+  "arc": "ngoi-am-tren-nui",
+  "arcTitle": "NGÔI AM TRÊN NÚI",
+  "episode": 5,
+  "slug": "ngoi-am-tren-nui-tap-05",
+  "title": "Lá Thư Trong Áo Quan - Người Chết Đòi Đọc Hết",
+  "description": "Giữa ngôi am sáng đèn, Hậu đọc lá thư mẹ giấu trong áo quan, buộc những người còn sống đối diện tội lỗi mười ba năm trước. Cuốn sổ cứu đói được mở lại, người chết được trả tên và món nợ của cả làng cuối cùng cũng có người đứng ra gánh trả. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ngoi-am-tren-nui"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A trembling hand holding a yellowed confession letter stained by coffin moisture",
+    "A dead elderly woman's crooked neck slowly straightening above a brown robe",
+    "A frayed bell rope tightening around an elderly man's muddy wrist"
+  ],
+  "arcThumbAnchor": "The ghost of a gaunt elderly Vietnamese female Buddhist devotee, her rain-soaked brown robe clinging to her body, a crooked neck bearing a dark ligature mark, clouded white eyes and torn lips frozen mid-chant, wet gray hair plastered across one sunken cheek.",
+  "thumbTitle": "ĐỌC HẾT LỜI OAN",
+  "scenePrompts": {
+    "letter": "Photorealistic Vietnamese folk horror, elderly Vietnamese woman witnessing a young man unfolding a damp yellowed handwritten confession beside an oil lamp inside a mountain shrine, rain beyond doorway, cinematic close-up, no readable text",
+    "threshold": "Photorealistic cinematic rural Vietnam, elderly man in soaked dark clothes trapped at a shrine threshold by a frayed bell rope around his wrist, brown-robed elderly female apparition behind him, restrained supernatural dread",
+    "witnesses": "Photorealistic rural Vietnamese mountain shrine interior, frightened elderly villagers gathered around a wooden altar, elderly female storyteller watching, rain and warm oil lamp light, cinematic realism",
+    "ledger": "Photorealistic cinematic close-up of an old rice relief ledger and a faded thumbprint statement on a wooden altar, young Vietnamese woman carefully holding their edges, oil lamp lighting, no readable text",
+    "confession": "Photorealistic elderly Vietnamese ritual practitioner kneeling beside an opened burial hollow beneath shrine floorboards, shaking hands and tearful face, villagers watching, cinematic low light, non-graphic",
+    "remains": "Photorealistic respectful Vietnamese funeral preparation, small wooden coffin lined with clean cloth containing wrapped human remains, bronze bracelet resting separately on white fabric, incense smoke, no gore",
+    "restitution": "Photorealistic rural Vietnamese community room, young man placing land documents beside an old relief ledger, elderly villagers counting rice compensation records together, natural daylight, no readable text",
+    "procession": "Photorealistic Vietnamese village funeral procession descending a narrow mountain path, men carrying a small covered wooden coffin, elderly woman and young relatives following with incense, overcast daylight",
+    "grave": "Photorealistic Vietnamese rural cemetery, newly completed modest grave with white chrysanthemums and bowls of rice, villagers bowing together, elderly female storyteller in foreground, soft daylight, no readable text",
+    "release": "Photorealistic cinematic night at a Vietnamese mountain shrine, elderly female spirit in brown robe standing with her neck finally straight, gentle sorrowful face dissolving into faint lamplight, police escorting an elderly suspect beyond the doorway, no gore"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "letter",
+      "caption": "Lá thư bật tiếng người chết",
+      "text": "Lá thư vừa mở, tiếng đàn bà bật khỏi chiếc áo liệm cũ. Tôi nhận đúng giọng mẹ Hậu, khàn như buổi bà hấp hối. Bấc đèn dựng đứng, soi dấu tay thâm trên mép giấy mục. Ngoài cửa, bà áo nâu ngoẹo cổ nhìn chòng chọc người cầm thư."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "threshold",
+      "caption": "Ai đang giữ cổ tay ông Phúc?",
+      "text": "Ông Phúc giật cửa, sợi dây chuông bỗng quấn chặt cổ tay. Đầu dây còn lại nằm giữa bàn tay xương của bà Từ. Tôi thấy môi ông mấp máy, nhưng tiếng van chẳng thoát ra. Nếu thư chưa đọc hết, liệu đêm nay ai được xuống núi?"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "witnesses",
+      "caption": "Không ai được giấu thêm nữa",
+      "text": "Hậu đặt áo liệm xuống, kéo Liên đứng cạnh ngọn đèn dầu. Tôi gọi từng người làng Đồng Sậy bước khỏi góc tối. Bảy Lực quỳ sát hố đất, hai vai run như giần sàng. Hậu nói rõ từng tiếng: Đêm nay, xin đừng giấu thêm nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "letter",
+      "caption": "Lời mẹ nằm trong áo quan",
+      "text": "Lá thư ấy được lấy khi họ hàng mở áo quan theo lời Bảy Lực chỉ, có người nhà đứng chứng. Mẹ Hậu khâu nó trong lớp áo mặc lúc liệm, dặn con mà chẳng kịp nói thành lời. Tôi cầm đĩa đèn cho thằng nhỏ đọc, thấy nước từ tóc nó nhỏ xuống từng hàng chữ đã nhòe."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Điểm chỉ đổi lấy phần ruộng",
+      "text": "Trong thư, mẹ nó nhận đã điểm chỉ vu bà Từ lấy thóc cứu đói. Ông Phúc dọa cắt phần gạo của đứa con đang bệnh, rồi chia cho bà một khoảnh ruộng sau vụ ấy để bịt miệng. Bà viết mình sợ con chết đói, nhưng chính nỗi sợ ấy đã đẩy một người vô tội vào chỗ chết."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "remains",
+      "caption": "Chiếc vòng trở về với người oan",
+      "text": "Chiếc vòng đồng vốn ở tay mẹ Hậu, bị ông Phúc bắt đưa ra làm chứng rằng bà Từ ăn cắp. Sau đám bắt người, mẹ nó được sai lấp nền am nên lén thả vòng xuống cạnh người chết, mong sau này có người nhận ra. Đọc đến đó, Hậu úp mặt vào tay; tôi nghe tiếng khóc nghẹn sau kẽ ngón."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ledger",
+      "caption": "Sổ thóc mở trước mặt cả làng",
+      "text": "Liên trải cuốn sổ tìm trong bệ thờ cạnh lá thư, lấy viên đá chặn góc giấy. Những nhà bị ghi đã nhận đủ thóc lần lượt bước lên, có nhà năm ấy chỉ lĩnh được một lon gạo mốc. Tôi nhận ra cả tên chồng mình đã khuất, bên cạnh một dấu nhận thay mà ổng chưa từng đặt bút."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "confession",
+      "caption": "Bảy Lực chỉ người cầm dây",
+      "text": "Bảy Lực đập trán xuống nền, thú đã dẫn đám đông trói bà Từ vì nghe lời ông Phúc. Khi bà đòi mang sổ xuống huyện, chính ông Phúc giật dây chuông siết cổ bà ngay chỗ hố đất kia. Lão nhận mình giữ hai chân người bị nạn, rồi cùng đám còn lại lấp nền, khóa cửa am."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "threshold",
+      "caption": "Lời chối mắc ngang cổ họng",
+      "text": "Ông Phúc quát Bảy Lực bịa chuyện, nhưng từ cổ họng ông lại bật ra tiếng mình năm trước: Giữ chân nó lại! Tôi thấy đám người già đồng loạt lùi sát vách, có người nhận ngay câu từng nghe đêm ấy. Hậu vẫn chặn trước mặt ông, bắt ông nhìn lá thư và trả lời từng khoản thóc trong sổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "witnesses",
+      "caption": "Người sống nhận phần tội mình",
+      "text": "Mãi rồi ông Phúc mới cúi đầu nhận chuyện lấy thóc và giết bà Từ để giấu sổ. Liên đã báo người dưới xã; tôi ngồi cùng những người làm chứng, kể lại điều tận mắt thấy để họ ghi nhận. Cuốn sổ, lá thư và sợi dây đều được giữ nguyên, còn Bảy Lực ở lại chờ lấy lời khai."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "restitution",
+      "caption": "Trả lại phần ruộng mẹ nhận",
+      "text": "Trước bàn thờ, Hậu thưa sẽ bán phần ruộng mẹ được chia để góp hoàn trả thóc cho những nhà chịu đói. Những ngày sau, tôi cùng bà Năm đối lại từng tên, tính số thóc quy thành tiền theo giá mọi người cùng thuận. Khoản Hậu góp được ghi riêng, phần thiệt hại còn lại vẫn phải đòi người gây ra."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "remains",
+      "caption": "Đón bà khỏi nền đất lạnh",
+      "text": "Đêm ấy, khi lời nhận tội đã ghi xong, chúng tôi mới sửa soạn đưa bà Từ ra khỏi hố. Tôi đun nước lá bưởi, Liên trải vải sạch, người có việc thì lặng lẽ làm, chẳng ai còn dám gọi bà bằng tiếng kẻ trộm. Hậu đặt chiếc vòng riêng bên áo phủ, cúi xin được thay mẹ tiễn bà xuống núi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "release",
+      "caption": "Tiếng tụng lần đầu trọn câu",
+      "text": "Lúc công an đưa ông Phúc qua cửa am, dây chuông tự tuột khỏi tay ông, rơi mềm xuống đất. Tiếng tụng đang nghẹn bỗng nối liền, tròn câu, rõ đến mức tôi nghe cả hơi thở cuối lời. Bà Từ đứng cạnh ngọn đèn, chậm rãi nâng đầu; chiếc cổ nghiêng suốt mười ba năm cuối cùng đã thẳng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "release",
+      "caption": "Bà đứng thẳng lần cuối",
+      "text": "Bà nhìn Hậu lâu lắm, rồi đưa mắt qua chúng tôi, gương mặt chẳng còn vẻ co quắp đau đớn. Tôi chắp tay gọi đúng tên bà, nói ngày mai cả làng sẽ đưa bà về chỗ đất khô. Bóng áo nâu nhạt dần trước cửa am, tan hết khi giọt nước cuối cùng trên mái rơi xuống thềm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "procession",
+      "caption": "Cả làng tiễn người từng bị oan",
+      "text": "Sáng ra, dân làng thay nhau khiêng chiếc tiểu xuống núi, qua đúng con dốc từng áp giải bà lên. Trước lúc hạ huyệt, người đại diện làng đọc lời minh oan, nói rõ bà Từ giữ sổ cứu đói và đã bị vu cáo, sát hại. Tôi thấy những người từng ném đá trước cửa am đứng cúi đầu đến hết tuần nhang."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "grave",
+      "caption": "Một nấm mồ được trả lại tên",
+      "text": "Ngày trả tiền góp từ phần ruộng, Hậu cùng Liên mang cơm trắng, đậu kho ra mộ bà Từ; tôi chống gậy đi theo. Những nhà nhận lại phần thóc đều đã nghe công khai chuyện cũ, chẳng còn ai gọi bà là người bỏ trốn. Từ đó, mưa xuống giếng nhà Hậu chỉ còn tiếng nước, còn trên núi, cửa am mở mỗi ngày giỗ bà."
+    }
+  ]
+}

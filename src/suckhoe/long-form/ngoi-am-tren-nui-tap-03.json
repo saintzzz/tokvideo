@@ -1,0 +1,134 @@
+{
+  "id": "ngoi-am-tren-nui-tap-03",
+  "arc": "ngoi-am-tren-nui",
+  "arcTitle": "NGÔI AM TRÊN NÚI",
+  "episode": 3,
+  "slug": "ngoi-am-tren-nui-tap-03",
+  "title": "Dấu Tay Trên Tờ Vu Cáo - Người Chết Gõ Trong Bệ Thờ",
+  "description": "Bà Năm bán nhang nhận ra người nằm dưới nền am là bà Từ, người bị làng kết tội cuỗm tiền cứu đói mười ba năm trước. Cuốn sổ giấu trong bệ thờ hé lộ số thóc bị biển thủ, cùng dấu tay của mẹ Hậu trên tờ vu cáo. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ngoi-am-tren-nui"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A yellowed accusation sheet bearing a dark red thumbprint beside a deceased Vietnamese mother's handwritten name",
+    "A human skeletal wrist bound with rotten rope, a distinctive bent silver ring still caught on its finger",
+    "Pale elderly fingers emerging through a cracked altar pedestal toward a mold-covered rice ledger"
+  ],
+  "arcThumbAnchor": "The ghost of a gaunt elderly Vietnamese female Buddhist devotee, her rain-soaked brown robe clinging to her body, a crooked neck bearing a dark ligature mark, clouded white eyes and torn lips frozen mid-chant, wet gray hair plastered across one sunken cheek.",
+  "thumbTitle": "DẤU TAY VU OAN",
+  "scenePrompts": {
+    "bound_hand": "Photorealistic cinematic close-up of a rope-bound human skeletal hand on a bamboo mat inside an old Vietnamese mountain shrine, bent silver ring on one finger, oil lamp illumination, restrained forensic detail, no gore, no text.",
+    "recognition": "Photorealistic elderly Vietnamese incense seller recoiling beside a bamboo mat holding covered skeletal remains, young Vietnamese man and woman watching, old shrine interior, brown garments, dramatic oil lamp lighting, no text.",
+    "flood_memory": "Photorealistic cinematic historical rural Vietnamese flood aftermath, hungry families carrying empty rice baskets outside a communal granary, muddy water marks on brick walls, muted colors, no text.",
+    "incense_stall": "Photorealistic rural Vietnamese incense stall at night, elderly woman opening a small wooden chest beside bowls of cold sweet potato porridge, young man and woman listening, kerosene lamp, intimate cinematic framing, no text.",
+    "altar_knock": "Photorealistic cracked brick altar pedestal in an abandoned Vietnamese mountain shrine, incense ash trembling on its surface, young Vietnamese woman kneeling with an oil lamp, oppressive shadows, no text.",
+    "hidden_ledger": "Photorealistic close-up of young Vietnamese female hands lifting an oilcloth-wrapped moldy ledger from a hollow brick altar pedestal, tiny rice husks and dark dust, cinematic lamplight, no legible text.",
+    "rice_accounts": "Photorealistic overhead view of an old Vietnamese rice relief ledger with faded handwritten columns, rice grains and a chipped ceramic lamp beside it, anxious hands holding page edges, no legible text.",
+    "accusation": "Photorealistic close-up of a yellowed accusation document with a dark red thumbprint, trembling young Vietnamese male hands above it, blurred ancestral mourning portrait behind, low warm light, no legible text.",
+    "ritual_master": "Photorealistic elderly Vietnamese male ritual practitioner in a dark traditional tunic standing at a shrine doorway, brass ritual bell in his hand, rain behind him, tense expression, cinematic realism, no text.",
+    "brown_shadow": "Photorealistic ghostly elderly Vietnamese woman in a worn brown robe reflected in a dark window, unnaturally bent neck, living people visible only as blurred silhouettes behind the glass, chilling cinematic realism, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "bound_hand",
+      "caption": "Ngón tay xương níu vạt áo",
+      "text": "Bàn tay xương bỗng níu chặt vạt áo bà Năm bán nhang. Chiếc nhẫn bạc móp quặp trên ngón giữa còn nguyên sợi chỉ đỏ. Tôi thấy bà quỳ sụp xuống bên tấm chiếu phủ hài cốt. Từ cái miệng toàn đất, một hạt thóc đen rơi trúng bàn chân bà."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "recognition",
+      "caption": "Ai đã nằm dưới nền am?",
+      "text": "Bà Năm gọi tên bà Từ rồi cắn chặt lấy vạt khăn nâu. Sao người bỏ trốn lại nằm đây, hai cổ tay còn bị trói? Hậu vừa chạm chiếc vòng đồng, dây trói bỗng bật tiếng răng rắc. Liên kéo tay anh lại, mắt dán vào khoảng tối dưới bệ thờ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "recognition",
+      "caption": "Chiếc nhẫn của người coi am",
+      "text": "Tôi nhận ra chiếc nhẫn từng mắc vào vành rổ khoai nhà mình. Bà Từ vẫn mang nó khi xuống làng Khe Trám đổi gạo chay. Bà Năm lấy khăn phủ xương, chừa riêng bàn tay đeo nhẫn ấy. Hậu đứng im bên tôi, chiếc vòng của mẹ lạnh ngắt trong tay."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "flood_memory",
+      "caption": "Tiếng oan sau mùa lũ",
+      "text": "Mười ba năm trước, lũ cuốn sạch lúa ngoài bãi, nhà tôi cũng phải ăn cháo khoai suốt tháng. Ông Phúc khi ấy làm trưởng thôn, đứng giữa sân đình bảo bà Từ cuỗm tiền cứu đói rồi trốn mất. Người làng nghe vậy kéo nhau chửi lên núi, cả những người từng được bà cho gạo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense_stall",
+      "caption": "Bà Năm đã giữ một lời nhắn",
+      "text": "Tôi đưa hai đứa xuống quán nhang của bà Năm, để mấy người thân tín ở lại trông hài cốt. Bà bưng cháo khoai ra mà chẳng ai đụng đũa, rồi lôi trong hòm gỗ một mảnh giấy gói nhang đã vàng. Bà bảo trước đêm mất tích, bà Từ có gửi lời: nếu bà gặp chuyện, hãy nghe chỗ tiếng mõ không vang."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "incense_stall",
+      "caption": "Tiền cứu đói hay thóc cứu đói?",
+      "text": "Bà Năm nói đợt ấy hàng cứu trợ đưa về chủ yếu là thóc, chẳng có túi bạc nào giao cho người coi am. Chính bà từng gánh nhang qua đình, thấy bà Từ ngồi ghi từng chuyến thuyền chở bao vào kho. Vậy mà sáng hôm sau bà mất tích, ông Phúc chỉ nhắc món tiền bị lấy, tuyệt nhiên không nói số thóc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_knock",
+      "caption": "Tiếng gõ dưới chân tượng",
+      "text": "Liên đòi trở lên am ngay, tôi với bà Năm đành chống gậy theo hai đứa. Vừa đặt bát nước cúng xuống, tôi nghe ba tiếng cộc phát ra dưới chân tượng, còn chiếc mõ trên bàn nằm im trong bụi. Liên gõ thử từng viên gạch ở bệ thờ; đến viên sát vách, tiếng đáp lại rỗng như gõ vào chiếc chum không."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hidden_ledger",
+      "caption": "Bàn tay chỉ vào khe gạch",
+      "text": "Qua ánh đèn, tôi thấy một ngón tay tái nhợt thò ra đúng khe vữa Liên đang dò. Nó chỉ xuống rồi rụt mất, để lại vệt nước đục trên nền gạch khô. Hậu nín thở cạy viên gạch lên, bên trong có gói vải dầu buộc lạt tre, ngoài cùng kẹt một sợi tóc bạc dài."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice_accounts",
+      "caption": "Thóc đã đi về đâu?",
+      "text": "Liên mở gói, bên trong là cuốn sổ nhỏ có những trang ghi ngày nhận thóc và tên từng người chèo đò. Tôi ghé đèn, thấy số nhập kho nhiều hơn số chia cho các xóm đến mấy chục bao. Ở những dòng chuyển thóc ra ngoài, bà Từ ghi đi ghi lại một nơi nhận: kho riêng sau nhà ông Phúc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "rice_accounts",
+      "caption": "Những nhà đói vẫn phải ký nhận",
+      "text": "Liên lần đầu ngón tay xuống tên từng hộ, đến nhà bà góa cuối xóm thì khựng lại. Sổ chia của thôn ghi nhà ấy đã nhận đủ, nhưng nét chữ bà Từ bên cạnh chép rằng cả ba mẹ con vẫn phải đào củ chuối ăn. Tôi nhớ mình từng đem sang cho họ nắm muối, tự dưng cổ nghẹn cứng như vừa nuốt phải tro."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "accusation",
+      "caption": "Tên mẹ nằm dưới dấu son",
+      "text": "Một tờ giấy gấp tư rơi khỏi bìa sau, mang lời khai bà Từ tự nhận giữ tiền rồi nảy lòng tham. Hậu đọc đến cuối thì ngồi bệt xuống, bởi cạnh dấu điểm chỉ đỏ sẫm là tên mẹ nó. Tôi đỡ ngọn đèn khỏi tay thằng nhỏ, nghe nó hỏi rất khẽ rằng người chết rồi có còn bị bắt trả lời hay không."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "accusation",
+      "caption": "Dòng chữ bị gạch bỏ",
+      "text": "Liên soi nghiêng tờ khai, thấy dưới dòng tên còn một câu bị quệt mực ngang: người làm chứng không nhìn thấy việc lấy tiền. Bản giấy có dấu xác nhận ở cuối, còn chỗ điểm chỉ hằn xuống tận mặt sau. Hậu định nói mẹ mình không thể làm vậy, nhưng nhìn chiếc vòng đồng, nó lại cúi mặt chẳng nói hết câu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "hidden_ledger",
+      "caption": "Tên Bảy Lực trên trang cuối",
+      "text": "Trong bìa sổ còn kẹp mẩu giấy ghi vội của bà Từ, nét bút cuối kéo trượt khỏi dòng. Bà viết Bảy Lực đã dẫn người lên, bảo đưa bà về đình đối chứng, nhưng lại mang theo dây và bắt mọi người tắt đuốc. Bà Năm nghe tên ấy liền vịn vai tôi, móng tay bấu qua cả lớp áo bà ba."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "ritual_master",
+      "caption": "Người dẫn đoàn đã tới",
+      "text": "Đúng lúc đó, chiếc chuông nhỏ ngoài cửa ngân lên khiến cả bọn ngoảnh lại. Bảy Lực đứng chặn ngưỡng am, tay cầm chuông, mắt nhìn thẳng gói vải dầu trên đùi Liên. Ông ta bảo giấy người chết để lại dễ có tà ám, cứ đưa ông đốt đi rồi mai sẽ chọn giờ lành đưa hài cốt xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "brown_shadow",
+      "caption": "Bóng áo nâu sau lưng thầy cúng",
+      "text": "Tôi chưa kịp đáp thì trong ô cửa tối sau vai Bảy Lực hiện lên một khuôn mặt ngoẹo hẳn sang bên. Bà Năm bật khóc gọi bà Từ, còn chiếc chuông trong tay ông thầy cứ rung dù ông đã giữ chặt quả lắc. Ông ta lùi xuống bậc đá, miệng lắp bắp rằng đêm ấy mình chỉ dẫn đường, rồi quay đầu chạy mất."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar_knock",
+      "caption": "Mùi dầu hỏa ngoài cửa am",
+      "text": "Liên bọc sổ cùng tờ khai vào vải, buộc sát bụng rồi giục Hậu xuống núi trước. Tôi vừa dìu bà Năm ra cửa đã ngửi thấy mùi dầu hỏa át cả khói nhang, dưới bậc đá có vệt ướt mới loang. Từ sau vách vọng lên tiếng đàn ông thúc nhỏ: con ông Phúc tới rồi, chặn lối xuống, đừng để chúng mang cuốn sổ đi."
+    }
+  ]
+}

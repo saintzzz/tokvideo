@@ -1,0 +1,134 @@
+{
+  "id": "ngoi-am-tren-nui-tap-02",
+  "arc": "ngoi-am-tren-nui",
+  "arcTitle": "NGÔI AM TRÊN NÚI",
+  "episode": 2,
+  "slug": "ngoi-am-tren-nui-tap-02",
+  "title": "Tiếng Tụng Dưới Giếng - Hài Cốt Mang Vòng Của Mẹ",
+  "description": "Mỗi khi mưa xuống, giếng nhà Hậu lại vọng tiếng tụng kinh, còn người từng lên am xuất hiện vết siết quanh cổ. Theo bóng bà già áo nâu, Hậu và Liên đào thấy một bộ hài cốt bị trói cùng món đồ không thể nằm ở đó. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ngoi-am-tren-nui"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A human mouth reflected inside a black well, lips moving beneath the water",
+    "An exposed human wrist bone bound with rotten rope beside a tarnished bronze bracelet",
+    "A terrified elderly man's throat bearing a deep braided rope mark"
+  ],
+  "arcThumbAnchor": "The ghost of a gaunt elderly Vietnamese female Buddhist devotee, her rain-soaked brown robe clinging to her body, a crooked neck bearing a dark ligature mark, clouded white eyes and torn lips frozen mid-chant, wet gray hair plastered across one sunken cheek.",
+  "thumbTitle": "AI TỤNG DƯỚI GIẾNG",
+  "scenePrompts": {
+    "well": "Photorealistic cinematic rural Vietnamese courtyard at night, young Vietnamese man Hau holding an oil lamp over an old brick well, concentric ripples in black water, rain dripping from banana leaves, oppressive supernatural atmosphere, no text.",
+    "kitchen": "Photorealistic cinematic interior of an old northern Vietnamese rural kitchen, young man Hau and his adult female cousin Lien beside a cold rice tray, wet muddy slippers beneath an ancestral altar in the adjoining room, dim oil lamp, no text.",
+    "neck": "Photorealistic cinematic close view of elderly Vietnamese farmer Thao pulling down his shirt collar, deep braided ligature mark encircling his throat, frightened family in a modest rural bedroom, natural skin detail, no gore, no text.",
+    "meeting": "Photorealistic cinematic Vietnamese village house interior, several anxious elderly villagers seated around a wooden tea table, one man concealing his neck with a scarf, young Hau watching from the doorway, gray daylight, no text.",
+    "apparition": "Photorealistic cinematic elderly Vietnamese female ghost in a soaked brown cotton robe, sharply tilted neck, standing beside a courtyard well and pointing toward a mountain footpath, young man and woman watching, rainy dusk, no text.",
+    "path": "Photorealistic cinematic young Vietnamese cousins Hau and Lien climbing slippery mountain stone steps with a flashlight and a hoe, fresh bare footprints filled with rainwater ahead of them, dense bamboo, night, no text.",
+    "altar": "Photorealistic cinematic abandoned Vietnamese mountain hermitage interior, damaged wooden door, small oil lamp burning on an old altar, wet barefoot prints ending at cracked terracotta floor tiles, Hau and Lien holding a flashlight, no text.",
+    "excavation": "Photorealistic cinematic close view of hands lifting an old terracotta tile inside a Vietnamese hermitage, dark loose soil beneath it, rusted hoe and bamboo basket nearby, flashlight beam revealing a fragment of rotten rope, no text.",
+    "remains": "Photorealistic cinematic archaeological discovery beneath an abandoned Vietnamese hermitage floor, partially exposed human skeletal remains with wrists bound behind the torso by decayed braided cord, tarnished bronze bracelet beside the ribs, respectful non-graphic framing, no text.",
+    "bracelet": "Photorealistic cinematic extreme close view of a tarnished bronze bracelet resting in damp soil beside exposed human bones, tiny crescent-shaped notch on the bracelet rim, young Vietnamese man's trembling fingers stopped above it, oil lamp reflections, no text."
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "well",
+      "caption": "Miệng giếng đang tụng kinh",
+      "text": "Gàu nước vừa kéo lên đã rung bần bật trên thành giếng. Dưới đáy, tiếng tụng kinh bò qua từng kẽ gạch rêu đen. Tôi buông dây, chiếc gàu vẫn treo nguyên giữa khoảng không tối. Rồi tiếng mẹ tôi gọi bật lên từ dưới mặt nước lạnh ngắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well",
+      "caption": "Ai đang giữ đầu dây?",
+      "text": "Ai đang giữ chiếc gàu dưới miệng giếng sâu nhà tôi vậy? Tôi giật dây, đầu kia kéo ngược bàn tay xuống sát mép. Tiếng mẹ lại gọi, lần này ngay dưới nắp gàu gỗ mục. Giữa tiếng tụng, có kẻ thở sát vành tai tôi lạnh buốt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen",
+      "caption": "Đôi dép quay mũi về giếng",
+      "text": "Liên túm áo tôi, kéo bật khỏi cái thành giếng trơn rêu. Nó là em họ, ở đầu làng Đồng Sậy bên kia ngòi. Từ hôm tôi phá khóa am, nó sang ngủ cạnh buồng ngoài. Dưới bàn thờ mẹ, đôi dép bùn đã quay mũi về giếng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "kitchen",
+      "caption": "Tiếng tụng chỉ nổi khi mưa",
+      "text": "Liên hâm nồi cháo khoai, ép tôi nuốt vài thìa cho ấm bụng, nhưng hễ môi chạm bát là tôi lại nghe tiếng mẹ. Đến lúc mưa tạnh, tiếng dưới giếng cũng tắt, sợi dây gàu rơi đánh bịch xuống sân. Tôi lấy tấm phản đậy kín miệng giếng, chèn thêm cối đá, vậy mà gần sáng vẫn nghe ba tiếng gõ từ phía dưới."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "neck",
+      "caption": "Vết dây trên cổ ông Thạo",
+      "text": "Sáng ra, thằng bé nhà ông Thạo chạy sang gọi tôi, chân còn dính nguyên rơm chuồng trâu. Ông nằm ngửa trên chõng, hai mắt đỏ ké, quanh cổ hằn một vòng tím có từng mắt xoắn như dây thừng. Bà vợ bảo cửa buồng cài trong suốt đêm, chỉ nghe ông ú ớ xin ai đó nới tay vào đúng lúc trời đổ mưa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "neck",
+      "caption": "Ông nhận ra câu tụng ấy",
+      "text": "Tôi vừa nhắc tiếng tụng dưới giếng, ông Thạo đã níu cổ tay tôi đau điếng, hỏi có phải cứ đến cuối câu thì giọng người đọc lại nghẹn hay không. Thấy tôi gật, ông kéo chăn che tận cằm, miệng lắp bắp rằng năm ấy mình chỉ cầm đuốc. Tôi hỏi năm nào, ông quay mặt vào vách, nhất định không đáp."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "meeting",
+      "caption": "Ba người cùng một vết siết",
+      "text": "Chưa hết buổi, Liên đã nghe thêm chuyện bác Sửu với bà Đào cũng thức dậy mang vết dây quanh cổ. Cả ba đều từng theo đoàn người lên am mười ba năm trước, điều ấy chính bà Đào buột miệng nói khi tưởng ngoài hiên không có ai. Tôi bước vào hỏi tiếp, bà đánh rơi chén nước, còn ông Phúc ngồi đầu phản lập tức bảo tôi về."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "meeting",
+      "caption": "Đừng để nó dẫn lên am",
+      "text": "Ông Phúc nói người già ngủ trúng gió, dặn tôi đừng đem chuyện ma quỷ làm loạn xóm làng. Nhưng khi Liên nhắc bà áo nâu ngoẹo cổ, bàn tay đang vê thuốc của ông bỗng khựng lại, thuốc rơi đầy đầu gối. Ông nhìn thẳng tôi, nói rất khẽ rằng dù thấy ai dẫn đường cũng chớ đặt chân lên am lần nữa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "apparition",
+      "caption": "Bà già đứng chờ bên giếng",
+      "text": "Chiều ấy mưa lại rơi, tấm phản đậy giếng rung lên khiến chiếc cối đá nhích từng chút trên mặt gỗ. Bà già áo nâu đứng ngay bên cạnh, bàn chân trần lấm thứ đất vàng chẳng có trong vườn nhà tôi. Bà giơ một ngón tay hướng lên núi, rồi chậm rãi quay đi, cái đầu ngoẹo vẫn nhìn ngược về phía hai anh em."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "path",
+      "caption": "Dấu chân chỉ có chiều lên",
+      "text": "Tôi mang cuốc, Liên cầm đèn pin với chiếc áo tơi cũ, lặng lẽ theo bà qua lối sau đình. Cứ mỗi chỗ đường rẽ, bóng áo nâu lại hiện ra đợi, dưới chân in hai dấu lõm đầy nước đục. Có đoạn bà biến mất sau bụi trúc, nhưng dấu chân vẫn nối tiếp trên bậc đá, chỉ có chiều lên mà chẳng thấy chiều xuống."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar",
+      "caption": "Dưới nền có tiếng cào",
+      "text": "Cửa am vẫn bật khỏi bản lề từ đêm tôi nạy khóa, bên trong ngọn đèn nhỏ cháy lặng đến nỗi không thấy khói. Bà già dừng trước bệ thờ, đưa chân giẫm ba lần lên một viên gạch sẫm màu rồi tan vào bóng tối. Tôi cúi xuống, nghe ngay dưới viên gạch ấy có tiếng móng tay cào, chậm và đều như người sợ làm ai thức giấc."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "excavation",
+      "caption": "Lớp đất từng bị đào lên",
+      "text": "Liên giữ đèn, tôi luồn mũi cuốc vào khe gạch, vừa bẩy nhẹ đã thấy cả mảng nền nhấc lên. Bên dưới là đất tơi trộn tro, khác hẳn lớp đất nện cứng chung quanh, như có người từng đào rồi vội lấp lại. Tôi mới gạt được vài vốc thì đầu cuốc mắc vào một sợi dây đen, kéo theo mùi ẩm mục bốc nghẹn cả cổ."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "remains",
+      "caption": "Hai cổ tay bị trói sau lưng",
+      "text": "Tôi bỏ cuốc, dùng tay moi từng nắm đất, đến khi một đốt xương trắng hiện ra thì Liên bật khóc. Bộ hài cốt nằm nghiêng co quắp, hai cổ tay bị trói quặt phía sau, dây mục vẫn quấn nhiều vòng chưa bung nút. Chỗ xương cổ cũng còn một đoạn dây xoắn, hình mắt dây giống hệt vết tím tôi vừa thấy trên cổ ông Thạo."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "remains",
+      "caption": "Đừng tháo nút dây ấy",
+      "text": "Tôi vừa chạm vào nút trói thì ngọn đèn trên bệ thờ phụt cao, tiếng tụng dồn lên sát sau lưng hai đứa. Liên nắm tay tôi lại, bảo cứ để nguyên, phải xuống gọi người đến chứng kiến rồi mới được đụng thêm. Tôi kéo áo tơi che phần đất đã mở, bấy giờ ánh đèn pin chợt bắt được một vành kim loại xanh xỉn cạnh sườn bộ xương."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bracelet",
+      "caption": "Chiếc vòng đồng của mẹ",
+      "text": "Đó là chiếc vòng đồng mẹ tôi từng đeo, vành có một vết khuyết hình móng trăng do tôi nghịch dao làm sứt hồi còn bé. Ngày mẹ mất, tôi đã tìm khắp buồng mà chẳng thấy, cứ ngỡ bà đem đổi gạo những tháng cuối đời. Vậy mà giờ nó nằm sát bộ hài cốt bị trói dưới nền ngôi am đã khóa cửa suốt mười ba năm."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "altar",
+      "caption": "Mẹ tôi đã biết chuyện gì?",
+      "text": "Liên soi kỹ chiếc vòng rồi hỏi có phải tôi nhớ lầm không, bởi món này nằm đây từ trước ngày mẹ mất nhiều năm. Tôi chưa kịp trả lời thì ngoài cửa am vang lên tiếng kéo dép, bà áo nâu đứng đó, một bàn tay chỉ xuống vòng đồng. Từ cái cổ ngoẹo của bà bật ra giọng mẹ tôi, nhỏ đến thắt lòng: Đừng bắt tôi điểm chỉ nữa."
+    }
+  ]
+}

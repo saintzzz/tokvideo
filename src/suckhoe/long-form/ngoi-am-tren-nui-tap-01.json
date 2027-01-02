@@ -1,0 +1,133 @@
+{
+  "id": "ngoi-am-tren-nui-tap-01",
+  "arc": "ngoi-am-tren-nui",
+  "arcTitle": "NGÔI AM TRÊN NÚI",
+  "episode": 1,
+  "slug": "ngoi-am-tren-nui-tap-01",
+  "title": "Phá Khóa Am Cấm - Đôi Dép Bùn Dưới Bàn Thờ Mẹ",
+  "description": "Ổ khóa vừa bật, ngọn đèn trong ngôi am bỏ hoang mười ba năm bỗng sáng lên. Một bà già ngoẹo cổ bước ra gọi tên người mẹ đã mất của Hậu, rồi để lại dấu chân dẫn thẳng về nhà anh. #truyenma #kechuyen #truyendangian",
+  "tags": [
+    "truyện ma",
+    "truyện ma dân gian",
+    "kể chuyện",
+    "ngoi-am-tren-nui"
+  ],
+  "narrator": "vi-VN-NamMinhNeural",
+  "locale": "vi",
+  "thumbnailSubjects": [
+    "A rusted broken padlock hanging from an ancient wooden temple door, a pale wrinkled hand reaching through the gap",
+    "A pair of muddy black rubber sandals beneath a Vietnamese ancestral altar, their toe straps pointing toward a deceased woman's portrait"
+  ],
+  "arcThumbAnchor": "The ghost of a gaunt elderly Vietnamese female Buddhist devotee, her rain-soaked brown robe clinging to her body, a crooked neck bearing a dark ligature mark, clouded white eyes and torn lips frozen mid-chant, wet gray hair plastered across one sunken cheek.",
+  "thumbTitle": "BÀ THEO VỀ RỒI",
+  "scenePrompts": {
+    "broken-lock": "Photorealistic cinematic close-up of a young Vietnamese man's trembling hand levering a rusted padlock off an old mountain hermitage door, wet wood, nighttime rain, cold blue light, rural Vietnamese folk horror, no text",
+    "lamp-awakens": "Photorealistic cinematic interior of a sealed Vietnamese mountain hermitage, a small oil lamp suddenly burning on a dusty altar, untouched cobwebs, deep darkness beyond the flame, no people, no text",
+    "bent-neck": "Photorealistic cinematic elderly Vietnamese woman wearing a faded brown cotton robe emerging from a wooden shrine doorway, neck bent unnaturally sideways, wet pale face, bare darkness behind her, restrained supernatural horror, no text",
+    "village-memory": "Photorealistic cinematic rural northern Vietnamese village kitchen, young man eating rice and boiled sweet potato beside an older female relative, bamboo tray, ancestral household atmosphere, late afternoon, no text",
+    "mountain-path": "Photorealistic cinematic narrow mountain footpath in rural Vietnam during heavy evening rain, young Vietnamese man holding a flashlight and carrying a canvas tool bag, slippery stone steps, dense bamboo, no text",
+    "threshold": "Photorealistic cinematic close-up of muddy black rubber sandals beneath the hem of an elderly woman's brown cotton robe at a shrine threshold, six toes partly obscured by shadow and mud, realistic anatomy, ominous stillness, no text",
+    "flight": "Photorealistic cinematic young Vietnamese man stumbling down wet mountain steps at night, torn trouser knee, abandoned flashlight illuminating bamboo roots behind him, motion blur, folk horror, no text",
+    "home-door": "Photorealistic cinematic young Vietnamese man entering a modest rural brick house soaked with rain, wooden door bolted from inside after entry, dark courtyard beyond, dim household bulb, no text",
+    "mother-altar": "Photorealistic cinematic Vietnamese ancestral altar with a framed portrait of a middle-aged woman, incense bowl, porcelain cups and a plate of bananas, muddy black rubber sandals directly beneath the altar, nighttime, no text",
+    "well-mouth": "Photorealistic cinematic old brick household well in a Vietnamese courtyard at night, rain dimpling black water, wet rope lying across the rim, faint warm reflection with no visible light source, oppressive darkness, no text"
+  },
+  "beats": [
+    {
+      "speaker": "narrator",
+      "scene": "broken-lock",
+      "caption": "Ổ khóa bật, tiếng tụng tắt",
+      "text": "Ổ khóa vừa bật, tiếng tụng sau cửa im bặt như bị bóp nghẹn. Tôi còn cầm thanh sắt, chưa kịp rút khỏi hai khoen cửa mục. Ngọn đèn trong am bỗng cháy, soi bàn tay bám đầy mạng nhện. Sau cánh cửa, một bàn chân trần nhích vào đôi dép đen."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bent-neck",
+      "caption": "Ai gọi tên người đã chết?",
+      "text": "Bà già ngoẹo cổ bước ra, miệng gọi tên mẹ tôi ba lượt. Mẹ tôi chết từ tháng Chạp, chính tay tôi vuốt mắt cho bà. Sao người trước mặt lại bảo mẹ đang chờ dưới chân núi? Tôi lùi một bước, đôi dép bà cũng nhích theo một bước."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "threshold",
+      "caption": "Bà biết tôi giấu thứ gì",
+      "text": "Bà chỉ túi áo tôi, nơi cất chiếc chìa khóa nhà của mẹ. Tôi nắm chặt túi, nghe chìa sắt lạnh xuyên qua lần vải ướt. Bà bảo đem trả, rồi nghiêng mặt sát vào khe cửa tối. Dưới chân bà, bùn đỏ đang chảy ngược lên thềm đá khô."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-memory",
+      "caption": "Lời cấm suốt mười ba năm",
+      "text": "Đầu đuôi chuyện ấy, tôi phải kể từ bữa cơm chiều hôm đó. Nhà tôi ở làng Khe Trám, nép dưới núi Đá Bạc; dân làng kiêng bén mảng tới ngôi am trên lưng núi đã mười ba năm. Đang xới cơm với khoai luộc, dì tôi nghe nhắc chuyện ánh đèn trên am liền đặt đũa xuống, dặn tôi có thấy cháy cũng chớ lên mở cửa."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "village-memory",
+      "caption": "Mẹ từng giữ một chìa khóa",
+      "text": "Tôi hỏi vì sao thì dì chỉ nhìn bàn thờ mẹ, môi mím đến trắng bệch. Hồi mẹ còn sống, cứ nghe tiếng chuông trên núi là bà đóng cửa, bắt tôi úp cái bát ăn cơm xuống mâm. Sau đám tang, tôi tìm thấy trong tráp bà một chiếc chìa nhỏ, buộc chỉ nâu, kèm lời dặn viết vội: đừng thử vào ổ khóa trên am."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mountain-path",
+      "caption": "Có người đang mắc trong am",
+      "text": "Tối ấy, tôi đang vá lại tấm phên chuồng gà thì thấy một đốm sáng trên núi. Giữa tiếng mưa có tiếng đàn bà kêu cứu, đứt quãng nhưng rõ đến nỗi tôi buông cả cuộn dây lạt. Tôi mang đèn pin cùng túi đồ nghề chạy lên, bụng nghĩ ai đó trú mưa bị nhốt, còn lời dặn của mẹ cứ khiến tay tôi lạnh ngắt."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "broken-lock",
+      "caption": "Chìa vừa chạm, khóa rỉ máu",
+      "text": "Tới nơi, tôi gọi mãi mà chẳng ai trả lời; tiếng kêu đã đổi thành tiếng tụng đều đều sau vách. Tôi thử chiếc chìa mẹ để lại, nhưng răng chìa chỉ lọt được một nửa rồi mắc cứng. Khi rút ra, đầu chìa dính thứ nước đỏ sẫm; tôi ngỡ rỉ sắt, lấy thanh nạy chèn vào khoen và bẻ mạnh."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "lamp-awakens",
+      "caption": "Dấu tay trong bụi hướng ra",
+      "text": "Cửa hé ra đúng lúc ngọn đèn tự bén lửa, còn tiếng tụng tắt ngang một âm chưa trọn. Ánh sáng soi rõ lớp bụi dày trên nền cùng những dấu bàn tay kéo dài từ chân bệ thờ ra cửa. Tôi cúi nhìn, nhận ra đầu các ngón tay hằn sâu thành rãnh, như người ở trong đã cào nền để cố lết ra ngoài."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bent-neck",
+      "caption": "Tên mẹ vang từ miệng bà",
+      "text": "Rồi bà già áo nâu hiện ra từ phía sau bệ thờ, cổ gập sang vai, cằm gần chạm xương quai xanh. Bà gọi: “Sâm ơi, Sâm, con trai mày đến rồi”, đúng cái tên cúng cơm của mẹ mà ở làng hiếm người còn nhắc. Tôi hỏi bà là ai, nhưng hai mắt bà chỉ dán vào chiếc chìa đang nằm trong lòng bàn tay tôi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "threshold",
+      "caption": "Đôi dép không phát tiếng",
+      "text": "Bà xỏ chân vào đôi dép cao su đen đặt cạnh ngạch, quai bên trái có một mối buộc bằng dây chuối khô. Tôi nhớ rõ chi tiết ấy vì bà bước qua vũng nước mà dép không phát một tiếng nào. Chỉ có mùi bùn lâu ngày dưới đáy ao bốc lên, nồng đến mức tôi phải lấy tay che miệng."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "bent-neck",
+      "caption": "Đừng khóa cửa lần nữa",
+      "text": "Bà đưa tay về phía tôi, cổ tay nhỏ đến nỗi tay áo cứ trượt xuống tận khuỷu. “Đừng khóa nữa, tối trong ấy lắm”, bà nói, giọng khàn như vừa nuốt phải tro nhang. Tôi nhìn qua vai bà, thấy sợi dây buông bên bệ thờ khẽ căng lên dù chẳng có ai chạm vào, rồi tiếng gỗ cót két vang ngay trên đầu."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "flight",
+      "caption": "Tiếng dép ở ngay sau gáy",
+      "text": "Tôi quăng thanh nạy, quay lưng chạy xuống dốc, đầu gối đập vào đá đến rách cả ống quần. Đèn pin văng khỏi tay, nằm lại giữa hai rễ tre mà tôi không dám nhặt. Lúc ấy tiếng dép mới vang lên, chậm rãi ngay sau gáy; tôi chạy nhanh đến đâu, khoảng cách ấy vẫn không hề đổi."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "home-door",
+      "caption": "Cửa nhà vẫn còn nguyên khóa",
+      "text": "Về đến sân, tôi phải tra chìa ba lần mới mở được cửa vì hai bàn tay run quá. Ổ khóa nhà còn nguyên, then cửa sổ cũng cài đúng như lúc tôi đi, vậy mà trong buồng thoảng ra mùi áo nâu ẩm mốc. Tôi đóng sầm cửa, kéo then rồi đứng dựa vào gỗ, cố nghe xem ngoài hiên còn tiếng chân không."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-altar",
+      "caption": "Đôi dép bùn dưới bàn thờ",
+      "text": "Khi bật được bóng điện, tôi thấy nước bùn nhỏ từng giọt dưới bàn thờ mẹ. Đôi dép cao su đen nằm ngay ngắn sát chân tủ, quai trái buộc dây chuối khô, hai mũi dép quay vào tấm di ảnh. Tôi đứng chết chân, bởi từ cửa vào đến đó, nền gạch hoàn toàn sạch sẽ, không có lấy một dấu chân."
+    },
+    {
+      "speaker": "narrator",
+      "scene": "mother-altar",
+      "caption": "Có người đứng sau tấm ảnh",
+      "text": "Tôi chắp tay gọi mẹ, định bụng thắp nén nhang xin bà che chở, nhưng bao diêm ướt cứ quẹt là gãy. Trong mặt kính di ảnh, sau lưng tôi thấp thoáng một vạt áo nâu, còn căn nhà phản chiếu trống không. Rồi giọng bà già cất lên sát tai: “Mẹ mày đã hứa mở cửa cho tao, sao để lâu quá vậy?”"
+    },
+    {
+      "speaker": "narrator",
+      "scene": "well-mouth",
+      "caption": "Tiếng tụng dưới miệng giếng",
+      "text": "Tôi ngoảnh phắt lại, chỉ thấy chiếc then cửa vẫn nằm ngang và nước từ đôi dép đang loang tới chân mình. Ngoài sân, dưới miệng giếng bỏ không từ ngày mẹ mất, một giọng tụng chậm rãi nổi lên. Tôi vừa bịt tai thì tiếng ấy ngừng, nhường cho ba tiếng gõ từ dưới sâu, rồi giọng mẹ gọi: “Hậu, nhìn xuống đây con.”"
+    }
+  ]
+}
