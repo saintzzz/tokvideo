@@ -129,5 +129,17 @@
       "caption": "Tiếng tụng dưới miệng giếng",
       "text": "Tôi ngoảnh phắt lại, chỉ thấy chiếc then cửa vẫn nằm ngang và nước từ đôi dép đang loang tới chân mình. Ngoài sân, dưới miệng giếng bỏ không từ ngày mẹ mất, một giọng tụng chậm rãi nổi lên. Tôi vừa bịt tai thì tiếng ấy ngừng, nhường cho ba tiếng gõ từ dưới sâu, rồi giọng mẹ gọi: “Hậu, nhìn xuống đây con.”"
     }
-  ]
+  ],
+  "sceneImages": {
+    "broken-lock": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/broken-lock.jpg",
+    "lamp-awakens": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/lamp-awakens.jpg",
+    "bent-neck": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/bent-neck.jpg",
+    "village-memory": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/village-memory.jpg",
+    "mountain-path": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/mountain-path.jpg",
+    "threshold": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/threshold.jpg",
+    "flight": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/flight.jpg",
+    "home-door": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/home-door.jpg",
+    "mother-altar": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/mother-altar.jpg",
+    "well-mouth": "images/suckhoe-long/ngoi-am-tren-nui-tap-01/well-mouth.jpg"
+  }
 }

@@ -130,5 +130,17 @@
       "caption": "Một nấm mồ được trả lại tên",
       "text": "Ngày trả tiền góp từ phần ruộng, Hậu cùng Liên mang cơm trắng, đậu kho ra mộ bà Từ; tôi chống gậy đi theo. Những nhà nhận lại phần thóc đều đã nghe công khai chuyện cũ, chẳng còn ai gọi bà là người bỏ trốn. Từ đó, mưa xuống giếng nhà Hậu chỉ còn tiếng nước, còn trên núi, cửa am mở mỗi ngày giỗ bà."
     }
-  ]
+  ],
+  "sceneImages": {
+    "letter": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/letter.jpg",
+    "threshold": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/threshold.jpg",
+    "witnesses": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/witnesses.jpg",
+    "ledger": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/ledger.jpg",
+    "confession": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/confession.jpg",
+    "remains": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/remains.jpg",
+    "restitution": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/restitution.jpg",
+    "procession": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/procession.jpg",
+    "grave": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/grave.jpg",
+    "release": "images/suckhoe-long/ngoi-am-tren-nui-tap-05/release.jpg"
+  }
 }

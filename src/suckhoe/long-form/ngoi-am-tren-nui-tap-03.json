@@ -130,5 +130,17 @@
       "caption": "Mùi dầu hỏa ngoài cửa am",
       "text": "Liên bọc sổ cùng tờ khai vào vải, buộc sát bụng rồi giục Hậu xuống núi trước. Tôi vừa dìu bà Năm ra cửa đã ngửi thấy mùi dầu hỏa át cả khói nhang, dưới bậc đá có vệt ướt mới loang. Từ sau vách vọng lên tiếng đàn ông thúc nhỏ: con ông Phúc tới rồi, chặn lối xuống, đừng để chúng mang cuốn sổ đi."
     }
-  ]
+  ],
+  "sceneImages": {
+    "bound_hand": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/bound_hand.jpg",
+    "recognition": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/recognition.jpg",
+    "flood_memory": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/flood_memory.jpg",
+    "incense_stall": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/incense_stall.jpg",
+    "altar_knock": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/altar_knock.jpg",
+    "hidden_ledger": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/hidden_ledger.jpg",
+    "rice_accounts": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/rice_accounts.jpg",
+    "accusation": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/accusation.jpg",
+    "ritual_master": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/ritual_master.jpg",
+    "brown_shadow": "images/suckhoe-long/ngoi-am-tren-nui-tap-03/brown_shadow.jpg"
+  }
 }

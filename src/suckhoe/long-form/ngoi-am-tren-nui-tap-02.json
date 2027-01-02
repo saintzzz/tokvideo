@@ -130,5 +130,17 @@
       "caption": "Mẹ tôi đã biết chuyện gì?",
       "text": "Liên soi kỹ chiếc vòng rồi hỏi có phải tôi nhớ lầm không, bởi món này nằm đây từ trước ngày mẹ mất nhiều năm. Tôi chưa kịp trả lời thì ngoài cửa am vang lên tiếng kéo dép, bà áo nâu đứng đó, một bàn tay chỉ xuống vòng đồng. Từ cái cổ ngoẹo của bà bật ra giọng mẹ tôi, nhỏ đến thắt lòng: Đừng bắt tôi điểm chỉ nữa."
     }
-  ]
+  ],
+  "sceneImages": {
+    "well": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/well.jpg",
+    "kitchen": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/kitchen.jpg",
+    "neck": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/neck.jpg",
+    "meeting": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/meeting.jpg",
+    "apparition": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/apparition.jpg",
+    "path": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/path.jpg",
+    "altar": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/altar.jpg",
+    "excavation": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/excavation.jpg",
+    "remains": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/remains.jpg",
+    "bracelet": "images/suckhoe-long/ngoi-am-tren-nui-tap-02/bracelet.jpg"
+  }
 }

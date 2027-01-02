@@ -131,5 +131,18 @@
       "caption": "Đường chỉ trong áo liệm",
       "text": "Gần sáng, chúng tôi gặp lại nhau bên mộ mẹ Hậu sau lũy tre. Nó đặt bó nhang chưa châm lên bia, xin mẹ cho tìm lại tờ giấy đã mang theo, rồi nhờ tôi gọi bác trưởng họ tới chứng kiến. Giữa lúc ấy, ba tiếng gõ khe khẽ vọng dưới đất lên, đúng ngay phía đầu áo quan."
     }
-  ]
+  ],
+  "sceneImages": {
+    "burning_hand": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/burning_hand.jpg",
+    "oil_threshold": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/oil_threshold.jpg",
+    "phuc_house": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/phuc_house.jpg",
+    "chanting_courtyard": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/chanting_courtyard.jpg",
+    "bell_shadow": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/bell_shadow.jpg",
+    "seven_luc": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/seven_luc.jpg",
+    "ghost_pit": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/ghost_pit.jpg",
+    "confession": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/confession.jpg",
+    "bronze_bracelet": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/bronze_bracelet.jpg",
+    "burial_blouse": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/burial_blouse.jpg",
+    "grave_dawn": "images/suckhoe-long/ngoi-am-tren-nui-tap-04/grave_dawn.jpg"
+  }
 }
